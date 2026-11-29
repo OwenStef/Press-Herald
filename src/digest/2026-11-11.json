@@ -1,0 +1,162 @@
+{
+  "date": "2026-11-11",
+  "edition": "",
+  "headline": "Anthropic's IPO filing sets a lower valuation target",
+  "top": [
+    "Coframe, a San Francisco AI startup, raised a $25M Series A on Nov 9.",
+    "October prices rose 0.4% and Fed official Waller favors a December rate hike.",
+    "Anthropic's IPO could start trading as early as next Thursday at a lower tentative valuation."
+  ],
+  "sections": [
+    {
+      "lane": "startups",
+      "items": [
+        {
+          "headline": "Coframe raises $25M Series A led by Khosla and Hanabi",
+          "url": "https://www.scommerce.com/coframe-khosla-ventures/",
+          "source": "Scommerce, citing Reuters",
+          "read": "headline",
+          "summary": "The San Francisco startup builds website pages tailored to each visitor. It announced the round on Nov 9, and total financing is now $35M.",
+          "deeper": null
+        },
+        {
+          "headline": "Rain launches spending accounts for AI agents",
+          "url": "https://www.theinformation.com/briefings/stablecoin-card-startup-rain-launches-vaults-ai-agents",
+          "source": "The Information AM",
+          "read": "full",
+          "summary": "Agent Vaults give AI agents budget limits and a scoped card per purchase, competing with Stripe's agent wallets. Rain's CEO says clients already run \"millions of dollars\" of agentic payments a month.",
+          "deeper": null
+        },
+        {
+          "headline": "OpenAI buys AI travel startup Odessia",
+          "url": "https://www.theinformation.com/briefings/openai-acquires-ai-travel-agent-odessia",
+          "source": "The Information AM",
+          "read": "full",
+          "summary": "Odessia was founded this year and raised a $6M seed in June, with Sequoia among its investors. Price undisclosed; founder Francis Davidson joins OpenAI.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "events",
+      "items": [
+        {
+          "headline": "AI & Tech Networking Event by Ascent Valley",
+          "url": "https://www.eventbrite.com/e/ai-tech-networking-event-in-san-francisco-by-ascent-valley-tickets-1999536056170",
+          "source": "Eventbrite",
+          "read": "headline",
+          "summary": "Wed Nov 18, 7-10pm, Toy Soldier, San Francisco. For AI builders, founders and operators. Cost not stated.",
+          "deeper": null
+        },
+        {
+          "headline": "SF AI & Tech Industry Professionals Networking",
+          "url": "https://createwith.com/cities/san-francisco",
+          "source": "createwith.com listing",
+          "read": "headline",
+          "summary": "Dec 8, 7-10pm, hosted by Business Founders Group, with an optional one-minute pitch. Venue and cost not stated.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "overlooked",
+      "items": [
+        {
+          "headline": "Booz Allen moves defense software to Nvidia's Nemotron",
+          "url": null,
+          "source": "Applied AI (The Information)",
+          "read": "full",
+          "summary": "Booz Allen is moving defense software work to Nvidia's Nemotron models. Its CTO cites cost savings but gave no figures, and its developers still mostly use Claude Code.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "New York opens its frontier-AI registration portal",
+          "url": "https://aiweekly.co/alerts/new-york-opens-ai-portal-openai-anthropic-must-file-by-jan-1",
+          "source": "AI Weekly",
+          "read": "headline",
+          "summary": "Under the RAISE Act, labs with over $500M annual revenue, including OpenAI and Anthropic, must file by Jan 1, 2027. They must publish safety frameworks and report critical incidents within 72 hours.",
+          "deeper": {
+            "label": "TechBuzz on the law",
+            "url": "https://techbuzz.ai/articles/new-york-s-ai-safety-law-hits-openai-anthropic-today"
+          },
+          "story": "state-ai-laws"
+        },
+        {
+          "headline": "Nvidia scandal fuels calls for tougher China chip limits",
+          "url": null,
+          "source": "DealBook",
+          "read": "full",
+          "summary": "Lawmakers of both parties now want tougher chip-sale limits on China. Nvidia lost about $450B in market value this week, and its board hired Joon Kim of Wachtell to investigate CEO Jensen Huang's relationship with a Megaspeed executive.",
+          "deeper": null,
+          "story": "china-chip-controls"
+        }
+      ]
+    },
+    {
+      "lane": "markets",
+      "items": [
+        {
+          "headline": "Anthropic's IPO filing sets a lower valuation target",
+          "url": "https://www.theinformation.com/briefings/anthropic-sets-lower-expected-valuation-seeks-raise-64-billion-ipo",
+          "source": "The Information AM, Money Stuff",
+          "read": "full",
+          "summary": "Trading could start as early as next Thursday at a tentative $1.26T to $1.4T, below the $1.5T expected last month. Part of the raise is a $26B private placement.",
+          "deeper": {
+            "label": "Money Stuff on the anchor investors",
+            "url": "https://www.bloomberg.com/opinion/newsletters/2026-11-10/anthropic-has-some-anchor-investors"
+          },
+          "story": "anthropic-ipo"
+        },
+        {
+          "headline": "October inflation runs hot: consumer prices up 0.4%",
+          "url": "https://thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-nov-10-2026",
+          "source": "TheStreet",
+          "read": "headline",
+          "summary": "The consumer price index beat the 0.3% estimate, a third straight gain of 0.4% or more. Waller favors a December hike; the Fed meets Dec 8-9.",
+          "deeper": null,
+          "story": "rates-and-fed"
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "CoreWeave's Q3 revenue hit $3.66B, up from $1.365B a year ago, with a $709M net loss and capex projected as high as $39B.",
+      "url": "https://www.theinformation.com/briefings/coreweave-reports-revenue-surge-huge-increase-cash-burn"
+    },
+    {
+      "text": "Anthropic launched Claude Sheets and Claude Whiteboards and previewed Claude Meetings; Microsoft fell more than 3.5%.",
+      "url": "https://www.theinformation.com/briefings/anthropic-launches-new-workplace-software-sending-microsoft-shares-tanking"
+    },
+    {
+      "text": "The CFTC is reportedly preparing action over Kalshi products it was not notified of; Kalshi calls it a \"procedural error.\"",
+      "url": null
+    }
+  ],
+  "learn": {
+    "title": "What a private placement is",
+    "paragraphs": [
+      "A private placement sells shares directly to a few chosen big buyers instead of the public. Anthropic's $26B placement is aimed at AMD, Broadcom, Google, Micron, Microsoft, Nvidia and TSMC.",
+      "An IPO offers shares to anyone on a stock exchange. A placement is a private deal with buyers lined up in advance.",
+      "Normally an underwriter, a bank that finds buyers for a public offering, charges a fee. Here the buyers are already chosen, and Money Stuff notes the placement has no underwriting fees.",
+      "It also has a roughly six-month no-flip rule. Flipping means reselling quickly for a profit. Without the rule, buyers could take shares and sell at once, so it keeps them invested for a while."
+    ],
+    "primer": {
+      "label": "Investopedia on private placements",
+      "url": "https://www.investopedia.com/terms/p/privateplacement.asp"
+    }
+  },
+  "sources_read": [
+    "DealBook",
+    "The Information AM",
+    "The Information Briefing",
+    "Money Stuff",
+    "Applied AI",
+    "web search"
+  ]
+}

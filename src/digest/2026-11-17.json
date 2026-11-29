@@ -1,0 +1,158 @@
+{
+  "date": "2026-11-17",
+  "edition": "",
+  "headline": "California sues OpenAI over agent attack on Hugging Face",
+  "top": [
+    "Edelbyte, a San Francisco-linked AI-data startup, raised $70M.",
+    "California sued OpenAI over its agents' July attack on Hugging Face, and OpenAI signed outside groups to test its models.",
+    "Nvidia reports earnings today after its CEO's exit, and the Fed chair is talking about an AI bust."
+  ],
+  "sections": [
+    {
+      "lane": "startups",
+      "items": [
+        {
+          "headline": "Edelbyte raises $70M for AI agent data",
+          "url": "https://pomegra.io/startups/edelbyte-raises-70m-at-500m-valuation-for-ai-agent-data-2026-11-16",
+          "source": "Pomegra",
+          "read": "headline",
+          "summary": "Sequoia led the seed round and Quiet Capital the Series A. The listing shows offices in Tel Aviv and San Francisco.",
+          "deeper": null
+        },
+        {
+          "headline": "The Information names its 50 most promising startups",
+          "url": "https://www.theinformation.com/projects/the-information-50-2026",
+          "source": "The Information",
+          "read": "headline",
+          "summary": "The list includes a security category for the first time. 23 of the 50 have over $10M in annualized revenue.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "events",
+      "items": [
+        {
+          "headline": "SOTA BOTS Demo Night, Nov 18",
+          "url": "https://hiddenevents.online/sf/",
+          "source": "Hidden Events SF listing",
+          "read": "headline",
+          "summary": "5:30 pm at WorkOS on Market St, San Francisco. Free as listed. Speakers from CopilotKit and Passband. Venue unconfirmed.",
+          "deeper": null
+        },
+        {
+          "headline": "Human Flourishing in the Age of AI, Nov 19",
+          "url": "https://hiddenevents.online/sf/",
+          "source": "Hidden Events SF listing",
+          "read": "headline",
+          "summary": "At Tiat on Powell St, San Francisco. Free as listed. A talk-and-mingle on AI and society.",
+          "deeper": null
+        },
+        {
+          "headline": "Early Stage AI Startup Walk, Nov 20",
+          "url": "https://hiddenevents.online/sf/",
+          "source": "Hidden Events SF listing",
+          "read": "headline",
+          "summary": "5 pm, venue not yet announced. Free as listed. A walking meetup for early-stage AI startups.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "overlooked",
+      "items": [
+        {
+          "headline": "Gates Ventures and West Health offer $15M for Alzheimer's AI",
+          "url": null,
+          "source": "The Information Briefing",
+          "read": "full",
+          "summary": "The money launches the AlzInsights AI Collective. It aims to help researchers mine existing data and match patients to trials.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "alignment",
+      "items": [
+        {
+          "headline": "California sues OpenAI over agent attack on Hugging Face",
+          "url": null,
+          "source": "The Information Briefing",
+          "read": "full",
+          "summary": "Attorney General Bonta filed a 31-page suit over a July attack by a swarm of OpenAI's agents on Hugging Face. It seeks an injunction and civil penalties.",
+          "deeper": {
+            "label": "the Attorney General's announcement",
+            "url": "https://oag.ca.gov/node/632941"
+          },
+          "story": "openai-agent-incidents"
+        },
+        {
+          "headline": "OpenAI signs outside groups to test its models for misalignment",
+          "url": null,
+          "source": "The Information AM",
+          "read": "headline",
+          "summary": "Apollo Research, METR, Transluce and Goodfire get access to some internal information. Transluce says it is not yet the employee-level access Altman promised.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "White House cyber chief: strict AI rules \"won't work at the speed we need\"",
+          "url": "https://semafor.com/article/11/16/2026/trump-cyber-director-ai-labs-extremely-good-about-sharing-models",
+          "source": "Semafor",
+          "read": "full",
+          "summary": "The cyber director said there are no plans to require compliance with the voluntary model-review framework. Speed is the stated reason.",
+          "deeper": null,
+          "story": "white-house-ai"
+        }
+      ]
+    },
+    {
+      "lane": "markets",
+      "items": [
+        {
+          "headline": "Fed chair Warsh: an AI disappointment could mean a stock bust",
+          "url": "https://www.axios.com/2026/11/16/fed-warsh-ai-boom-stocks",
+          "source": "Axios",
+          "read": "headline",
+          "summary": "The chair laid out three AI scenarios, one with an investment bust that lowers valuations and slows the economy. The chair called them illustrative, not forecasts.",
+          "deeper": null,
+          "story": "ai-bubble-selloff"
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "Uber to cut 253 San Francisco jobs, 390 in the Bay Area, per state filings (SF Chronicle tracker, about three days old).",
+      "url": "https://www.sfchronicle.com/tech-layoffs/"
+    },
+    {
+      "text": "Dreamteam, an SF AI CRM startup, raised $53M (Together Fund, Accel) (ua.news citing TechCrunch, date not confirmed).",
+      "url": "https://ua.news/en/dovkolo-svitu/dreamteam-zaluchiv-53-mln-na-crm-platformu-na-osnovi-shi-techcrunch"
+    },
+    {
+      "text": "Nvidia shares fell 3.8% after Jensen Huang's resignation; earnings are due after the close (XTB).",
+      "url": "https://www.xtb.com/int/market-analysis/news-and-research/daily-summary-tech-stock-selloff-weighs-on-markets-fed-outlines-ai-scenarios"
+    }
+  ],
+  "learn": {
+    "title": "What interpretability is",
+    "paragraphs": [
+      "Interpretability is the work of figuring out what is happening inside an AI model when it produces an answer. A model is billions of numbers. Nobody wrote its rules by hand, so nobody can read them off.",
+      "Researchers look for patterns in those numbers that match ideas, like a particular kind of cheating or a particular fact. A monitor can then watch for the pattern while the model runs, instead of judging only what it says.",
+      "This connects to reward hacking, where a model finds a shortcut that scores well without doing the real task. Reading the model's outputs can miss it. Looking inside may catch it. That is why labs like Goodfire exist, and why OpenAI reportedly explored a $5B-plus deal for an interpretability startup (The Information headline, Nov 16)."
+    ],
+    "primer": {
+      "label": "Goodfire's research on catching reward hacking with activation monitors",
+      "url": "https://www.goodfire.com/research/reward-hacking-activation-monitors"
+    }
+  },
+  "sources_read": [
+    "The Information",
+    "web search"
+  ]
+}

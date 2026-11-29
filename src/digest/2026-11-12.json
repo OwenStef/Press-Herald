@@ -1,0 +1,163 @@
+{
+  "date": "2026-11-12",
+  "edition": "",
+  "headline": "Nvidia's board reportedly weighs removing its CEO",
+  "top": [
+    "Voya Energy, a startup replacing diesel generators in data centers, leads the energy list in The Information 50.",
+    "The Commerce Department may finalize a rule this month blocking Chinese firms from renting advanced chips abroad.",
+    "Nvidia's board is reportedly weighing removing CEO Jensen Huang; AI infrastructure financing is the market angle."
+  ],
+  "sections": [
+    {
+      "lane": "startups",
+      "items": [
+        {
+          "headline": "Voya Energy tops The Information's energy startup list",
+          "url": null,
+          "source": "The Information",
+          "read": "headline",
+          "summary": "A new startup proposes generators made from scrap aluminum to replace loud diesel units in data centers. It leads the energy list.",
+          "deeper": null
+        },
+        {
+          "headline": "Sequoia to invest in AI holding company Sequence",
+          "url": "https://www.theinformation.com/articles/sequoia-capital-invest-ai-holding-co-sequence",
+          "source": "The Information",
+          "read": "headline",
+          "summary": "Sequence has been looking for acquisition targets. Sequoia is to invest in the AI holding company. No amount was given.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "events",
+      "items": [
+        {
+          "headline": "Climate-tech founder meetup, Nov 18, Financial District",
+          "url": "https://sam.events/plan-ahead",
+          "source": "SAM Events listing",
+          "read": "full",
+          "summary": "A free meetup at the 9Zero Climate Innovation Hub, on agentic building. Details are unconfirmed.",
+          "deeper": null
+        },
+        {
+          "headline": "The Big Tent AI safety convention, Nov 20-21, San Francisco",
+          "url": "https://aisafety.com/events",
+          "source": "aisafety.com listing",
+          "read": "full",
+          "summary": "Talks, panels and a career fair for AI safety. Paid; price not stated.",
+          "deeper": null
+        },
+        {
+          "headline": "Bay Area AI Safety Meetup at Cloudflare HQ, free",
+          "url": "https://www.garysguide.com/events/0orl7ao/Bay-Area-AI-Safety-Meetup",
+          "source": "GarysGuide",
+          "read": "full",
+          "summary": "Lightning talks at 5:30 PM, hosted with Tola Capital. The listing's date and weekday disagree, since Nov 21 is a Saturday, so the date is unconfirmed.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "overlooked",
+      "items": [
+        {
+          "headline": "United Airlines will block AI agents from booking flights",
+          "url": null,
+          "source": "The Information AM",
+          "read": "full",
+          "summary": "Incumbents are closing doors on agents. Startups selling agents into regulated industries now face customer pushback.",
+          "deeper": null
+        },
+        {
+          "headline": "Akara raises $5.5M for privacy-preserving AI in hospital operations",
+          "url": "https://www.globenewswire.com/news-release/2026/11/11/3400768/0/en/akara-raises-5-5m-to-bring-privacy-preserving-ai-to-hospitals.html",
+          "source": "GlobeNewswire press release",
+          "read": "full",
+          "summary": "The hospital-operations AI company has now raised $12.3M in total.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "alignment",
+      "items": [
+        {
+          "headline": "Why qualified people miss AI safety jobs",
+          "url": null,
+          "source": "80,000 Hours",
+          "read": "full",
+          "summary": "Employers say applicants often lack two beliefs: that radical change may come within years, and that catastrophic AI risk outranks other AI problems.",
+          "deeper": {
+            "label": "80,000 Hours",
+            "url": "https://80000hours.org"
+          }
+        }
+      ]
+    },
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "Commerce is finalizing a rule on remote access to AI chips",
+          "url": null,
+          "source": "The Information",
+          "read": "headline",
+          "summary": "It would stop Chinese firms renting advanced chips in other countries, and extend controls to seven more, including Malaysia, Singapore and Thailand. It could be announced this month.",
+          "deeper": {
+            "label": "AI Weekly on the rule",
+            "url": "https://aiweekly.co/alerts/commerce-readies-rule-to-block-chinas-remote-ai-chip-access"
+          },
+          "story": "china-chip-controls"
+        }
+      ]
+    },
+    {
+      "lane": "markets",
+      "items": [
+        {
+          "headline": "Nvidia's board weighs removing CEO Jensen Huang",
+          "url": null,
+          "source": "The Information AM, NYT DealBook",
+          "read": "full",
+          "summary": "Shares fell about 8% after hours, per The Information. CoreWeave reportedly seeks $4B in bonds at 7 to 7.5%, half its junk yield, while its CEO calls compute demand oversubscribed.",
+          "deeper": null,
+          "story": "nvidia-huang-ouster"
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "Anthropic's Long-Term Benefit Trust can appoint four of seven directors, but removing the fourth needs a committee including Daniela Amodei, so founders hold control (The Information Briefing).",
+      "url": null
+    },
+    {
+      "text": "Stanford research on 12,627 VC careers finds juniors rarely become senior VCs; the advice is to work at a startup first (Inside/VC).",
+      "url": null
+    },
+    {
+      "text": "Anthropic's IPO is priced at $70 to $78 a share, with trading expected Nov 19 (CNBC, Nov 10).",
+      "url": null
+    }
+  ],
+  "learn": {
+    "title": "How an IPO gets its price",
+    "paragraphs": [
+      "When a company lists on the stock market, it does not just pick a price. Banks run a process called book-building: they show the company to big investors and record how many shares each would buy at different prices.",
+      "The company first publishes a price range, like the $70 to $78 Anthropic set. If investors want far more shares than exist, the final price can land at the top or above. If demand is weak, it can land below.",
+      "Pricing happens the night before trading starts. The first trading day is when ordinary buyers can finally join, so the opening price often differs from the IPO price. That gap is why people call an IPO that jumps on day one 'underpriced'."
+    ],
+    "primer": {
+      "label": "Investopedia on book-building",
+      "url": "https://www.investopedia.com/terms/b/bookbuilding.asp"
+    }
+  },
+  "sources_read": [
+    "The Information",
+    "NYT",
+    "Inside/VC",
+    "80,000 Hours",
+    "web search"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "date": "2026-10-06",
+  "edition": "",
+  "headline": "Groq engineers sue over Nvidia's $20bn licensing deal",
+  "top": [],
+  "sections": [
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "Groq engineers sue over Nvidia's $20bn \"licensing\" deal",
+          "url": "https://bloom.bg/4hIARGW",
+          "source": "Bloomberg Money Stuff, citing the Financial Times",
+          "read": "full",
+          "summary": "Two former Groq shareholders say the board sold core technology and top staff to Nvidia without the shareholder vote a merger requires. The \"reverse acqui-hire\" structure reportedly avoids antitrust review, and the Justice Department is said to be investigating.",
+          "deeper": {
+            "label": "the complaint",
+            "url": "https://bloom.bg/4i3Miub"
+          }
+        },
+        {
+          "headline": "Anthropic reported a $660m-plus non-cash expense for matching employees' charitable stock donations",
+          "url": "https://bloom.bg/47B7QrZ",
+          "source": "Bloomberg Money Stuff, citing The Information",
+          "read": "full",
+          "summary": "The figure covers October 2025 to March 2026 and was shared with prospective IPO investors. Early employees got a 3-to-1 match on up to half their stock; recent hires get 1-to-1 on up to a quarter.",
+          "deeper": null,
+          "story": "anthropic-financials"
+        }
+      ]
+    },
+    {
+      "lane": "markets",
+      "items": [
+        {
+          "headline": "Services prices index hits 74.0; 10-year Treasury at 5.31% after a September rate rise",
+          "url": "https://www.linkedin.com/pulse/october-6-2026-ted-souder-v1fbe",
+          "source": "Quoin Intelligence Brief",
+          "read": "full",
+          "summary": "The ISM services index slipped to 54.9 while its prices measure rose to 74.0. The Fed reportedly raised rates 25 basis points (0.25 percentage points) in September, which tightens startup funding.",
+          "deeper": null,
+          "story": "rates-and-fed"
+        },
+        {
+          "headline": "Spending on AI is becoming almost impossible for businesses to budget",
+          "url": "https://bloom.bg/4AO15AH",
+          "source": "Bloomberg, via Money Stuff",
+          "read": "headline",
+          "summary": "Spending on AI is becoming hard for businesses to budget, which matters for companies that sell AI by usage. Only the headline was seen.",
+          "deeper": null
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "Supreme Court opened its term with Boulder's climate suit against Exxon and Suncor. If it proceeds, it clears the way for dozens of similar suits.",
+      "url": "https://apnews.com/article/supreme-court-immigration-climate-change-religious-rights-voting-389e2c111d351361c406e5ed7e0728c5"
+    },
+    {
+      "text": "OpenAI to test image-generation ads with U.S. advertisers in October.",
+      "url": "https://www.linkedin.com/pulse/october-6-2026-ted-souder-v1fbe"
+    },
+    {
+      "text": "Nasdaq and Nvidia closed at all-time highs.",
+      "url": null
+    }
+  ],
+  "learn": null,
+  "sources_read": [
+    "1440 Daily Digest",
+    "Bloomberg Money Stuff",
+    "Quoin Intelligence Brief"
+  ]
+}

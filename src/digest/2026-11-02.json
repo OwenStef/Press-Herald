@@ -1,0 +1,162 @@
+{
+  "date": "2026-11-02",
+  "edition": "",
+  "headline": "OpenAI discounts pull customers away from Anthropic",
+  "top": [
+    "Private equity firms are buying old businesses and rebuilding them with AI; Long Lake is one example.",
+    "Anthropic's customers are moving to OpenAI's discounts, days before its roadshow."
+  ],
+  "sections": [
+    {
+      "lane": "startups",
+      "items": [
+        {
+          "headline": "Instacart agrees to sell to DoorDash for $17B",
+          "url": null,
+          "source": "The Information",
+          "read": "headline",
+          "summary": "It is a big delivery-sector deal in cash and stock. The source says nothing about jobs or layoffs.",
+          "deeper": null,
+          "story": "instacart-doordash"
+        }
+      ]
+    },
+    {
+      "lane": "events",
+      "items": [
+        {
+          "headline": "Young Professionals in Energy: happy hour Nov 4, career expo Nov 8-9",
+          "url": "https://www.ypesfbayarea.org/events-page",
+          "source": "YPE SF Bay Area",
+          "read": "full",
+          "summary": "The happy hour with Sierra Club and SF Clean Energy Gather is Nov 4, 5-7 PM. The Career Expo runs Nov 8 noon to Nov 9 5 PM. The page gives no place or cost.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "overlooked",
+      "items": [
+        {
+          "headline": "Private equity buys old businesses and rebuilds them with AI",
+          "url": null,
+          "source": "The Information",
+          "read": "headline",
+          "summary": "Long Lake buys homeowners associations and rebuilds them with AI. A TPG-backed accounting firm plans AI-driven acquisitions too. The source does not say whether jobs are created or cut.",
+          "deeper": {
+            "label": "Inside a TPG-backed accounting firm's plans for AI acquisitions",
+            "url": "https://www.theinformation.com/articles/inside-tpg-backed-accounting-firms-plans-ai-acquisitions"
+          }
+        },
+        {
+          "headline": "Anthropic buys Mithril Medicine and runs its own drug programs",
+          "url": "https://www.anthropic.com/research/early-progress-drug-development",
+          "source": "Inside VC",
+          "read": "headline",
+          "summary": "Anthropic now runs programs for two rare muscular dystrophies. At partner Enveda, Claude drafted a regulatory document in four hours instead of three months.",
+          "deeper": null,
+          "story": "anthropic-acquisitions"
+        }
+      ]
+    },
+    {
+      "lane": "alignment",
+      "items": [
+        {
+          "headline": "Alphabet uses \"catastrophic\" in an SEC filing, citing misalignment",
+          "url": null,
+          "source": "NYT DealBook",
+          "read": "full",
+          "summary": "It is Alphabet's first use of the word, tied to misalignment and misuse it may not be able to control. DealBook says Anthropic's S-1 says its models may pose catastrophic or existential risks.",
+          "deeper": {
+            "label": "Anthropic's S-1 filing",
+            "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+          },
+          "story": "ai-risk-disclosures"
+        }
+      ]
+    },
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "OpenAI discounts are pulling customers from Anthropic",
+          "url": "https://www.theinformation.com/articles/anthropics-margin-openais-opportunity",
+          "source": "The Information",
+          "read": "headline",
+          "summary": "Rippling's coding work went from 57% Anthropic in May to 18%, with OpenAI at 52%. Buyers show little loyalty, which creates price pressure that makes slowing down hard.",
+          "deeper": null,
+          "story": "anthropic-financials"
+        },
+        {
+          "headline": "SpaceX's biggest customer is Anthropic",
+          "url": "https://www.bloomberg.com/news/articles/2026-10-29/spacex-s-largest-revenue-source-is-a-finite-deal-with-anthropic",
+          "source": "Inside VC",
+          "read": "headline",
+          "summary": "Anthropic is 34.5% of SpaceX's Q3 revenue and committed up to $120.5B of compute through 2029. Inside VC's read: the big players' revenue increasingly depends on each other.",
+          "deeper": null,
+          "story": "anthropic-financials"
+        },
+        {
+          "headline": "Data-center pause backers could win up to 15 governor races",
+          "url": "https://www.theinformation.com/articles/candidates-backing-data-center-pauses-win-15-governors-races",
+          "source": "The Information",
+          "read": "headline",
+          "summary": "In 21 of 36 races, a major nominee backs a data-center moratorium. Maine, New Mexico and New York are likely wins. Election is Tuesday.",
+          "deeper": null,
+          "story": "data-center-backlash"
+        }
+      ]
+    },
+    {
+      "lane": "markets",
+      "items": [
+        {
+          "headline": "Nasdaq 100 fell 3.5% Friday on AI spending worries",
+          "url": "https://www.home.saxo/content/articles/macro/market-quick-take---markets-find-calm-after-friday-turmoil----2-november-2026-02112026",
+          "source": "Saxo Market Quick Take",
+          "read": "full",
+          "summary": "Intel fell 28.6% and Reddit 29.2%. The newer angle: The Information says Nvidia is covering leases and buying unused capacity for its own customers.",
+          "deeper": {
+            "label": "Nvidia puts $170 billion on the line for neoclouds",
+            "url": "https://www.theinformation.com/articles/nvidia-put-170-billion-line-neoclouds"
+          },
+          "story": "ai-bubble-selloff"
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "OpenAI cut its round by $10B to $20B at a $1.25T valuation, per FT and WSJ via DealBook.",
+      "url": null
+    },
+    {
+      "text": "Brent fell about 3% to near $110 as Iran-war mediation talks continued (Saxo).",
+      "url": null
+    },
+    {
+      "text": "Anthropic's roadshow is reported for the week of Nov 9 (Inside VC).",
+      "url": null
+    }
+  ],
+  "learn": {
+    "title": "Take-or-pay contracts",
+    "paragraphs": [
+      "Today's SpaceX story says Anthropic committed up to $120.5B of compute through 2029. Deals like this are often take-or-pay: the buyer agrees to pay for a set amount whether or not it uses it.",
+      "For the seller, that is steady revenue, which lets it borrow to build more capacity. For the buyer, it is a fixed cost. If demand falls short, the buyer still owes the money.",
+      "That is why one company's bill is another's revenue. Inside VC's point that the big players depend on each other follows from this."
+    ],
+    "primer": {
+      "label": "Take-or-pay contract (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Take-or-pay_contract"
+    }
+  },
+  "sources_read": [
+    "The Information",
+    "NYT DealBook",
+    "Inside VC",
+    "Saxo",
+    "YPE"
+  ]
+}

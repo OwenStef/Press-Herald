@@ -1,0 +1,67 @@
+{
+  "date": "2026-10-07",
+  "edition": "",
+  "headline": "Dalio warns AI borrowing could tighten credit for others",
+  "top": [
+    "Ray Dalio warns that heavy AI borrowing could tighten credit for everyone else.",
+    "California votes November 3 on a one-time billionaire tax; Sergey Brin is funding the opposition."
+  ],
+  "sections": [
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "AI companies' borrowing is pushing up costs for everyone else",
+          "url": null,
+          "source": "NYT DealBook",
+          "read": "full",
+          "summary": "Ray Dalio says AI borrowing could tighten other credit, and some tech giants are hitting debt limits. SpaceX reportedly plans to borrow $40 billion for Nvidia chips.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "markets",
+      "items": [
+        {
+          "headline": "Stocks hit another record while bond yields keep rising",
+          "url": null,
+          "source": "NYT DealBook",
+          "read": "full",
+          "summary": "Earnings are carrying the market: a record 70-plus S&P 500 companies raised profit estimates, mostly energy and AI. Eight of 11 sectors are down.",
+          "deeper": null,
+          "story": "ai-bubble-selloff"
+        },
+        {
+          "headline": "California's billionaire tax is losing ground with a month to go",
+          "url": null,
+          "source": "NYT DealBook",
+          "read": "full",
+          "summary": "Prop 40 would levy a one-time 5 percent tax on the state's richest. Opponents have spent over $200 million, and prediction markets put passage near 30 percent.",
+          "deeper": null
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "Paramount closes its Warner Bros. Discovery deal and warns of layoffs (DealBook).",
+      "url": null
+    },
+    {
+      "text": "Supreme Court hears Boulder's climate suit against Exxon and Suncor; ruling expected next summer (NYT Climate Forward).",
+      "url": null
+    },
+    {
+      "text": "California Today: Bay Area and most of the state under an unhealthy-heat warning today (NYT).",
+      "url": null
+    }
+  ],
+  "learn": null,
+  "sources_read": [
+    "NYT DealBook",
+    "NYT California Today",
+    "NYT Climate Forward",
+    "Bloomberg Money Stuff"
+  ]
+}

@@ -301,3 +301,66 @@ figure.chart details table { margin-top: 8px; font-size: 0.8rem; }
 .stat-num { font-family: var(--font-display); font-weight: 600; font-size: 3rem; line-height: 1; color: var(--accent); font-variant-numeric: tabular-nums; }
 .stat-what { font-family: var(--font-label); font-weight: 600; font-size: 0.95rem; margin-top: 6px; }
 .stat-detail { font-family: var(--font-label); font-size: 0.85rem; color: var(--ink-3); }
+
+/* ---- The Daily Digest ---------------------------------------------------
+   Front-page band, issue pages (one column of items grouped by lane),
+   the issue index and running-story pages. */
+.digest-row { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 28px; padding-block: 22px; border-top: 1px solid var(--ink); }
+.digest-band { min-width: 0; background: var(--paper-2); padding: 18px 22px; border-radius: 4px; }
+.digest-band-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 12px; }
+.digest-band h2 { font-family: var(--font-display); font-size: clamp(1.35rem, 2.6vw, 1.7rem); line-height: 1.15; margin: 8px 0 10px; font-weight: 600; }
+.digest-band h2 a { text-decoration: none; }
+.top-list { margin: 0 0 12px; padding-left: 1.1em; }
+.top-list li { margin-bottom: 0.35em; line-height: 1.45; }
+.digest-band .top-list li { font-size: 1rem; color: var(--ink-2); }
+.readmore.quiet { color: var(--ink-3); font-weight: 500; margin-left: 14px; }
+.stories-box { min-width: 0; }
+.stories-box ul { list-style: none; margin: 8px 0 0; padding: 0; }
+.stories-box li { padding: 9px 0; border-bottom: 1px solid var(--rule); display: flex; flex-direction: column; gap: 2px; }
+.stories-box li a { font-family: var(--font-display); font-weight: 600; font-size: 1.05rem; line-height: 1.25; text-decoration: none; }
+
+.issue { max-width: 860px; margin: 0 auto; }
+.issue-head h1 { font-size: clamp(1.8rem, 4.4vw, 2.7rem); }
+.issue-body { max-width: var(--measure); padding-bottom: 32px; }
+.issue-body > .top { background: var(--paper-2); padding: 14px 20px 6px; border-radius: 4px; margin-bottom: 8px; }
+.issue-body > .top h2 { margin: 0 0 8px; color: var(--accent); }
+.lane { margin-top: 30px; }
+.lane > h2 { font-family: var(--font-label); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 4px; padding-bottom: 6px; border-bottom: 2px solid var(--ink); scroll-margin-top: 24px; }
+.item { padding: 14px 0; border-bottom: 1px solid var(--rule); scroll-margin-top: 24px; }
+.item:target { background: var(--accent-soft); }
+.item h3 { font-family: var(--font-display); font-size: 1.22rem; line-height: 1.25; margin: 0 0 4px; font-weight: 600; }
+.item h3 a { text-decoration: none; }
+.item h3 a:hover { text-decoration: underline; }
+.item .meta { margin: 0 0 6px; }
+.item p { margin: 0 0 6px; }
+.deeper { font-family: var(--font-label); font-size: 0.86rem; color: var(--ink-2); }
+.story-tag { display: inline-block; margin-top: 4px; font-family: var(--font-label); font-size: 0.76rem; font-weight: 600; letter-spacing: 0.04em; text-decoration: none; color: var(--accent); border: 1px solid var(--accent); border-radius: 999px; padding: 1px 9px; }
+.story-tag:hover { background: var(--accent-soft); color: var(--accent); }
+.nolink { color: inherit; }
+.via-gmail { font-family: var(--font-label); font-size: 0.7rem; color: var(--ink-3); }
+.also { padding-left: 1.1em; margin: 12px 0 0; }
+.also li { margin-bottom: 0.5em; line-height: 1.45; }
+.also .src { font-family: var(--font-label); font-size: 0.8rem; color: var(--ink-3); }
+.learn { margin-top: 34px; padding: 16px 20px; border-left: 3px solid var(--accent); background: var(--paper-2); border-radius: 0 4px 4px 0; }
+.learn h2 { font-family: var(--font-display); font-size: 1.35rem; margin: 4px 0 8px; font-weight: 600; }
+.learn p { margin: 0 0 0.8em; }
+.about { margin-top: 30px; font-family: var(--font-label); font-size: 0.84rem; color: var(--ink-3); line-height: 1.5; }
+.issue-nav { display: flex; justify-content: space-between; gap: 12px; margin-top: 18px; padding-top: 14px; border-top: 3px double var(--ink); font-family: var(--font-label); font-size: 0.86rem; }
+.issue-nav a { text-decoration: none; }
+
+.digest-index { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 36px; }
+.digest-index .archive { padding-top: 0; }
+.digest-side { min-width: 0; border-left: 1px solid var(--rule); padding-left: 24px; }
+.story-line { list-style: none; margin: 0; padding: 0; }
+.story-line li { display: grid; grid-template-columns: 80px minmax(0, 1fr); gap: 14px; padding: 12px 0; border-bottom: 1px solid var(--rule); }
+.story-line .when { font-family: var(--font-label); font-size: 0.85rem; color: var(--ink-3); text-decoration: none; padding-top: 3px; font-variant-numeric: tabular-nums; }
+.story-line li > div > :first-child { font-family: var(--font-display); font-weight: 600; font-size: 1.12rem; line-height: 1.25; text-decoration: none; }
+.story-line p { margin: 4px 0; color: var(--ink-2); font-size: 1rem; line-height: 1.5; }
+.prose.standards h2 { font-size: 1.5rem; }
+
+@media (max-width: 760px) {
+  .digest-row, .digest-index { grid-template-columns: minmax(0, 1fr); }
+  .digest-side { border-left: 0; padding-left: 0; border-top: 1px solid var(--rule); padding-top: 16px; }
+  .story-line li { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+  .readmore.quiet { display: inline-block; margin: 6px 0 0; }
+}

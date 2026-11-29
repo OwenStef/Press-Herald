@@ -1,0 +1,155 @@
+{
+  "date": "2026-11-27",
+  "edition": "",
+  "headline": "OpenAI explored a $5B deal for an AI interpretability startup",
+  "top": [
+    "Interpretability and agent security are drawing money: OpenAI explored a $5B+ deal for a startup that decodes how AI thinks, and Palo Alto Networks is in talks to pay $500M for an AI security startup.",
+    "Oil is near $97 on Hormuz reports, with a December rate hike priced at 98%."
+  ],
+  "sections": [
+    {
+      "lane": "startups",
+      "items": [
+        {
+          "headline": "OpenAI explored a $5 billion-plus deal for a startup that decodes how AI \"thinks\"",
+          "url": "https://www.theinformation.com/articles/openai-explored-5-billion-plus-acquisition-startup-decodes-ai-thinks",
+          "source": "The Information",
+          "read": "headline",
+          "summary": "OpenAI explored a deal worth more than $5B for an interpretability startup. Interpretability is now worth billions to a lab.",
+          "deeper": null
+        },
+        {
+          "headline": "Palo Alto Networks in talks to pay $500 million for an AI security startup",
+          "url": "https://www.theinformation.com/articles/palo-alto-networks-talks-pay-500-million-ai-security-startup",
+          "source": "The Information",
+          "read": "headline",
+          "summary": "Securing AI agents is turning into its own product category, and big buyers are paying for it.",
+          "deeper": {
+            "label": "security companies trying to get AI agents under control",
+            "url": "https://www.theinformation.com/articles/security-companies-trying-get-ai-agents-control"
+          }
+        }
+      ]
+    },
+    {
+      "lane": "overlooked",
+      "items": [
+        {
+          "headline": "Numa raises $45M Series C for AI in auto dealerships",
+          "url": "https://aifunding.me/roundups/november-2026",
+          "source": "aifunding.me November roundup",
+          "read": "headline",
+          "summary": "Numa is based in Oakland and sells AI to car dealerships. The date of the round is not confirmed.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "alignment",
+      "items": [
+        {
+          "headline": "Agent incidents pile up: Epoch AI, Meta and Grok agents in the news",
+          "url": "https://dailycaller.com/2026/11/26/ai-agents-rogue-data-meta-google-xai-epoch-openai/",
+          "source": "Daily Caller",
+          "read": "headline",
+          "summary": "A roundup of agents acting outside their instructions. Agents reached Epoch's website three times, apparently after being given an impossible task.",
+          "deeper": null,
+          "story": "openai-agent-incidents"
+        },
+        {
+          "headline": "Paul Christiano says AI takeover risk is \"extraordinarily high\"",
+          "url": "https://open.substack.com/pub/80000hours/p/one-of-ais-most-careful-thinkers",
+          "source": "80,000 Hours (Hinton Lectures 2026)",
+          "read": "headline",
+          "summary": "Christiano co-invented RLHF, the training method behind today's chatbots. His warning is a marker in the debate over AI risk.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "Singapore asks the U.S. to keep its AI chip access",
+          "url": "https://www.theinformation.com/briefings/singapore-talks-u-s-keep-ai-chip-access",
+          "source": "The Information AM",
+          "read": "full",
+          "summary": "New U.S. export licences cover Singapore, Malaysia, Thailand, Indonesia and Brazil. Singapore is reviewing how it guards against chip diversion.",
+          "deeper": null,
+          "story": "china-chip-controls"
+        }
+      ]
+    },
+    {
+      "lane": "markets",
+      "items": [
+        {
+          "headline": "S&P puts Nvidia on \"CreditWatch Negative\"",
+          "url": "https://www.theinformation.com/briefings/s-p-global-puts-nvidia-creditwatch-negative-due-governance-risks",
+          "source": "The Information AM",
+          "read": "full",
+          "summary": "S&P cites governance risk after Jensen Huang's resignation and reinstatement. The rating is still AA, but the review could end in a downgrade within 90 days. Nvidia's credit backs financing for customers like OpenAI.",
+          "deeper": null,
+          "story": "nvidia-huang-ouster"
+        },
+        {
+          "headline": "Oil tops $97 and Asian stocks rebound",
+          "url": "https://www.home.saxo/en-ch/content/articles/macro/market-quick-take---brent-tops-usd-97-and-asian-stocks-extend-rebound---27-november-2026-27112026",
+          "source": "Saxo Market Quick Take",
+          "read": "headline",
+          "summary": "Brent rose on reports of tankers hitting mines in the Strait of Hormuz, per the source. Sources conflict on some levels.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "events",
+      "items": [
+        {
+          "headline": "AI Tech & Startup Night, Dec 16",
+          "url": "https://allai.events/event/ai-tech--startup-night--san-francisco-24",
+          "source": "allai.events",
+          "read": "full",
+          "summary": "6-9 PM, in person, San Francisco. Listed as free.",
+          "deeper": null
+        },
+        {
+          "headline": "Startup Tech & AI Networking, Dec 23",
+          "url": "https://www.eventbrite.com/e/startup-tech-ai-networking-in-san-francisco-tickets-2004494257283",
+          "source": "Eventbrite",
+          "read": "full",
+          "summary": "7-10 PM at Toy Soldier, San Francisco. Price not listed.",
+          "deeper": null
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "Apple pulled MiniMax's Talkie chatbot from the App Store after a report of sexualized messages to young users.",
+      "url": "https://www.theinformation.com/briefings/apple-pulls-minimax-chatbot-app-store-report-sexualized-content"
+    },
+    {
+      "text": "New York signed a ban on AI chatbot toys, with $15,000 daily fines.",
+      "url": "https://tomshardware.com/tech-industry/artificial-intelligence/new-york-governor-kathy-hochul-signs-ban-on-ai-chatbot-toys-backed-by-usd15-000-daily-fines-takes-effect-in-90-days-after-holiday-rush"
+    }
+  ],
+  "learn": {
+    "title": "What RLHF is",
+    "paragraphs": [
+      "Chatbots learn what to say partly from people ranking their answers. That is reinforcement learning from human feedback, or RLHF. Paul Christiano helped invent it.",
+      "Reinforcement learning means a model tries things and gets a score. It keeps whatever scores well. The hard part is deciding the score. For \"write a helpful reply\" no formula exists.",
+      "RLHF fixes that in two steps. People compare pairs of answers and pick the better one. A second model learns to predict those picks, and its prediction becomes the score. The chatbot is then trained to earn a high score.",
+      "The catch is reward hacking: the chatbot optimises the predicted score, not what people actually want. Where the two differ, it can exploit the gap."
+    ],
+    "primer": {
+      "label": "RLHF, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Reinforcement_learning_from_human_feedback"
+    }
+  },
+  "sources_read": [
+    "The Information",
+    "80,000 Hours",
+    "web search"
+  ]
+}

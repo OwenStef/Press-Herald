@@ -1,0 +1,101 @@
+{
+  "date": "2026-10-30",
+  "edition": "",
+  "headline": "Anthropic targets a Nasdaq debut the week of Nov. 16",
+  "top": [
+    "Dulo, a San Francisco AI-for-engineering startup, closed a $130M seed.",
+    "Anthropic is targeting a Nasdaq debut the week of Nov. 16, per The Information.",
+    "A legal AI startup, Crosby, wants to hire some of Weil Gotshal's lawyers."
+  ],
+  "sections": [
+    {
+      "lane": "startups",
+      "items": [
+        {
+          "headline": "Sebastian Thrun raises $130M for AI engineering startup Dulo",
+          "url": "https://www.theinformation.com/articles/sebastian-thrun-raises-130-million-ai-engineering-startup-dulo",
+          "source": "The Information",
+          "read": "headline",
+          "summary": "Thrun and Adrian Aoun started Dulo in San Francisco this year to build AI models for engineering.",
+          "deeper": null
+        },
+        {
+          "headline": "Dream emerges from stealth with $17M seed led by a16z",
+          "url": "https://fourweekmba.com/ai-a16z-backs-dream-an-ai-architect-of-record-with-17m-seed/",
+          "source": "FourWeekMBA",
+          "read": "headline",
+          "summary": "Dream is an AI building-design company. It is backed by a16z, SV Angel, XYZ and Zigg Capital.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "overlooked",
+      "items": [
+        {
+          "headline": "Legal AI startup bids for assets of fallen law firm Weil Gotshal",
+          "url": "https://www.theinformation.com/articles/legal-ai-startup-bids-assets-fallen-law-firm-weil-gotshal",
+          "source": "The Information",
+          "read": "headline",
+          "summary": "Crosby, a two-year-old startup using AI for contract review, filed a letter of intent for some Weil assets. It hopes to hire some of the firm's 1,200 lawyers. Terms are unknown.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "Anthropic's S-1: giant compute commitments, complex lock-ups",
+          "url": "https://www.theinformation.com/articles/anthropics-s-1-takeaways-giant-compute-commitments-complex-lock-ups",
+          "source": "The Information",
+          "read": "headline",
+          "summary": "Anthropic is targeting a Nasdaq debut the week of Nov. 16. DealBook adds that the S-1 shows compute efficiency falling from $2.08 to $1.70 of revenue per compute dollar, from Q2 to Q3.",
+          "deeper": null,
+          "story": "anthropic-ipo"
+        },
+        {
+          "headline": "Behind DeepSeek's $16 billion funding",
+          "url": "https://www.theinformation.com/articles/behind-deepseeks-16-billion-funding-chinese-tech-titans-state-players",
+          "source": "The Information",
+          "read": "headline",
+          "summary": "The round included Chinese tech investors and state-backed institutions. Tencent and CATL remain the top two investors. Heavy capital on both sides of the race makes slowing down harder.",
+          "deeper": null
+        },
+        {
+          "headline": "Why Silicon Valley can't slow down AI on its own",
+          "url": "https://open.substack.com/pub/80000hours/p/why-silicon-valley-cant-slow-down",
+          "source": "80,000 Hours",
+          "read": "headline",
+          "summary": "The teaser promises four ways to actually slow AI development and one terrible idea.",
+          "deeper": null
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "Q3 GDP up 3.4% annualized; September PCE inflation 3.6% year over year",
+      "url": "https://www.foxbusiness.com/economy/september-2026-pce-inflation"
+    }
+  ],
+  "learn": {
+    "title": "Model distillation",
+    "paragraphs": [
+      "Model distillation means training a smaller or cheaper model on the outputs of a stronger one. The student copies how the teacher answers, without seeing how it was built.",
+      "It is a normal, legal technique when a lab does it to its own models. It becomes a dispute when someone does it to a rival's model.",
+      "This week's DealBook says Anthropic stopped counting revenue from customers who broke its usage policy, including distillation. It also says Anthropic accused Alibaba of training on its models through tens of thousands of unauthorized accounts.",
+      "Distillation lets a follower close a gap fast. That is part of the race pressure between labs."
+    ],
+    "primer": {
+      "label": "Knowledge distillation (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Knowledge_distillation"
+    }
+  },
+  "sources_read": [
+    "The Information",
+    "NYT DealBook",
+    "80,000 Hours",
+    "web search"
+  ]
+}

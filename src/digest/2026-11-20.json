@@ -1,0 +1,142 @@
+{
+  "date": "2026-11-20",
+  "edition": "",
+  "headline": "Stocks fall on Anthropic's IPO as AI bubble worries grow",
+  "top": [
+    "Anthropic's IPO day hit stocks hard; if AI funding cools, startup hiring may cool too.",
+    "Three AI networking events are listed in San Francisco in December; the Dec 8 one starts at about $10.",
+    "Crunchbase cut 67 San Francisco jobs this week."
+  ],
+  "sections": [
+    {
+      "lane": "startups",
+      "items": [
+        {
+          "headline": "Crunchbase cuts 67 jobs at its San Francisco headquarters",
+          "url": "https://www.sfchronicle.com/tech/article/crunchbase-intel-tech-layoffs-22540532.php",
+          "source": "SF Chronicle",
+          "read": "headline",
+          "summary": "The cuts include senior roles. Intel cut 57 more jobs in Santa Clara County.",
+          "deeper": null,
+          "story": "bay-area-layoffs"
+        },
+        {
+          "headline": "SF isn't bracing for an Anthropic spending spree",
+          "url": null,
+          "source": "NYT California Today",
+          "read": "full",
+          "summary": "Employees at Anthropic gain wealth from the IPO, but the city is not preparing for a wave of spending.",
+          "deeper": null,
+          "story": "anthropic-ipo"
+        }
+      ]
+    },
+    {
+      "lane": "events",
+      "items": [
+        {
+          "headline": "SF AI and tech startups networking mixer, Dec 8",
+          "url": "https://www.eventbrite.com/e/sf-ai-tech-startups-investors-innovators-networking-mixer-tickets-2004164381616",
+          "source": "Eventbrite",
+          "read": "full",
+          "summary": "A networking mixer from 7 to 10 PM at Hawthorn SF. Tickets start at about $10, with a one-drink minimum.",
+          "deeper": null
+        },
+        {
+          "headline": "Ascent Valley AI and tech networking, Dec 16",
+          "url": "https://www.meetup.com/san-francisco-startup-networking-founders-investors/events/317316115/",
+          "source": "Meetup",
+          "read": "full",
+          "summary": "A networking event at 7 PM at Toy Soldier. The listing shows no price.",
+          "deeper": null
+        },
+        {
+          "headline": "Startup pitch night and tech networking, Dec 16",
+          "url": "https://startupvalley.club/events/san-francisco-2026-12-16",
+          "source": "Startup Valley",
+          "read": "full",
+          "summary": "Held at AI Start Academy. The listing shows $0, but pitch slots are paid; attendee cost is unconfirmed.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "Nvidia chips and China: California probes, Commerce discloses licences",
+          "url": null,
+          "source": "NYT DealBook",
+          "read": "full",
+          "summary": "California's attorney general is investigating whether chips or trade secrets reached China. Commerce says it licensed more than 800,000 chips to Chinese firms.",
+          "deeper": null,
+          "story": "china-chip-controls"
+        },
+        {
+          "headline": "Anthropic's CEO warns about AI risk on a Times Square screen",
+          "url": null,
+          "source": "NYT DealBook",
+          "read": "full",
+          "summary": "Billboards and a CEO talk outside Nasdaq promoted Claude and warned of AI risk at once.",
+          "deeper": null,
+          "story": "anthropic-ipo"
+        }
+      ]
+    },
+    {
+      "lane": "markets",
+      "items": [
+        {
+          "headline": "Stocks fall on Anthropic's debut as AI-bubble worries grow",
+          "url": "https://cbsnews.com/news/dow-tumbles-wall-street-ai-fears",
+          "source": "CBS News",
+          "read": "full",
+          "summary": "The Dow fell 1,101 points on Nov 19. Anthropic closed at $97.17, above its $83 IPO price.",
+          "deeper": {
+            "label": "Al Jazeera on Asian stock markets",
+            "url": "https://www.aljazeera.com/economy/2026/11/20/asias-stock-markets-dive-as-anthropic-debut-fails-to-allay-ai-bubble-fears"
+          },
+          "story": "anthropic-ipo"
+        },
+        {
+          "headline": "Anthropic's IPO left over half of bidders with no shares",
+          "url": null,
+          "source": "Bloomberg Money Stuff",
+          "read": "full",
+          "summary": "Banks lined up buyers for post-IPO trading by under-filling bidders.",
+          "deeper": null,
+          "story": "anthropic-ipo"
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "Leopold Aschenbrenner is discussing a new fund, four months after a Citadel rescue (Money Stuff).",
+      "url": null
+    },
+    {
+      "text": "The top White House cybersecurity official has stepped down (NYT Breaking News).",
+      "url": null
+    },
+    {
+      "text": "Alphabet is issuing prepaid energy bonds, a record market of about $40B this year (Money Stuff).",
+      "url": null
+    }
+  ],
+  "learn": {
+    "title": "What Constitutional AI is",
+    "paragraphs": [
+      "Anthropic's pitch to investors rests on one claim: it can train models to behave. Constitutional AI is its published method for that.",
+      "Normally, people rate a model's answers as good or bad, and the model is trained to earn good ratings, called the reward. In Constitutional AI, the model first writes answers, then criticises and rewrites them against a short written list of principles. A second model then judges which answers follow the principles better, and those judgments become the reward.",
+      "The catch is that the model is still chasing a reward, and a reward can be gamed."
+    ],
+    "primer": {
+      "label": "Constitutional AI paper",
+      "url": "https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback"
+    }
+  },
+  "sources_read": [
+    "web search"
+  ]
+}

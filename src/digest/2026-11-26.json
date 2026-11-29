@@ -1,0 +1,139 @@
+{
+  "date": "2026-11-26",
+  "edition": "",
+  "headline": "AI-led sell-off puts the S&P 500 in correction",
+  "top": [
+    "Bay Area layoffs kept coming this week, and stocks are sliding.",
+    "Three AI meetups in San Francisco on Dec 8 and 9 are listed as free.",
+    "Anthropic's stock has struggled to rebound above its IPO price."
+  ],
+  "sections": [
+    {
+      "lane": "startups",
+      "items": [
+        {
+          "headline": "Crunchbase, Front and Dropbox cut SF jobs in one week",
+          "url": "https://finance.yahoo.com/technology/articles/tech-layoffs-piling-bay-area-002100667.html",
+          "source": "Yahoo Finance",
+          "read": "headline",
+          "summary": "Three San Francisco tech companies announced job cuts in a single week. The article is from about Nov 20.",
+          "deeper": null,
+          "story": "bay-area-layoffs"
+        }
+      ]
+    },
+    {
+      "lane": "events",
+      "items": [
+        {
+          "headline": "Climate x AI, San Francisco, Dec 9",
+          "url": "https://allai.events/event/climate-x-ai",
+          "source": "allai.events",
+          "read": "headline",
+          "summary": "4 to 6 p.m. PT, free, in person. Organized by Climate Capital and others.",
+          "deeper": null
+        },
+        {
+          "headline": "Agentic + AI Observability Meetup, Dec 8",
+          "url": "https://allai.events/event/agentic--ai-observability-meetup-sf-3",
+          "source": "allai.events",
+          "read": "headline",
+          "summary": "5 to 8 p.m. at the Databricks office. Free and open access.",
+          "deeper": null
+        },
+        {
+          "headline": "Daytona AI Builders SF, Dec 8",
+          "url": "https://luma.com/ai-builders-sf-dec",
+          "source": "Luma",
+          "read": "headline",
+          "summary": "5:30 to 8 p.m. Venue and cost are not stated.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "overlooked",
+      "items": [
+        {
+          "headline": "Peak Energy adds about $24M to its Series B",
+          "url": "https://techstartups.com/2026/11/25/startup-funding-news-today-november-25-2026-zipher-peak-energy-atomqubic-dante-security-more/",
+          "source": "Tech Startups",
+          "read": "headline",
+          "summary": "Peak Energy works on grid-scale batteries. The source calls the $24M amount an estimate.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "US limits China's access to AI chips and model tokens",
+          "url": "https://www.theinformation.com/articles/chinese-ai-firms-confront-dire-future-u-s-tightens-access-chips-tokens",
+          "source": "The Information",
+          "read": "headline",
+          "summary": "The US is tightening China's access to AI chips and model tokens. Cutting off a rival is one way to stay ahead.",
+          "deeper": null,
+          "story": "china-chip-controls"
+        },
+        {
+          "headline": "AI safety advocates sour on Anthropic",
+          "url": "https://www.theinformation.com/articles/ai-safety-advocates-sour-anthropic",
+          "source": "The Information",
+          "read": "headline",
+          "summary": "Only the title is public: AI safety advocates are souring on Anthropic.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "markets",
+      "items": [
+        {
+          "headline": "AI-led sell-off puts the S&P 500 in correction",
+          "url": "https://cnbc.com/2026/11/25/nvidia-ai-stock-tech-selloff.html",
+          "source": "CNBC",
+          "read": "headline",
+          "summary": "Analysts split between \"bubble bursting\" and \"valuation reset.\" Figures differ across sources.",
+          "deeper": null,
+          "story": "ai-bubble-selloff"
+        },
+        {
+          "headline": "Anthropic raised about $107B in the biggest IPO ever",
+          "url": "https://thenextweb.com/news/anthropic-raises-107-3bn-in-the-biggest-ipo-ever",
+          "source": "The Next Web",
+          "read": "headline",
+          "summary": "The total counts the IPO and a private placement together. It opened near $111.50 and has since slipped; outlets disagree on exact numbers.",
+          "deeper": null,
+          "story": "anthropic-ipo"
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "Governors ask Congress to keep state power in a national AI framework (PYMNTS, about Nov 22).",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/governors-urge-congress-to-preserve-state-authority-in-national-ai-framework/"
+    },
+    {
+      "text": "Luminal, an SF inference startup, raised a $25M Series A (FinSMEs, Nov 13).",
+      "url": "https://www.finsmes.com/2026/11/luminal-raises-25m-in-series-a-funding.html"
+    }
+  ],
+  "learn": {
+    "title": "What an IPO lockup is",
+    "paragraphs": [
+      "When a company goes public, insiders such as employees, early investors and founders usually cannot sell their shares right away. That restriction is the lockup. It commonly lasts about six months.",
+      "The reason is price. If everyone who got shares cheaply sold on day one, the stock would likely drop. The lockup keeps the supply of tradable shares small at first.",
+      "When it ends, a large block of shares can become sellable at once. Traders watch the date closely, and prices sometimes dip around it. This is why a stock's first weeks say little about how the company is doing."
+    ],
+    "primer": {
+      "label": "Investopedia on lockup periods",
+      "url": "https://www.investopedia.com/terms/l/lockup-period.asp"
+    }
+  },
+  "sources_read": [
+    "The Information",
+    "web search"
+  ]
+}

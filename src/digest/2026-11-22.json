@@ -1,0 +1,81 @@
+{
+  "date": "2026-11-22",
+  "edition": "",
+  "headline": "Anthropic goes public and founders keep voting control",
+  "top": [
+    "Anthropic is now public, and its seven co-founders hold a special share class with extra voting control.",
+    "Three San Francisco AI events are listed, including a pitch and networking evening on Nov 23."
+  ],
+  "sections": [
+    {
+      "lane": "events",
+      "items": [
+        {
+          "headline": "Startup pitch night and networking, Mon Nov 23",
+          "url": "https://startupvalley.club/events/san-francisco-2026-11-23",
+          "source": "startupvalley.club",
+          "read": "full",
+          "summary": "Live pitches, investor Q&A and open networking at AI Start Academy, doors 7 PM. Cost not confirmed.",
+          "deeper": null
+        },
+        {
+          "headline": "AI+SF Summit, Dec 3",
+          "url": "https://www.axios.com/events/ai",
+          "source": "Axios",
+          "read": "headline",
+          "summary": "Listed speakers include state senator Scott Wiener, Dario Amodei and Jack Clark. 1 PM PT, San Francisco. Cost not stated.",
+          "deeper": null
+        },
+        {
+          "headline": "AI Horizons Forum, Dec 12-13",
+          "url": "https://www.aihorizonsforum.org/",
+          "source": "AI Horizons Forum",
+          "read": "headline",
+          "summary": "A conference for people working full time on good AI futures, at Marriott Marquis, 780 Mission St. Applications close Nov 30; it is paid, with assistance available.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "Anthropic is public, and the founders keep voting control",
+          "url": null,
+          "source": "The Information",
+          "read": "headline",
+          "summary": "The Information's recap says Anthropic went public this week. The seven co-founders get a special share class with extra voting control, and a trust still picks most of the board.",
+          "deeper": null,
+          "story": "anthropic-governance"
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "Nasdaq fell about 10% on the week and is in correction; core inflation data comes next.",
+      "url": "https://journalarta.com/en/2026/11/21/stock-market-week-ahead-inflation-earnings-nasdaq/"
+    },
+    {
+      "text": "NYT says China's spies targeted A.I. chips years before the Nvidia scandal.",
+      "url": null
+    }
+  ],
+  "learn": {
+    "title": "What a Series A is",
+    "paragraphs": [
+      "A Series A is a startup's first big round of venture money, after a smaller seed round. Seed money gets an idea going. Series A pays for a real team and a product with users.",
+      "A company that just raised a Series A usually hires its first operations, customer and sales staff soon after. The rounds then run B, C and on, each larger and valued higher if the company is growing.",
+      "Fortune reports Series A money is up sharply in 2026, but not more chances per founder."
+    ],
+    "primer": {
+      "label": "Series A round, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Series_A_round"
+    }
+  },
+  "sources_read": [
+    "The Information",
+    "NYT",
+    "web search"
+  ]
+}

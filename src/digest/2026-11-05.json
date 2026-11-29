@@ -1,0 +1,147 @@
+{
+  "date": "2026-11-05",
+  "edition": "",
+  "headline": "Microsoft spent about $5B less on data centers than planned",
+  "top": [
+    "Creandum, a European venture firm, is opening a San Francisco office.",
+    "Dropbox and Front are cutting San Francisco jobs."
+  ],
+  "sections": [
+    {
+      "lane": "startups",
+      "items": [
+        {
+          "headline": "Creandum closes $750M fund and opens an SF office",
+          "url": "https://tech.eu/2026/11/02/lovable-and-black-forest-labs-backer-creandum-closes-750m-fund-had/",
+          "source": "Inside/VC, via tech.eu",
+          "read": "headline",
+          "summary": "The European investor closed a $750M fund and is opening an office in San Francisco. Lovable and Black Forest Labs are among its backed companies.",
+          "deeper": null
+        },
+        {
+          "headline": "Fal raises $1.3B at about a $16B valuation",
+          "url": "https://techstartups.com/2026/11/04/startup-funding-news-today-november-4-2026-fal-traversal-lingchuan-technology-more/",
+          "source": "Tech Startups",
+          "read": "full",
+          "summary": "Fal is an SF company that builds infrastructure for running generative AI models. Sources differ on the announcement date.",
+          "deeper": null
+        },
+        {
+          "headline": "Dropbox cuts 57 SF jobs; Front cuts 53",
+          "url": "https://www.sfchronicle.com/bayarea/article/front-dropbox-techlayoffs-22502946.php",
+          "source": "SF Chronicle",
+          "read": "headline",
+          "summary": "Canva (22% of staff) and Squarespace (19%) also cut this week, per Inside/VC.",
+          "deeper": {
+            "label": "Canva team update",
+            "url": "https://www.canva.com/newsroom/news/canva-team-update/"
+          },
+          "story": "bay-area-layoffs"
+        }
+      ]
+    },
+    {
+      "lane": "overlooked",
+      "items": [
+        {
+          "headline": "A TPG-backed accounting firm plans AI-driven acquisitions",
+          "url": "https://www.theinformation.com/articles/inside-tpg-backed-accounting-firms-plans-ai-acquisitions",
+          "source": "The Information",
+          "read": "headline",
+          "summary": "Private equity is betting AI changes the math of buying accounting firms. It is a niche, non-technical industry.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "Voters push back on data centers after the midterms",
+          "url": "https://www.theinformation.com/articles/data-center-bans-top-500-new-york-texas-join-pushback",
+          "source": "DealBook, The Information",
+          "read": "headline",
+          "summary": "DealBook says voters rejected data center projects in 40 of 41 ballot measures. Local politics is now a brake on the AI buildout.",
+          "deeper": {
+            "label": "Washington Post AI tech brief",
+            "url": "https://washingtonpost.com/wp-intelligence/ai-tech-brief/2026/11/04/ai-tech-brief-midterms-turn-ai-tide"
+          },
+          "story": "data-center-backlash"
+        }
+      ]
+    },
+    {
+      "lane": "markets",
+      "items": [
+        {
+          "headline": "Microsoft spent about $5B less on data centers than planned",
+          "url": "https://www.theinformation.com/briefings/exclusive-microsoft-lowered-data-center-spending-following-delays-cloud-firm-iren",
+          "source": "The Information",
+          "read": "full",
+          "summary": "Rented capacity was not ready, partly from Iren's Texas delays. CoreWeave fell 9.9% and Nebius 6.7% on Wednesday, while Microsoft rose 6.7%.",
+          "deeper": null,
+          "story": "neocloud-strain"
+        }
+      ]
+    },
+    {
+      "lane": "events",
+      "items": [
+        {
+          "headline": "Founders GTM Coffee Meetup, Nov 6, 3 PM",
+          "url": "https://luma.com/8v9rokfj",
+          "source": "Luma",
+          "read": "full",
+          "summary": "Founders talk go-to-market. Place and cost not listed.",
+          "deeper": null
+        },
+        {
+          "headline": "Annual Startup Networking Event, Nov 8, 9 AM, San Francisco",
+          "url": "https://luma.com/5h2ckb0s",
+          "source": "Luma",
+          "read": "full",
+          "summary": "The title says free; the venue is not listed.",
+          "deeper": null
+        },
+        {
+          "headline": "Foundry Live: Agentic AI Demo Night, Nov 10, 5 PM",
+          "url": null,
+          "source": "Luma",
+          "read": "full",
+          "summary": "The demo night is at GitHub on Brannan St, with registration via Luma. Cost not confirmed.",
+          "deeper": null
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "OpenAI agrees to buy Pierre Computer, a code-review tools startup, for an undisclosed price.",
+      "url": "https://www.theinformation.com/briefings/openai-agrees-buy-software-startup-pierre-bolster-codex"
+    },
+    {
+      "text": "Sequoia is closing its London office to focus on Silicon Valley, per Inside/VC.",
+      "url": null
+    }
+  ],
+  "learn": {
+    "title": "Capital expenditure",
+    "paragraphs": [
+      "Capital expenditure, or capex, is money a company spends on things that last years: buildings, land, servers. It is different from everyday costs like salaries, which are spent and gone each month.",
+      "Microsoft spent about $5B less capex than projected because the rented data center space it expected was not ready. Investors watch capex closely in AI, since the whole buildout is a huge bet on future demand.",
+      "When a big buyer such as Microsoft slows, firms that depend on it, like CoreWeave and Nebius, feel it first, which is why their stocks fell. Capex is one of the clearest early signals of how confident a company is about the future."
+    ],
+    "primer": {
+      "label": "Capital expenditure (Investopedia)",
+      "url": "https://www.investopedia.com/terms/c/capitalexpenditure.asp"
+    }
+  },
+  "sources_read": [
+    "The Information",
+    "DealBook",
+    "Inside/VC",
+    "Money Stuff",
+    "California Today",
+    "web search"
+  ]
+}

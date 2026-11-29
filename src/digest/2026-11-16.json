@@ -1,0 +1,137 @@
+{
+  "date": "2026-11-16",
+  "edition": "",
+  "headline": "Anthropic IPO prices Wednesday; Treasury questions Nvidia",
+  "top": [
+    "Anthropic prices its IPO Wednesday and trades Thursday; its roadshow is the week's lab-race story.",
+    "Dreamteam, a San Francisco AI sales-software startup, raised $53M.",
+    "Three San Francisco AI and agent events are listed this week, with dates and prices unconfirmed."
+  ],
+  "sections": [
+    {
+      "lane": "startups",
+      "items": [
+        {
+          "headline": "Dreamteam raises $53M for AI sales software in San Francisco",
+          "url": "https://mlq.ai/news/dreamteam-an-ai-native-crm-startup-founded-by-former-freshworks-executives-raises-53-million-to-take-on-salesforce-and-hubspot/",
+          "source": "MLQ.ai",
+          "read": "full",
+          "summary": "A newly funded San Francisco startup sells AI agents to sales teams. It was founded by former Freshworks executives.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "events",
+      "items": [
+        {
+          "headline": "The Next Five Years of AI: free beginner workshop, online",
+          "url": "https://www.meetup.com/ai-safety-awareness-group-san-francisco/events/317212033/",
+          "source": "Meetup",
+          "read": "full",
+          "summary": "Free, 90 minutes. The page says Mon Nov 16, 5 p.m.; another listing says Nov 17, 6 p.m. Date unconfirmed.",
+          "deeper": null
+        },
+        {
+          "headline": "Ship an Agent-Powered Tool in One Night: SF Founders Build Night",
+          "url": "https://luma.com/r7lcrqwl",
+          "source": "Luma",
+          "read": "full",
+          "summary": "Nov 19, 7 p.m., Little Raven Gallery. Cost not listed.",
+          "deeper": null
+        },
+        {
+          "headline": "Agentic + AI Night",
+          "url": "https://luma.com/Agentic_AI_Night-11-19",
+          "source": "Luma",
+          "read": "full",
+          "summary": "Nov 20, 5 p.m., Terra Gallery & Event Venue. Cost not listed.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "overlooked",
+      "items": [
+        {
+          "headline": "Bedrock Energy raises $24M for AI-guided geothermal drilling",
+          "url": "https://mezha.net/eng/news/mezha-2f5c7bad839682337211dbe2_bedrock_energy_raises",
+          "source": "Mezha",
+          "read": "headline",
+          "summary": "Bedrock Energy raised $24M for AI-guided geothermal drilling.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "Nvidia's CEO quit, and Treasury wants answers on chip exports in 10 days",
+          "url": "https://sg.finance.yahoo.com/news/live/stock-market-today-monday-november-16-dow-sp-500-nasdaq-nvidia-oil-091631084.html",
+          "source": "Yahoo Finance",
+          "read": "full",
+          "summary": "Nvidia's CEO has resigned, and Treasury wants answers on chip exports within 10 days. Treasury is asking Nvidia about shell companies.",
+          "deeper": {
+            "label": "a report on the remote-access chip rule",
+            "url": "https://fourweekmba.com/ai-us-rule-curbs-remote-access-to-ai-chips-adds-5-countries/"
+          },
+          "story": "nvidia-huang-ouster"
+        },
+        {
+          "headline": "White House AI task force met on the pre-release testing deal",
+          "url": null,
+          "source": "The Information AM",
+          "read": "headline",
+          "summary": "The White House AI task force met on the pre-release testing deal.",
+          "deeper": null,
+          "story": "white-house-ai"
+        }
+      ]
+    },
+    {
+      "lane": "markets",
+      "items": [
+        {
+          "headline": "Anthropic's IPO: pricing Wednesday, first trade Thursday",
+          "url": null,
+          "source": "The Information Briefing",
+          "read": "headline",
+          "summary": "Anthropic's IPO is due to price Wednesday, with the first trade on Thursday.",
+          "deeper": null,
+          "story": "anthropic-ipo"
+        },
+        {
+          "headline": "Life insurers now hold $85B of AI-buildout debt",
+          "url": null,
+          "source": "DealBook",
+          "read": "headline",
+          "summary": "Life insurers now hold $85B of debt tied to the AI buildout.",
+          "deeper": null
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "Bitcoin is below $65,000 as investors rotate toward AI (DealBook).",
+      "url": null
+    },
+    {
+      "text": "NYT Climate Forward: the Paris warming goal is called dead.",
+      "url": null
+    }
+  ],
+  "learn": {
+    "title": "How chip export controls work",
+    "paragraphs": [
+      "The US limits which advanced AI chips can be sold abroad, because a few firms make nearly all of them: Nvidia designs, TSMC builds, ASML makes the machines.",
+      "Controls only work if sellers follow them, which is why Treasury is asking Nvidia about shell companies. Chip policy sets how fast labs can grow, so it limits how far any of them can slow down."
+    ],
+    "primer": {
+      "label": "Export Administration Regulations (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Export_Administration_Regulations"
+    }
+  },
+  "sources_read": []
+}

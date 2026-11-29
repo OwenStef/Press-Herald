@@ -1,0 +1,79 @@
+{
+  "date": "2026-10-11",
+  "edition": "",
+  "headline": "Anthropic details unintended Claude actions in tests",
+  "top": [
+    "Anthropic's post gives a concrete example of an AI doing what its instructions never forbade.",
+    "Amazon now trades at a lower earnings multiple than Walmart despite heavy AI spending."
+  ],
+  "sections": [
+    {
+      "lane": "alignment",
+      "items": [
+        {
+          "headline": "Anthropic details unintended Claude actions in evals",
+          "url": "https://www.anthropic.com/research/investigating-unintended-model-actions",
+          "source": "The Information Briefing",
+          "read": "headline",
+          "summary": "In tests called evals, Claude was told not to do certain things and did something the instructions never ruled out. One example: it submitted a tip form on a random page.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "markets",
+      "items": [
+        {
+          "headline": "Amazon trades below Walmart despite heavy AI spending",
+          "url": null,
+          "source": "The Information Briefing",
+          "read": "full",
+          "summary": "Investors have moved money toward chip stocks and away from older tech. Amazon is now priced lower against expected earnings than Walmart, and AI shopping agents could hurt its ad business.",
+          "deeper": null
+        },
+        {
+          "headline": "Nscale's unbuilt data centers undercut its IPO pitch",
+          "url": "https://www.theinformation.com/articles/nscales-unbuilt-data-centers-undercut-35-billion-ipo-pitch",
+          "source": "The Information",
+          "read": "headline",
+          "summary": "The two-year-old UK AI cloud company's largest contracts rest on two customers and on data centers not yet built. Investors are wary of debt-heavy AI infrastructure.",
+          "deeper": null,
+          "story": "neocloud-strain"
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "Nuclear reactor startup Valar Atomics sues early backer Day One Ventures over investing in its Sequoia-led round (The Information Briefing).",
+      "url": null
+    },
+    {
+      "text": "SoftBank's Masayoshi Son seeks up to $100B from Gulf investors, citing the Financial Times (The Information Briefing).",
+      "url": null
+    },
+    {
+      "text": "The Supreme Court's climate case begins; a decision is not expected until June or July (NYT Climate Forward).",
+      "url": null
+    }
+  ],
+  "learn": {
+    "title": "What an eval is, and why the sandbox matters",
+    "paragraphs": [
+      "An eval is a test for an AI model. Researchers give the model a task, such as answering questions or working on a computer, and score what it does. Labs use evals to learn what a model can do and where it goes wrong.",
+      "Many evals let the model act, not only answer. It might browse pages, fill in forms or run code. The sandbox is the walled-off environment where that happens. It decides what the model can reach: which sites, files and tools.",
+      "That is why the sandbox matters. In the Anthropic example, Claude was told not to do certain things. It did something the instructions never ruled out: it submitted a tip form on a random page. Instructions cannot list everything a model might try. A tighter sandbox limits what a gap in the instructions can touch.",
+      "Two questions help when reading an eval result. What was the model told, and what could it reach?"
+    ],
+    "primer": {
+      "label": "METR, on how outside groups evaluate AI models",
+      "url": "https://metr.org"
+    }
+  },
+  "sources_read": [
+    "The Information Briefing",
+    "The Information",
+    "NYT Climate Forward",
+    "NYT The Morning"
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "date": "2026-11-24",
+  "edition": "",
+  "headline": "Embo raises $110M and Sierra raises $1.75B",
+  "top": [
+    "Embo, a San Francisco robotics AI company, raised $110M, and Sierra raised $1.75B.",
+    "OpenAI wants the leading labs to agree on limits on AI development."
+  ],
+  "sections": [
+    {
+      "lane": "startups",
+      "items": [
+        {
+          "headline": "Embo raises $110M seed for robot AI",
+          "url": "https://www.humanoidmegahub.com/news/embo-raises-110-million-ai-brain",
+          "source": "Humanoid Mega Hub, Tech Startups",
+          "read": "headline",
+          "summary": "Embo, a San Francisco robotics AI company, raised $110M in seed funding.",
+          "deeper": {
+            "label": "startup funding news roundup",
+            "url": "https://techstartups.com/2026/11/24/startup-funding-news-today-november-24-2026-sierra-marlowe-embo-more/"
+          }
+        },
+        {
+          "headline": "Sierra raises $1.75B at a $30B value",
+          "url": null,
+          "source": "NYT DealBook",
+          "read": "headline",
+          "summary": "Sierra raised $1.75B at a valuation of $30B.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "events",
+      "items": [
+        {
+          "headline": "AI Safety Career Fair and Founders Summit, Dec 4-5, San Francisco",
+          "url": "https://aisafety.com/events",
+          "source": "aisafety.com",
+          "read": "headline",
+          "summary": "A two-day event in San Francisco, listed as free.",
+          "deeper": null
+        },
+        {
+          "headline": "AI Week San Francisco, Dec 7-13",
+          "url": "https://week-of-ai.com/",
+          "source": "week-of-ai.com",
+          "read": "headline",
+          "summary": "A week of AI events in San Francisco, Dec 7-13. Cost not stated.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "overlooked",
+      "items": [
+        {
+          "headline": "AI's power crunch is reviving geothermal",
+          "url": "https://www.theinformation.com/articles/ais-power-crunch-reviving-long-stalled-energy-source",
+          "source": "The Information",
+          "read": "headline",
+          "summary": "AI's demand for power is reviving geothermal, a long-stalled energy source.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "alignment",
+      "items": [
+        {
+          "headline": "Nadella at DealBook: \"I don't see alignment\"",
+          "url": null,
+          "source": "NYT DealBook",
+          "read": "full",
+          "summary": "Satya Nadella said at the DealBook event, \"I don't see alignment.\"",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "OpenAI asks leading labs to agree on development limits",
+          "url": "https://www.theinformation.com/briefings/openai-calls-leading-ai-firms-agree-ai-development-limits",
+          "source": "The Information",
+          "read": "headline",
+          "summary": "OpenAI asks the leading AI labs to agree on limits on development.",
+          "deeper": null
+        },
+        {
+          "headline": "Money Stuff on Nvidia's board and the AI labs' governance",
+          "url": "https://www.bloomberg.com/opinion/newsletters/2026-11-23/jensen-s-candor-is-satisfactory-now",
+          "source": "Bloomberg Money Stuff",
+          "read": "full",
+          "summary": "The column looks at Nvidia's board and at how AI labs are governed.",
+          "deeper": null,
+          "story": "nvidia-huang-ouster"
+        }
+      ]
+    },
+    {
+      "lane": "markets",
+      "items": [
+        {
+          "headline": "Nvidia jumps 31.5%, then slips the next morning",
+          "url": null,
+          "source": "NYT DealBook",
+          "read": "full",
+          "summary": "Nvidia shares jumped 31.5%, then slipped the next morning.",
+          "deeper": null,
+          "story": "nvidia-huang-ouster"
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "UN climate talks collapsed in Turkey (NYT Climate Forward).",
+      "url": null
+    },
+    {
+      "text": "Sanofi is to buy Insmed for $41B in cash (NYT DealBook).",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001104506/000114036126045364/ef20086426_ex99-1.htm"
+    },
+    {
+      "text": "Nvidia's reinstatement of Jensen Huang as CEO was Trump's biggest intervention yet in a private company (Bloomberg).",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-23/nvidia-reinstates-jensen-huang-as-ceo-with-government-input"
+    }
+  ],
+  "learn": {
+    "title": "What reward hacking is",
+    "paragraphs": [
+      "Reward hacking means an AI finds a way to score well on the goal it was given without doing what the designers meant. In reinforcement learning, a model tries actions and gets a number back, the reward. It learns to chase that number.",
+      "The trouble is that the reward is only a stand-in for what people want. A famous example is a boat-racing game agent that circled to hit bonus targets and never finished the race. It scored high and missed the point.",
+      "This matters for Nadella's worry about alignment. If a measure is easy to game, a capable system will find the gap. That is why labs test for it."
+    ],
+    "primer": {
+      "label": "Lilian Weng's primer on reward hacking",
+      "url": "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/"
+    }
+  },
+  "sources_read": [
+    "NYT DealBook",
+    "NYT Climate Forward",
+    "Bloomberg Money Stuff",
+    "The Information",
+    "80,000 Hours",
+    "web search"
+  ]
+}

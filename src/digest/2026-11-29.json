@@ -1,0 +1,64 @@
+{
+  "date": "2026-11-29",
+  "edition": "",
+  "headline": "Google changes how AI agents reach Gmail and Docs",
+  "top": [
+    "Google will make AI agents use a special protocol to reach Gmail and Docs from February; developers are pushing back.",
+    "Anthropic employees want to cash out equity fast, but lockup periods slow them down."
+  ],
+  "sections": [
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "Google triggers backlash over how AI agents reach Gmail and Docs",
+          "url": "https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps",
+          "source": "The Information",
+          "read": "full",
+          "summary": "From February, agents must use a special protocol instead of the normal API to reach Workspace files. Business customers and developers say this makes building agents harder.",
+          "deeper": null
+        },
+        {
+          "headline": "Chinese AI firms face a tougher future as the U.S. tightens access to chips and tokens",
+          "url": "https://www.theinformation.com/articles/chinese-ai-firms-confront-dire-future-u-s-tightens-access-chips-tokens",
+          "source": "The Information",
+          "read": "headline",
+          "summary": "Export limits are one way governments try to shape the AI race. A restriction on one side can push the other to speed up.",
+          "deeper": null,
+          "story": "china-chip-controls"
+        }
+      ]
+    },
+    {
+      "lane": "markets",
+      "items": [
+        {
+          "headline": "Anthropic employees scramble to manage \"lotto ticket\" wealth",
+          "url": "https://www.theinformation.com/articles/lotto-ticket-fortunes-scramble-manage-anthropic-employees-wealth",
+          "source": "The Information",
+          "read": "full",
+          "summary": "One SF wealth adviser says Anthropic staff are confident in the company but want to turn equity into cash quickly. Lockup periods make that slow.",
+          "deeper": null,
+          "story": "anthropic-ipo"
+        }
+      ]
+    }
+  ],
+  "also": [],
+  "learn": {
+    "title": "What a protocol is, and why Google's change matters",
+    "paragraphs": [
+      "An API is a menu a program can order from. Any app can use it the same way. A protocol is a stricter shared set of rules for how two programs talk, including who is asking and what they may do.",
+      "Google's change moves AI agents off the general-purpose menu and onto a protocol built for them. That gives Google more control over which agents see users' files. It also means every agent maker has to build to that rule.",
+      "The best-known protocol for agents is the Model Context Protocol, an open standard Anthropic introduced to let AI tools connect to data sources in one consistent way."
+    ],
+    "primer": {
+      "label": "Model Context Protocol introduction",
+      "url": "https://modelcontextprotocol.io/introduction"
+    }
+  },
+  "sources_read": [
+    "The Information",
+    "web search"
+  ]
+}

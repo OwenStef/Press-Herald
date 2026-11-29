@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-08",
+  "edition": "",
+  "headline": "AI industry faces new political reality after midterms",
+  "top": [
+    "Two San Francisco pitch-and-network nights are on the calendar: Nov 17 and Nov 25.",
+    "After Democratic gains in the midterms, the AI industry faces a likely stricter climate."
+  ],
+  "sections": [
+    {
+      "lane": "events",
+      "items": [
+        {
+          "headline": "Tech startups and investors pitch night, Tue Nov 17, San Francisco",
+          "url": "https://www.eventbrite.com/e/tech-startups-investors-professionals-pitch-networking-sf-tickets-2003197486607",
+          "source": "Eventbrite",
+          "read": "full",
+          "summary": "The evening has a meet and greet, a one-minute pitch from each attendee, then networking. It runs 7-10 PM at 46 Geary St, ages 21+. The page does not show a price.",
+          "deeper": null
+        },
+        {
+          "headline": "Startup Valley pitch night, Wed Nov 25, San Francisco",
+          "url": "https://www.meetup.com/startups-and-tech-events-in-san-francisco/events/316580098/",
+          "source": "Meetup",
+          "read": "full",
+          "summary": "Founders pitch for five minutes each, then Q&A and open networking, 7-10 PM at AI Start Academy, 1769 15th St. No general ticket price is listed. Startup Valley's own page is titled Nov 23, so the date is unconfirmed.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "markets",
+      "items": [
+        {
+          "headline": "Anthropic's growth is still fast but has started to slow",
+          "url": "https://www.theinformation.com/articles/17986",
+          "source": "The Information (paywalled)",
+          "read": "headline",
+          "summary": "The teaser says slower growth could change how investors value Anthropic ahead of an IPO.",
+          "deeper": null,
+          "story": "anthropic-financials"
+        }
+      ]
+    },
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "AI industry faces new political reality after midterms",
+          "url": "https://fox17.com/news/connect-to-congress/ai-industry-faces-new-political-reality-after-democratic-gains-in-midterms-data-centers-moratorium-regulations",
+          "source": "Fox 17",
+          "read": "full",
+          "summary": "After Democratic gains, the AI industry faces a likely stricter climate. Voter-backed measures aim to slow data center building. A nationwide moratorium faces long odds.",
+          "deeper": null,
+          "story": "midterms-ai-regulation"
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "DeepSeek turns to Huawei chips to train its models (The Information, paywalled, headline only)",
+      "url": "https://www.theinformation.com/articles/17999"
+    },
+    {
+      "text": "Sam Altman has three endings in mind for AI (The Information, paywalled, headline only)",
+      "url": "https://www.theinformation.com/articles/18011"
+    }
+  ],
+  "learn": {
+    "title": "Why slower growth can lower a valuation",
+    "paragraphs": [
+      "Investors often value a young company as a multiple of its yearly sales. A fast-growing company gets a high multiple, because today's sales are expected to be much larger soon.",
+      "If growth slows, that expectation shrinks. The same sales now earn a lower multiple, so the company can be worth less even while it keeps growing.",
+      "That is why a story about slowing growth matters before an IPO, when the market sets a price. How fast revenue grows matters as much as how large it is."
+    ],
+    "primer": {
+      "label": "Price-sales ratio (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/P/S_ratio"
+    }
+  },
+  "sources_read": [
+    "The Information",
+    "Fox 17",
+    "Eventbrite",
+    "Meetup"
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "date": "2026-11-14",
+  "edition": "",
+  "headline": "Nvidia CEO Jensen Huang resigns; Anthropic IPO nears",
+  "top": [
+    "Nvidia's CEO Jensen Huang resigned Wednesday. A researcher now claims six Chinese AI models trained on banned Nvidia chips.",
+    "Anthropic's IPO is expected next week, and its roadshow is under way.",
+    "Four San Francisco AI startups raised big rounds Friday: Mirendil, LangChain, Mount Thor and Luminal.",
+    "A free AI-policy debate is set for Monday Nov 16 at Y Combinator in San Francisco."
+  ],
+  "sections": [
+    {
+      "lane": "startups",
+      "items": [
+        {
+          "headline": "Mirendil ($1B Series A), LangChain (~$300M), Mount Thor ($45M), Luminal (Series A)",
+          "url": "https://techstartups.com/2026/11/13/startup-funding-news-today-november-13-2026-mirendil-langchain-luminal-kindo-q-ctrl-more/",
+          "source": "Tech Startups",
+          "read": "full",
+          "summary": "All four are listed as San Francisco companies, and they are AI infrastructure firms. Luminal's amount is reported as $25M or $23M.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "Claim: banned Nvidia chips trained six Chinese AI models",
+          "url": "https://something-big-is-happening.beehiiv.com/p/nvidia-lost-its-founder-who-owns-your-ais-email",
+          "source": "Something Big Is Happening (Matt Shumer)",
+          "read": "headline",
+          "summary": "A researcher says it is possible to fingerprint which chips trained a model. The newsletter calls the claim speculation, and nobody has linked it to Huang's exit.",
+          "deeper": {
+            "label": "the researcher's post",
+            "url": "https://x.com/willdepue/status/2120992457630326841"
+          },
+          "story": "china-chip-controls"
+        },
+        {
+          "headline": "White House AI task force wants 12 months of enforcement relief for good-faith incident reporting",
+          "url": "https://cybersecuritydive.com/news/ai-white-house-task-force-cybersecurity-regulation/874679",
+          "source": "Cybersecurity Dive",
+          "read": "full",
+          "summary": "The recommendation is non-binding. The task force also backs a voluntary AI-incident reporting framework and work with frontier labs on defensive tools.",
+          "deeper": null,
+          "story": "white-house-ai"
+        }
+      ]
+    },
+    {
+      "lane": "alignment",
+      "items": [
+        {
+          "headline": "Apple, Alphabet and Microsoft now warn investors that AI agents \"may behave in unintended or unpredictable ways\"",
+          "url": "https://securityboulevard.com/2026/11/apple-google-and-microsoft-now-warn-investors-that-ai-agents-may-not-follow-orders/",
+          "source": "Security Boulevard",
+          "read": "headline",
+          "summary": "The author says earlier filings did not use this wording. The author's incident examples are unverified.",
+          "deeper": null,
+          "story": "ai-risk-disclosures"
+        }
+      ]
+    },
+    {
+      "lane": "markets",
+      "items": [
+        {
+          "headline": "Jensen Huang's exit hit Nvidia stock and raised questions on China business",
+          "url": "https://nytimes.com",
+          "source": "NYT DealBook",
+          "read": "full",
+          "summary": "Nvidia fell 14% at Thursday's open, per a newsletter. Earnings on Tuesday Nov 17 are the first look at Nvidia without Huang. Trump meets Xi at APEC in Shenzhen next week.",
+          "deeper": null,
+          "story": "nvidia-huang-ouster"
+        },
+        {
+          "headline": "Anthropic IPO expected next week",
+          "url": "https://www.theinformation.com/articles/18051",
+          "source": "The Information newsletter",
+          "read": "full",
+          "summary": "Potential valuation is $1.4 trillion, and the S-1 went public Oct 26. The Information reported slowing revenue growth to private investors in October. A live IPO summit is set for Nov 19.",
+          "deeper": null,
+          "story": "anthropic-ipo"
+        }
+      ]
+    },
+    {
+      "lane": "events",
+      "items": [
+        {
+          "headline": "YC Debates: Should governments intervene to slow down AI development?",
+          "url": "https://events.ycombinator.com/yc-debates-governments-pace-the-frontier",
+          "source": "YC Events",
+          "read": "full",
+          "summary": "Mon Nov 16, San Francisco, free per the listing.",
+          "deeper": null
+        },
+        {
+          "headline": "How can AI kill us all? Eight existential risk scenarios",
+          "url": "https://luma.com/zcbrxhsr",
+          "source": "Luma",
+          "read": "full",
+          "summary": "Thu Nov 19, San Francisco, free per the listing.",
+          "deeper": null
+        },
+        {
+          "headline": "BAYCS Green Careers Fair",
+          "url": "https://www.baycs.org/events",
+          "source": "BAYCS",
+          "read": "full",
+          "summary": "Sat Dec 5, 12:00-2:30 PM, SF Environment Building. Cost not stated.",
+          "deeper": null
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "EU's von der Leyen wants talks with US Congress on global AI governance.",
+      "url": "https://www.mlex.com/mlex/artificial-intelligence/articles/2550061"
+    },
+    {
+      "text": "Markets close Nov 13: Nasdaq down 0.91%, S&P down 0.40% (search summary only, unconfirmed).",
+      "url": "https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-nov-13-2026"
+    }
+  ],
+  "learn": {
+    "title": "What dual-class shares are",
+    "paragraphs": [
+      "Anthropic's S-1 reportedly gives its founders \"supervoting\" power. That is a dual-class structure.",
+      "A company issues two kinds of stock. Class A is sold to the public with one vote per share. Class B, held by founders, carries many votes per share.",
+      "The point: founders can raise money from the public and still keep control. Outside shareholders get the profits but little say.",
+      "Critics say it shields managers from accountability. Supporters say it lets a company pursue long-term goals without market pressure. For an AI lab that talks about safety, who holds the votes decides who can slow down."
+    ],
+    "primer": {
+      "label": "Share class (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Share_class"
+    }
+  },
+  "sources_read": [
+    "NYT",
+    "The Information",
+    "Something Big",
+    "Money Stuff",
+    "web search"
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "date": "2026-11-03",
+  "edition": "",
+  "headline": "Anthropic's Q3 revenue near $17B, with an operating loss",
+  "top": [
+    "Anthropic's Q3 numbers are out and its IPO is expected this month.",
+    "Front and Dropbox cut San Francisco jobs while Prometheus reportedly takes six floors in the city.",
+    "Nvidia and China both moved on AI controls today."
+  ],
+  "sections": [
+    {
+      "lane": "startups",
+      "items": [
+        {
+          "headline": "Anthropic's Q3: about $17B revenue, back to an operating loss",
+          "url": "https://www.theinformation.com/briefings/anthropics-revenue-surged-17-billion-q3-swung-back-operating-loss",
+          "source": "The Information",
+          "read": "full",
+          "summary": "Revenue grew 47% on the quarter, but operating loss was $567M against a profit in Q2. Compute commitments total $895B.",
+          "deeper": {
+            "label": "Anthropic's S-1 takeaways",
+            "url": "https://www.theinformation.com/articles/anthropics-s-1-takeaways-giant-compute-commitments-complex-lock-ups"
+          },
+          "story": "anthropic-financials"
+        },
+        {
+          "headline": "Front and Dropbox cut about 110 San Francisco jobs",
+          "url": "https://www.sfchronicle.com/bayarea/article/front-dropbox-techlayoffs-22502946.php",
+          "source": "SF Chronicle",
+          "read": "full",
+          "summary": "Front is an SF AI customer-service startup; state filings show 53 layoffs at its SF office. Dropbox cuts 57 at its SF headquarters. Front's headcount may still change.",
+          "deeper": null,
+          "story": "bay-area-layoffs"
+        },
+        {
+          "headline": "Bezos' Prometheus reportedly leases six floors of the old Gap HQ",
+          "url": "https://therealdeal.com/san-francisco/2026/11/02/jeff-bezos-prometheus-leases-offices-in-san-francisco/",
+          "source": "The Real Deal",
+          "read": "headline",
+          "summary": "The AI lab raised $12B this summer and is expanding in San Francisco. The lease is reported, not confirmed as signed.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "overlooked",
+      "items": [
+        {
+          "headline": "Salesforce to buy contact-center AI maker Cresta",
+          "url": "https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-cresta/",
+          "source": "Salesforce, via The Information",
+          "read": "headline",
+          "summary": "A big software company is paying for AI built for call centers. The $2.7B price comes from a person familiar with the deal; Salesforce did not disclose it.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "China says it will speed up AI safety rules",
+          "url": "https://www.theinformation.com/briefings/china-signals-plans-broad-ai-safety-guardrails",
+          "source": "The Information",
+          "read": "headline",
+          "summary": "China's planning agency wants safety standards covering the whole life of an AI system, plus faster AI legislation. The move bears on the US argument that slowing down means losing.",
+          "deeper": {
+            "label": "The Edge Malaysia report",
+            "url": "https://theedgemalaysia.com/node/824375"
+          }
+        },
+        {
+          "headline": "Nvidia tells cloud customers to take on less China business",
+          "url": "https://www.theinformation.com/briefings/nvidia-tells-cloud-clients-take-less-china-business",
+          "source": "The Information",
+          "read": "full",
+          "summary": "A chipmaker is policing its own customers because export rules leak. The guidance is voluntary and covers future contracts only.",
+          "deeper": null,
+          "story": "china-chip-controls"
+        },
+        {
+          "headline": "Candidates in up to 15 governor races back data center pauses",
+          "url": "https://www.theinformation.com/articles/candidates-backing-data-center-pauses-win-15-governors-races",
+          "source": "The Information",
+          "read": "headline",
+          "summary": "The split is not cleanly partisan. State politics, not Washington, may set how fast AI capacity gets built.",
+          "deeper": null,
+          "story": "data-center-backlash"
+        }
+      ]
+    },
+    {
+      "lane": "markets",
+      "items": [
+        {
+          "headline": "OpenAI reportedly raises well short of its $30B target",
+          "url": "https://www.wsj.com/tech/ai/openai-raises-less-than-half-of-30-billion-target-in-latest-round-91aecdc5",
+          "source": "Bloomberg Money Stuff, NYT DealBook",
+          "read": "headline",
+          "summary": "Both newsletters say the round fell short and the target valuation was cut. They disagree on how far (less than half versus a third), so the size is unconfirmed.",
+          "deeper": null,
+          "story": "openai-funding"
+        }
+      ]
+    },
+    {
+      "lane": "events",
+      "items": [
+        {
+          "headline": "AI for Future: talks, VC panels and startup pitches, Nov 5",
+          "url": "https://techmeetups.io/san-francisco/events/november-2026",
+          "source": "techmeetups.io",
+          "read": "full",
+          "summary": "The event is at Mind The Bridge in San Francisco, with talks, VC panels and startup pitches. Cost not confirmed.",
+          "deeper": null
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "Marvell to buy Lumentum in an all-stock deal; Marvell shares fell 12.7% Monday",
+      "url": "https://www.theinformation.com/briefings/marvell-buy-lumentum-115-billion-all-stock-deal"
+    },
+    {
+      "text": "OpenAI hires ex-Army Secretary Dan Driscoll as a senior counselor",
+      "url": "https://openai.com/index/dan-driscoll-joins-openai/"
+    },
+    {
+      "text": "Binance says it will cover its $6.3B hack from its own reserves",
+      "url": "https://www.bloomberg.com/opinion/newsletters/2026-11-02/binance-got-some-money-back"
+    }
+  ],
+  "learn": {
+    "title": "What an export control is",
+    "paragraphs": [
+      "A chip export control is a government rule about who may buy advanced chips, and from where. The US uses them to slow China's AI progress, since training large models needs huge numbers of top chips.",
+      "The catch is the remote-access loophole. A Chinese firm cannot buy the chips, but it may be able to rent them from a cloud company abroad. That is why Nvidia is now asking cloud customers to submit end-user identities.",
+      "This is the race-dynamics bind in small form: the rule only works if sellers enforce it, and each seller gains from selling more."
+    ],
+    "primer": null
+  },
+  "sources_read": [
+    "The Information",
+    "NYT DealBook",
+    "NYT On Tech",
+    "Bloomberg Money Stuff",
+    "SF Chronicle",
+    "The Real Deal",
+    "web search"
+  ]
+}

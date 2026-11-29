@@ -39,6 +39,13 @@ folder **/docs** → Save. The site appears at the address above a minute or two
    the "more from the archive" lists update themselves.
 4. Commit `src/` and `docs/` together.
 
+## The Daily Digest
+
+`src/digest/` holds one JSON file per daily digest issue, and `src/digest/stories.json` the
+running stories that tie issues together. Format and rules: `src/digest/README.md`. New issues
+arrive from the `/news` routine in `OwenStef/job-search-agent` once it is switched on there.
+The site's standards are in `EDITORIAL.md`, published as the Standards page.
+
 ## Writing conventions
 
 - `## Heading {#id data-years="1877–1920"}` puts a small dates label above a section heading.
@@ -52,6 +59,8 @@ folder **/docs** → Save. The site appears at the address above a minute or two
 build.py            builds docs/ (and preview/, a one-page version, ignored by git)
 charts.py           draws the charts as theme-aware SVG into src/charts/
 src/dives/          one Markdown file per deep dive
+src/digest/         one JSON file per daily digest issue, plus stories.json
+EDITORIAL.md        the site's standards (also the /standards/ page)
 src/charts/         generated figure snippets
 src/assets/         style.css and site.js
 docs/               the built site (do not edit by hand)

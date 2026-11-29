@@ -1,0 +1,146 @@
+{
+  "date": "2026-11-06",
+  "edition": "",
+  "headline": "Nasdaq falls 5.52% as AI stocks sell off after midterms",
+  "top": [
+    "Trajectory, a San Francisco startup that retrains AI models, raised a $45M Series A.",
+    "Shackleton AI (construction) and Midstream Health (health-system finance) raised rounds for AI in niche industries.",
+    "The Nasdaq fell 5.52% on fears of limits on data-center building, and Democrats plan AI bills for January."
+  ],
+  "sections": [
+    {
+      "lane": "startups",
+      "items": [
+        {
+          "headline": "Trajectory raises $45M Series A led by Sequoia",
+          "url": "https://pomegra.io/startups/trajectory-raises-45m-series-a-at-300m-valuation-2026-11-04",
+          "source": "Pomegra (aggregator)",
+          "read": "full",
+          "summary": "Trajectory is a San Francisco startup that retrains AI models after initial training. The page lists 18 employees.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "events",
+      "items": [
+        {
+          "headline": "Foresight's Vision Weekend USA, Nov 13-15 in San Francisco",
+          "url": "https://foresight.org/events/vision-weekend-usa-2026/",
+          "source": "Foresight Institute",
+          "read": "full",
+          "summary": "The event is in person in San Francisco. It is paid, with assistance available; price not listed. Registration closes Nov 12.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "overlooked",
+      "items": [
+        {
+          "headline": "Shackleton AI raises $5M seed for construction AI agents",
+          "url": "https://techstartups.com/2026/11/04/shackleton-ai-raises-5m-led-by-battery-ventures-to-automate-construction-projects-with-ai-agents",
+          "source": "Tech Startups",
+          "read": "full",
+          "summary": "Agents draft requests for information and turn field notes into daily reports, with human approval built in. Battery Ventures led. The source gives New York headquarters.",
+          "deeper": null
+        },
+        {
+          "headline": "Midstream Health raises $20M Series A for health-system finance",
+          "url": "https://www.healthcareittoday.com/2026/11/06/midstream-health-raises-20m-series-a-nphase-secures-30-million-in-series-d-funding/",
+          "source": "Healthcare IT Today",
+          "read": "full",
+          "summary": "It sells an \"autonomous financial operations platform\" to health systems. Valtruis led, with a16z, Foundry and CommonSpirit Ventures. Headquarters not given.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "alignment",
+      "items": [
+        {
+          "headline": "METR: Anthropic's AI research pace may have doubled",
+          "url": "https://www.theinformation.com/briefings/anthropics-r-d-speed-may-doubled-due-ai-researchers-find",
+          "source": "The Information AM",
+          "read": "headline",
+          "summary": "The METR report attributes about 80% of it to Anthropic's internal AI use. AI research and development is not yet fully automatable, but there are \"signs of life.\"",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "Democrats plan wave of AI and data-center bills for January",
+          "url": "https://investing.com/news/stock-market-news/democrats-planning-flood-of-ai-bills-when-they-take-control-of-congress-5007213",
+          "source": "Reuters via Investing.com",
+          "read": "full",
+          "summary": "Bills cover independent testing of advanced AI, company liability for harm and consumer data-center power costs. Odds are steep with Trump in office.",
+          "deeper": null,
+          "story": "congress-ai-bills"
+        },
+        {
+          "headline": "Levine reads Amodei's \"pace the frontier\" essay as an antitrust play",
+          "url": "https://www.bloomberg.com/opinion/newsletters/2026-11-05/financial-predictionization",
+          "source": "Money Stuff (Bloomberg newsletter)",
+          "read": "full",
+          "summary": "The cynical reading: labs slow down together under a law that protects their margins. Levine ties it to the midterm data-center backlash.",
+          "deeper": {
+            "label": "Amodei's essay",
+            "url": "https://darioamodei.com/post/we-must-pace-the-frontier"
+          }
+        }
+      ]
+    },
+    {
+      "lane": "markets",
+      "items": [
+        {
+          "headline": "Nasdaq falls 5.52% as AI stocks sell off after midterms",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/11/05/stock-market-today-nov-5-nasdaq-suffers-worst-day-in-18-months-as-ai-trade-comes-under-fire/",
+          "source": "Motley Fool",
+          "read": "full",
+          "summary": "Fears of limits on data-center building hit chips, though the article says that does not necessarily mean weaker AI demand. DealBook reports doubts over Anthropic's IPO timing and OpenAI cutting its round size.",
+          "deeper": {
+            "label": "NYT DealBook",
+            "url": "https://www.nytimes.com/newsletters/dealbook"
+          },
+          "story": "midterms-ai-regulation"
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "Anthropic launches a personal finance hub for Claude via Plaid, read-only and not used for training.",
+      "url": "https://www.theinformation.com/briefings/anthropic-launches-personal-finance-feature-claude"
+    },
+    {
+      "text": "House committees summoned Jensen Huang for a Nov 18 closed-door briefing.",
+      "url": "https://www.theinformation.com/briefings/jensen-huang-asked-brief-congress-alleged-chinese-spy-plot"
+    },
+    {
+      "text": "Kalshi is building contracts for big investors, per Money Stuff.",
+      "url": "https://www.bloomberg.com/opinion/newsletters/2026-11-05/financial-predictionization"
+    }
+  ],
+  "learn": {
+    "title": "What a market correction is",
+    "paragraphs": [
+      "A stock market index tracks many shares as one number, and the Nasdaq is one. A correction is a drop of 10% or more from a recent peak. A bear market is a drop of 20% or more.",
+      "Motley Fool reports the Nasdaq closed down 5.52% on Nov 5, which it calls correction territory.",
+      "These labels describe how far prices have fallen, not why or what comes next. A correction can fade or deepen into a bear market, and the word alone does not say which. The article itself says the sell-off does not necessarily mean weaker AI demand."
+    ],
+    "primer": null
+  },
+  "sources_read": [
+    "The Information",
+    "NYT DealBook",
+    "On Tech",
+    "Climate Forward",
+    "California Today",
+    "Money Stuff",
+    "web search"
+  ]
+}
