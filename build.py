@@ -416,20 +416,20 @@ def front_page(dives: list[dict], links: "Links", issues: list[dict], stories: d
             f'<p>{esc(d0["dek"])}</p><span class="meta">{d0["minutes"]} min read</span></article>'
             + (f'<ul class="rail-list">{more}</ul>' if more else "")
             + f'<a class="readmore" href="{links.long_reads()}">All long reads →</a></aside>')
+    rows = threads_to_follow(stories, uses, links)
+    # Threads to follow sits in the grid's last row, next to the seventh section, so the row has no hole.
+    follow = (f'<section class="threads-follow sf-follow" aria-labelledby="tf-h"><h2 class="label big" id="tf-h">Threads to follow</h2>'
+              f'<ul class="thread-lines">{rows}</ul></section>') if rows else ""
     blocks = "".join(standing_block(st, issues, dives, links, ref) for st in CTX["standing"].values())
     standing = (f'<section class="standing-front" aria-labelledby="sf-h"><div class="section-head">'
                 f'<h2 class="label big" id="sf-h">The Standing Stories</h2>'
                 f'<a class="readmore" href="{links.standing()}">All {len(CTX["standing"])} →</a></div>'
-                f'<div class="sf-grid">{blocks}</div></section>') if blocks else ""
-    rows = threads_to_follow(stories, uses, links)
-    follow = (f'<section class="threads-follow" aria-labelledby="tf-h"><h2 class="label big" id="tf-h">Threads to follow</h2>'
-              f'<ul class="thread-lines">{rows}</ul></section>') if rows else ""
+                f'<div class="sf-grid">{blocks}{follow}</div></section>') if blocks else ""
     return f"""
 {site_header(links, "today", strip)}
 <main class="wrap front">
   <div class="top-band">{lead}{rail}</div>
-  {standing}
-  {follow}
+  {standing or follow}
 </main>
 {site_footer(links, "Last filed " + esc(long_date(ref)))}"""
 
