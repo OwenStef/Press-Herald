@@ -1,0 +1,705 @@
+{
+  "key": "politics",
+  "title": "Politics",
+  "dek": "US politics as it bears on tech and AI: White House actions, federal and state AI law, the midterm result, industry political money and data-center votes.",
+  "as_of": "2026-11-29",
+  "summary": [
+    {
+      "text": "Democrats won the Senate with about 54 seats and a House majority, and plan AI testing, liability and data-center cost bills for January.",
+      "sources": [
+        {
+          "publisher": "Tech Times",
+          "title": "Democrats Win Senate but Lack 60 Votes for AI Regulation: Cantwell Pushes Federal Model Testing",
+          "url": "https://www.techtimes.com/articles/330158/20261106/democrats-win-senate-lack-60-votes-ai-regulation-cantwell-pushes-federal-model-testing.htm",
+          "date": "2026-11-06",
+          "kind": "reporting",
+          "read": "full"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Democratic Party gains US House majority in 2026 midterm elections",
+          "url": "https://www.aljazeera.com/news/2026/11/4/democratic-party-gains-us-house-majority-in-2026-midterm-elections",
+          "date": "2026-11-04",
+          "kind": "reporting",
+          "read": "full"
+        },
+        {
+          "publisher": "Reuters via Investing.com",
+          "title": "Democrats planning flood of AI bills when they take control of Congress",
+          "url": "https://investing.com/news/stock-market-news/democrats-planning-flood-of-ai-bills-when-they-take-control-of-congress-5007213",
+          "date": "2026-11-06",
+          "kind": "reporting",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "text": "The White House favors voluntary measures: its task force backs 12 months of reporting relief, and Executive Order 14434 renames AI \"Super Intelligence\".",
+      "sources": [
+        {
+          "publisher": "Cybersecurity Dive",
+          "title": "White House AI task force on cybersecurity and regulation",
+          "url": "https://cybersecuritydive.com/news/ai-white-house-task-force-cybersecurity-regulation/874679",
+          "date": "2026-11-13",
+          "kind": "reporting",
+          "read": "full"
+        },
+        {
+          "publisher": "The White House",
+          "title": "Inaugurating The Era Of Super Intelligence (Executive Order 14434)",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/",
+          "date": "2026-09-29",
+          "kind": "primary",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "text": "States keep acting: New York opened its frontier-AI portal with a Jan 1, 2027 filing date, and California's governor proposed a shutdown power.",
+      "sources": [
+        {
+          "publisher": "AI Weekly",
+          "title": "New York Opens AI Portal; OpenAI, Anthropic Must File by Jan 1",
+          "url": "https://aiweekly.co/alerts/new-york-opens-ai-portal-openai-anthropic-must-file-by-jan-1",
+          "date": "2026-11-11",
+          "kind": "reporting",
+          "read": "full"
+        },
+        {
+          "publisher": "CalMatters",
+          "title": "Newsom touts AI kill switch",
+          "url": "https://calmatters.org/economy/technology/2026/11/newsom-touts-ai-kill-switch/",
+          "date": "2026-11-18",
+          "kind": "reporting",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "text": "Local voters rejected most data-center measures on Nov 3; tallies differ by counter, from 40 of 41 to 44 of 45.",
+      "sources": [
+        {
+          "publisher": "Fox Business",
+          "title": "Data centers were on the ballot, and voters sent unmistakable message",
+          "url": "https://www.foxbusiness.com/politics/data-centers-ballot-voters-sent-unmistakable-message",
+          "date": "2026-11-05",
+          "kind": "reporting",
+          "read": "full"
+        },
+        {
+          "publisher": "Fox 17",
+          "title": "AI industry faces new political reality after Democratic gains in midterms",
+          "url": "https://fox17.com/news/connect-to-congress/ai-industry-faces-new-political-reality-after-democratic-gains-in-midterms-data-centers-moratorium-regulations",
+          "date": "2026-11-06",
+          "kind": "reporting",
+          "read": "full"
+        }
+      ]
+    }
+  ],
+  "indicators": [
+    {
+      "id": "federal-ai-bills",
+      "group": "Congress",
+      "name": "Federal AI bills passed by a chamber",
+      "measures": "Whether Congress has moved any AI bill past committee. Shows how far federal rules are from law.",
+      "unit": "text",
+      "availability": "reported only",
+      "current": {
+        "value": "Democrats plan testing, liability and data-center cost bills for January",
+        "date": "2026-11-06",
+        "source": {
+          "publisher": "Reuters via Investing.com",
+          "title": "Democrats planning flood of AI bills when they take control of Congress",
+          "url": "https://investing.com/news/stock-market-news/democrats-planning-flood-of-ai-bills-when-they-take-control-of-congress-5007213",
+          "date": "2026-11-06",
+          "kind": "reporting",
+          "read": "full"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-10-14",
+          "value": "Hawley-Murphy AI hacking-liability bill planned, not yet introduced; Trahan draft released",
+          "source": {
+            "publisher": "Insurance Journal",
+            "title": "Hawley, Murphy plan AI hacking liability bill",
+            "url": "https://insurancejournal.com/news/national/2026/10/14/888927.htm",
+            "date": "2026-10-14",
+            "kind": "reporting",
+            "read": "full"
+          }
+        },
+        {
+          "date": "2026-11-06",
+          "value": "Democrats plan testing, liability and data-center cost bills for January",
+          "source": {
+            "publisher": "Reuters via Investing.com",
+            "title": "Democrats planning flood of AI bills when they take control of Congress",
+            "url": "https://investing.com/news/stock-market-news/democrats-planning-flood-of-ai-bills-when-they-take-control-of-congress-5007213",
+            "date": "2026-11-06",
+            "kind": "reporting",
+            "read": "full"
+          }
+        }
+      ],
+      "next": {
+        "date": "2027-01-01",
+        "event": "Democrats take control of Congress in January (exact day not given in source)",
+        "source": {
+          "publisher": "Reuters via Investing.com",
+          "title": "Democrats planning flood of AI bills when they take control of Congress",
+          "url": "https://investing.com/news/stock-market-news/democrats-planning-flood-of-ai-bills-when-they-take-control-of-congress-5007213",
+          "date": "2026-11-06",
+          "kind": "reporting",
+          "read": "full"
+        }
+      }
+    },
+    {
+      "id": "senate-control",
+      "group": "Midterms",
+      "name": "Senate: Democratic seats after Nov 3",
+      "measures": "Partisan control of the Senate, where Commerce Committee leadership sets the AI agenda. 60 votes are needed to end debate on most bills.",
+      "unit": "count",
+      "availability": "reported only",
+      "current": {
+        "value": "Democrats won control, about 54 seats; 60 needed to end debate",
+        "date": "2026-11-06",
+        "source": {
+          "publisher": "Tech Times",
+          "title": "Democrats Win Senate but Lack 60 Votes for AI Regulation: Cantwell Pushes Federal Model Testing",
+          "url": "https://www.techtimes.com/articles/330158/20261106/democrats-win-senate-lack-60-votes-ai-regulation-cantwell-pushes-federal-model-testing.htm",
+          "date": "2026-11-06",
+          "kind": "reporting",
+          "read": "full"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-11-06",
+          "value": "about 54 seats; Cantwell expected to chair Commerce (assignments not final)",
+          "source": {
+            "publisher": "Tech Times",
+            "title": "Democrats Win Senate but Lack 60 Votes for AI Regulation: Cantwell Pushes Federal Model Testing",
+            "url": "https://www.techtimes.com/articles/330158/20261106/democrats-win-senate-lack-60-votes-ai-regulation-cantwell-pushes-federal-model-testing.htm",
+            "date": "2026-11-06",
+            "kind": "reporting",
+            "read": "full"
+          }
+        }
+      ],
+      "next": null
+    },
+    {
+      "id": "house-control",
+      "group": "Midterms",
+      "name": "House: majority after Nov 3",
+      "measures": "Partisan control of the House, which holds committees that review AI bills and can open oversight inquiries.",
+      "unit": "text",
+      "availability": "reported only",
+      "current": {
+        "value": "Democrats won the House majority; final seat count not given in the source opened",
+        "date": "2026-11-04",
+        "source": {
+          "publisher": "Al Jazeera",
+          "title": "Democratic Party gains US House majority in 2026 midterm elections",
+          "url": "https://www.aljazeera.com/news/2026/11/4/democratic-party-gains-us-house-majority-in-2026-midterm-elections",
+          "date": "2026-11-04",
+          "kind": "reporting",
+          "read": "full"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-11-04",
+          "value": "Democrats flipped the House; outgoing House was 218 R, 214 D, 1 independent, 2 vacancies",
+          "source": {
+            "publisher": "Al Jazeera",
+            "title": "Democratic Party gains US House majority in 2026 midterm elections",
+            "url": "https://www.aljazeera.com/news/2026/11/4/democratic-party-gains-us-house-majority-in-2026-midterm-elections",
+            "date": "2026-11-04",
+            "kind": "reporting",
+            "read": "full"
+          }
+        }
+      ],
+      "next": null
+    },
+    {
+      "id": "frontier-state-laws",
+      "group": "States",
+      "name": "States with frontier-AI safety laws on the books",
+      "measures": "Count of states whose laws target the largest AI developers directly. Shows how much a patchwork exists.",
+      "unit": "count",
+      "availability": "reported only",
+      "current": {
+        "value": "At least 2 named: California SB 53 and New York RAISE Act (no authoritative count found)",
+        "date": "2026-11-11",
+        "source": {
+          "publisher": "AI Weekly",
+          "title": "New York Opens AI Portal; OpenAI, Anthropic Must File by Jan 1",
+          "url": "https://aiweekly.co/alerts/new-york-opens-ai-portal-openai-anthropic-must-file-by-jan-1",
+          "date": "2026-11-11",
+          "kind": "reporting",
+          "read": "full"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-11-11",
+          "value": "New York portal opened; same source compares California SB 53 (15-day incident reports) and Illinois SB 315 (effective 2027)",
+          "source": {
+            "publisher": "AI Weekly",
+            "title": "New York Opens AI Portal; OpenAI, Anthropic Must File by Jan 1",
+            "url": "https://aiweekly.co/alerts/new-york-opens-ai-portal-openai-anthropic-must-file-by-jan-1",
+            "date": "2026-11-11",
+            "kind": "reporting",
+            "read": "full"
+          }
+        }
+      ],
+      "next": {
+        "date": "2027-01-01",
+        "event": "New York RAISE Act filing deadline for labs over $500M revenue; Colorado S.B. 189 effective date if rulemaking is done",
+        "source": {
+          "publisher": "AI Weekly",
+          "title": "New York Opens AI Portal; OpenAI, Anthropic Must File by Jan 1",
+          "url": "https://aiweekly.co/alerts/new-york-opens-ai-portal-openai-anthropic-must-file-by-jan-1",
+          "date": "2026-11-11",
+          "kind": "reporting",
+          "read": "full"
+        }
+      }
+    },
+    {
+      "id": "super-pac-spend",
+      "group": "Political money",
+      "name": "AI super PAC spending in the 2026 cycle",
+      "measures": "How much AI-industry groups spent on federal races. Shows how much the sector is investing in shaping policy.",
+      "unit": "$",
+      "availability": "reported only",
+      "current": {
+        "value": "About $79 million across 68 House and Senate seats",
+        "date": "2026-11-04",
+        "source": {
+          "publisher": "Fortune",
+          "title": "Candidates backed by AI super PACs: results",
+          "url": "https://fortune.com/2026/11/04/candidates-backed-by-ai-super-pacs-result/",
+          "date": "2026-11-04",
+          "kind": "reporting",
+          "read": "full"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-07-17",
+          "value": "Leading the Future had about $31.5M cash at end of Q2, after moving $20M to affiliates",
+          "source": {
+            "publisher": "Axios",
+            "title": "Pro-AI super PAC keeps $31M ready for the midterms",
+            "url": "https://axios.com/2026/07/17/pro-ai-super-pac-ready-midterms",
+            "date": "2026-07-17",
+            "kind": "reporting",
+            "read": "full"
+          }
+        },
+        {
+          "date": "2026-11-04",
+          "value": "About $79M across 68 seats; 5 backed general-election candidates won, 7 lost, 1 undecided",
+          "source": {
+            "publisher": "Fortune",
+            "title": "Candidates backed by AI super PACs: results",
+            "url": "https://fortune.com/2026/11/04/candidates-backed-by-ai-super-pacs-result/",
+            "date": "2026-11-04",
+            "kind": "reporting",
+            "read": "full"
+          }
+        }
+      ],
+      "next": null
+    },
+    {
+      "id": "ltf-fec",
+      "group": "Political money",
+      "name": "Leading the Future: FEC receipts and disbursements",
+      "measures": "Filed totals for the largest pro-industry AI super PAC. A primary-source check on press figures.",
+      "unit": "$",
+      "availability": "free, updated monthly",
+      "current": {
+        "value": "Receipts $75,981,640; disbursements $52,157,821; cash on hand $23,823,819 (Aug 15, 2025 to Oct 14, 2026)",
+        "date": "2026-10-14",
+        "source": {
+          "publisher": "Federal Election Commission",
+          "title": "Leading the Future (committee C00916114), 2026 cycle",
+          "url": "https://www.fec.gov/data/committee/C00916114/",
+          "date": "2026-10-14",
+          "kind": "primary",
+          "read": "full"
+        }
+      },
+      "history": [],
+      "next": null
+    },
+    {
+      "id": "datacenter-local-votes",
+      "group": "Data centers",
+      "name": "Local data-center ballot measures: results of Nov 3",
+      "measures": "Share of local votes that restricted data centers. Local politics can slow AI capacity.",
+      "unit": "text",
+      "availability": "reported only",
+      "current": {
+        "value": "Restrictions won 44 of 45 counted elections (Redbud Consulting, via Fox 17)",
+        "date": "2026-11-06",
+        "source": {
+          "publisher": "Fox 17",
+          "title": "AI industry faces new political reality after Democratic gains in midterms",
+          "url": "https://fox17.com/news/connect-to-congress/ai-industry-faces-new-political-reality-after-democratic-gains-in-midterms-data-centers-moratorium-regulations",
+          "date": "2026-11-06",
+          "kind": "reporting",
+          "read": "full"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-11-04",
+          "value": "About 40 measures in 10 states; one data-center win (Harwood, ND); preliminary",
+          "source": {
+            "publisher": "Route Fifty",
+            "title": "Voters reject data centers in local ballot initiatives",
+            "url": "https://www.route-fifty.com/artificial-intelligence/2026/11/voters-reject-data-centers-local-ballot-initiatives/417033/",
+            "date": "2026-11-04",
+            "kind": "reporting",
+            "read": "full"
+          }
+        },
+        {
+          "date": "2026-11-05",
+          "value": "All but one of 41 measures went against data centers (Ballotpedia/CNBC); Washington Post counted at least 38 jurisdictions",
+          "source": {
+            "publisher": "Fox Business",
+            "title": "Data centers were on the ballot, and voters sent unmistakable message",
+            "url": "https://www.foxbusiness.com/politics/data-centers-ballot-voters-sent-unmistakable-message",
+            "date": "2026-11-05",
+            "kind": "reporting",
+            "read": "full"
+          }
+        },
+        {
+          "date": "2026-11-06",
+          "value": "44 of 45 counted elections passed restrictions (Redbud Consulting)",
+          "source": {
+            "publisher": "Fox 17",
+            "title": "AI industry faces new political reality after Democratic gains in midterms",
+            "url": "https://fox17.com/news/connect-to-congress/ai-industry-faces-new-political-reality-after-democratic-gains-in-midterms-data-centers-moratorium-regulations",
+            "date": "2026-11-06",
+            "kind": "reporting",
+            "read": "full"
+          }
+        }
+      ],
+      "next": {
+        "date": "2026-12-01",
+        "event": "More votes expected in Arkansas and North Dakota in December (day not given)",
+        "source": {
+          "publisher": "Route Fifty",
+          "title": "Voters reject data centers in local ballot initiatives",
+          "url": "https://www.route-fifty.com/artificial-intelligence/2026/11/voters-reject-data-centers-local-ballot-initiatives/417033/",
+          "date": "2026-11-04",
+          "kind": "reporting",
+          "read": "full"
+        }
+      }
+    },
+    {
+      "id": "eo14434-definition",
+      "group": "White House",
+      "name": "Executive Order 14434 legislative definition",
+      "measures": "Whether the science adviser delivered proposed language defining \"Super Intelligence\". It could change which systems fall under federal oversight.",
+      "unit": "text",
+      "availability": "reported only",
+      "current": {
+        "value": "Due Nov 28; delivery not publicly confirmed as of Nov 26; publication not required",
+        "date": "2026-11-27",
+        "source": {
+          "publisher": "Tech Times",
+          "title": "Super Intelligence Definition Due Saturday: TSA Face Matching Could Lose Federal AI Safeguards",
+          "url": "https://www.techtimes.com/articles/331652/20261127/super-intelligence-definition-due-saturday-tsa-face-matching-could-lose-federal-ai-safeguards.htm",
+          "date": "2026-11-27",
+          "kind": "reporting",
+          "read": "full"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-09-29",
+          "value": "Order signed; 60-day deadline set",
+          "source": {
+            "publisher": "The White House",
+            "title": "Inaugurating The Era Of Super Intelligence (Executive Order 14434)",
+            "url": "https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/",
+            "date": "2026-09-29",
+            "kind": "primary",
+            "read": "full"
+          }
+        }
+      ],
+      "next": null
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-11-27",
+      "text": "Tech Times reported no public confirmation that the Executive Order 14434 definition package was delivered ahead of the Nov 28 deadline. The order does not require publication.",
+      "sources": [
+        {
+          "publisher": "Tech Times",
+          "title": "Super Intelligence Definition Due Saturday: TSA Face Matching Could Lose Federal AI Safeguards",
+          "url": "https://www.techtimes.com/articles/331652/20261127/super-intelligence-definition-due-saturday-tsa-face-matching-could-lose-federal-ai-safeguards.htm",
+          "date": "2026-11-27",
+          "kind": "reporting",
+          "read": "full"
+        },
+        {
+          "publisher": "The White House",
+          "title": "Inaugurating The Era Of Super Intelligence (Executive Order 14434)",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/",
+          "date": "2026-09-29",
+          "kind": "primary",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "text": "At APEC in Shenzhen, Trump said the US opposes \"globalist regulation\" of AI. Xi urged keeping AI \"under human control\".",
+      "sources": [
+        {
+          "publisher": "Euronews",
+          "title": "US President Trump rejects global AI regulation as China's Xi calls for cooperation",
+          "url": "https://euronews.com/2026/11/19/us-president-trump-rejects-global-ai-regulation-as-chinas-xi-calls-for-cooperation-on-safe",
+          "date": "2026-11-19",
+          "kind": "reporting",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-18",
+      "text": "Gov. Newsom released panel recommendations including an emergency shutdown power, licensed auditors and 48-hour incident reporting. Lawmakers return Dec 7.",
+      "sources": [
+        {
+          "publisher": "CalMatters",
+          "title": "Newsom touts AI kill switch",
+          "url": "https://calmatters.org/economy/technology/2026/11/newsom-touts-ai-kill-switch/",
+          "date": "2026-11-18",
+          "kind": "reporting",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "text": "The White House AI task force recommended at least 12 months of limited regulatory liability for good-faith voluntary incident reporting. The step is not binding.",
+      "sources": [
+        {
+          "publisher": "Cybersecurity Dive",
+          "title": "White House AI task force on cybersecurity and regulation",
+          "url": "https://cybersecuritydive.com/news/ai-white-house-task-force-cybersecurity-regulation/874679",
+          "date": "2026-11-13",
+          "kind": "reporting",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-11",
+      "text": "New York opened its frontier-AI registration portal. Labs over $500M revenue must file by Jan 1, 2027; penalties reach $1M, then $3M.",
+      "sources": [
+        {
+          "publisher": "AI Weekly",
+          "title": "New York Opens AI Portal; OpenAI, Anthropic Must File by Jan 1",
+          "url": "https://aiweekly.co/alerts/new-york-opens-ai-portal-openai-anthropic-must-file-by-jan-1",
+          "date": "2026-11-11",
+          "kind": "reporting",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "text": "Reuters reported Democrats plan bills on AI testing, company liability and data-center power costs for January. It called the odds steep with Trump in office.",
+      "sources": [
+        {
+          "publisher": "Reuters via Investing.com",
+          "title": "Democrats planning flood of AI bills when they take control of Congress",
+          "url": "https://investing.com/news/stock-market-news/democrats-planning-flood-of-ai-bills-when-they-take-control-of-congress-5007213",
+          "date": "2026-11-06",
+          "kind": "reporting",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "text": "Democrats won the Senate with about 54 seats, short of 60. Sen. Cantwell is expected to chair Commerce and opposes overriding state AI laws.",
+      "sources": [
+        {
+          "publisher": "Tech Times",
+          "title": "Democrats Win Senate but Lack 60 Votes for AI Regulation: Cantwell Pushes Federal Model Testing",
+          "url": "https://www.techtimes.com/articles/330158/20261106/democrats-win-senate-lack-60-votes-ai-regulation-cantwell-pushes-federal-model-testing.htm",
+          "date": "2026-11-06",
+          "kind": "reporting",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-05",
+      "text": "A Pentagon official said the administration would publish an inventory of existing federal rules for AI labs within one to two weeks. It is not new regulation. No release was confirmed in sources opened.",
+      "sources": [
+        {
+          "publisher": "Fin Channel (citing Reuters)",
+          "title": "US plans to publish rulebook inventory for AI labs, not new regulations",
+          "url": "https://finchannel.com/u-s-plans-to-publish-rulebook-inventory-for-ai-labs-not-new-regulations/140649/america/2026/11/",
+          "date": "2026-11-05",
+          "kind": "reporting",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-04",
+      "text": "AI super PACs spent about $79M across 68 seats. Backed Republicans mostly lost and backed Democrats mostly won, Fortune reported.",
+      "sources": [
+        {
+          "publisher": "Fortune",
+          "title": "Candidates backed by AI super PACs: results",
+          "url": "https://fortune.com/2026/11/04/candidates-backed-by-ai-super-pacs-result/",
+          "date": "2026-11-04",
+          "kind": "reporting",
+          "read": "full"
+        },
+        {
+          "publisher": "TechCrunch",
+          "title": "AI PACs spent millions trying to shape Congress. Here's how they fared",
+          "url": "https://techcrunch.com/2026/11/04/ai-pacs-spent-millions-trying-to-shape-congress-heres-how-they-fared/",
+          "date": "2026-11-04",
+          "kind": "reporting",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-03",
+      "text": "Voters in about 10 states decided local data-center measures. Restrictions won nearly all, with Harwood, North Dakota the one exception.",
+      "sources": [
+        {
+          "publisher": "Route Fifty",
+          "title": "Voters reject data centers in local ballot initiatives",
+          "url": "https://www.route-fifty.com/artificial-intelligence/2026/11/voters-reject-data-centers-local-ballot-initiatives/417033/",
+          "date": "2026-11-04",
+          "kind": "reporting",
+          "read": "full"
+        },
+        {
+          "publisher": "Fox Business",
+          "title": "Data centers were on the ballot, and voters sent unmistakable message",
+          "url": "https://www.foxbusiness.com/politics/data-centers-ballot-voters-sent-unmistakable-message",
+          "date": "2026-11-05",
+          "kind": "reporting",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-28",
+      "text": "Three House Democratic ranking members asked Anthropic, Google, Meta, OpenAI and SpaceXSI for incident accounts by Nov 11. The letter is a request, not a law.",
+      "sources": [
+        {
+          "publisher": "House Science Committee Democrats",
+          "title": "House Democratic Committee Leaders Request Frontier AI Companies Report Misalignment and Safety Incidents to Congress Within 48 Hours",
+          "url": "https://democrats-science.house.gov/news/press-releases/house-democratic-committee-leaders-request-frontier-ai-companies-report-misalignment-and-safety-incidents-to-congress-within-48-hours",
+          "date": "2026-10-28",
+          "kind": "primary",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-16",
+      "text": "The Massachusetts Senate's economic-development bill could require independent evaluations of AI models. It was still being negotiated.",
+      "sources": [
+        {
+          "publisher": "WBUR",
+          "title": "Massachusetts AI regulation in economic development bill",
+          "url": "https://www.wbur.org/news/2026/10/16/ai-regulation-tech-economic-development-bill",
+          "date": "2026-10-16",
+          "kind": "reporting",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-14",
+      "text": "Sens. Hawley and Murphy plan a bill adding liability for AI hacking capabilities. Rep. Trahan released a draft imposing liability even with reasonable care.",
+      "sources": [
+        {
+          "publisher": "Insurance Journal",
+          "title": "Hawley, Murphy plan AI hacking liability bill",
+          "url": "https://insurancejournal.com/news/national/2026/10/14/888927.htm",
+          "date": "2026-10-14",
+          "kind": "reporting",
+          "read": "full"
+        }
+      ]
+    }
+  ],
+  "watch": [
+    {
+      "date": "2026-12-07",
+      "event": "California lawmakers return to Sacramento and can propose new AI safety bills",
+      "source": {
+        "publisher": "CalMatters",
+        "title": "Newsom touts AI kill switch",
+        "url": "https://calmatters.org/economy/technology/2026/11/newsom-touts-ai-kill-switch/",
+        "date": "2026-11-18",
+        "kind": "reporting",
+        "read": "full"
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "event": "New York RAISE Act filing deadline; Colorado S.B. 189 takes effect if rulemaking is complete",
+      "source": {
+        "publisher": "AI Weekly",
+        "title": "New York Opens AI Portal; OpenAI, Anthropic Must File by Jan 1",
+        "url": "https://aiweekly.co/alerts/new-york-opens-ai-portal-openai-anthropic-must-file-by-jan-1",
+        "date": "2026-11-11",
+        "kind": "reporting",
+        "read": "full"
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "event": "Democrats take control of Congress and plan AI testing, liability and data-center bills (day not given in source)",
+      "source": {
+        "publisher": "Reuters via Investing.com",
+        "title": "Democrats planning flood of AI bills when they take control of Congress",
+        "url": "https://investing.com/news/stock-market-news/democrats-planning-flood-of-ai-bills-when-they-take-control-of-congress-5007213",
+        "date": "2026-11-06",
+        "kind": "reporting",
+        "read": "full"
+      }
+    }
+  ],
+  "gaps": [
+    "No exact House seat count found in sources opened; only that Democrats won a majority.",
+    "No authoritative count of states with frontier-AI safety laws; only California and New York are named in sources opened.",
+    "Data-center ballot tallies differ by counter (40 of 41, 44 of 45, 45 of 46 reported); no official tally found. The WSJ piece was not opened.",
+    "Governor's office page for California's Nov 18 release would not load; CalMatters used instead.",
+    "NPR and Semafor pages were blocked, so the Clayton task-force 120-day deadline and the cyber director comments were not confirmed from a source opened.",
+    "Whether the Pentagon rule inventory was published, and whether the Colorado xAI lawsuit continues, were not confirmed.",
+    "Congress.gov bill status for named federal bills was not checked; web search budget ran out."
+  ]
+}

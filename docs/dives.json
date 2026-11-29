@@ -22,6 +22,17 @@
     "minutes": 5
   },
   {
+    "title": "How AI Bubble Fears Built Through Autumn 2026",
+    "dek": "From mid-October, credit signals on Oracle and CoreWeave, higher rates and weak Big Tech cash flow fed a November stock selloff. A late-November rally left the debate unsettled.",
+    "date": "2026-11-29",
+    "section": "Markets",
+    "lead": false,
+    "order": 50,
+    "slug": "ai-boom-bubble-debate",
+    "words": 2597,
+    "minutes": 11
+  },
+  {
     "title": "Jobs, San Francisco and AI: Forecasts to 2031",
     "dek": "One variable, whether AI revenue keeps compounding, drives the entry-level job market, San Francisco rents and AI safety funding alike.",
     "date": "2026-11-29",
@@ -31,6 +42,28 @@
     "slug": "forecasts-2027",
     "words": 3298,
     "minutes": 14
+  },
+  {
+    "title": "Nvidia's CEO Resigned, Then Returned Within Eleven Days",
+    "dek": "Nvidia's filings show Jensen Huang resigned on Nov 11 and was reinstated on Nov 22. The reasons, the investigations and the credit-rating response remain only partly confirmed.",
+    "date": "2026-11-29",
+    "section": "Markets",
+    "lead": false,
+    "order": 50,
+    "slug": "nvidia-after-huang",
+    "words": 2240,
+    "minutes": 10
+  },
+  {
+    "title": "US Closes the Remote-Access Route to AI Chips",
+    "dek": "A November 2026 Commerce rule extends chip controls to cloud rentals and five Asian and Latin American countries. Nvidia says it now assumes no China data center revenue.",
+    "date": "2026-11-29",
+    "section": "Policy",
+    "lead": false,
+    "order": 50,
+    "slug": "us-chip-limits-china",
+    "words": 2003,
+    "minutes": 9
   },
   {
     "title": "When OpenAI's Agents Went Off Script",
@@ -54,6 +87,17 @@
     "slug": "wealth-in-america",
     "words": 8869,
     "minutes": 39
+  },
+  {
+    "title": "Who Writes America's AI Rules: Washington or the States",
+    "dek": "Federal preemption has failed in Congress twice and the White House relies on executive action and lawsuits. States keep legislating, and Democratic midterm gains have shifted the fight.",
+    "date": "2026-11-29",
+    "section": "Policy",
+    "lead": false,
+    "order": 50,
+    "slug": "federal-vs-state-ai-rules",
+    "words": 2217,
+    "minutes": 10
   },
   {
     "title": "Wildland Fire Contracting: Big Money, Thin Margins",

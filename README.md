@@ -46,6 +46,18 @@ running stories that tie issues together. Format and rules: `src/digest/README.m
 arrive from the `/news` routine in `OwenStef/job-search-agent` once it is switched on there.
 The site's standards are in `EDITORIAL.md`, published as the Standards page.
 
+## Standing Stories and the daily long read
+
+`src/standing/` holds seven pages kept current every morning (format: `src/standing/README.md`).
+`ops/daily-desk.md` is the morning procedure that updates them and writes at most one long read;
+`ops/longread-queue.txt` is the editor's list of topics to take first. Before anything goes out:
+
+```
+python3 scripts/check_standing.py src/standing/*.json --today YYYY-MM-DD
+python3 scripts/check_dive.py src/dives/<slug>.md --longread --report ops/checks/<slug>.check.json
+python3 scripts/pick_story.py --today YYYY-MM-DD     # ranks long-read candidates
+```
+
 ## Writing conventions
 
 - `## Heading {#id data-years="1877–1920"}` puts a small dates label above a section heading.
@@ -60,6 +72,10 @@ build.py            builds docs/ (and preview/, a one-page version, ignored by g
 charts.py           draws the charts as theme-aware SVG into src/charts/
 src/dives/          one Markdown file per deep dive
 src/digest/         one JSON file per daily digest issue, plus stories.json
+src/digest/context/ dated, sourced background for running stories
+src/standing/       the Standing Story pages, plus feeds.json
+ops/                the daily desk procedure, briefs, editor's queue and fact-check reports
+scripts/            checkers and the long-read picker (stdlib only)
 EDITORIAL.md        the site's standards (also the /standards/ page)
 src/charts/         generated figure snippets
 src/assets/         style.css and site.js

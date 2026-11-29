@@ -364,3 +364,49 @@ figure.chart details table { margin-top: 8px; font-size: 0.8rem; }
   .story-line li { grid-template-columns: minmax(0, 1fr); gap: 2px; }
   .readmore.quiet { display: inline-block; margin: 6px 0 0; }
 }
+
+/* Quality pass: why-it-matters lines and running-story background */
+.item .why { margin: 6px 0 0; color: var(--ink-2); }
+.why-label { font-family: var(--font-label); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin-right: 6px; }
+.story-bg { margin: 0 0 1.4em; max-width: var(--measure); }
+.story-bg p { margin: 0 0 1em; }
+sup.cite { font-family: var(--font-label); font-size: 0.68rem; line-height: 0; margin-left: 1px; }
+sup.cite a { text-decoration: none; }
+.key-dates ol { list-style: none; padding: 0; margin: 0.4em 0 1.4em; border-left: 2px solid var(--rule); }
+.key-dates li { display: grid; grid-template-columns: 5.5em 1fr; gap: 10px; padding: 5px 0 5px 12px; }
+.key-dates .when, .story-line .when { font-family: var(--font-label); font-size: 0.82rem; color: var(--ink-3); }
+.open-q ul { margin: 0.4em 0 1.4em; padding-left: 1.2em; }
+.story-line-h { display: block; margin: 1.6em 0 0.4em; }
+.story-bg + .sources, .issue-body > .sources { margin-top: 2em; border-top: 1px solid var(--rule); padding-top: 1em; }
+
+/* Standing stories */
+.standing-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 22px 28px; margin: 8px 0 40px; }
+.standing-card { border-top: 2px solid var(--ink); padding-top: 10px; }
+.standing-card h2 { font-family: var(--font-display); font-size: 1.4rem; line-height: 1.2; margin: 4px 0 6px; }
+.standing-card h2 a { text-decoration: none; }
+.ind-group { margin: 1.6em 0 0; }
+.ind-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px 22px; margin-top: 8px; }
+.indicator { border-top: 1px solid var(--rule); padding-top: 8px; min-width: 0; }
+.indicator h3 { font-family: var(--font-display); font-size: 1.05rem; margin: 0 0 2px; font-weight: 600; }
+.indicator .measures { font-size: 0.88rem; color: var(--ink-2); margin: 0 0 6px; }
+.ind-now { margin: 0 0 4px; display: flex; flex-direction: column; gap: 2px; }
+.ind-val { font-family: var(--font-label); font-size: 1.25rem; font-weight: 600; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.ind-val.none { font-size: 0.9rem; font-weight: 500; color: var(--ink-3); }
+.indicator .avail { font-family: var(--font-label); font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); margin: 0 0 4px; }
+.indicator details summary { font-family: var(--font-label); font-size: 0.8rem; cursor: pointer; color: var(--accent); }
+table.hist { border-collapse: collapse; width: 100%; font-family: var(--font-label); font-size: 0.8rem; margin-top: 4px; }
+table.hist td { padding: 3px 8px 3px 0; border-bottom: 1px solid var(--rule); vertical-align: top; overflow-wrap: anywhere; }
+.srcs { font-family: var(--font-label); font-size: 0.78rem; color: var(--ink-3); }
+.up-list li > div { min-width: 0; }
+.standing-nav { display: flex; flex-wrap: wrap; gap: 8px 16px; margin: 2em 0 0; padding-top: 1em; border-top: 1px solid var(--rule); font-family: var(--font-label); font-size: 0.88rem; }
+.watch ul, .gaps ul { margin: 0.4em 0 1.4em; padding-left: 1.2em; }
+
+/* Standards live in fine print: a footer line on every page and a small-type page */
+.fine-print { font-family: var(--font-label); font-size: 0.72rem; line-height: 1.5; color: var(--ink-3); margin: 8px auto 28px; }
+.fine-print a { color: var(--ink-3); }
+.standards-page .dive-head h1 { font-size: 1.5rem; }
+.standards-page .dive-head .dek { font-size: 0.92rem; }
+.standards-page .prose { font-size: 0.84rem; line-height: 1.5; max-width: 46rem; }
+.standards-page .prose h2 { font-size: 1.05rem; margin-top: 1.6em; }
+.standards-page .prose > p:first-child::first-letter { all: unset; }
+.standards-page .reading { display: block; }

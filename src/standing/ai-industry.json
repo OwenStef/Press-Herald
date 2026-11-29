@@ -1,0 +1,833 @@
+{
+ "key": "ai-industry",
+ "title": "AI Industry",
+ "dek": "Tracks share prices, spending, listings and debt of the companies building AI infrastructure.",
+ "as_of": "2026-11-29",
+ "summary": [
+  {
+   "text": "Nvidia reported fiscal Q3 revenue of $115.8B on Nov 17 and guided $130.0B for Q4.",
+   "sources": [
+    {
+     "publisher": "Nvidia",
+     "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+     "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
+     "date": "2026-11-17",
+     "kind": "primary",
+     "read": "full"
+    }
+   ]
+  },
+  {
+   "text": "Nvidia's board reinstated CEO Jensen Huang on Nov 23, eleven days after his resignation.",
+   "sources": [
+    {
+     "publisher": "Nvidia",
+     "title": "NVIDIA Announces CEO Transition",
+     "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-CEO-Transition/",
+     "date": "2026-11-12",
+     "kind": "primary",
+     "read": "full"
+    },
+    {
+     "publisher": "Nvidia (SEC Form 8-K exhibit)",
+     "title": "Press release: Jensen Huang reinstated as CEO",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm",
+     "date": "2026-11-23",
+     "kind": "primary",
+     "read": "full"
+    }
+   ]
+  },
+  {
+   "text": "Between Oct 1 and the latest close, Nvidia fell from $230.86 to $150.49 and Oracle from $138.07 to $107.13.",
+   "sources": [
+    {
+     "publisher": "StockAnalysis (market data)",
+     "title": "NVDA historical prices",
+     "url": "https://stockanalysis.com/stocks/nvda/history/",
+     "date": "2026-11-27",
+     "kind": "data",
+     "read": "full"
+    },
+    {
+     "publisher": "StockAnalysis (market data)",
+     "title": "ORCL historical prices",
+     "url": "https://stockanalysis.com/stocks/orcl/history/",
+     "date": "2026-11-27",
+     "kind": "data",
+     "read": "full"
+    }
+   ]
+  },
+  {
+   "text": "Anthropic priced its IPO at $83 on Nov 18 and closed at $91.88 on Nov 27; OpenAI has filed confidentially with no timing set.",
+   "sources": [
+    {
+     "publisher": "Anthropic",
+     "title": "Anthropic prices initial public offering",
+     "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+     "date": "2026-11-18",
+     "kind": "primary",
+     "read": "full"
+    },
+    {
+     "publisher": "StockAnalysis (market data)",
+     "title": "ANT historical prices",
+     "url": "https://stockanalysis.com/stocks/ant/history/",
+     "date": "2026-11-27",
+     "kind": "data",
+     "read": "full"
+    },
+    {
+     "publisher": "TechCrunch",
+     "title": "Following Anthropic, OpenAI files confidentially for IPO",
+     "url": "https://techcrunch.com/2026/06/08/following-anthropic-openai-files-confidentially-for-ipo/",
+     "date": "2026-06-08",
+     "kind": "reporting",
+     "read": "full"
+    }
+   ]
+  },
+  {
+   "text": "Meta guides 2026 capex to $135-145B and Amazon expects about $220B.",
+   "sources": [
+    {
+     "publisher": "Meta",
+     "title": "Meta Reports Third Quarter 2026 Results",
+     "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/",
+     "date": "2026-10-21",
+     "kind": "primary",
+     "read": "full"
+    },
+    {
+     "publisher": "Amazon",
+     "title": "Amazon.com Announces Third Quarter 2026 Results",
+     "url": "https://aboutamazon.com/news/company-news/amazon-earnings-q3-2026-report",
+     "date": "2026-10-29",
+     "kind": "primary",
+     "read": "full"
+    }
+   ]
+  }
+ ],
+ "indicators": [
+  {
+   "id": "px-nvda",
+   "group": "Stocks",
+   "name": "Nvidia (NVDA) share price",
+   "measures": "Closing price; a market gauge of investor confidence in AI spending.",
+   "unit": "$",
+   "availability": "free, updated daily",
+   "current": {
+    "value": "$150.49",
+    "date": "2026-11-27",
+    "source": {
+     "publisher": "StockAnalysis (market data)",
+     "title": "NVDA historical prices",
+     "url": "https://stockanalysis.com/stocks/nvda/history/",
+     "date": "2026-11-27",
+     "kind": "data",
+     "read": "full"
+    }
+   },
+   "history": [
+    {
+     "date": "2026-10-01",
+     "value": "$230.86",
+     "source": {
+      "publisher": "StockAnalysis (market data)",
+      "title": "NVDA historical prices",
+      "url": "https://stockanalysis.com/stocks/nvda/history/",
+      "date": "2026-11-27",
+      "kind": "data",
+      "read": "full"
+     }
+    },
+    {
+     "date": "2026-10-30",
+     "value": "$204.64",
+     "source": {
+      "publisher": "StockAnalysis (market data)",
+      "title": "NVDA historical prices",
+      "url": "https://stockanalysis.com/stocks/nvda/history/",
+      "date": "2026-11-27",
+      "kind": "data",
+      "read": "full"
+     }
+    },
+    {
+     "date": "2026-11-13",
+     "value": "$162.85",
+     "source": {
+      "publisher": "StockAnalysis (market data)",
+      "title": "NVDA historical prices",
+      "url": "https://stockanalysis.com/stocks/nvda/history/",
+      "date": "2026-11-27",
+      "kind": "data",
+      "read": "full"
+     }
+    },
+    {
+     "date": "2026-11-20",
+     "value": "$125.53",
+     "source": {
+      "publisher": "StockAnalysis (market data)",
+      "title": "NVDA historical prices",
+      "url": "https://stockanalysis.com/stocks/nvda/history/",
+      "date": "2026-11-27",
+      "kind": "data",
+      "read": "full"
+     }
+    },
+    {
+     "date": "2026-11-23",
+     "value": "$165.05",
+     "source": {
+      "publisher": "StockAnalysis (market data)",
+      "title": "NVDA historical prices",
+      "url": "https://stockanalysis.com/stocks/nvda/history/",
+      "date": "2026-11-27",
+      "kind": "data",
+      "read": "full"
+     }
+    }
+   ],
+   "next": null
+  },
+  {
+   "id": "px-orcl",
+   "group": "Stocks",
+   "name": "Oracle (ORCL) share price",
+   "measures": "Closing price; a market gauge of investor confidence in AI spending.",
+   "unit": "$",
+   "availability": "free, updated daily",
+   "current": {
+    "value": "$107.13",
+    "date": "2026-11-27",
+    "source": {
+     "publisher": "StockAnalysis (market data)",
+     "title": "ORCL historical prices",
+     "url": "https://stockanalysis.com/stocks/orcl/history/",
+     "date": "2026-11-27",
+     "kind": "data",
+     "read": "full"
+    }
+   },
+   "history": [
+    {
+     "date": "2026-10-01",
+     "value": "$138.07",
+     "source": {
+      "publisher": "StockAnalysis (market data)",
+      "title": "ORCL historical prices",
+      "url": "https://stockanalysis.com/stocks/orcl/history/",
+      "date": "2026-11-27",
+      "kind": "data",
+      "read": "full"
+     }
+    },
+    {
+     "date": "2026-10-28",
+     "value": "$144.54",
+     "source": {
+      "publisher": "StockAnalysis (market data)",
+      "title": "ORCL historical prices",
+      "url": "https://stockanalysis.com/stocks/orcl/history/",
+      "date": "2026-11-27",
+      "kind": "data",
+      "read": "full"
+     }
+    },
+    {
+     "date": "2026-11-13",
+     "value": "$125.35",
+     "source": {
+      "publisher": "StockAnalysis (market data)",
+      "title": "ORCL historical prices",
+      "url": "https://stockanalysis.com/stocks/orcl/history/",
+      "date": "2026-11-27",
+      "kind": "data",
+      "read": "full"
+     }
+    },
+    {
+     "date": "2026-11-20",
+     "value": "$101.19",
+     "source": {
+      "publisher": "StockAnalysis (market data)",
+      "title": "ORCL historical prices",
+      "url": "https://stockanalysis.com/stocks/orcl/history/",
+      "date": "2026-11-27",
+      "kind": "data",
+      "read": "full"
+     }
+    }
+   ],
+   "next": null
+  },
+  {
+   "id": "px-crwv",
+   "group": "Stocks",
+   "name": "CoreWeave (CRWV) share price",
+   "measures": "Closing price; a market gauge of investor confidence in AI spending.",
+   "unit": "$",
+   "availability": "free, updated daily",
+   "current": {
+    "value": "$39.51",
+    "date": "2026-11-20",
+    "source": {
+     "publisher": "StockAnalysis (market data)",
+     "title": "CRWV historical prices",
+     "url": "https://stockanalysis.com/stocks/crwv/history/",
+     "date": "2026-11-27",
+     "kind": "data",
+     "read": "full"
+    }
+   },
+   "history": [
+    {
+     "date": "2026-10-01",
+     "value": "$88.57",
+     "source": {
+      "publisher": "StockAnalysis (market data)",
+      "title": "CRWV historical prices",
+      "url": "https://stockanalysis.com/stocks/crwv/history/",
+      "date": "2026-11-27",
+      "kind": "data",
+      "read": "full"
+     }
+    },
+    {
+     "date": "2026-10-15",
+     "value": "$69.69",
+     "source": {
+      "publisher": "StockAnalysis (market data)",
+      "title": "CRWV historical prices",
+      "url": "https://stockanalysis.com/stocks/crwv/history/",
+      "date": "2026-11-27",
+      "kind": "data",
+      "read": "full"
+     }
+    },
+    {
+     "date": "2026-10-28",
+     "value": "$63.93",
+     "source": {
+      "publisher": "StockAnalysis (market data)",
+      "title": "CRWV historical prices",
+      "url": "https://stockanalysis.com/stocks/crwv/history/",
+      "date": "2026-11-27",
+      "kind": "data",
+      "read": "full"
+     }
+    },
+    {
+     "date": "2026-11-05",
+     "value": "$43.66",
+     "source": {
+      "publisher": "StockAnalysis (market data)",
+      "title": "CRWV historical prices",
+      "url": "https://stockanalysis.com/stocks/crwv/history/",
+      "date": "2026-11-27",
+      "kind": "data",
+      "read": "full"
+     }
+    },
+    {
+     "date": "2026-11-11",
+     "value": "$60.77",
+     "source": {
+      "publisher": "StockAnalysis (market data)",
+      "title": "CRWV historical prices",
+      "url": "https://stockanalysis.com/stocks/crwv/history/",
+      "date": "2026-11-27",
+      "kind": "data",
+      "read": "full"
+     }
+    },
+    {
+     "date": "2026-11-19",
+     "value": "$44.91",
+     "source": {
+      "publisher": "StockAnalysis (market data)",
+      "title": "CRWV historical prices",
+      "url": "https://stockanalysis.com/stocks/crwv/history/",
+      "date": "2026-11-27",
+      "kind": "data",
+      "read": "full"
+     }
+    }
+   ],
+   "next": null
+  },
+  {
+   "id": "px-ant",
+   "group": "Stocks",
+   "name": "Anthropic (ANT) share price",
+   "measures": "Closing price; a market gauge of investor confidence in AI spending.",
+   "unit": "$",
+   "availability": "free, updated daily",
+   "current": {
+    "value": "$91.88",
+    "date": "2026-11-27",
+    "source": {
+     "publisher": "StockAnalysis (market data)",
+     "title": "ANT historical prices",
+     "url": "https://stockanalysis.com/stocks/ant/history/",
+     "date": "2026-11-27",
+     "kind": "data",
+     "read": "full"
+    }
+   },
+   "history": [
+    {
+     "date": "2026-11-19",
+     "value": "$97.17",
+     "source": {
+      "publisher": "StockAnalysis (market data)",
+      "title": "ANT historical prices",
+      "url": "https://stockanalysis.com/stocks/ant/history/",
+      "date": "2026-11-27",
+      "kind": "data",
+      "read": "full"
+     }
+    },
+    {
+     "date": "2026-11-20",
+     "value": "$88.91",
+     "source": {
+      "publisher": "StockAnalysis (market data)",
+      "title": "ANT historical prices",
+      "url": "https://stockanalysis.com/stocks/ant/history/",
+      "date": "2026-11-27",
+      "kind": "data",
+      "read": "full"
+     }
+    },
+    {
+     "date": "2026-11-23",
+     "value": "$87.64",
+     "source": {
+      "publisher": "StockAnalysis (market data)",
+      "title": "ANT historical prices",
+      "url": "https://stockanalysis.com/stocks/ant/history/",
+      "date": "2026-11-27",
+      "kind": "data",
+      "read": "full"
+     }
+    },
+    {
+     "date": "2026-11-24",
+     "value": "$81.91",
+     "source": {
+      "publisher": "StockAnalysis (market data)",
+      "title": "ANT historical prices",
+      "url": "https://stockanalysis.com/stocks/ant/history/",
+      "date": "2026-11-27",
+      "kind": "data",
+      "read": "full"
+     }
+    },
+    {
+     "date": "2026-11-25",
+     "value": "$82.79",
+     "source": {
+      "publisher": "StockAnalysis (market data)",
+      "title": "ANT historical prices",
+      "url": "https://stockanalysis.com/stocks/ant/history/",
+      "date": "2026-11-27",
+      "kind": "data",
+      "read": "full"
+     }
+    }
+   ],
+   "next": null
+  },
+  {
+   "id": "cds-ai-borrowers",
+   "group": "Credit",
+   "name": "Credit default swap spreads for CoreWeave and Oracle",
+   "measures": "Cost of insuring debt against default; a gauge of stress around AI borrowing. No current value is shown because no original source could be opened.",
+   "unit": "bp",
+   "availability": "no free public source",
+   "current": null,
+   "history": [],
+   "next": null
+  },
+  {
+   "id": "ipo-anthropic",
+   "group": "IPOs",
+   "name": "Anthropic",
+   "measures": "Largest AI listing of the year so far; a test of public demand for AI model companies.",
+   "unit": "text",
+   "availability": "reported only",
+   "current": {
+    "value": "Priced Nov 18 at $83 a share (980,000,000 Class A shares; 956,351,354 sold by Anthropic); Nasdaq ticker ANT; first close $97.17 on Nov 19; $91.88 on Nov 27",
+    "date": "2026-11-27",
+    "source": {
+     "publisher": "Anthropic",
+     "title": "Anthropic prices initial public offering",
+     "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+     "date": "2026-11-18",
+     "kind": "primary",
+     "read": "full"
+    }
+   },
+   "history": [
+    {
+     "date": "2026-11-19",
+     "value": "Closed at $97.17 on the first trading day",
+     "source": {
+      "publisher": "StockAnalysis (market data)",
+      "title": "ANT historical prices",
+      "url": "https://stockanalysis.com/stocks/ant/history/",
+      "date": "2026-11-27",
+      "kind": "data",
+      "read": "full"
+     }
+    }
+   ],
+   "next": null
+  },
+  {
+   "id": "ipo-openai",
+   "group": "IPOs",
+   "name": "OpenAI",
+   "measures": "Whether and when the largest private AI lab lists.",
+   "unit": "text",
+   "availability": "reported only",
+   "current": {
+    "value": "Confidential draft registration statement submitted; no timing set; last valued at $852B post-money",
+    "date": "2026-06-08",
+    "source": {
+     "publisher": "TechCrunch",
+     "title": "Following Anthropic, OpenAI files confidentially for IPO",
+     "url": "https://techcrunch.com/2026/06/08/following-anthropic-openai-files-confidentially-for-ipo/",
+     "date": "2026-06-08",
+     "kind": "reporting",
+     "read": "full"
+    }
+   },
+   "history": [],
+   "next": null
+  },
+  {
+   "id": "ipo-cerebras",
+   "group": "IPOs",
+   "name": "Cerebras Systems",
+   "measures": "AI chip maker listed in May; sets a reference for AI hardware listings.",
+   "unit": "text",
+   "availability": "reported only",
+   "current": {
+    "value": "Ticker CBRS; raised about $5.6B; about $54.9B market value at IPO; up 68% on day one",
+    "date": "2026-05-15",
+    "source": {
+     "publisher": "Renaissance Capital",
+     "title": "US IPO Weekly Recap: Cerebras raises $5.6 billion",
+     "url": "https://www.renaissancecapital.com/IPO-Center/News/119105/us-ipo-weekly-recap-cerebras-raises-5.6-billion-in-the-largest-ai-ipo-ever",
+     "date": "2026-05-15",
+     "kind": "reporting",
+     "read": "full"
+    }
+   },
+   "history": [],
+   "next": null
+  },
+  {
+   "id": "capex-meta",
+   "group": "Spending",
+   "name": "Meta capital expenditures",
+   "measures": "Spending on AI data centers by a major buyer of chips.",
+   "unit": "$B",
+   "availability": "free, updated daily",
+   "current": {
+    "value": "Q3 2026: $34.91B including finance-lease principal; 2026 guidance $135-145B, narrowed from $130-145B",
+    "date": "2026-10-21",
+    "source": {
+     "publisher": "Meta",
+     "title": "Meta Reports Third Quarter 2026 Results",
+     "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/",
+     "date": "2026-10-21",
+     "kind": "primary",
+     "read": "full"
+    }
+   },
+   "history": [],
+   "next": null
+  },
+  {
+   "id": "capex-msft",
+   "group": "Spending",
+   "name": "Microsoft additions to property and equipment",
+   "measures": "Cash spent on data centers and equipment.",
+   "unit": "$B",
+   "availability": "free, updated daily",
+   "current": {
+    "value": "FY27 Q1 (quarter to Sep 30): $39.367B, versus $19.394B a year earlier; the release gives no capex guidance",
+    "date": "2026-10-28",
+    "source": {
+     "publisher": "Microsoft",
+     "title": "FY27 Q1 earnings press release",
+     "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast",
+     "date": "2026-10-28",
+     "kind": "primary",
+     "read": "full"
+    }
+   },
+   "history": [],
+   "next": null
+  },
+  {
+   "id": "capex-amzn",
+   "group": "Spending",
+   "name": "Amazon cash capital expenditures",
+   "measures": "Cash spent on data centers and equipment.",
+   "unit": "$B",
+   "availability": "free, updated daily",
+   "current": {
+    "value": "2026 cash capex expected to be approximately $220B",
+    "date": "2026-10-29",
+    "source": {
+     "publisher": "Amazon",
+     "title": "Amazon.com Announces Third Quarter 2026 Results",
+     "url": "https://aboutamazon.com/news/company-news/amazon-earnings-q3-2026-report",
+     "date": "2026-10-29",
+     "kind": "primary",
+     "read": "full"
+    }
+   },
+   "history": [],
+   "next": null
+  },
+  {
+   "id": "capex-orcl",
+   "group": "Spending",
+   "name": "Oracle capital expenditures",
+   "measures": "Spending behind Oracle's cloud contracts.",
+   "unit": "$B",
+   "availability": "free, updated daily",
+   "current": {
+    "value": "Q1 FY27: $28.499B; remaining performance obligations $664B",
+    "date": "2026-09-10",
+    "source": {
+     "publisher": "Oracle",
+     "title": "Oracle Announces Q1 Results Driven by Triple-Digit Growth in Cloud Infrastructure Revenues",
+     "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/default.aspx",
+     "date": "2026-09-10",
+     "kind": "primary",
+     "read": "full"
+    }
+   },
+   "history": [],
+   "next": null
+  },
+  {
+   "id": "nvda-quarter",
+   "group": "Nvidia",
+   "name": "Nvidia quarterly results",
+   "measures": "Revenue at the main supplier of AI chips.",
+   "unit": "$B",
+   "availability": "free, updated daily",
+   "current": {
+    "value": "Q3 FY27 revenue $115.8B; Data Center $107.6B; Q4 outlook $130.0B plus or minus 3%",
+    "date": "2026-11-17",
+    "source": {
+     "publisher": "Nvidia",
+     "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+     "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
+     "date": "2026-11-17",
+     "kind": "primary",
+     "read": "full"
+    }
+   },
+   "history": [],
+   "next": null
+  },
+  {
+   "id": "gpu-list-prices",
+   "group": "Compute prices",
+   "name": "Posted on-demand GPU rental prices",
+   "measures": "What cloud firms list for H100 and B200 servers; a gauge of demand for compute. No price history is kept.",
+   "unit": "text",
+   "availability": "free, updated daily",
+   "current": {
+    "value": "H100: CoreWeave $49.24/hour per 8-GPU instance; Nebius $4.50 and Lambda $4.59 per GPU-hour. B200: CoreWeave $68.80/hour per 8-GPU instance; Nebius $8.50 and Lambda $7.69 per GPU-hour",
+    "date": "2026-11-29",
+    "source": {
+     "publisher": "CoreWeave",
+     "title": "GPU cloud pricing",
+     "url": "https://www.coreweave.com/pricing",
+     "date": "2026-11-29",
+     "kind": "primary",
+     "read": "full"
+    },
+    "extra_sources": [
+     {
+      "publisher": "Nebius",
+      "title": "Prices",
+      "url": "https://nebius.com/prices",
+      "date": "2026-11-29",
+      "kind": "primary",
+      "read": "full"
+     },
+     {
+      "publisher": "Lambda",
+      "title": "Pricing",
+      "url": "https://lambda.com/pricing",
+      "date": "2026-11-29",
+      "kind": "primary",
+      "read": "full"
+     }
+    ]
+   },
+   "history": [],
+   "next": null
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-11-23",
+   "text": "Nvidia's board reinstated Jensen Huang as CEO, effective immediately. Colette Kress, interim CEO, remains CFO. The filing says a committee is still investigating reports of a foreign intelligence effort aimed at him.",
+   "sources": [
+    {
+     "publisher": "Nvidia (SEC Form 8-K exhibit)",
+     "title": "Press release: Jensen Huang reinstated as CEO",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm",
+     "date": "2026-11-23",
+     "kind": "primary",
+     "read": "full"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "text": "Nvidia shares closed at $165.05, after $125.53 on Nov 20.",
+   "sources": [
+    {
+     "publisher": "StockAnalysis (market data)",
+     "title": "NVDA historical prices",
+     "url": "https://stockanalysis.com/stocks/nvda/history/",
+     "date": "2026-11-27",
+     "kind": "data",
+     "read": "full"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-19",
+   "text": "Anthropic began trading on Nasdaq as ANT, after pricing 980,000,000 shares at $83 on Nov 18. Its first close was $97.17.",
+   "sources": [
+    {
+     "publisher": "Anthropic",
+     "title": "Anthropic prices initial public offering",
+     "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+     "date": "2026-11-18",
+     "kind": "primary",
+     "read": "full"
+    },
+    {
+     "publisher": "StockAnalysis (market data)",
+     "title": "ANT historical prices",
+     "url": "https://stockanalysis.com/stocks/ant/history/",
+     "date": "2026-11-27",
+     "kind": "data",
+     "read": "full"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-17",
+   "text": "Nvidia reported fiscal Q3 revenue of $115.8B and guided $130.0B for Q4, plus or minus 3%, assuming no Data Center compute revenue from China.",
+   "sources": [
+    {
+     "publisher": "Nvidia",
+     "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+     "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
+     "date": "2026-11-17",
+     "kind": "primary",
+     "read": "full"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-12",
+   "text": "Jensen Huang resigned as Nvidia CEO and director. Colette Kress became interim CEO while remaining CFO.",
+   "sources": [
+    {
+     "publisher": "Nvidia",
+     "title": "NVIDIA Announces CEO Transition",
+     "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-CEO-Transition/",
+     "date": "2026-11-12",
+     "kind": "primary",
+     "read": "full"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-03",
+   "text": "Meta priced $15B of senior notes in five tranches due 2031 to 2056, with yields from 5.850% to 7.531%.",
+   "sources": [
+    {
+     "publisher": "SEC (Meta Platforms free writing prospectus)",
+     "title": "Meta Platforms pricing term sheet, $15 billion senior notes",
+     "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526445646/d186765dfwp.htm",
+     "date": "2026-11-03",
+     "kind": "primary",
+     "read": "full"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-29",
+   "text": "Amazon said it expects 2026 cash capital expenditures of approximately $220B.",
+   "sources": [
+    {
+     "publisher": "Amazon",
+     "title": "Amazon.com Announces Third Quarter 2026 Results",
+     "url": "https://aboutamazon.com/news/company-news/amazon-earnings-q3-2026-report",
+     "date": "2026-10-29",
+     "kind": "primary",
+     "read": "full"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-28",
+   "text": "Microsoft's additions to property and equipment were $39.367B in its September quarter, up from $19.394B a year earlier.",
+   "sources": [
+    {
+     "publisher": "Microsoft",
+     "title": "FY27 Q1 earnings press release",
+     "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast",
+     "date": "2026-10-28",
+     "kind": "primary",
+     "read": "full"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-21",
+   "text": "Meta reported Q3 capital expenditures of $34.91B and narrowed its 2026 range to $135-145B.",
+   "sources": [
+    {
+     "publisher": "Meta",
+     "title": "Meta Reports Third Quarter 2026 Results",
+     "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/",
+     "date": "2026-10-21",
+     "kind": "primary",
+     "read": "full"
+    }
+   ]
+  }
+ ],
+ "watch": [],
+ "gaps": [
+  "CDS spreads for CoreWeave, Oracle and Nvidia have no free public feed; figures seen came from relays or republished copies, so none is shown.",
+  "CoreWeave bond prices and yields rest on FINRA TRACE data seen only through relays; the original pages could not be opened.",
+  "Debt deals for CoreWeave (convertible notes), Meta (euro notes) and Equinix were seen only in secondary outlets; the SEC filings were not opened, so they are not listed.",
+  "Alphabet's Q3 capex and Microsoft's capex guidance were seen only on a secondary site and were removed.",
+  "CoreWeave and Nebius closing prices on the data site stop before Nov 27 (Nov 20 and Nov 13).",
+  "Next earnings dates for Nvidia and Oracle were not on their investor pages when read.",
+  "Share-price source is a market-data site; Nasdaq's historical page returned no data."
+ ]
+}

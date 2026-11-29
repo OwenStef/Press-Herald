@@ -1,0 +1,141 @@
+{
+  "background": [
+    "California's Transparency in Frontier Artificial Intelligence Act, SB 53, was signed on September 29, 2025 and took effect January 1, 2026. [1] Its extra duties apply to large developers, defined by training compute above 10^26 operations and revenue above $500 million. [1] They must post a frontier AI framework and report critical safety incidents within 15 days of discovery. [1] Civil penalties reach $1 million per violation. [1] OpenAI later wrote to Gov. Newsom recommending that SB 53 be strengthened and saying it would support shutdown controls and mandated annual independent audits, according to a paywalled summary from The Information (no date shown). [8]",
+    "New York's RAISE Act was amended by bill S8828 to align more closely with SB 53. [4] A revenue test of more than $500 million replaced a compute-based test. Maximum penalties fell from $10 million to $1 million for a first violation and from $30 million to $3 million for later ones. [4] From January 1, 2027, large frontier developers must keep a disclosure statement on file. [2] Critical safety incidents must be reported within 72 hours. [2]",
+    "In Massachusetts, the Senate passed an economic development bill on July 23 with frontier AI provisions, including Attorney General enforcement and independent third-party audits. [6] The bill went back to the House. [6] On September 18, Gov. Healey urged the conference committee to include a path toward independent reviews of the most powerful AI models and faster reporting of serious safety incidents. [7] WBUR reported on October 16 that the AI rules were part of the Senate's version of the bill and were still being negotiated. [5]"
+  ],
+  "where_it_stands": "As of Nov 18, California's governor released recommendations from an expert panel: an emergency shutdown power, licensed auditors who would test AI models (with officials to consider assigning evaluations to auditors instead of companies hiring them), and incident reporting cut from 15 days to 48 hours. [9] CalMatters describes them as a blueprint for legislation; it reports no bill introduced, and legislators can propose bills when they return on December 7. [9] New York opened its registration portal on Nov 10. [3] The latest Massachusetts reporting seen, from Oct 16, said the AI rules were still being negotiated. [5]",
+  "key_dates": [
+    {
+      "date": "2025-09-29",
+      "event": "Gov. Newsom signs California's SB 53",
+      "src": 1
+    },
+    {
+      "date": "2026-01-01",
+      "event": "SB 53 takes effect",
+      "src": 1
+    },
+    {
+      "date": "2026-07-23",
+      "event": "Massachusetts Senate passes economic development bill with AI provisions",
+      "src": 6
+    },
+    {
+      "date": "2026-09-18",
+      "event": "Gov. Healey asks conference committee for a path to independent AI model reviews and faster incident reporting",
+      "src": 7
+    },
+    {
+      "date": "2026-11-10",
+      "event": "New York opens registration portal for large frontier developers",
+      "src": 3
+    },
+    {
+      "date": "2026-11-18",
+      "event": "California releases expert-panel recommendations including emergency shutdown authority",
+      "src": 9
+    },
+    {
+      "date": "2026-12-07",
+      "event": "California Legislature returns and can propose new bills",
+      "src": 9
+    },
+    {
+      "date": "2027-01-01",
+      "event": "New York disclosure-statement obligation for large frontier developers begins",
+      "src": 2
+    }
+  ],
+  "open_questions": [
+    "Will the Massachusetts conference committee keep the independent-evaluation provisions? [5][7]",
+    "Will bills enacting California's shutdown authority and 48-hour reporting be introduced and passed? [9]",
+    "How would a state-ordered shutdown be triggered, reviewed or challenged? [9]"
+  ],
+  "conflicts": [],
+  "sources": [
+    {
+      "n": 1,
+      "title": "California enacts AI frontier model disclosure law (SB 53)",
+      "publisher": "Davis Wright Tremaine",
+      "date": null,
+      "url": "https://www.dwt.com/blogs/artificial-intelligence-law-advisor/2025/10/california-enacts-ai-frontier-model-disclosure-law",
+      "kind": "analysis",
+      "read": "full"
+    },
+    {
+      "n": 2,
+      "title": "Information for Frontier Developers",
+      "publisher": "New York State Department of Financial Services",
+      "date": null,
+      "url": "https://www.dfs.ny.gov/digit/Frontier-Developers",
+      "kind": "primary",
+      "read": "full"
+    },
+    {
+      "n": 3,
+      "title": "OpenAI, Anthropic face new oversight as New York's AI safety law takes effect",
+      "publisher": "TechCrunch",
+      "date": "2026-11-10",
+      "url": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/",
+      "kind": "reporting",
+      "read": "full"
+    },
+    {
+      "n": 4,
+      "title": "New York Amends the RAISE Act to Align More Closely with California Law",
+      "publisher": "Morrison Foerster",
+      "date": "2026-04-03",
+      "url": "https://www.mofo.com/resources/insights/260403-new-york-amends-the-raise-act-to-align-more-closely",
+      "kind": "analysis",
+      "read": "full"
+    },
+    {
+      "n": 5,
+      "title": "Massachusetts bill could bring some of the strictest AI rules in the US",
+      "publisher": "WBUR",
+      "date": "2026-10-16",
+      "url": "https://www.wbur.org/news/2026/10/16/ai-regulation-tech-economic-development-bill",
+      "kind": "reporting",
+      "read": "full"
+    },
+    {
+      "n": 6,
+      "title": "Senate passes economic development bill (press release)",
+      "publisher": "Massachusetts Legislature",
+      "date": "2026-07-23",
+      "url": "https://malegislature.gov/PressRoom/Detail?pressReleaseId=1453",
+      "kind": "primary",
+      "read": "full"
+    },
+    {
+      "n": 7,
+      "title": "Governor Healey calls for strong AI safety and transparency protections in Mass Wins Act",
+      "publisher": "Commonwealth of Massachusetts",
+      "date": "2026-09-18",
+      "url": "https://www.mass.gov/news/governor-healey-calls-for-strong-ai-safety-and-transparency-protections-in-mass-wins-act",
+      "kind": "primary",
+      "read": "full"
+    },
+    {
+      "n": 8,
+      "title": "OpenAI asks Gov. Newsom to strengthen AI regulations",
+      "publisher": "The Information",
+      "date": "2026-10-22",
+      "url": "https://www.theinformation.com/briefings/openai-asks-gov-newsom-strengthen-ai-regulations",
+      "kind": "reporting",
+      "read": "snippet only"
+    },
+    {
+      "n": 9,
+      "title": "Newsom touts an AI kill switch to halt dangerous OpenAI, Anthropic releases",
+      "publisher": "CalMatters",
+      "date": "2026-11-18",
+      "url": "https://calmatters.org/economy/technology/2026/11/newsom-touts-ai-kill-switch/",
+      "kind": "reporting",
+      "read": "full"
+    }
+  ],
+  "note": "The Governor's own Nov 18 release could not be opened, so CalMatters is used for its contents. No source seen reports the Massachusetts outcome after Oct 16. The Information's report on OpenAI's letter is paywalled; only its summary was read and it shows no date. The DWT and DFS pages show no date. A Governing article of Oct 14 was removed as it was not used.",
+  "as_of": "2026-11-29"
+}

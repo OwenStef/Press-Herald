@@ -1,0 +1,3 @@
+# Topics the editor wants as long reads, one per line, first line next.
+# The daily desk takes the first open line before its own pick, then deletes that line
+# in the same commit that publishes the piece. Lines starting with # are ignored.

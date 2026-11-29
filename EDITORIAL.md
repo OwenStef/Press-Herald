@@ -19,7 +19,13 @@ well-regarded digests work; the sources are listed at the end.
   agent each morning and posted without a person reading it first; it says so on every issue.
 - **Deep dives.** Long, researched pieces with numbered sources, charts and timelines.
 - **Briefs.** Shorter researched pieces on one question.
-- **Running stories.** Pages that collect every digest item on one ongoing story, in order.
+- **Running stories.** Pages that collect every digest item on one ongoing story, in order,
+  under a dated, sourced background.
+- **Standing Stories.** Seven pages kept current every morning on the big subjects: AI industry,
+  AI safety, politics, geopolitics, jobs and AI, San Francisco, and markets and the economy. Each
+  has a short "where things stand", tracked indicators with dated values, and a dated log.
+- **The daily long read.** Most mornings, one 1,800 to 2,800 word deep dive on a story that has
+  developed over weeks. Some mornings there is none, because no story passed the test below.
 
 ## Sources and links {#sources}
 
@@ -39,6 +45,13 @@ well-regarded digests work; the sources are listed at the end.
    opened in that run [2, 13]. If it cannot be traced, it does not run.
 7. **Treat unconfirmed news as unconfirmed.** Attribute it to the outlet that reported it, and say
    what is still open [2, 3].
+8. **Link the best source that exists, in this order** [1, 2, 13]:
+   - *Primary*: the filing, ruling, dataset, paper, government release or the company's own post.
+   - *Original reporting*: the outlet that broke or confirmed the story.
+   - *The newsletter's own public web edition*, when the item is that newsletter's own reporting or
+     analysis (DealBook, The Information and Money Stuff all publish theirs).
+   - Nothing better: "no public link". A secondary write-up is never linked as if it were the original.
+   The primary document, when there is one and it is not the main link, goes under "Go deeper".
 
 ## Attribution and excerpts {#attribution}
 
@@ -55,10 +68,54 @@ Each digest item has two parts that must stay distinct, in the spirit of Semafor
 the news and the reporter's view [10]:
 
 - **What happened**, which comes only from the source.
-- **Why it matters**, which is our judgment. Judgment is never written as fact.
+- **Why it matters**, which is our judgment, printed under its own label so it is never mistaken
+  for the report. It says what the development changes or signals for the story, the industry or
+  the policy fight, in general terms. It never addresses a reader and never carries a claim the
+  source does not support.
 
 Hype words ("game-changing", "massive", "stunning") are not used. Plain words, short sentences,
 and one number per item at most unless the point depends on more.
+
+## Length and structure of each piece {#structure}
+
+| Piece | Shape |
+|---|---|
+| Issue headline | 12 words or fewer, naming the day's biggest development. |
+| Top of the day | Two or three takeaways, one sentence each. |
+| Digest item | A headline of 12 words or fewer that says what happened; a summary of 20 to 60 words, facts only; a "Why it matters" line of 35 words or fewer; one number unless the point needs more; "Go deeper" only for a primary document or a long read. |
+| Also happening | Three one-line items at most, each linked. |
+| Learn | 120 to 200 words in short paragraphs, on a concept one of the day's stories depends on, with one primer link. |
+| Running-story background | Two or three short paragraphs on how the story started and why it matters, a "Where it stands" paragraph that opens with its as-of date, four to eight key dates, what is still open, and numbered sources. Every sentence cites one. |
+| Deep dive | The answer first, then the evidence; numbered sources; dated charts; a section on what is not known. |
+
+## Running stories {#stories}
+
+1. Tag an item with a running story only when it is a development in that story, not a passing mention.
+2. Open a new running story when two or more items within 14 days follow the same thread and no
+   existing story fits. Its title is six words or fewer; its dek is one neutral sentence.
+3. When a new item gives a figure that differs from an earlier issue's, add both to the story's
+   "figures that changed or disagree" list, with their dates [15, 21].
+4. A story's background is dated. It is revisited when the story changes direction, and at least
+   when it becomes a deep-dive candidate.
+
+## Standing Stories {#standing}
+
+1. **Every value has a date and a source.** An indicator shows its latest value, the date it refers
+   to and the source it was read from. Older values move to its history; they are never edited.
+2. **Primary data first.** Government data and releases (BLS, the Fed, Treasury, Census, city
+   portals), filings and company releases come before reporting. A copy, relay or aggregator is
+   never the source of a figure.
+3. **No free source, no number.** Some measures, such as credit default swap spreads, have no free
+   public feed. The page says so, and shows only values a dated public article reports, labelled as
+   reported. It never estimates, interpolates or carries a stale value forward as current.
+4. **The log is dated and short.** An update is one or two sentences on a development, newest first,
+   with its sources. A day with no real development adds nothing.
+5. **"Where things stand" changes only when a fact does.** Each line cites its source and its date.
+6. **What to watch is scheduled and checkable.** A release, a vote, a ruling or an earnings date,
+   with its source; past dates are removed.
+7. **Checked before it is posted.** `scripts/check_standing.py` must report no errors: every value
+   sourced and dated, no weak or tracking links, no personal wording. A page more than three days
+   stale is flagged.
 
 ## Dates, updates and corrections {#corrections}
 
@@ -88,13 +145,17 @@ it, and the site builds a running-story page from the tags.
 1. **Candidates.** A story becomes a candidate when it appears in four or more issues within three
    weeks, or when the editor flags a single item as worth a deeper look. (The four-in-three-weeks
    trigger is this site's own rule of thumb; no newsroom standard sets a number.) The build prints
-   the candidates every morning.
+   the candidates every morning, and `scripts/pick_story.py` ranks them: recent items, days covered,
+   how long the story has run, and news since its last deep dive. A story with nothing new since its
+   last dive is not a candidate. The editor's own list, `ops/longread-queue.txt`, goes first.
 2. **The test.** A candidate gets a deep dive only if it passes three questions [23]:
    *Significance*: does it matter, and why now? *Feasibility*: can primary sources and data answer
    it? *Originality*: would it tell the reader something the coverage has not?
-3. **Follow-ups say what is new** [22]. A running-story page or a follow-up dive answers "what do we
+3. **One a day at most, and none rather than a thin one.** If no candidate passes, the day has no
+   long read, and the log says why.
+4. **Follow-ups say what is new** [22]. A running-story page or a follow-up dive answers "what do we
    know now that we did not before?", and says so plainly when the answer is "nothing".
-4. Once a deep dive exists, the running story links to it and the dive links back.
+5. Once a deep dive exists, the running story links to it and the dive links back.
 
 ## How a deep dive is made {#process}
 
@@ -103,9 +164,15 @@ it, and the site builds a running-story page from the tags.
 2. A numbered source list at the end; every factual sentence cites it. Web pages that may change
    get an archived copy where possible [13].
 3. A second pass by an agent or session that did not write the draft checks each claim, quote and
-   number against its cited source, and the editor spot-checks before it is published [12, 20].
-4. A claim that cannot be pinned to a source is cut or softened, not defended [12].
-5. Explainers are dated and revisited; a stale explainer misleads [24].
+   number against its cited source [12, 20], and records what it fixed, cut and could not confirm.
+   The daily long read is then published without the editor reading it first, once
+   `scripts/check_dive.py --longread --report` passes; the editor spot-checks afterwards, and errors
+   are corrected under the rule above.
+4. A long read has a fixed shape: Summary, Timeline, three to five sections (one of them "What the
+   numbers say"), What to watch, Gaps, Sources. It cites 12 or more sources, 4 or more of them
+   primary, and names what it could not open in Gaps.
+5. A claim that cannot be pinned to a source is cut or softened, not defended [12].
+6. Explainers are dated and revisited; a stale explainer misleads [24].
 
 ## AI use {#ai}
 
@@ -115,7 +182,8 @@ checked against sources [25, 26, 27].
 
 - The daily digest is compiled and posted by an AI agent without a person reading it first. Its
   items are summaries of linked sources, labelled by how much of the source was read.
-- Deep dives are AI-researched and AI-drafted, then checked as above.
+- Deep dives are AI-researched and AI-drafted, then checked as above. The daily long read and the
+  Standing Story updates are posted without a person reading them first.
 - No AI-generated images of real people or events are used. Charts are drawn from cited data [25].
 
 ## Privacy and safety {#privacy}
@@ -130,17 +198,23 @@ public edition leaves out everything personal that the private briefing carries:
 - another person's health, money, legal or family matters, or anything they said in confidence.
 
 A checker runs on every issue before it is published. It refuses mailbox links, email addresses,
-tracking links and sign-in parameters, and flags personal wording for a rewrite.
+tracking links and sign-in parameters, and flags personal wording for a rewrite. It also flags
+headlines and summaries over the lengths above, hype words, and items with no link that do not say
+why.
 
 ## Before anything is published {#checklist}
 
 1. Every item links the original or primary source, with no tracking or sign-in parameters.
 2. Every fact traces to a source opened in this run; "headline only" items are labelled.
-3. Facts and the "why it matters" judgment are kept apart; no hype words.
-4. Numbers match their sources; conflicting figures are shown, not hidden.
-5. Running-story tags are set; deep-dive candidates are noted.
-6. Nothing from the privacy list above appears anywhere on the page or in a link.
-7. Any change to a published fact carries a dated correction or update note.
+3. Facts and the "why it matters" judgment are kept apart, the judgment under its own label; no hype words.
+4. Each piece keeps to its length and structure above.
+5. Numbers match their sources; conflicting figures are shown, not hidden.
+6. Running-story tags are set; deep-dive candidates are noted.
+7. Nothing from the privacy list above appears anywhere on the page or in a link.
+8. Any change to a published fact carries a dated correction or update note.
+9. The automatic checks pass: `scripts/deepdive_check.py` for the digest (in the private repo that
+   compiles it), `scripts/check_dive.py` for a deep dive and `scripts/check_standing.py` for the
+   Standing Stories.
 
 ## Sources
 

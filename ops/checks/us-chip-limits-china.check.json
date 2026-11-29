@@ -1,0 +1,29 @@
+{
+ "checked": 58,
+ "fixed": [
+  "MOFCOM quote corrected",
+  "Xinhua 'long-arm jurisdiction' removed",
+  "AI Diffusion Rule description corrected (no tiers; Jan 15 2025; May 13 2025)",
+  "comment deadline conflict restated per K&L Gates",
+  "SCMP date marked undated; personal allegation made generic",
+  "Singapore item attributed to The Information summary",
+  "Nov 3 AMD date removed",
+  "H200 figures attributed to The Standard as reported",
+  "board input wording"
+ ],
+ "cut": [
+  "Jefferies estimate",
+  "Kress H200 remark",
+  "Nov 12 seven-countries lead",
+  "800,000 chips lead",
+  "country list conflict",
+  "DealBook / California AG / six models gaps",
+  "licence exceptions claim"
+ ],
+ "sources_removed": [
+  "Bitsminds (aggregator)",
+  "SCMP data-centre loophole (uncited)",
+  "The Information tokens piece (uncited)"
+ ],
+ "unresolved": []
+}
