@@ -2,6 +2,235 @@
   "key": "markets-economy",
   "title": "Markets and the economy",
   "dek": "Tracks Fed policy, inflation and jobs data, Treasury yields, stock indexes and whether AI-heavy stocks are holding up against the market.",
+  "state": "The Fed's range is 3-3/4 to 4 percent, the 10-year yield is 4.94%, and Saxo says a December hike is all but priced in.",
+  "explainer": {
+    "what": [
+      {
+        "text": "This page tracks the Federal Reserve's interest-rate decisions, inflation and jobs data, Treasury yields and the main US stock indexes.",
+        "sources": [
+          {
+            "publisher": "Federal Reserve",
+            "title": "FOMC statement, October 28, 2026",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+            "date": "2026-10-28",
+            "kind": "primary",
+            "read": "full"
+          },
+          {
+            "publisher": "Bureau of Labor Statistics",
+            "title": "Consumer Price Index news release, October 2026",
+            "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+            "date": "2026-11-10",
+            "kind": "primary",
+            "read": "full"
+          },
+          {
+            "publisher": "U.S. Treasury",
+            "title": "Daily Treasury Par Yield Curve Rates, October 2026",
+            "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView",
+            "date": null,
+            "kind": "primary",
+            "read": "full"
+          }
+        ]
+      },
+      {
+        "text": "It also follows whether AI-heavy stocks, such as chipmakers, are holding up against the rest of the market.",
+        "sources": [
+          {
+            "publisher": "Star Advertiser",
+            "title": "Nasdaq plunges 2.6% as AI spending fears spark tech selloff",
+            "url": "https://www.staradvertiser.com/2026/10/22/breaking-news/nasdaq-plunges-2-6-as-ai-spending-fears-spark-tech-selloff/",
+            "date": "2026-10-22",
+            "kind": "reporting",
+            "read": "full"
+          },
+          {
+            "publisher": "Saxo Bank",
+            "title": "Market Quick Take, 27 November 2026",
+            "url": "https://www.home.saxo/en-ch/content/articles/macro/market-quick-take---brent-tops-usd-97-and-asian-stocks-extend-rebound---27-november-2026-27112026",
+            "date": "2026-11-27",
+            "kind": "reporting",
+            "read": "full"
+          }
+        ]
+      }
+    ],
+    "why": [
+      {
+        "text": "The Fed raised its range a quarter point in September and held in October, with two members preferring a hike. Saxo says a December hike is all but priced in.",
+        "sources": [
+          {
+            "publisher": "Federal Reserve",
+            "title": "FOMC statement, September 16, 2026",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+            "date": "2026-09-16",
+            "kind": "primary",
+            "read": "full"
+          },
+          {
+            "publisher": "Federal Reserve",
+            "title": "FOMC statement, October 28, 2026",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+            "date": "2026-10-28",
+            "kind": "primary",
+            "read": "full"
+          },
+          {
+            "publisher": "Saxo Bank",
+            "title": "Market Quick Take, 27 November 2026",
+            "url": "https://www.home.saxo/en-ch/content/articles/macro/market-quick-take---brent-tops-usd-97-and-asian-stocks-extend-rebound---27-november-2026-27112026",
+            "date": "2026-11-27",
+            "kind": "reporting",
+            "read": "full"
+          }
+        ]
+      },
+      {
+        "text": "AI spending is now part of the market story: Fed Chair Warsh called a surge in AI spending a possible shock to the economy, and the Nasdaq fell 2.6% on Oct. 22 on AI spending worries.",
+        "sources": [
+          {
+            "publisher": "ABC News",
+            "title": "Fed Chair Kevin Warsh warns of AI shock to the economy",
+            "url": "https://abcnews.com/Business/fed-chair-kevin-warsh-warns-ai-shock-economy/story?id=137315708",
+            "date": "2026-10-16",
+            "kind": "reporting",
+            "read": "full"
+          },
+          {
+            "publisher": "Star Advertiser",
+            "title": "Nasdaq plunges 2.6% as AI spending fears spark tech selloff",
+            "url": "https://www.staradvertiser.com/2026/10/22/breaking-news/nasdaq-plunges-2-6-as-ai-spending-fears-spark-tech-selloff/",
+            "date": "2026-10-22",
+            "kind": "reporting",
+            "read": "full"
+          }
+        ]
+      }
+    ],
+    "how": [
+      {
+        "date": "2022-03-16",
+        "text": "The Fed raised its target range to 1/4 to 1/2 percent, with James Bullard dissenting in favor of a larger rise.",
+        "sources": [
+          {
+            "publisher": "Federal Reserve",
+            "title": "FOMC statement, March 16, 2022",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220316a.htm",
+            "date": "2022-03-16",
+            "kind": "primary",
+            "read": "full"
+          }
+        ]
+      },
+      {
+        "date": "2023-07-26",
+        "text": "The Fed raised its target range to 5-1/4 to 5-1/2 percent.",
+        "sources": [
+          {
+            "publisher": "Federal Reserve",
+            "title": "FOMC statement, July 26, 2023",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230726a.htm",
+            "date": "2023-07-26",
+            "kind": "primary",
+            "read": "full"
+          }
+        ]
+      },
+      {
+        "date": "2025-12-10",
+        "text": "The Fed lowered its target range a quarter point to 3-1/2 to 3-3/4 percent in a 9 to 3 vote.",
+        "sources": [
+          {
+            "publisher": "Federal Reserve",
+            "title": "FOMC statement, December 10, 2025",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm",
+            "date": "2025-12-10",
+            "kind": "primary",
+            "read": "full"
+          }
+        ]
+      },
+      {
+        "date": "2026-09-16",
+        "text": "The Fed raised its target range a quarter point to 3-3/4 to 4 percent in a 12-0 vote.",
+        "sources": [
+          {
+            "publisher": "Federal Reserve",
+            "title": "FOMC statement, September 16, 2026",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+            "date": "2026-09-16",
+            "kind": "primary",
+            "read": "full"
+          }
+        ]
+      },
+      {
+        "date": "2026-10-05",
+        "text": "The 10-year Treasury par yield reached 5.31%, the highest daily value in the September to November tables.",
+        "sources": [
+          {
+            "publisher": "U.S. Treasury",
+            "title": "Daily Treasury Par Yield Curve Rates, October 2026",
+            "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView",
+            "date": null,
+            "kind": "primary",
+            "read": "full"
+          }
+        ]
+      },
+      {
+        "date": "2026-10-22",
+        "text": "The Nasdaq fell 2.6% and the semiconductor index fell 6.7% on AI spending worries.",
+        "sources": [
+          {
+            "publisher": "Star Advertiser",
+            "title": "Nasdaq plunges 2.6% as AI spending fears spark tech selloff",
+            "url": "https://www.staradvertiser.com/2026/10/22/breaking-news/nasdaq-plunges-2-6-as-ai-spending-fears-spark-tech-selloff/",
+            "date": "2026-10-22",
+            "kind": "reporting",
+            "read": "full"
+          }
+        ]
+      },
+      {
+        "date": "2026-10-28",
+        "text": "The Fed held its range at 3-3/4 to 4 percent, with Cook and Hammack dissenting in favor of a quarter-point rise.",
+        "sources": [
+          {
+            "publisher": "Federal Reserve",
+            "title": "FOMC statement, October 28, 2026",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+            "date": "2026-10-28",
+            "kind": "primary",
+            "read": "full"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-10",
+        "text": "October consumer prices rose 0.4% seasonally adjusted, and Governor Waller said before the release he would back a quarter-point hike in December.",
+        "sources": [
+          {
+            "publisher": "Bureau of Labor Statistics",
+            "title": "Consumer Price Index news release, October 2026",
+            "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+            "date": "2026-11-10",
+            "kind": "primary",
+            "read": "full"
+          },
+          {
+            "publisher": "TheStreet",
+            "title": "Stock market today, Nov. 10, 2026",
+            "url": "https://thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-nov-10-2026",
+            "date": "2026-11-10",
+            "kind": "reporting",
+            "read": "full"
+          }
+        ]
+      }
+    ]
+  },
   "as_of": "2026-11-29",
   "summary": [
     {
@@ -156,7 +385,8 @@
           "kind": "primary",
           "read": "full"
         }
-      }
+      },
+      "headline": true
     },
     {
       "id": "cpi-monthly",
@@ -427,7 +657,8 @@
           }
         }
       ],
-      "next": null
+      "next": null,
+      "headline": true
     },
     {
       "id": "ust-2y",

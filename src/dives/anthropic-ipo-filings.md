@@ -3,6 +3,7 @@ title: "Anthropic's IPO, by Its Own Filings"
 dek: "Anthropic's S-1 and its amendment show fast revenue growth, a very large accounting loss and $895 billion of compute commitments, and the stock has traded around its $83 IPO price since."
 date: 2026-11-29
 section: "Markets"
+standing: "ai-industry"
 ---
 
 ## Summary

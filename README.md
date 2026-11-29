@@ -42,7 +42,7 @@ folder **/docs** → Save. The site appears at the address above a minute or two
 ## The Daily Digest
 
 `src/digest/` holds one JSON file per daily digest issue, and `src/digest/stories.json` the
-running stories that tie issues together. Format and rules: `src/digest/README.md`. New issues
+threads that tie issues together, each filed under a Standing Story. Format and rules: `src/digest/README.md`. New issues
 arrive from the `/news` routine in `OwenStef/job-search-agent` once it is switched on there.
 The site's standards are in `EDITORIAL.md`, published as the Standards page.
 

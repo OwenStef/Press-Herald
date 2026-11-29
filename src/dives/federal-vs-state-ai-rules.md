@@ -3,6 +3,7 @@ title: "Who Writes America's AI Rules: Washington or the States"
 dek: "Federal preemption has failed in Congress twice and the White House relies on executive action and lawsuits. States keep legislating, and Democratic midterm gains have shifted the fight."
 date: 2026-11-29
 section: "Policy"
+standing: "politics"
 ---
 
 ## Summary

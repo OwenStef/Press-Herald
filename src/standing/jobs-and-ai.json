@@ -2,6 +2,219 @@
   "key": "jobs-and-ai",
   "title": "Jobs and AI",
   "dek": "Tracks the US labor market, new-graduate hiring, tech layoffs and what named studies and companies say about AI and jobs.",
+  "state": "Unemployment was 4.1% in October with 165,000 jobs added; recent-graduate unemployment is 5.2%, and Indeed finds little evidence of widespread AI job losses.",
+  "explainer": {
+    "what": [
+      {
+        "text": "This page follows whether AI is changing the US job market, using government data, hiring-site data and studies from researchers and AI companies. Its main sources are the Bureau of Labor Statistics, the New York Fed, Indeed Hiring Lab, Challenger, Gray & Christmas and Anthropic.",
+        "sources": [
+          {
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "title": "The Employment Situation - October 2026",
+            "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+            "date": "2026-11-06",
+            "kind": "primary",
+            "read": "full"
+          },
+          {
+            "publisher": "Federal Reserve Bank of New York",
+            "title": "The Labor Market for Recent College Graduates",
+            "url": "https://www.newyorkfed.org/research/college-labor-market",
+            "date": null,
+            "kind": "primary",
+            "read": "full"
+          },
+          {
+            "publisher": "Indeed Hiring Lab and Glassdoor Economic Research",
+            "title": "There is no AI Jobpocalypse, but plenty of AI-nxiety",
+            "url": "https://hiringlab.indeed.com/2026/11/18/there-is-no-ai-jobpocalypse/",
+            "date": "2026-11-18",
+            "kind": "primary",
+            "read": "full"
+          }
+        ]
+      },
+      {
+        "text": "It also logs tech layoffs, including Bay Area cuts, and what the companies say caused them.",
+        "sources": [
+          {
+            "publisher": "Dropbox",
+            "title": "An update on organizational changes",
+            "url": "https://blog.dropbox.com/topics/company/an-update-on-organizational-changes-2026",
+            "date": "2026-10-28",
+            "kind": "primary",
+            "read": "full"
+          },
+          {
+            "publisher": "ABC30",
+            "title": "PG&E lays off hundreds of CA workers, including 125 in Bay Area, utility confirms",
+            "url": "https://abc30.com/post/pge-layoffs-hundreds-employees-laid-off-california-including-125-workers-bay-area-utility-confirms/20048872/",
+            "date": "2026-11-17",
+            "kind": "reporting",
+            "read": "full"
+          }
+        ]
+      }
+    ],
+    "why": [
+      {
+        "text": "Recent graduates are where the pressure shows most: the New York Fed puts their unemployment at 5.2% for 2026:Q3, and Indeed and Glassdoor said entry-level postings fell about 4% since January 2025 while senior postings rose 19.2%.",
+        "sources": [
+          {
+            "publisher": "Federal Reserve Bank of New York",
+            "title": "The Labor Market for Recent College Graduates",
+            "url": "https://www.newyorkfed.org/research/college-labor-market",
+            "date": null,
+            "kind": "primary",
+            "read": "full"
+          },
+          {
+            "publisher": "Indeed Hiring Lab and Glassdoor Economic Research",
+            "title": "Experience Wanted. But Where Do You Get It?",
+            "url": "https://hiringlab.indeed.com/2026/11/18/experience-wanted-but-where-do-you-get-it/",
+            "date": "2026-11-18",
+            "kind": "primary",
+            "read": "full"
+          }
+        ]
+      },
+      {
+        "text": "Sources differ on how much of this is AI. Indeed and Glassdoor said there is little evidence of widespread job losses driven solely by AI, while Anthropic reported that junior technical hires fell from 27% to 9% of its hires and called it an early signal.",
+        "sources": [
+          {
+            "publisher": "Indeed Hiring Lab and Glassdoor Economic Research",
+            "title": "There is no AI Jobpocalypse, but plenty of AI-nxiety",
+            "url": "https://hiringlab.indeed.com/2026/11/18/there-is-no-ai-jobpocalypse/",
+            "date": "2026-11-18",
+            "kind": "primary",
+            "read": "full"
+          },
+          {
+            "publisher": "Anthropic",
+            "title": "Employment at Anthropic",
+            "url": "https://www.anthropic.com/research/employment-at-anthropic",
+            "date": "2026-10-16",
+            "kind": "primary",
+            "read": "full"
+          }
+        ]
+      }
+    ],
+    "how": [
+      {
+        "date": "2025-08",
+        "text": "Stanford's Digital Economy Lab released its first \"Canaries in the Coal Mine?\" paper on young workers in AI-exposed jobs, and its July 2025 data showed a 15% employment gap.",
+        "sources": [
+          {
+            "publisher": "Stanford Digital Economy Lab",
+            "title": "\"Canaries in the Coal Mine\" update",
+            "url": "https://digitaleconomy.stanford.edu/news/canariesaug26/",
+            "date": "2026-08-12",
+            "kind": "primary",
+            "read": "full"
+          }
+        ]
+      },
+      {
+        "date": "2026-03-05",
+        "text": "Anthropic economists found no systematic rise in unemployment for highly exposed workers since late 2022, but job-finding rates for ages 22 to 25 in those jobs fell about 14%, a barely significant result.",
+        "sources": [
+          {
+            "publisher": "Anthropic",
+            "title": "Labor market impacts of AI",
+            "url": "https://anthropic.com/research/labor-market-impacts",
+            "date": "2026-03-05",
+            "kind": "primary",
+            "read": "full"
+          }
+        ]
+      },
+      {
+        "date": "2026-04-23",
+        "text": "Indeed Hiring Lab, citing the New York Fed, said recent-graduate unemployment averaged 5.7% in the fourth quarter of 2025, a three-year high.",
+        "sources": [
+          {
+            "publisher": "Indeed Hiring Lab",
+            "title": "For New Grads Looking for Work, the Struggle Is Real, But Not for All",
+            "url": "https://hiringlab.indeed.com/2026/04/23/new-grads-looking-for-work-the-struggle-is-real/",
+            "date": "2026-04-23",
+            "kind": "primary",
+            "read": "full"
+          }
+        ]
+      },
+      {
+        "date": "2026-08-12",
+        "text": "Stanford's update put employment of workers ages 22 to 25 in highly exposed jobs about 19% below where it would have been as of June 2026, a pattern the authors called descriptive, not causal.",
+        "sources": [
+          {
+            "publisher": "Stanford Digital Economy Lab",
+            "title": "\"Canaries in the Coal Mine\" update",
+            "url": "https://digitaleconomy.stanford.edu/news/canariesaug26/",
+            "date": "2026-08-12",
+            "kind": "primary",
+            "read": "full"
+          }
+        ]
+      },
+      {
+        "date": "2026-10-16",
+        "text": "Anthropic reported that junior technical hires fell from 27% to 9% of its hires since early 2025, and described this as an early signal.",
+        "sources": [
+          {
+            "publisher": "Anthropic",
+            "title": "Employment at Anthropic",
+            "url": "https://www.anthropic.com/research/employment-at-anthropic",
+            "date": "2026-10-16",
+            "kind": "primary",
+            "read": "full"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-05",
+        "text": "Challenger counted 43,994 announced cuts in October, and the 1,265 citing AI were the lowest monthly total this year.",
+        "sources": [
+          {
+            "publisher": "Challenger, Gray & Christmas",
+            "title": "Challenger Report October 2026",
+            "url": "https://www.challengergray.com/wp-content/uploads/2026/11/Challenger-Report-October-2026.pdf",
+            "date": "2026-11-05",
+            "kind": "primary",
+            "read": "full"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-06",
+        "text": "The October jobs report showed 165,000 added jobs and a 4.1% unemployment rate.",
+        "sources": [
+          {
+            "publisher": "U.S. Bureau of Labor Statistics",
+            "title": "The Employment Situation - October 2026",
+            "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+            "date": "2026-11-06",
+            "kind": "primary",
+            "read": "full"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-18",
+        "text": "Indeed and Glassdoor said there is little evidence of widespread job losses driven solely by AI.",
+        "sources": [
+          {
+            "publisher": "Indeed Hiring Lab and Glassdoor Economic Research",
+            "title": "There is no AI Jobpocalypse, but plenty of AI-nxiety",
+            "url": "https://hiringlab.indeed.com/2026/11/18/there-is-no-ai-jobpocalypse/",
+            "date": "2026-11-18",
+            "kind": "primary",
+            "read": "full"
+          }
+        ]
+      }
+    ]
+  },
   "as_of": "2026-11-29",
   "summary": [
     {
@@ -255,7 +468,8 @@
         }
       },
       "history": [],
-      "next": null
+      "next": null,
+      "headline": true
     },
     {
       "id": "job-openings",
@@ -351,7 +565,8 @@
           "note": "All announced cuts in October"
         }
       ],
-      "next": null
+      "next": null,
+      "headline": true
     },
     {
       "id": "indeed-software-postings",

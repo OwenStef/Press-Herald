@@ -288,12 +288,15 @@ def sec_link(key: str, links: "Links") -> str:
 
 
 def section_items(key: str, issues: list[dict]) -> list[tuple[dict, dict]]:
-    """Every digest item that belongs to a section, newest issue first."""
+    """Every digest item a section follows, newest issue first: items in any thread it lists (a thread
+    can feed two sections, as Bay Area layoffs feed Jobs and San Francisco), else items in its lanes."""
+    fd = feeds().get(key, {})
+    threads, lanes = set(fd.get("stories", [])), set(fd.get("lanes", []))
     rows = []
     for i in issues:
         for sec in i.get("sections", []):
             for it in sec["items"]:
-                if section_of_item(it, sec["lane"]) == key:
+                if it.get("story") in threads or (section_of_item(it, sec["lane"]) == key and sec["lane"] in lanes):
                     rows.append((i, it))
     return rows
 
@@ -360,7 +363,7 @@ def standing_block(st: dict, issues: list[dict], dives: list[dict], links: "Link
     if figs:
         fig_html = '<dl class="key-figs">' + "".join(
             f'<div><dt>{esc(x["name"])}</dt><dd><span class="fig-val{" long" if len(str(x["current"]["value"])) > 22 else ""}">'
-            f'{esc(str(x["current"]["value"]))}</span>'
+            f'{esc(show_val(x["current"]["value"], x.get("unit")))}</span>'
             f'<span class="meta">{esc(iso(x["current"]["date"]))}</span></dd></div>' for x in figs) + "</dl>"
     rows = []
     lr = next((d for d in dives if d.get("standing") == key and (ref - d["date"]).days <= 14), None)
@@ -993,17 +996,23 @@ def explainer_html(st: dict) -> str:
     return f'<section class="explainer"><h2 class="label big">The story so far</h2>{"".join(out)}</section>'
 
 
+def show_val(value, unit: str | None) -> str:
+    """A bare number in a percent series reads as 5.2%, not 5.2."""
+    v = str(value)
+    return v + "%" if unit == "%" and re.fullmatch(r"-?\d+(\.\d+)?", v) else v
+
+
 def indicator_html(ind: dict) -> str:
     cur = ind.get("current")
     if cur:
-        val = (f'<span class="ind-val">{esc(str(cur["value"]))}</span>'
+        val = (f'<span class="ind-val">{esc(show_val(cur["value"], ind.get("unit")))}</span>'
                f'<span class="meta">{esc(iso(cur["date"]))} · {src_link(cur["source"])}</span>')
     else:
         val = '<span class="ind-val none">No sourced figure yet</span>'
     hist = ""
     if len(ind.get("history", [])) > (1 if cur else 0):
         rows = "".join(
-            f'<tr><td>{esc(iso(h["date"]))}</td><td>{esc(str(h["value"]))}'
+            f'<tr><td>{esc(iso(h["date"]))}</td><td>{esc(show_val(h["value"], ind.get("unit")))}'
             + (f'<span class="meta"> {esc(h["note"])}</span>' if h.get("note") else "")
             + f'</td><td>{src_link(h["source"])}</td></tr>' for h in ind["history"])
         hist = f'<details><summary>History</summary><table class="hist"><tbody>{rows}</tbody></table></details>'

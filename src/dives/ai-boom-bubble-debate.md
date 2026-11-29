@@ -3,6 +3,7 @@ title: "How AI Bubble Fears Built Through Autumn 2026"
 dek: "From mid-October, credit signals on Oracle and CoreWeave, higher rates and weak Big Tech cash flow fed a November stock selloff. A late-November rally left the debate unsettled."
 date: 2026-11-29
 section: "Markets"
+standing: "ai-industry"
 ---
 
 ## Summary

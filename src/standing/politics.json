@@ -2,6 +2,235 @@
   "key": "politics",
   "title": "Politics",
   "dek": "US politics as it bears on tech and AI: White House actions, federal and state AI law, the midterm result, industry political money and data-center votes.",
+  "state": "Democrats won the Senate and House on Nov 3, the White House favors voluntary AI measures, and states keep writing their own rules.",
+  "explainer": {
+    "what": [
+      {
+        "text": "This page follows US politics as it bears on AI: White House actions, federal and state AI law, the midterm result, industry political money and local votes on data centers.",
+        "sources": [
+          {
+            "publisher": "The White House",
+            "title": "Inaugurating The Era Of Super Intelligence (Executive Order 14434)",
+            "url": "https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/",
+            "date": "2026-09-29",
+            "kind": "primary",
+            "read": "full"
+          },
+          {
+            "publisher": "Tech Times",
+            "title": "Democrats Win Senate but Lack 60 Votes for AI Regulation: Cantwell Pushes Federal Model Testing",
+            "url": "https://www.techtimes.com/articles/330158/20261106/democrats-win-senate-lack-60-votes-ai-regulation-cantwell-pushes-federal-model-testing.htm",
+            "date": "2026-11-06",
+            "kind": "reporting",
+            "read": "full"
+          }
+        ]
+      },
+      {
+        "text": "The White House favors voluntary measures, while states such as New York and California write their own rules. Democrats won the Senate with about 54 seats and a House majority on Nov 3.",
+        "sources": [
+          {
+            "publisher": "Cybersecurity Dive",
+            "title": "White House AI task force on cybersecurity and regulation",
+            "url": "https://cybersecuritydive.com/news/ai-white-house-task-force-cybersecurity-regulation/874679",
+            "date": "2026-11-13",
+            "kind": "reporting",
+            "read": "full"
+          },
+          {
+            "publisher": "AI Weekly",
+            "title": "New York Opens AI Portal; OpenAI, Anthropic Must File by Jan 1",
+            "url": "https://aiweekly.co/alerts/new-york-opens-ai-portal-openai-anthropic-must-file-by-jan-1",
+            "date": "2026-11-11",
+            "kind": "reporting",
+            "read": "full"
+          },
+          {
+            "publisher": "Tech Times",
+            "title": "Democrats Win Senate but Lack 60 Votes for AI Regulation: Cantwell Pushes Federal Model Testing",
+            "url": "https://www.techtimes.com/articles/330158/20261106/democrats-win-senate-lack-60-votes-ai-regulation-cantwell-pushes-federal-model-testing.htm",
+            "date": "2026-11-06",
+            "kind": "reporting",
+            "read": "full"
+          },
+          {
+            "publisher": "Al Jazeera",
+            "title": "Democratic Party gains US House majority in 2026 midterm elections",
+            "url": "https://www.aljazeera.com/news/2026/11/4/democratic-party-gains-us-house-majority-in-2026-midterm-elections",
+            "date": "2026-11-04",
+            "kind": "reporting",
+            "read": "full"
+          }
+        ]
+      }
+    ],
+    "why": [
+      {
+        "text": "Which level of government writes the rules decides what AI developers must test and report. Reuters reported that Democrats plan bills on testing, liability and data-center power costs, and called the odds steep with Trump in office.",
+        "sources": [
+          {
+            "publisher": "Reuters via Investing.com",
+            "title": "Democrats planning flood of AI bills when they take control of Congress",
+            "url": "https://investing.com/news/stock-market-news/democrats-planning-flood-of-ai-bills-when-they-take-control-of-congress-5007213",
+            "date": "2026-11-06",
+            "kind": "reporting",
+            "read": "full"
+          }
+        ]
+      },
+      {
+        "text": "Voters also acted on data centers and money. Local voters rejected most data-center measures on Nov 3, and AI super PACs spent about $79M across 68 seats, Fortune reported.",
+        "sources": [
+          {
+            "publisher": "Fox Business",
+            "title": "Data centers were on the ballot, and voters sent unmistakable message",
+            "url": "https://www.foxbusiness.com/politics/data-centers-ballot-voters-sent-unmistakable-message",
+            "date": "2026-11-05",
+            "kind": "reporting",
+            "read": "full"
+          },
+          {
+            "publisher": "Fortune",
+            "title": "Candidates backed by AI super PACs: results",
+            "url": "https://fortune.com/2026/11/04/candidates-backed-by-ai-super-pacs-result/",
+            "date": "2026-11-04",
+            "kind": "reporting",
+            "read": "full"
+          }
+        ]
+      }
+    ],
+    "how": [
+      {
+        "date": "2025-12",
+        "text": "Congressional leaders removed a state-law preemption provision from the defense bill, Fisher Phillips reported on Dec 5.",
+        "sources": [
+          {
+            "publisher": "Fisher Phillips",
+            "title": "Congress Again Drops Bid to Block State AI Laws",
+            "url": "https://www.fisherphillips.com/en/news-insights/congress-again-drops-bid-to-block-state-ai-laws.html",
+            "date": "2025-12-05",
+            "kind": "reporting",
+            "read": "full"
+          }
+        ]
+      },
+      {
+        "date": "2025-12-11",
+        "text": "Trump signed an order creating a Justice Department task force to challenge state AI laws and directing Commerce to list conflicting ones.",
+        "sources": [
+          {
+            "publisher": "The White House",
+            "title": "Fact Sheet: President Donald J. Trump Ensures a National Policy Framework for Artificial Intelligence",
+            "url": "https://whitehouse.gov/fact-sheets/2025/12/fact-sheet-president-donald-j-trump-ensures-a-national-policy-framework-for-artificial-intelligence",
+            "date": "2025-12-11",
+            "kind": "primary",
+            "read": "full"
+          }
+        ]
+      },
+      {
+        "date": "2026-03-20",
+        "text": "The White House sent Congress legislative recommendations to preempt state AI laws that impose undue burdens.",
+        "sources": [
+          {
+            "publisher": "The White House",
+            "title": "National Policy Framework for Artificial Intelligence: Legislative Recommendations",
+            "url": "https://www.whitehouse.gov/wp-content/uploads/2026/03/03.20.26-National-Policy-Framework-for-Artificial-Intelligence-Legislative-Recommendations.pdf",
+            "date": "2026-03-20",
+            "kind": "primary",
+            "read": "full"
+          }
+        ]
+      },
+      {
+        "date": "2026-05-14",
+        "text": "Colorado Gov. Polis signed S.B. 189, repealing the state's AI Act and replacing it with a narrower transparency law.",
+        "sources": [
+          {
+            "publisher": "Skadden",
+            "title": "Colorado Repeals and Replaces Its AI Act",
+            "url": "https://www.skadden.com/insights/publications/2026/06/colorado-repeals-and-replaces-its-ai-act",
+            "date": null,
+            "kind": "reporting",
+            "read": "full"
+          }
+        ]
+      },
+      {
+        "date": "2026-09-29",
+        "text": "Trump signed Executive Order 14434, which renames AI \"Super Intelligence\" in federal documents and set a 60-day deadline for a legislative definition.",
+        "sources": [
+          {
+            "publisher": "The White House",
+            "title": "Inaugurating The Era Of Super Intelligence (Executive Order 14434)",
+            "url": "https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/",
+            "date": "2026-09-29",
+            "kind": "primary",
+            "read": "full"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-03",
+        "text": "Democrats won the Senate with about 54 seats and a House majority, and local voters rejected most data-center measures.",
+        "sources": [
+          {
+            "publisher": "Tech Times",
+            "title": "Democrats Win Senate but Lack 60 Votes for AI Regulation: Cantwell Pushes Federal Model Testing",
+            "url": "https://www.techtimes.com/articles/330158/20261106/democrats-win-senate-lack-60-votes-ai-regulation-cantwell-pushes-federal-model-testing.htm",
+            "date": "2026-11-06",
+            "kind": "reporting",
+            "read": "full"
+          },
+          {
+            "publisher": "Al Jazeera",
+            "title": "Democratic Party gains US House majority in 2026 midterm elections",
+            "url": "https://www.aljazeera.com/news/2026/11/4/democratic-party-gains-us-house-majority-in-2026-midterm-elections",
+            "date": "2026-11-04",
+            "kind": "reporting",
+            "read": "full"
+          },
+          {
+            "publisher": "Fox Business",
+            "title": "Data centers were on the ballot, and voters sent unmistakable message",
+            "url": "https://www.foxbusiness.com/politics/data-centers-ballot-voters-sent-unmistakable-message",
+            "date": "2026-11-05",
+            "kind": "reporting",
+            "read": "full"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-12",
+        "text": "The White House AI task force recommended at least 12 months of limited regulatory liability for good-faith voluntary incident reporting.",
+        "sources": [
+          {
+            "publisher": "Cybersecurity Dive",
+            "title": "White House AI task force on cybersecurity and regulation",
+            "url": "https://cybersecuritydive.com/news/ai-white-house-task-force-cybersecurity-regulation/874679",
+            "date": "2026-11-13",
+            "kind": "reporting",
+            "read": "full"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-18",
+        "text": "Gov. Newsom released panel recommendations including an emergency shutdown power, licensed auditors and 48-hour incident reporting.",
+        "sources": [
+          {
+            "publisher": "CalMatters",
+            "title": "Newsom touts AI kill switch",
+            "url": "https://calmatters.org/economy/technology/2026/11/newsom-touts-ai-kill-switch/",
+            "date": "2026-11-18",
+            "kind": "reporting",
+            "read": "full"
+          }
+        ]
+      }
+    ]
+  },
   "as_of": "2026-11-29",
   "summary": [
     {
@@ -189,7 +418,8 @@
           }
         }
       ],
-      "next": null
+      "next": null,
+      "headline": true
     },
     {
       "id": "house-control",
@@ -317,7 +547,8 @@
           }
         }
       ],
-      "next": null
+      "next": null,
+      "headline": true
     },
     {
       "id": "ltf-fec",

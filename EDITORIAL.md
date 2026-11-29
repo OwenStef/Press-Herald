@@ -19,11 +19,13 @@ well-regarded digests work; the sources are listed at the end.
   agent each morning and posted without a person reading it first; it says so on every issue.
 - **Deep dives.** Long, researched pieces with numbered sources, charts and timelines.
 - **Briefs.** Shorter researched pieces on one question.
-- **Running stories.** Pages that collect every digest item on one ongoing story, in order,
-  under a dated, sourced background.
-- **Standing Stories.** Seven pages kept current every morning on the big subjects: AI industry,
+- **Standing Stories.** The site's seven sections, kept current every morning: AI industry,
   AI safety, politics, geopolitics, jobs and AI, San Francisco, and markets and the economy. Each
-  has a short "where things stand", tracked indicators with dated values, and a dated log.
+  opens with a short sourced explainer (what this is, why it matters, how we got here), then
+  "where things stand", tracked indicators with dated values, and a dated log.
+- **Threads.** Pages that collect every digest item on one developing story, in order, under a
+  dated, sourced background. Every thread belongs to one Standing Story, and every digest item and
+  long read shows the section and thread it belongs to, so a day's news sits inside its story.
 - **The daily long read.** Most mornings, one 1,800 to 2,800 word deep dive on a story that has
   developed over weeks. Some mornings there is none, because no story passed the test below.
 
@@ -88,14 +90,20 @@ and one number per item at most unless the point depends on more.
 | Running-story background | Two or three short paragraphs on how the story started and why it matters, a "Where it stands" paragraph that opens with its as-of date, four to eight key dates, what is still open, and numbered sources. Every sentence cites one. |
 | Deep dive | The answer first, then the evidence; numbered sources; dated charts; a section on what is not known. |
 
-## Running stories {#stories}
+## Threads {#stories}
 
-1. Tag an item with a running story only when it is a development in that story, not a passing mention.
-2. Open a new running story when two or more items within 14 days follow the same thread and no
-   existing story fits. Its title is six words or fewer; its dek is one neutral sentence.
-3. When a new item gives a figure that differs from an earlier issue's, add both to the story's
+(Threads were called running stories; the data still uses `story` keys.)
+
+1. Tag an item with a thread only when it is a development in that story, not a passing mention.
+2. Open a new thread when two or more items within 14 days follow the same development and no
+   existing thread fits. Its title is six words or fewer; its dek is one neutral sentence. Add it
+   at once to one Standing Story's `stories` list in `src/standing/feeds.json`; the build fails
+   on a thread with no section.
+3. A thread's `so_far` is one sentence, 35 words at most, on where it stands now, drawn only from
+   its items and background. Rewrite it when an item changes where the thread stands.
+4. When a new item gives a figure that differs from an earlier issue's, add both to the story's
    "figures that changed or disagree" list, with their dates [15, 21].
-4. A story's background is dated. It is revisited when the story changes direction, and at least
+5. A thread's background is dated. It is revisited when the story changes direction, and at least
    when it becomes a deep-dive candidate.
 
 ## Standing Stories {#standing}
@@ -155,7 +163,8 @@ it, and the site builds a running-story page from the tags.
    long read, and the log says why.
 4. **Follow-ups say what is new** [22]. A running-story page or a follow-up dive answers "what do we
    know now that we did not before?", and says so plainly when the answer is "nothing".
-5. Once a deep dive exists, the running story links to it and the dive links back.
+5. Once a deep dive exists, its thread links to it and the dive links back. Every long read names
+   its Standing Story in front matter (`standing:`); the build fails on an unknown key.
 
 ## How a deep dive is made {#process}
 
