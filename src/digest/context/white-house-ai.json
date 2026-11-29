@@ -1,104 +1,138 @@
 {
-  "background": [
-    "On Sept 29, 2026, President Trump signed Executive Order 14434, \"Inaugurating the Era of Super Intelligence.\" [1] It directs agencies to use the terms \"Super Intelligence\" and \"SI\" in place of \"Artificial Intelligence\" and \"AI\" in official documents. [1] For now the order defines the new term as the technologies covered by the existing AI definition in 15 U.S.C. 9401(3). [1] It gives the White House science adviser 60 days to propose legislative language for a federal definition. [1]",
-    "On Oct 3, the Wall Street Journal reported that Jay Clayton, who heads the Office of the Director of National Intelligence, said he would lead a White House AI task force that would report within 120 days; Reuters carried the report on Oct 4. [3] Trump called the group the \"Super Intelligence Force.\" [2] It is to assess AI risks and opportunities and propose a federal plan, and its charter says it aims to avoid overregulation. [2] Emil Michael, Scott Kupor and Andrew Ferguson are vice chairs. [2]",
-    "In mid-October, The Information reported, in a story Reuters relayed on Oct 13, that the administration planned to move three senior officials of a Commerce Department AI testing unit to the White House. [4] They would report to Michael Kratsios and National Cyber Director Sean Cairncross. [4] A White House official cited \"coordination problems with the Commerce Department.\" [4] Neither the White House nor Commerce could be reached for comment, according to Reuters. [4]"
+  "lead": "As of Nov 29 the White House's AI task force has said agencies should limit regulatory liability for good-faith voluntary reporting for at least 12 months, and no source read reports whether the \"Super Intelligence\" definition due Nov 28 was delivered. [1, 2]",
+  "body": [
+    "The federal push began as an effort to override the states. A Dec 11, 2025 executive order told the Attorney General to set up an AI Litigation Task Force to challenge state AI laws and called for a national legislative framework to preempt them. [3] Congress had twice dropped similar bids, [4] and in March 2026 the White House asked it for a \"minimally burdensome national standard.\" [5]",
+    "On Sept 29 Trump signed Executive Order 14434, which tells agencies to use \"Super Intelligence\" in place of \"Artificial Intelligence\" in official correspondence and other documents, and gives the science adviser 60 days to submit proposed legislative language defining it. [2] The Wall Street Journal reported on Oct 3 that Jay Clayton, whom Government Executive calls the intelligence director, would lead an AI task force reporting within 120 days. [6] Its charter describes it as aiming to avoid overregulation. [7]",
+    "The task force held its second meeting on Nov 12. Afterward it said federal agencies should limit regulatory liability for good-faith voluntary reporting for at least the next 12 months, with a possible extension. [1] Euronews reported on Nov 19 that at APEC in Shenzhen Trump said, \"we oppose any form of globalist regulation or anything to control and stifle SI.\" [8]"
   ],
-  "where_it_stands": "The order gives the White House science adviser 60 days from Sept 29, that is until Nov 28, to submit proposed legislative language for a federal definition of the terms. [1] The proposal goes to the President, and the order does not itself call for it to be published. [1] No public report of its delivery was found in the sources read. At its second meeting on Nov 12 the task force recommended at least 12 months of regulatory flexibility, with possible extension, shielding good-faith voluntary reporting of cybersecurity vulnerabilities and incidents from regulatory liability. [5] At APEC in Shenzhen, Trump said the US opposes \"any form of globalist regulation or anything to control and stifle SI,\" while Xi, as quoted by Xinhua, called for AI to \"always remain under human control.\" [6]",
+  "open_questions": [
+    "Whether the proposed definition was submitted by the Nov 28 deadline and will be made public; the order does not require publication. [2]",
+    "What the task force will recommend when its 120-day report is due. [6]",
+    "Whether agencies adopt the liability limits the task force called for and extend them beyond 12 months. [1]"
+  ],
   "key_dates": [
     {
       "date": "2026-09-29",
       "event": "Trump signs Executive Order 14434 on \"Super Intelligence\" terminology and a definition proposal",
-      "src": 1
+      "src": 2
     },
     {
       "date": "2026-10-03",
-      "event": "WSJ reports Clayton will lead AI task force with a 120-day report deadline (Reuters carries it Oct 4)",
-      "src": 3
+      "event": "WSJ reports Clayton will lead AI task force with a 120-day report deadline (carried by Reuters)",
+      "src": 6
     },
     {
       "date": "2026-10-13",
       "event": "Reuters relays The Information report that three Commerce AI testing officials would move to the White House",
-      "src": 4
+      "src": 9
     },
     {
       "date": "2026-11-12",
-      "event": "Task force second meeting; recommends 12 months of regulatory flexibility for good-faith voluntary reporting",
-      "src": 5
+      "event": "Task force second meeting; says agencies should limit regulatory liability for good-faith voluntary reporting for at least 12 months",
+      "src": 1
     },
     {
-      "date": "2026-11-18",
-      "event": "Trump and Xi speak on AI at APEC in Shenzhen (Euronews dates the remarks to \"Wednesday\")",
-      "src": 6
+      "date": "2026-11-19",
+      "event": "Euronews reports Trump told APEC in Shenzhen the US opposes \"any form of globalist regulation\" of AI",
+      "src": 8
     },
     {
       "date": "2026-11-28",
       "event": "60-day deadline for proposed legislative definition of \"Super Intelligence\"",
-      "src": 1
+      "src": 2
     }
   ],
-  "open_questions": [
-    "Was the proposed definition delivered by Nov 28, and will it be made public?",
-    "What will the task force recommend when its 120-day report is due?",
-    "Will the 12-month liability relief for good-faith voluntary reporting be adopted, and will it be extended?"
-  ],
   "conflicts": [],
-  "note": "Reuters reports (sources 3 and 4) are read through The Star's copies because Reuters was not opened; The Information's original report was not opened. The Emil Michael remark about publishing an inventory of rules for AI labs was removed because it rested only on a Fin Channel rewrite, and the Nov 28 delivery status was removed because it rested only on Tech Times. The Cairncross quote and the Nov 16 pre-release testing meeting from the digest are not included.",
   "sources": [
     {
       "n": 1,
-      "title": "Inaugurating the Era of Super Intelligence (Executive Order 14434)",
-      "publisher": "The White House",
-      "date": "2026-09-29",
-      "url": "https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/",
-      "kind": "primary",
+      "publisher": "Cybersecurity Dive",
+      "title": "White House AI task force on cybersecurity and regulation",
+      "url": "https://cybersecuritydive.com/news/ai-white-house-task-force-cybersecurity-regulation/874679",
+      "date": "2026-11-13",
+      "kind": "reporting",
       "read": "full"
     },
     {
       "n": 2,
-      "title": "Spy chief Jay Clayton takes on White House's AI portfolio",
-      "publisher": "Government Executive",
-      "date": "2026-10-05",
-      "url": "https://www.govexec.com/technology/2026/10/spy-chief-jay-clayton-takes-white-houses-ai-portfolio/416418/",
-      "kind": "reporting",
+      "publisher": "The White House",
+      "title": "Inaugurating the Era of Super Intelligence (Executive Order 14434)",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/",
+      "date": "2026-09-29",
+      "kind": "primary",
       "read": "full"
     },
     {
       "n": 3,
-      "title": "Jay Clayton to lead Trump's AI task force, deliver report in 120 days, WSJ reports",
-      "publisher": "Reuters (carried by The Star, Malaysia)",
-      "date": "2026-10-04",
-      "url": "https://www.thestar.com.my/tech/tech-news/2026/10/04/jay-clayton-to-lead-trump039s-ai-task-force-deliver-report-in-120-days-wsj-reports",
-      "kind": "reporting",
+      "publisher": "The White House",
+      "title": "Fact Sheet: President Donald J. Trump Ensures a National Policy Framework for Artificial Intelligence",
+      "url": "https://whitehouse.gov/fact-sheets/2025/12/fact-sheet-president-donald-j-trump-ensures-a-national-policy-framework-for-artificial-intelligence",
+      "date": "2025-12-11",
+      "kind": "primary",
       "read": "full"
     },
     {
       "n": 4,
-      "title": "Trump administration plans to move AI testing agency officials to White House, The Information reports",
-      "publisher": "Reuters (carried by The Star, Malaysia)",
-      "date": "2026-10-13",
-      "url": "https://www.thestar.com.my/tech/tech-news/2026/10/13/trump-administration-plans-to-move-ai-testing-agency-officials-to-white-house-the-information-reports",
-      "kind": "reporting",
+      "publisher": "Fisher Phillips",
+      "title": "Congress Again Drops Bid to Block State AI Laws",
+      "url": "https://www.fisherphillips.com/en/news-insights/congress-again-drops-bid-to-block-state-ai-laws.html",
+      "date": "2025-12-05",
+      "kind": "analysis",
       "read": "full"
     },
     {
       "n": 5,
-      "title": "White House AI task force on cybersecurity and regulation",
-      "publisher": "Cybersecurity Dive",
-      "date": "2026-11-13",
-      "url": "https://cybersecuritydive.com/news/ai-white-house-task-force-cybersecurity-regulation/874679",
-      "kind": "reporting",
+      "publisher": "The White House",
+      "title": "National Policy Framework for Artificial Intelligence: Legislative Recommendations",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/03/03.20.26-National-Policy-Framework-for-Artificial-Intelligence-Legislative-Recommendations.pdf",
+      "date": "2026-03-20",
+      "kind": "primary",
       "read": "full"
     },
     {
       "n": 6,
-      "title": "US President Trump rejects global AI regulation as China's Xi calls for cooperation",
+      "publisher": "Reuters (carried by The Star, Malaysia)",
+      "title": "Jay Clayton to lead Trump's AI task force, deliver report in 120 days, WSJ reports",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/10/04/jay-clayton-to-lead-trump039s-ai-task-force-deliver-report-in-120-days-wsj-reports",
+      "date": "2026-10-04",
+      "kind": "reporting",
+      "read": "full"
+    },
+    {
+      "n": 7,
+      "publisher": "Government Executive",
+      "title": "Spy chief Jay Clayton takes on White House's AI portfolio",
+      "url": "https://www.govexec.com/technology/2026/10/spy-chief-jay-clayton-takes-white-houses-ai-portfolio/416418/",
+      "date": "2026-10-05",
+      "kind": "reporting",
+      "read": "full"
+    },
+    {
+      "n": 8,
       "publisher": "Euronews",
-      "date": "2026-11-19",
+      "title": "US President Trump rejects global AI regulation as China's Xi calls for cooperation",
       "url": "https://euronews.com/2026/11/19/us-president-trump-rejects-global-ai-regulation-as-chinas-xi-calls-for-cooperation-on-safe",
+      "date": "2026-11-19",
+      "kind": "reporting",
+      "read": "full"
+    },
+    {
+      "n": 9,
+      "publisher": "Reuters (carried by The Star, Malaysia)",
+      "title": "Trump administration plans to move AI testing agency officials to White House, The Information reports",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/10/13/trump-administration-plans-to-move-ai-testing-agency-officials-to-white-house-the-information-reports",
+      "date": "2026-10-13",
       "kind": "reporting",
       "read": "full"
     }
   ],
-  "as_of": "2026-11-29"
+  "note": "Reuters reports (sources 3 and 4 in the earlier version) are read through The Star's copies because Reuters was not opened; The Information's original report was not opened. Semafor and NPR pages could not be opened by the fetch tool, so the cyber director's remark that no compliance with the voluntary model-review framework is planned is not included. Delivery of the Nov 28 definition was not confirmed in any source read. The Emil Michael inventory remark and the Nov 16 pre-release testing meeting rest on single secondary items and are left out.",
+  "as_of": "2026-11-29",
+  "revised": "2026-11-29",
+  "revisions": [
+    {
+      "date": "2026-11-29",
+      "note": "First written as a narrative; background and where it stands folded into lead and body."
+    }
+  ]
 }

@@ -1,25 +1,26 @@
 {
-  "background": [
-    "In January 2026, the Bureau of Industry and Security (BIS) began reviewing licence applications for chips such as Nvidia's H200 case by case, if applicants met security requirements [3]. This followed a Dec 8, 2025 announcement by President Trump permitting such shipments to approved Chinese customers [3]. Data released by the House Foreign Affairs Committee, reported Nov 20, show Commerce approved 879,000 AI chip shipments to Chinese firms from December 2025 through May 2026 [4]. Companies had sought 3.4 million [4].",
-    "On Nov 12, Nvidia CEO Jensen Huang resigned amid national security concerns tied to reports about his conduct. [8] Nvidia said it had \"no reason to believe\" national security or company secrets were compromised. [8] On Nov 23, Nvidia's board reinstated him, saying it had consulted senior US government officials and had concluded there was no national security risk. [9] Singapore-based Megaspeed, named in reporting on the matter, said it takes export controls \"extremely seriously\" and has cooperated with BIS. [8] It faced claims last year of illicit chip shipments to China and said in December that there was \"no evidence\" of such exports. [8] The Information reported (page paywalled; only its summary was read) that Nvidia had told some cloud customers to reduce their exposure to Chinese companies. [5]",
-    "On Nov 16, BIS released an interim final rule on remote access to advanced chips through data centres in third countries, saying it is designed to ensure existing restrictions cannot be circumvented. [1] WilmerHale reports that it requires a licence to export advanced chips to data centres supplying more than 12,000,000 aggregate TPP to companies headquartered in Macau or Country Group D:5 countries. [2] It also requires a licence for such exports to Indonesia, Malaysia, Singapore, Thailand and Brazil, with an exception for US-headquartered recipients that comply with a monthly reporting requirement. [2]"
+  "lead": "On Nov 16 Commerce extended US chip controls from shipments to remote access, requiring licences for cloud capacity serving firms headquartered in China and other restricted countries and for advanced chips going to five named countries; Nvidia says its outlook assumes no China data center compute revenue. [1, 2, 3]",
+  "body": [
+    "Chip sales to China had first been partly reopened. After Trump announced on Dec 8, 2025 that H200-class chips could ship to approved Chinese customers, the Bureau of Industry and Security announced on Jan 13, 2026 that it would review licences for H200-class chips case by case. [4] House Foreign Affairs data, reported Nov 20, show Commerce approved 879,000 chip shipments to Chinese firms from December 2025 through May 2026, of 3.4 million sought. [5] The Information reported, in an undated summary, that Nvidia told cloud customers to take less China business (first in our Nov 3 digest). [6]",
+    "Nvidia's leadership changed hands in the days before the rule. CEO Jensen Huang resigned on Nov 12, and OPB reported that his conduct had raised national security concerns; Nvidia said it had \"no reason to believe\" national security or company secrets were compromised. [7] The board reinstated Huang on Nov 23 after consulting senior US officials. [8]",
+    "The Nov 16 rule is described by BIS as designed to ensure existing restrictions cannot be circumvented. [1] WilmerHale says it requires licences for data centres supplying more than 12,000,000 aggregate TPP to companies headquartered in Macau or Country Group D:5 countries, and for exports to Indonesia, Malaysia, Singapore, Thailand and Brazil, with an exception for US-headquartered recipients where the supplier files monthly reports with BIS. [2] China's foreign ministry called the measures \"typical economic coercion.\" [9]",
+    "Others weighed in. On Nov 17 California Attorney General Rob Bonta said \"red flags have been raised\" about chip diversion and his office is assessing whether \"the law and facts justify\" action, per InvestmentNews. [10] The Information reported, in a summary only, that Singapore's deputy prime minister said Singapore is talking to the US about keeping access; the summary ran in our Nov 27 digest. [11]"
   ],
-  "where_it_stands": "As of WilmerHale's Nov 17 alert, the BIS rule takes effect on Federal Register publication, which had not yet occurred, with a 60-day comment period; BIS says it may add countries. [2] BIS's own release gives no effective date. [1] The Information reported (paywalled; the page shows no date, only \"Friday\") that Singapore's Deputy Prime Minister Gan Kim Yong said Singapore is talking to the US about keeping access to advanced chips and is reviewing its processes against illicit chip trade routed through it. [6] On Nov 17, California Attorney General Rob Bonta told Bloomberg Television that \"red flags have been raised\" about possible chip diversion to China and that his office is assessing whether \"the law and facts justify\" action, according to InvestmentNews. [7]",
+  "open_questions": [
+    "When the rule takes effect, and whether BIS adds countries; it says it may. [2]",
+    "How many of the 879,000 approved shipments were delivered. [5]",
+    "Whether California's attorney general brings action. [10]"
+  ],
   "key_dates": [
     {
       "date": "2025-12-08",
       "event": "Trump announces H200-class chips may ship to approved Chinese customers.",
-      "src": 3
-    },
-    {
-      "date": "2026-01-13",
-      "event": "BIS adopts case-by-case licence review for H200-class chips to China.",
-      "src": 3
+      "src": 4
     },
     {
       "date": "2026-11-12",
       "event": "Nvidia CEO Jensen Huang resigns; Nvidia says no reason to believe secrets were compromised (reinstated Nov 23)",
-      "src": 8
+      "src": 7
     },
     {
       "date": "2026-11-16",
@@ -29,110 +30,130 @@
     {
       "date": "2026-11-17",
       "event": "California attorney general says \"red flags have been raised\" about possible chip diversion (per InvestmentNews)",
-      "src": 7
+      "src": 10
     },
     {
       "date": "2026-11-20",
       "event": "Report on House committee data: 879,000 AI chip shipments approved for Chinese firms.",
-      "src": 4
+      "src": 5
     },
     {
       "date": "2026-11-23",
       "event": "Nvidia board reinstates Huang as CEO",
-      "src": 9
+      "src": 8
     }
-  ],
-  "open_questions": [
-    "How many of the 879,000 approved shipments were actually delivered?",
-    "When does the BIS remote-access rule take effect, and will BIS add more countries to the licence list?",
-    "Will California's attorney general bring action over possible chip diversion?"
   ],
   "conflicts": [
     "Rule date: BIS's release is dated Nov 16 [1]; WilmerHale says BIS issued it Nov 15 [2]."
   ],
   "sources": [
     {
+      "n": 1,
+      "publisher": "Bureau of Industry and Security, US Department of Commerce",
       "title": "BIS Issues Rule Addressing Remote Access to American Super Intelligence Technology",
-      "publisher": "Bureau of Industry and Security, US Department of Commerce",
-      "date": "2026-11-16",
       "url": "https://bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology",
+      "date": "2026-11-16",
       "kind": "primary",
-      "read": "full",
-      "n": 1
+      "read": "full"
     },
     {
-      "title": "US Government Restricts Remote Access to Advanced AI Chips and Formally Rescinds the AI Diffusion Rule",
+      "n": 2,
       "publisher": "WilmerHale",
-      "date": "2026-11-17",
+      "title": "US Government Restricts Remote Access to Advanced AI Chips and Formally Rescinds the AI Diffusion Rule",
       "url": "https://www.wilmerhale.com/en/insights/client-alerts/20261117-us-government-restricts-remote-access-to-advanced-ai-chips-and-formally-rescinds-the-ai-diffusion-rule",
-      "kind": "analysis",
-      "read": "full",
-      "n": 2
-    },
-    {
-      "title": "Department of Commerce Revises License Review Policy for Semiconductors Exported to China",
-      "publisher": "Bureau of Industry and Security, US Department of Commerce",
-      "date": "2026-01-13",
-      "url": "https://bis.gov/press-release/department-commerce-revises-license-review-policy-semiconductors-exported-china",
-      "kind": "primary",
-      "read": "full",
-      "n": 3
-    },
-    {
-      "title": "US signed off on sales of nearly 900,000 AI chips to China in six months, committee says",
-      "publisher": "The Standard (Hong Kong)",
-      "date": "2026-11-20",
-      "url": "https://www.thestandard.com.hk/world/article/349075/US-signed-off-on-sales-of-nearly-900000-AI-chips-to-China-in-six-months-committee-says",
-      "kind": "reporting",
-      "read": "full",
-      "n": 4
-    },
-    {
-      "title": "Nvidia tells cloud clients to take less China business",
-      "publisher": "The Information",
-      "date": null,
-      "url": "https://www.theinformation.com/briefings/nvidia-tells-cloud-clients-take-less-china-business",
-      "kind": "reporting",
-      "read": "snippet only",
-      "n": 5
-    },
-    {
-      "title": "Singapore talks with U.S. to keep AI chip access",
-      "publisher": "The Information",
-      "date": null,
-      "url": "https://www.theinformation.com/briefings/singapore-talks-u-s-keep-ai-chip-access",
-      "kind": "reporting",
-      "read": "snippet only",
-      "n": 6
-    },
-    {
-      "title": "Embattled Nvidia faces SEC probe as California attorney general eyes action",
-      "publisher": "InvestmentNews (relaying WSJ and Bloomberg TV reporting)",
       "date": "2026-11-17",
-      "url": "https://www.investmentnews.com/equities/embattled-nvidia-faces-sec-probe-as-california-attorney-general-eyes-action/269054",
-      "kind": "reporting",
-      "read": "full",
-      "n": 7
+      "kind": "analysis",
+      "read": "full"
     },
     {
-      "title": "Nvidia CEO Jensen Huang resigns after his affair raises national security concerns",
-      "publisher": "OPB (NPR member station)",
-      "date": "2026-11-12",
-      "url": "https://www.opb.org/article/2026/11/12/nvidia-ceo-jensen-huang-resigns-after-his-affair-raises-national-security-concerns/",
+      "n": 3,
+      "publisher": "NVIDIA (SEC filing)",
+      "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
+      "date": "2026-11-17",
+      "kind": "primary",
+      "read": "full"
+    },
+    {
+      "n": 4,
+      "publisher": "Bureau of Industry and Security, US Department of Commerce",
+      "title": "Department of Commerce Revises License Review Policy for Semiconductors Exported to China",
+      "url": "https://bis.gov/press-release/department-commerce-revises-license-review-policy-semiconductors-exported-china",
+      "date": "2026-01-13",
+      "kind": "primary",
+      "read": "full"
+    },
+    {
+      "n": 5,
+      "publisher": "The Standard (Hong Kong)",
+      "title": "US signed off on sales of nearly 900,000 AI chips to China in six months, committee says",
+      "url": "https://www.thestandard.com.hk/world/article/349075/US-signed-off-on-sales-of-nearly-900000-AI-chips-to-China-in-six-months-committee-says",
+      "date": "2026-11-20",
       "kind": "reporting",
-      "read": "full",
-      "n": 8
+      "read": "full"
+    },
+    {
+      "n": 6,
+      "publisher": "The Information",
+      "title": "Nvidia tells cloud clients to take less China business",
+      "url": "https://www.theinformation.com/briefings/nvidia-tells-cloud-clients-take-less-china-business",
+      "date": null,
+      "kind": "reporting",
+      "read": "snippet only"
+    },
+    {
+      "n": 7,
+      "publisher": "OPB (NPR member station)",
+      "title": "Nvidia CEO Jensen Huang resigns after his affair raises national security concerns",
+      "url": "https://www.opb.org/article/2026/11/12/nvidia-ceo-jensen-huang-resigns-after-his-affair-raises-national-security-concerns/",
+      "date": "2026-11-12",
+      "kind": "reporting",
+      "read": "full"
+    },
+    {
+      "n": 8,
+      "publisher": "US Securities and Exchange Commission (NVIDIA filing)",
+      "title": "NVIDIA board reinstates Jensen Huang",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm",
+      "date": "2026-11-23",
+      "kind": "primary",
+      "read": "full"
     },
     {
       "n": 9,
-      "title": "NVIDIA board reinstates Jensen Huang",
-      "publisher": "US Securities and Exchange Commission (NVIDIA filing)",
-      "date": "2026-11-23",
-      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm",
+      "publisher": "People's Daily Online (Xinhua)",
+      "title": "U.S. chip export restrictions 'typical economic coercion': Chinese foreign ministry",
+      "url": "https://en.people.cn/n3/2026/1117/c90000-20520115.html",
+      "date": "2026-11-17",
       "kind": "primary",
       "read": "full"
+    },
+    {
+      "n": 10,
+      "publisher": "InvestmentNews (relaying WSJ and Bloomberg TV reporting)",
+      "title": "Embattled Nvidia faces SEC probe as California attorney general eyes action",
+      "url": "https://www.investmentnews.com/equities/embattled-nvidia-faces-sec-probe-as-california-attorney-general-eyes-action/269054",
+      "date": "2026-11-17",
+      "kind": "reporting",
+      "read": "full"
+    },
+    {
+      "n": 11,
+      "publisher": "The Information",
+      "title": "Singapore talks with U.S. to keep AI chip access",
+      "url": "https://www.theinformation.com/briefings/singapore-talks-u-s-keep-ai-chip-access",
+      "date": null,
+      "kind": "reporting",
+      "read": "snippet only"
     }
   ],
-  "note": "The Information pages (sources 5 and 6) are paywalled; only their summaries were read, and neither shows a date. The Information's Nov 12 report on the rule and its \"seven more countries\" claim were not opened and are not included. InvestmentNews relays WSJ and Bloomberg reporting; the originals were not opened. The Nov 19 Federal Register date from the digest was not confirmed.",
-  "as_of": "2026-11-29"
+  "note": "The Information pages are paywalled; only their summaries were read, and neither shows a date. The Information's Nov 12 report on the rule and its \"seven more countries\" claim were not opened and are not included. InvestmentNews relays WSJ and Bloomberg reporting; the originals were not opened. Federal Register publication and the effective date were not confirmed; the Nov 19 date comes from a digest item only. The Nvidia results release was read through the long read's checked source list.",
+  "as_of": "2026-11-29",
+  "revised": "2026-11-29",
+  "revisions": [
+    {
+      "date": "2026-11-29",
+      "note": "First written as a narrative; background and where it stands folded into lead and body."
+    }
+  ]
 }

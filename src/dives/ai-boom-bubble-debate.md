@@ -60,7 +60,7 @@ Motley Fool reported CoreWeave's shares rose nearly 25% on Nov 11 (unconfirmed).
 
 The largest buyers are still spending more. Microsoft's additions to property and equipment were $39.367 billion in the quarter ended Sep 30, against $19.394 billion a year earlier, and Azure grew 48% [11]. Meta's capex, including finance-lease principal payments, was $34.91 billion; it guided 2026 capex to $135 billion to $145 billion on the same basis, and reported long-term debt of $80.92 billion, up from $58.74 billion at the end of 2025 [10].
 
-Markets punished the spending at Meta. AP reported Meta fell 7.0% on Oct 22 despite beating expectations, after its first cash outflow in over a decade [1]. CFO Dive reported that Alphabet raised its 2026 capex outlook to $195 billion to $205 billion in July [12]. I could not open Alphabet's own release, so its later figures are not given here.
+Markets punished the spending at Meta. Reuters reported Meta fell 7.0% on Oct 22 despite beating expectations, after its first cash outflow in over a decade [1]. CFO Dive reported that Alphabet raised its 2026 capex outlook to $195 billion to $205 billion in July [12]. I could not open Alphabet's own release, so its later figures are not given here.
 
 Nvidia supplied the strongest evidence for the demand side. For the quarter ended Oct 25 it reported $115.8 billion in revenue, up 103%, and guided the next quarter to $130.0 billion, plus or minus 3%, assuming no China data-center compute revenue [21]. Its stock still fell for a sixth straight session after the report, per The Standard [20].
 
@@ -80,7 +80,7 @@ By Nov 19, CME FedWatch implied about a 94% chance of a quarter-point hike at th
 
 ## The two cases
 
-**Bubble or fragile financing.** AP quoted Paul Nolte of Murphy & Sylvest on Oct 22: "Investors are starting to realize that there are some holes in the AI story" [1]. On Nov 5, AP cited worries that data-center construction would slow because borrowing costs rose, and that AI prices were in a bubble [17]. Argent Capital's Jed Ellerbroek said on Nov 19 that his beliefs about data-center capex growth "have come down a little bit over the last month or two"; The Standard also carried the line, not clearly attributed, that data centers "are going to be more expensive to build and they're going to be built more slowly" [20]. Reuters' CoreWeave swap pricing and Brooks' remark belong in this camp [2].
+**Bubble or fragile financing.** Reuters quoted Paul Nolte of Murphy & Sylvest on Oct 22: "Investors are starting to realize that there are some holes in the AI story" [1]. On Nov 5, AP cited worries that data-center construction would slow because borrowing costs rose, and that AI prices were in a bubble [17]. Argent Capital's Jed Ellerbroek said on Nov 19 that his beliefs about data-center capex growth "have come down a little bit over the last month or two"; The Standard also carried the line, not clearly attributed, that data centers "are going to be more expensive to build and they're going to be built more slowly" [20]. Reuters' CoreWeave swap pricing and Brooks' remark belong in this camp [2].
 
 **Durable buildout, with weak spots.** Blackstone's Steve Schwarzman said "Demand for compute is accelerating" and Jon Gray said "the vast majority" of its AI-related exposure sits in data centers with 15- to 20-year lease terms and highly rated tenants [13]. Nvidia's revenue and guidance fit that view [21]. CoreWeave's backlog and its shift to loans secured on customer contracts are offered as evidence that contracted demand can still fund growth [5, 6].
 
@@ -124,9 +124,11 @@ Index moves on selloff days: Nasdaq -2.6% on Oct 22 [1]; S&P 500 -4.4%, Nasdaq -
 - **Oracle bonds.** The 2055 bond price and the force majeure report come from one Axios piece, which lacked a calendar date and CDS figures [8].
 - **No dated report found of Oracle's most recent borrowing** after the February plan.
 
+*Correction, Nov 29: an earlier version credited the Oct 22 market report and the Nolte quote to AP. It is a Reuters report carried by the Honolulu Star-Advertiser [1].*
+
 ## Sources
 
-1. Honolulu Star-Advertiser (AP syndicated copy), "Nasdaq plunges 2.6% as AI spending fears spark tech selloff" (Oct 22, 2026). <https://www.staradvertiser.com/2026/10/22/breaking-news/nasdaq-plunges-2-6-as-ai-spending-fears-spark-tech-selloff/>
+1. Honolulu Star-Advertiser (Reuters copy), "Nasdaq plunges 2.6% as AI spending fears spark tech selloff" (Oct 22, 2026). <https://www.staradvertiser.com/2026/10/22/breaking-news/nasdaq-plunges-2-6-as-ai-spending-fears-spark-tech-selloff/>
 2. Reuters, syndicated copy on BusinessDay, "AI credit fears push tech default insurance to record highs" (Oct 15, 2026). <https://www.businessday.co.za/world/international-companies/2026-10-15-ai-credit-fears-push-tech-default-insurance-to-record-highs/>
 3. Semafor, "The cost of insuring against AI company defaults spikes" (Oct 15, 2026). <https://www.semafor.com/article/10/15/2026/the-cost-of-insuring-against-ai-company-defaults-spikes>
 4. The Motley Fool, "Why Is CoreWeave Stock Falling Today?" (Oct 16, 2026). <https://www.fool.com/investing/2026/10/16/why-is-coreweave-stock-falling-today/>

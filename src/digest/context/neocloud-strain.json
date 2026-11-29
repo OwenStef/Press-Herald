@@ -1,148 +1,164 @@
 {
-  "background": [
-    "Nscale is a British AI cloud firm backed by Nvidia. [4] It is building a £2bn data centre at Loughton, Essex, where Microsoft is the anchor tenant. [4] The site was planned for 50 megawatts of AI computing, scalable to 90 MW, with 23,040 Nvidia GB300 processors. [3] The Information's headline (paywalled; only the headline and summary were read) said Nscale's unbuilt data centers undercut a $35 billion IPO pitch. [10]",
-    "In July, The Next Web reported, citing Sifted, that National Grid could not connect the Loughton site in time to open it the following year. [4] Network World reported on October 21 that Microsoft had withdrawn from the project, following an earlier Telegraph report. [3] It said grid officials told the company they did not expect to supply power until the 2030s. [3] A Microsoft spokesperson said the decision \"relates to a single site\"; Nscale said its relationship with Microsoft \"remains strong and long-term.\" [3]",
-    "CoreWeave's financing then came under strain. On October 14, venture capitalist Chamath Palihapitiya posted on X a graph showing CoreWeave's bond yield briefly topped 15% on a $1.25 billion batch of bonds, and CoreWeave shares fell more than 15.5% that day. [5] SiliconANGLE, citing Business Insider, said CoreWeave has about $50 billion in outstanding obligations; the CEO told staff in a memo he was confident the backlog covers all of its debt obligations. [5] The stock closed at $54.24 on October 23, down 37.75% from its September 30 close of $87.12. [6] On October 25, Elon Musk wrote on X that \"the 200+ neoclouds are going to see guppy-level death and consolidation.\" [6]"
+  "lead": "CoreWeave reported a $709M net loss and a $132.5B backlog on Nov 10, and its shares rose nearly 25% the next day, The Motley Fool said, after weeks of power delays and costly debt at smaller AI cloud firms. They closed Nov 20 at $39.51, below their Nov 10 close. [1, 2, 3]",
+  "body": [
+    "Power delays came first. The Next Web reported in July, citing Sifted, that National Grid could not connect Nscale's Loughton data centre in time to open the next year. [4] On Oct 21 Network World reported that Microsoft, the anchor customer, had withdrawn and that grid officials did not expect to supply power until the 2030s; Microsoft said the decision \"relates to a single site.\" [5]",
+    "Credit markets showed strain too. On Oct 15 Semafor reported that insuring $1 million of CoreWeave bonds against default cost $100,000 a year, up from under $40,000 a year earlier, with bond yields above 15%. [6] The Motley Fool put the yield above 16%, cited about $52 billion in loans and lease obligations, and said shares were down 11.2% by 1 p.m. on Oct 16. [7] On Oct 26 247WallSt reported that Elon Musk predicted \"guppy-level death\" for neocloud companies. [8]",
+    "The delays also showed up in customers' spending. The Information reported that Microsoft's data center spending fell about $5 billion short of its own projection because rented capacity was not ready, naming Iren. [9] Nebius said on Nov 12 that where it relies on third parties \"there have been delays,\" while prepayments on its Q3 deals covered over 100% of associated capex. [10] CoreWeave guided 2026 capital spending to $37B to $39B and its CEO expected about $9 billion in customer prepayments and deposits in the next three months. [1]"
   ],
-  "where_it_stands": "As of Nov 11, CoreWeave reported third-quarter revenue of $3,661M, a net loss of $709M and a backlog of about $132.5B. [2] It set 2026 capital spending guidance at $37B to $39B and its CEO expects about $9 billion in customer prepayments and deposits over the next three months. [2] Shares rose nearly 25% on Nov 11. [9] Microsoft's CFO tied lower spending in the September quarter to delayed third-party capacity, and The Information reported (paywalled summary) a capital-spending shortfall of about $5 billion against Microsoft's projection, linked to third-party capacity not ready on time, and named Iren as one such provider. [7][8]",
+  "open_questions": [
+    "Whether Nscale can secure alternative power for Loughton and the project proceeds. [5, 4]",
+    "Which providers' capacity was delayed for Microsoft, and by how much. [9, 11]",
+    "Whether CoreWeave can shift from unsecured bonds to customer-contract-backed loans at better rates, as its CFO says. [2]"
+  ],
   "key_dates": [
     {
       "date": "2026-07-14",
-      "event": "The Next Web reports grid cannot connect Nscale's Loughton site in time",
+      "event": "The Next Web reports the grid cannot connect Nscale's Loughton site in time",
       "src": 4
     },
     {
-      "date": "2026-10-14",
-      "event": "Graph of CoreWeave bond yields posted on X; shares fall more than 15.5%",
-      "src": 5
-    },
-    {
-      "date": "2026-10-21",
-      "event": "Network World reports Microsoft's withdrawal from Nscale's Loughton project, following a Telegraph report",
-      "src": 3
-    },
-    {
-      "date": "2026-10-25",
-      "event": "Musk posts that the \"200+ neoclouds\" face \"guppy-level death and consolidation\"",
+      "date": "2026-10-15",
+      "event": "CoreWeave default insurance cost reaches $100,000 a year per $1 million of bonds",
       "src": 6
     },
     {
-      "date": "2026-10-28",
-      "event": "Microsoft reports fiscal Q1 2027 results",
-      "src": 1
+      "date": "2026-10-21",
+      "event": "Network World reports Microsoft's withdrawal from Nscale's Loughton project",
+      "src": 5
     },
     {
       "date": "2026-11-10",
       "event": "CoreWeave reports Q3 2026 results, backlog about $132.5B",
-      "src": 2
+      "src": 1
     },
     {
       "date": "2026-11-11",
       "event": "CoreWeave shares rise nearly 25% after results",
-      "src": 9
+      "src": 2
+    },
+    {
+      "date": "2026-11-12",
+      "event": "Nebius reports Q3 2026 results and delays at third-party capacity",
+      "src": 10
+    },
+    {
+      "date": "2026-11-20",
+      "event": "CoreWeave shares close at $39.51, down from $60.77 on Nov 11",
+      "src": 3
     }
   ],
-  "open_questions": [
-    "Can Nscale secure alternative power for Loughton, and will the project proceed? [3][4]",
-    "Which providers' capacity was delayed for Microsoft, and by how much? [7][8]",
-    "Can CoreWeave shift from unsecured bonds to customer-contract-backed loans at more attractive rates, as its CFO says? [9]"
-  ],
   "conflicts": [
-    "Microsoft spending shortfall: about $5 billion below Microsoft's own projection (The Information summary, source 8) versus $6.5 billion below analyst expectations, $45.2B against $51.7B (TechSpot citing the Financial Times, source 7). The benchmarks differ.",
-    "CoreWeave debt: about $50 billion in obligations (SiliconANGLE citing Business Insider, source 5) versus balance-sheet debt lines summing to about $46.9B at Sept 30 (company release, source 2; total is a sum of listed lines, not stated)."
+    "Microsoft spending shortfall: about $5 billion below Microsoft's own projection (The Information summary [9]) versus $6.5 billion below analyst expectations, $45.2B against $51.7B (TechSpot citing the Financial Times [11]). The benchmarks differ.",
+    "CoreWeave bond yield and insurance cost: above 15% and $100,000 a year per $1 million (Semafor, Oct 15 [6]) versus above 16% and a spread of about 1,195 basis points, about $119,500 a year (Motley Fool, as of Oct 15 [7])."
   ],
   "sources": [
     {
       "n": 1,
-      "title": "Microsoft Cloud Strength Drives Q1 FY27 Results (press release)",
-      "publisher": "Microsoft",
-      "date": "2026-10-28",
-      "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast",
+      "publisher": "CoreWeave",
+      "title": "CoreWeave Reports Strong Third Quarter 2026 Results",
+      "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/",
+      "date": "2026-11-10",
       "kind": "primary",
       "read": "full"
     },
     {
       "n": 2,
-      "title": "CoreWeave Reports Strong Third Quarter 2026 Results",
-      "publisher": "CoreWeave",
-      "date": "2026-11-10",
-      "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/",
-      "kind": "primary",
-      "read": "full"
-    },
-    {
-      "n": 3,
-      "title": "Microsoft exits UK AI data center project over electricity delays",
-      "publisher": "Network World",
-      "date": "2026-10-21",
-      "url": "https://www.networkworld.com/article/4238599/microsoft-exits-uk-ai-data-center-project-over-electricity-delays.html",
+      "publisher": "The Motley Fool",
+      "title": "Why CoreWeave stock skyrocketed today",
+      "url": "https://fool.com/investing/2026/11/11/why-coreweave-stock-skyrocketed-today",
+      "date": "2026-11-11",
       "kind": "reporting",
       "read": "full"
     },
     {
+      "n": 3,
+      "publisher": "StockAnalysis (market data)",
+      "title": "CRWV historical prices",
+      "url": "https://stockanalysis.com/stocks/crwv/history/",
+      "date": null,
+      "kind": "data",
+      "read": "full"
+    },
+    {
       "n": 4,
-      "title": "Britain's flagship AI data centre can't get the power to switch on",
       "publisher": "The Next Web",
-      "date": "2026-07-14",
+      "title": "Britain's flagship AI data centre can't get the power to switch on",
       "url": "https://thenextweb.com/news/nscale-essex-data-centre-uk-grid-delay",
+      "date": "2026-07-14",
       "kind": "reporting",
       "read": "full"
     },
     {
       "n": 5,
-      "title": "Shares of Oracle, neoclouds drop on CoreWeave debt concerns",
-      "publisher": "SiliconANGLE",
-      "date": "2026-10-14",
-      "url": "https://siliconangle.com/2026/10/14/shares-of-oracle-neoclouds-drop-on-coreweave-debt-concerns/",
+      "publisher": "Network World",
+      "title": "Microsoft exits UK AI data center project over electricity delays",
+      "url": "https://www.networkworld.com/article/4238599/microsoft-exits-uk-ai-data-center-project-over-electricity-delays.html",
+      "date": "2026-10-21",
       "kind": "reporting",
       "read": "full"
     },
     {
       "n": 6,
-      "title": "Musk Predicts 'Guppy-Level Death' For Neocloud Companies As CoreWeave Stock Falls 38% In October",
-      "publisher": "247WallSt",
-      "date": "2026-10-26",
-      "url": "https://247wallst.com/investing/2026/10/26/musk-predicts-guppy-level-death-for-neocloud-companies-as-coreweave-stock-falls-38-in-october/",
+      "publisher": "Semafor",
+      "title": "The cost of insuring against AI company defaults spikes",
+      "url": "https://www.semafor.com/article/10/15/2026/the-cost-of-insuring-against-ai-company-defaults-spikes",
+      "date": "2026-10-15",
       "kind": "reporting",
       "read": "full"
     },
     {
       "n": 7,
-      "title": "Microsoft spends $6.5 billion less than expected on AI",
-      "publisher": "TechSpot",
-      "date": null,
-      "url": "https://techspot.com/news/114382-microsoft-spends-65-billion-less-than-expected-ai.html",
+      "publisher": "The Motley Fool",
+      "title": "Why Is CoreWeave Stock Falling Today?",
+      "url": "https://www.fool.com/investing/2026/10/16/why-is-coreweave-stock-falling-today/",
+      "date": "2026-10-16",
       "kind": "reporting",
       "read": "full"
     },
     {
       "n": 8,
-      "title": "Exclusive: Microsoft lowered data center spending following delays at cloud firm Iren",
-      "publisher": "The Information",
-      "date": null,
-      "url": "https://www.theinformation.com/briefings/exclusive-microsoft-lowered-data-center-spending-following-delays-cloud-firm-iren",
-      "kind": "reporting",
-      "read": "snippet only"
-    },
-    {
-      "n": 9,
-      "title": "Why CoreWeave stock skyrocketed today",
-      "publisher": "The Motley Fool",
-      "date": "2026-11-11",
-      "url": "https://fool.com/investing/2026/11/11/why-coreweave-stock-skyrocketed-today",
+      "publisher": "247WallSt",
+      "title": "Musk Predicts 'Guppy-Level Death' For Neocloud Companies As CoreWeave Stock Falls 38% In October",
+      "url": "https://247wallst.com/investing/2026/10/26/musk-predicts-guppy-level-death-for-neocloud-companies-as-coreweave-stock-falls-38-in-october/",
+      "date": "2026-10-26",
       "kind": "reporting",
       "read": "full"
     },
     {
-      "n": 10,
-      "title": "Nscale's unbuilt data centers undercut $35 billion IPO pitch",
+      "n": 9,
       "publisher": "The Information",
+      "title": "Exclusive: Microsoft lowered data center spending following delays at cloud firm Iren",
+      "url": "https://www.theinformation.com/briefings/exclusive-microsoft-lowered-data-center-spending-following-delays-cloud-firm-iren",
       "date": null,
-      "url": "https://www.theinformation.com/articles/nscales-unbuilt-data-centers-undercut-35-billion-ipo-pitch",
       "kind": "reporting",
       "read": "snippet only"
+    },
+    {
+      "n": 10,
+      "publisher": "Nebius Group N.V. (Form 6-K exhibit 99.2)",
+      "title": "Q3 2026 shareholder letter",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001513845/000110465926126008/tm2629571d1_ex99-2.htm",
+      "date": "2026-11-12",
+      "kind": "primary",
+      "read": "full"
+    },
+    {
+      "n": 11,
+      "publisher": "TechSpot",
+      "title": "Microsoft spends $6.5 billion less than expected on AI",
+      "url": "https://techspot.com/news/114382-microsoft-spends-65-billion-less-than-expected-ai.html",
+      "date": null,
+      "kind": "reporting",
+      "read": "full"
     }
   ],
-  "note": "The Information pages (sources 8 and 10) are paywalled and show no date; only their headlines and summaries were read, so the Nscale IPO filing claim was dropped. Source 7 relays Financial Times figures; the FT original was not opened. The Telegraph report date was not confirmed. The Motley Fool piece (source 9) is commentary on the earnings call; the CFO's remark is paraphrased there.",
-  "as_of": "2026-11-29"
+  "note": "The Information pages are paywalled and show no date; only their headlines and summaries were read, so the Nscale IPO filing claim was dropped. TechSpot relays Financial Times figures; the FT original was not opened, nor was the Telegraph report on Microsoft's exit. The Motley Fool pieces are commentary on bond and earnings data, and the CFO's remark is paraphrased there. A CoreWeave $4B bond offering at 7 to 7.5% and a Blackstone remark on compute demand were not confirmed and are left out.",
+  "as_of": "2026-11-29",
+  "revised": "2026-11-29",
+  "revisions": [
+    {
+      "date": "2026-11-29",
+      "note": "First written as a narrative; background and where-it-stands folded into the lead and body, with the Oct 15 credit-market and Nov 12 Nebius facts added."
+    }
+  ]
 }

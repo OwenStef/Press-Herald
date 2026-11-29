@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..700&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=UnifrakturMaguntia&display=swap">
-<link rel="stylesheet" href="../assets/style.css?v=82f873be35">
+<link rel="stylesheet" href="../assets/style.css?v=16870a0a0c">
 </head>
 <body>
 
@@ -43,8 +43,8 @@
 <li><strong>The Daily Digest.</strong> Six to ten items a morning from newsletters and the web, sorted into lanes (Leads, Bay Area events, AI in overlooked industries, Alignment, AI policy and race dynamics, Markets and economy), plus a short “Learn” explainer. It is the public edition of the editor’s private morning briefing, with his personal notes taken out. It is compiled by an AI agent each morning and posted without a person reading it first; it says so on every issue.</li>
 <li><strong>Deep dives.</strong> Long, researched pieces with numbered sources, charts and timelines.</li>
 <li><strong>Briefs.</strong> Shorter researched pieces on one question.</li>
-<li><strong>Standing Stories.</strong> The site’s seven sections, kept current every morning: AI industry, AI safety, politics, geopolitics, jobs and AI, San Francisco, and markets and the economy. Each opens with a short sourced explainer (what this is, why it matters, how we got here), then “where things stand”, tracked indicators with dated values, and a dated log.</li>
-<li><strong>Threads.</strong> Pages that collect every digest item on one developing story, in order, under a dated, sourced background. Every thread belongs to one Standing Story, and every digest item and long read shows the section and thread it belongs to, so a day’s news sits inside its story.</li>
+<li><strong>Standing Stories.</strong> The site’s seven sections, kept current every morning: AI industry, AI safety, politics, geopolitics, jobs and AI, San Francisco, and markets and the economy. Each opens with its story: a sourced narrative of where the subject stands, how it got there and what is still unknown, revised as news comes in (see “Narratives”). Below the story is the record: an at-a-glance summary, tracked indicators with dated values, key dates and a dated log.</li>
+<li><strong>Threads.</strong> Pages on one developing story: a short sourced narrative, revised as items arrive, over the record of every digest item on it, in order. Every thread belongs to one Standing Story, and every digest item and long read shows the section and thread it belongs to, so a day’s news sits inside its story.</li>
 <li><strong>The daily long read.</strong> Most mornings, one 1,800 to 2,800 word deep dive on a story that has developed over weeks. Some mornings there is none, because no story passed the test below.</li>
 </ul>
 <h2 id="sources">Sources and links</h2>
@@ -112,10 +112,14 @@
 <td>120 to 200 words in short paragraphs, on a concept one of the day’s stories depends on, with one primer link.</td>
 </tr>
 <tr class="even">
-<td>Running-story background</td>
-<td>Two or three short paragraphs on how the story started and why it matters, a “Where it stands” paragraph that opens with its as-of date, four to eight key dates, what is still open, and numbered sources. Every sentence cites one.</td>
+<td>Standing Story narrative</td>
+<td>A lead of 60 words or fewer; three to six paragraphs of 40 to 110 words; one to four open questions; 650 words in all. Every paragraph cites a numbered source.</td>
 </tr>
 <tr class="odd">
+<td>Thread narrative</td>
+<td>A lead of 50 words or fewer; two to four paragraphs of 30 to 100 words; one to four open questions; 380 words in all; three to six key dates.</td>
+</tr>
+<tr class="even">
 <td>Deep dive</td>
 <td>The answer first, then the evidence; numbered sources; dated charts; a section on what is not known.</td>
 </tr>
@@ -126,9 +130,9 @@
 <ol type="1">
 <li>Tag an item with a thread only when it is a development in that story, not a passing mention.</li>
 <li>Open a new thread when two or more items within 14 days follow the same development and no existing thread fits. Its title is six words or fewer; its dek is one neutral sentence. Add it at once to one Standing Story’s <code>stories</code> list in <code>src/standing/feeds.json</code>; the build fails on a thread with no section.</li>
-<li>A thread’s <code>so_far</code> is one sentence, 35 words at most, on where it stands now, drawn only from its items and background. Rewrite it when an item changes where the thread stands.</li>
+<li>A thread’s <code>so_far</code> is one sentence, 35 words at most, that says what its narrative’s lead says. Rewrite it whenever the lead changes.</li>
 <li>When a new item gives a figure that differs from an earlier issue’s, add both to the story’s “figures that changed or disagree” list, with their dates [15, 21].</li>
-<li>A thread’s background is dated. It is revisited when the story changes direction, and at least when it becomes a deep-dive candidate.</li>
+<li>Every thread has a narrative (<code>src/digest/context/&lt;key&gt;.json</code>) from the day it opens, revised on each day it gets an item, as “Narratives” sets out.</li>
 </ol>
 <h2 id="standing">Standing Stories</h2>
 <ol type="1">
@@ -136,9 +140,22 @@
 <li><strong>Primary data first.</strong> Government data and releases (BLS, the Fed, Treasury, Census, city portals), filings and company releases come before reporting. A copy, relay or aggregator is never the source of a figure.</li>
 <li><strong>No free source, no number.</strong> Some measures, such as credit default swap spreads, have no free public feed. The page says so, and shows only values a dated public article reports, labelled as reported. It never estimates, interpolates or carries a stale value forward as current.</li>
 <li><strong>The log is dated and short.</strong> An update is one or two sentences on a development, newest first, with its sources. A day with no real development adds nothing.</li>
-<li><strong>“Where things stand” changes only when a fact does.</strong> Each line cites its source and its date.</li>
+<li><strong>“At a glance” changes only when a fact does.</strong> Three to five lines, each citing its source and date. The front page’s line for the section (<code>state</code>) says what the story’s lead says.</li>
 <li><strong>What to watch is scheduled and checkable.</strong> A release, a vote, a ruling or an earnings date, with its source; past dates are removed.</li>
 <li><strong>Checked before it is posted.</strong> <code>scripts/check_standing.py</code> must report no errors: every value sourced and dated, no weak or tracking links, no personal wording. A page more than three days stale is flagged.</li>
+</ol>
+<h2 id="narratives">Narratives</h2>
+<p>Every Standing Story and thread opens with its story. The editor’s standard, in his words: “the information creates a narrative and that narrative is adjusted as new information comes in. It should be a story with facts to back it up, not organized facts.” The record below the story (the log, the indicators, the digest items) holds the facts; the story says what they add up to.</p>
+<ol type="1">
+<li><strong>A lead that says where things stand.</strong> One or two sentences a reader could stop after and know the state of play and why it matters. A news sentence, never “This page tracks …”.</li>
+<li><strong>A body that runs as one argument.</strong> Each paragraph makes one point and backs it with dated, cited facts, and each leads to the next: this happened, then that, so the question now is this. Start as far back as the story needs; spend most words on the recent turn.</li>
+<li><strong>Open questions.</strong> One to four things the record does not settle, each saying who will settle it and when, where a source says.</li>
+<li><strong>Cause only when a source says so.</strong> Link facts with “because”, “so” or “in response” only when a source states the link. Otherwise link them by time (“eleven days later”) or contrast (“even so”). Never supply a motive. Views are attributed; where sources disagree, the story says so and cites both.</li>
+<li><strong>Every fact is cited.</strong> Numbered sources, each with its publisher, date, kind (primary, reporting, data or analysis) and how much of it was read. The lead and every paragraph cite at least one. The same source rules apply as everywhere else on the site.</li>
+<li><strong>Revised in place, never appended.</strong> New information goes where it belongs in the arc. It can change the lead, move the story along, answer or raise an open question, or make a sentence untrue, which is then rewritten in the past tense with its dates. A fact that changes nothing stays in the record and out of the story. Older detail is cut when the story runs long; today’s turn never is.</li>
+<li><strong>Every revision is noted.</strong> A dated note says how the story changed, in one sentence (“The question is no longer whether it lists but whether the stock holds its IPO price”), not what was added. The page shows the latest notes; the rest stay a click away. A correction still follows the corrections rule below.</li>
+<li><strong>Rewritten whole once a week.</strong> On Sundays each story is reread from the top as a new reader would and rewritten so it reads as one piece, not a pile of patches.</li>
+<li><strong>Checked before it is posted.</strong> <code>scripts/check_story.py</code> must report no errors: limits, every reference has a source and every source is cited, no weak hosts, no URLs or dashes in the text, revisions dated and newest first.</li>
 </ol>
 <h2 id="corrections">Dates, updates and corrections</h2>
 <ol type="1">
@@ -235,6 +252,6 @@
   </div>
 </article>
 <footer class="colophon wrap"><nav class="foot-links" aria-label="Site links"><a href="../standing/">Standing Stories</a><a href="../long-reads/">Long Reads</a><a href="../digest/">Archive</a><a href="../standards/">Standards</a></nav><span>Updated Sunday, November 29, 2026</span></footer><p class="fine-print wrap">Researched and drafted with AI under the editor's direction; every item links its source, and errors are corrected with a dated note. <a href="../standards/">Standards and corrections</a>.</p>
-<script src="../assets/site.js?v=82f873be35"></script>
+<script src="../assets/site.js?v=16870a0a0c"></script>
 </body>
 </html>

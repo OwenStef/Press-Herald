@@ -21,10 +21,11 @@ well-regarded digests work; the sources are listed at the end.
 - **Briefs.** Shorter researched pieces on one question.
 - **Standing Stories.** The site's seven sections, kept current every morning: AI industry,
   AI safety, politics, geopolitics, jobs and AI, San Francisco, and markets and the economy. Each
-  opens with a short sourced explainer (what this is, why it matters, how we got here), then
-  "where things stand", tracked indicators with dated values, and a dated log.
-- **Threads.** Pages that collect every digest item on one developing story, in order, under a
-  dated, sourced background. Every thread belongs to one Standing Story, and every digest item and
+  opens with its story: a sourced narrative of where the subject stands, how it got there and what
+  is still unknown, revised as news comes in (see "Narratives"). Below the story is the record: an
+  at-a-glance summary, tracked indicators with dated values, key dates and a dated log.
+- **Threads.** Pages on one developing story: a short sourced narrative, revised as items arrive,
+  over the record of every digest item on it, in order. Every thread belongs to one Standing Story, and every digest item and
   long read shows the section and thread it belongs to, so a day's news sits inside its story.
 - **The daily long read.** Most mornings, one 1,800 to 2,800 word deep dive on a story that has
   developed over weeks. Some mornings there is none, because no story passed the test below.
@@ -87,7 +88,8 @@ and one number per item at most unless the point depends on more.
 | Digest item | A headline of 12 words or fewer that says what happened; a summary of 20 to 60 words, facts only; a "Why it matters" line of 35 words or fewer; one number unless the point needs more; "Go deeper" only for a primary document or a long read. |
 | Also happening | Three one-line items at most, each linked. |
 | Learn | 120 to 200 words in short paragraphs, on a concept one of the day's stories depends on, with one primer link. |
-| Running-story background | Two or three short paragraphs on how the story started and why it matters, a "Where it stands" paragraph that opens with its as-of date, four to eight key dates, what is still open, and numbered sources. Every sentence cites one. |
+| Standing Story narrative | A lead of 60 words or fewer; three to six paragraphs of 40 to 110 words; one to four open questions; 650 words in all. Every paragraph cites a numbered source. |
+| Thread narrative | A lead of 50 words or fewer; two to four paragraphs of 30 to 100 words; one to four open questions; 380 words in all; three to six key dates. |
 | Deep dive | The answer first, then the evidence; numbered sources; dated charts; a section on what is not known. |
 
 ## Threads {#stories}
@@ -99,12 +101,12 @@ and one number per item at most unless the point depends on more.
    existing thread fits. Its title is six words or fewer; its dek is one neutral sentence. Add it
    at once to one Standing Story's `stories` list in `src/standing/feeds.json`; the build fails
    on a thread with no section.
-3. A thread's `so_far` is one sentence, 35 words at most, on where it stands now, drawn only from
-   its items and background. Rewrite it when an item changes where the thread stands.
+3. A thread's `so_far` is one sentence, 35 words at most, that says what its narrative's lead says.
+   Rewrite it whenever the lead changes.
 4. When a new item gives a figure that differs from an earlier issue's, add both to the story's
    "figures that changed or disagree" list, with their dates [15, 21].
-5. A thread's background is dated. It is revisited when the story changes direction, and at least
-   when it becomes a deep-dive candidate.
+5. Every thread has a narrative (`src/digest/context/<key>.json`) from the day it opens, revised on
+   each day it gets an item, as "Narratives" sets out.
 
 ## Standing Stories {#standing}
 
@@ -118,12 +120,49 @@ and one number per item at most unless the point depends on more.
    reported. It never estimates, interpolates or carries a stale value forward as current.
 4. **The log is dated and short.** An update is one or two sentences on a development, newest first,
    with its sources. A day with no real development adds nothing.
-5. **"Where things stand" changes only when a fact does.** Each line cites its source and its date.
+5. **"At a glance" changes only when a fact does.** Three to five lines, each citing its source and
+   date. The front page's line for the section (`state`) says what the story's lead says.
 6. **What to watch is scheduled and checkable.** A release, a vote, a ruling or an earnings date,
    with its source; past dates are removed.
 7. **Checked before it is posted.** `scripts/check_standing.py` must report no errors: every value
    sourced and dated, no weak or tracking links, no personal wording. A page more than three days
    stale is flagged.
+
+## Narratives {#narratives}
+
+Every Standing Story and thread opens with its story. The editor's standard, in his words: "the
+information creates a narrative and that narrative is adjusted as new information comes in. It
+should be a story with facts to back it up, not organized facts." The record below the story (the
+log, the indicators, the digest items) holds the facts; the story says what they add up to.
+
+1. **A lead that says where things stand.** One or two sentences a reader could stop after and know
+   the state of play and why it matters. A news sentence, never "This page tracks ...".
+2. **A body that runs as one argument.** Each paragraph makes one point and backs it with dated,
+   cited facts, and each leads to the next: this happened, then that, so the question now is this.
+   Start as far back as the story needs; spend most words on the recent turn.
+3. **Open questions.** One to four things the record does not settle, each saying who will settle
+   it and when, where a source says.
+4. **Cause only when a source says so.** Link facts with "because", "so" or "in response" only when
+   a source states the link. Otherwise link them by time ("eleven days later") or contrast ("even
+   so"). Never supply a motive. Views are attributed; where sources disagree, the story says so and
+   cites both.
+5. **Every fact is cited.** Numbered sources, each with its publisher, date, kind (primary,
+   reporting, data or analysis) and how much of it was read. The lead and every paragraph cite at
+   least one. The same source rules apply as everywhere else on the site.
+6. **Revised in place, never appended.** New information goes where it belongs in the arc. It can
+   change the lead, move the story along, answer or raise an open question, or make a sentence
+   untrue, which is then rewritten in the past tense with its dates. A fact that changes nothing
+   stays in the record and out of the story. Older detail is cut when the story runs long; today's
+   turn never is.
+7. **Every revision is noted.** A dated note says how the story changed, in one sentence ("The
+   question is no longer whether it lists but whether the stock holds its IPO price"), not what
+   was added. The page shows the latest notes; the rest stay a click away. A correction still
+   follows the corrections rule below.
+8. **Rewritten whole once a week.** On Sundays each story is reread from the top as a new reader
+   would and rewritten so it reads as one piece, not a pile of patches.
+9. **Checked before it is posted.** `scripts/check_story.py` must report no errors: limits, every
+   reference has a source and every source is cited, no weak hosts, no URLs or dashes in the text,
+   revisions dated and newest first.
 
 ## Dates, updates and corrections {#corrections}
 

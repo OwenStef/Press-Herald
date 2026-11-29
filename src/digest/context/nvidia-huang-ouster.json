@@ -1,111 +1,143 @@
 {
-  "background": [
-    "On Nov 12, Nvidia filed a Form 8-K reporting that its board accepted the resignation of Jen-Hsun Huang as president, chief executive and director, effective immediately [1]. The board named Chief Financial Officer Colette Kress interim CEO and Harvey C. Jones as chair [1]. The filing states no reason [1]. Nvidia said it had \"no reason to believe\" national security or company secrets were compromised, and that its inquiry would examine all available information [5].",
-    "On Nov 17, Nvidia reported third-quarter revenue of $115.8 billion, up 103% from a year ago. [3] Its fourth-quarter outlook is $130.0 billion, plus or minus 3%, and assumes no Data Center compute revenue from China. [3] Board chair Jones said on the earnings call that the board had unanimously accepted the resignation and did not intend to reinstate Huang as CEO. [4]",
-    "A Wall Street Journal report on Nov 17, relayed by InvestmentNews, said the SEC is running a civil investigation that looks in part at whether Nvidia's disclosures misled investors; the WSJ original was not opened. [6] California Attorney General Rob Bonta told Bloomberg Television the same day that \"red flags have been raised\" about possible chip diversion to China and that his office is assessing whether \"the law and facts justify\" action, according to InvestmentNews. [6] Huang and Nvidia's general counsel agreed to answer lawmakers' questions behind closed doors on Dec 1 and 2. [4]"
+  "lead": "Nvidia said on Nov 23 that its board had reinstated CEO Jensen Huang, eleven days after announcing his resignation, and had taken input from senior levels of the US government. An independent investigation, a reported SEC probe and an S&P credit review remain open as of Nov 29. [1, 2, 3, 4]",
+  "body": [
+    "Nvidia disclosed on Nov 12 that its board had accepted Huang's resignation as president, CEO and director, effective immediately, naming CFO Colette Kress interim CEO and Harvey C. Jones chair; the filing gave no reason. [1] Nvidia said it had \"no reason to believe\" national security or company secrets were compromised. [5] On Nov 17 it reported third-quarter revenue of $115.8 billion, up 103% [6]; Jones said the board did not intend to reinstate Huang. [7]",
+    "Outside scrutiny followed. The Wall Street Journal reported that day, as relayed by InvestmentNews and citing people familiar, that the SEC was running a civil investigation partly into whether Nvidia's disclosures misled investors, and California Attorney General Rob Bonta told Bloomberg Television that \"red flags have been raised\" about possible chip diversion to China. [3] After the close on Nov 18, Moody's moved its outlook to stable from positive, 24/7 Wall St. reported. [8]",
+    "The board reversed itself six days after Jones spoke. Its Nov 23 release, filed with the SEC, says it voted unanimously after meeting Huang and taking input from senior levels of the US government, and concluded there was no national security risk; a committee of independent directors with independent counsel will continue its investigation. [2] Nvidia shares rose more than 31% that day, Fortune reported, and Jeremy Roberts of Infotech said the decision suggested the board can \"tolerate this poor judgment.\" [9]"
   ],
-  "where_it_stands": "As of Nov 27, Nvidia's board had reinstated Huang as president, CEO and director on Nov 23, effective immediately, saying it voted unanimously after meeting him and consulting senior US government officials, and had concluded there was no national security risk. [2] A committee of independent directors with independent counsel continues an investigation, which the board says will proceed to conclusion, and the board formed a National Security and Export Control Committee. [2] Kress remains CFO. [2] The Information reported (paywalled; only its summary was read) that S&P Global placed Nvidia on CreditWatch Negative on a Wednesday, citing management and governance risks, which means a downgrade is possible within 90 days; the page shows no date. [7]",
+  "open_questions": [
+    "What the independent directors' investigation will conclude; the filing sets no date. [2]",
+    "What the SEC probe will find; the report rests on the WSJ via InvestmentNews. [3]",
+    "Whether S&P downgrades Nvidia within the 90 days of its CreditWatch review. [4]",
+    "What Huang and Nvidia's general counsel will tell lawmakers in closed sessions on Dec 1 and 2. [7]"
+  ],
   "key_dates": [
     {
       "date": "2026-11-12",
-      "event": "Board accepts Huang's resignation; Colette Kress named interim CEO.",
+      "event": "Board accepts Huang's resignation; Colette Kress named interim CEO",
       "src": 1
     },
     {
       "date": "2026-11-17",
-      "event": "Nvidia reports Q3 revenue of $115.8 billion; board chair says no plan to bring Huang back.",
-      "src": 4
+      "event": "Nvidia reports Q3 revenue of $115.8 billion; board chair says no plan to bring Huang back",
+      "src": 7
     },
     {
       "date": "2026-11-17",
-      "event": "WSJ reports SEC civil probe of Nvidia disclosures.",
-      "src": 6
+      "event": "WSJ reports SEC civil probe of Nvidia disclosures",
+      "src": 3
+    },
+    {
+      "date": "2026-11-18",
+      "event": "Moody's moves Nvidia's outlook to stable from positive",
+      "src": 8
     },
     {
       "date": "2026-11-23",
-      "event": "Board reinstates Huang as president, CEO and director.",
+      "event": "Nvidia announces the board reinstated Huang as president, CEO and director (8-K date of report Nov 22)",
       "src": 2
     },
     {
       "date": "2026-12-01",
-      "event": "Huang and general counsel due to answer lawmakers in closed sessions (Dec 1 and 2).",
-      "src": 4
+      "event": "Huang and the general counsel due to answer lawmakers in closed sessions (Dec 1 and 2)",
+      "src": 7
     }
   ],
-  "open_questions": [
-    "What will the board's independent investigation conclude?",
-    "What is the status and outcome of the SEC civil probe?",
-    "Will S&P downgrade Nvidia within its 90-day CreditWatch window?"
-  ],
   "conflicts": [
-    "Huang's status: on Nov 17 the board chair said the board did not intend to reinstate him [4]; Nvidia's Nov 23 filing says the board reinstated him [2]. The later filing governs.",
-    "Departure date: the 8-K lists Nov 11 as the report date and was signed Nov 12 [1]; news reports date the resignation Nov 12 [4][5]."
+    "Huang's status: on Nov 17 the board chair said the board did not intend to reinstate him [7]; Nvidia's Nov 23 filing says the board reinstated him [2]. The later filing governs.",
+    "Departure date: the 8-K lists Nov 11 as the report date and was signed Nov 12 [1]; news reports date the resignation Nov 12 [7].",
+    "Reinstatement date: the 8-K lists Nov 22 as its date of report and was signed Nov 23, and the company's release is dated Nov 23 [2]."
   ],
   "sources": [
     {
       "n": 1,
-      "title": "Form 8-K: NVIDIA announces CEO transition",
       "publisher": "US Securities and Exchange Commission (NVIDIA filing)",
-      "date": "2026-11-12",
+      "title": "Form 8-K: NVIDIA announces CEO transition",
       "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvda-20261111.htm",
+      "date": "2026-11-12",
       "kind": "primary",
       "read": "full"
     },
     {
       "n": 2,
-      "title": "Form 8-K: NVIDIA press release of Nov 23",
       "publisher": "US Securities and Exchange Commission (NVIDIA filing)",
-      "date": "2026-11-23",
+      "title": "Form 8-K: NVIDIA press release of Nov 23",
       "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm",
+      "date": "2026-11-23",
       "kind": "primary",
       "read": "full"
     },
     {
       "n": 3,
-      "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
-      "publisher": "NVIDIA",
+      "publisher": "InvestmentNews (relaying WSJ and Bloomberg TV reporting)",
+      "title": "Embattled Nvidia faces SEC probe as California attorney general eyes action",
+      "url": "https://www.investmentnews.com/equities/embattled-nvidia-faces-sec-probe-as-california-attorney-general-eyes-action/269054",
       "date": "2026-11-17",
-      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
-      "kind": "primary",
-      "read": "full"
-    },
-    {
-      "n": 4,
-      "title": "Nvidia board says it does not intend to reinstate Jensen Huang as CEO",
-      "publisher": "NPR (via NPR Illinois)",
-      "date": "2026-11-17",
-      "url": "https://www.nprillinois.org/2026-11-17/nvidia-board-says-it-does-not-intend-to-reinstate-jensen-huang-as-ceo",
       "kind": "reporting",
       "read": "full"
     },
     {
+      "n": 4,
+      "publisher": "The Information",
+      "title": "S&P Global puts Nvidia on CreditWatch Negative due to governance risks",
+      "url": "https://www.theinformation.com/briefings/s-p-global-puts-nvidia-creditwatch-negative-due-governance-risks",
+      "date": null,
+      "kind": "reporting",
+      "read": "snippet only"
+    },
+    {
       "n": 5,
-      "title": "Nvidia CEO Jensen Huang resigns after his affair raises national security concerns",
       "publisher": "OPB (NPR member station)",
-      "date": "2026-11-12",
+      "title": "Nvidia CEO Jensen Huang resigns after his affair raises national security concerns",
       "url": "https://www.opb.org/article/2026/11/12/nvidia-ceo-jensen-huang-resigns-after-his-affair-raises-national-security-concerns/",
+      "date": "2026-11-12",
       "kind": "reporting",
       "read": "full"
     },
     {
       "n": 6,
-      "title": "Embattled Nvidia faces SEC probe as California attorney general eyes action",
-      "publisher": "InvestmentNews (relaying WSJ and Bloomberg TV reporting)",
+      "publisher": "NVIDIA",
+      "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
       "date": "2026-11-17",
-      "url": "https://www.investmentnews.com/equities/embattled-nvidia-faces-sec-probe-as-california-attorney-general-eyes-action/269054",
-      "kind": "reporting",
+      "kind": "primary",
       "read": "full"
     },
     {
       "n": 7,
-      "title": "S&P Global puts Nvidia on CreditWatch Negative due to governance risks",
-      "publisher": "The Information",
-      "date": null,
-      "url": "https://www.theinformation.com/briefings/s-p-global-puts-nvidia-creditwatch-negative-due-governance-risks",
+      "publisher": "NPR (via NPR Illinois)",
+      "title": "Nvidia board says it does not intend to reinstate Jensen Huang as CEO",
+      "url": "https://www.nprillinois.org/2026-11-17/nvidia-board-says-it-does-not-intend-to-reinstate-jensen-huang-as-ceo",
+      "date": "2026-11-17",
       "kind": "reporting",
-      "read": "snippet only"
+      "read": "full"
+    },
+    {
+      "n": 8,
+      "publisher": "24/7 Wall St.",
+      "title": "Moody's Says Jensen Huang's Exit Is 'Credit Negative' for Nvidia",
+      "url": "https://247wallst.com/investing/2026/11/19/moodys-says-jensen-huangs-exit-is-credit-negative-for-nvidia/",
+      "date": "2026-11-19",
+      "kind": "reporting",
+      "read": "full"
+    },
+    {
+      "n": 9,
+      "publisher": "Fortune",
+      "title": "Wall Street just put a $1 trillion price on Jensen Huang as Nvidia stock soars 31% after his return as CEO",
+      "url": "https://fortune.com/2026/11/23/wall-street-1-trillion-jensen-huang-nvidia-stock-market-cap/",
+      "date": "2026-11-23",
+      "kind": "reporting",
+      "read": "full"
     }
   ],
-  "note": "The SEC probe and the Bonta comments rest on InvestmentNews relaying the WSJ and Bloomberg TV; those originals were not opened. The S&P CreditWatch item rests on a paywalled Information summary with no date and no rating level. A Moody's outlook change reported by investingLive was removed because the site did not cite Moody's directly. The digest's share-price moves were not found in a source opened. Personal-conduct details are omitted.",
-  "as_of": "2026-11-29"
+  "note": "The SEC probe and the Bonta comments rest on InvestmentNews relaying the WSJ and Bloomberg TV; those originals were not opened. The S&P CreditWatch item rests on a paywalled Information summary with no date and no rating level. The Moody's action rests on 24/7 Wall St.; Moody's own release was not opened. Treasury's export questions, share-price moves other than the Nov 23 jump and Money Stuff commentary were not confirmed. Personal-conduct details are omitted.",
+  "as_of": "2026-11-29",
+  "revised": "2026-11-29",
+  "revisions": [
+    {
+      "date": "2026-11-29",
+      "note": "First written as a narrative; background and where-it-stands folded into the lead and body, with the Moody's outlook and Nov 23 share reaction added."
+    }
+  ]
 }

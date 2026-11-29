@@ -2,7 +2,158 @@
   "key": "san-francisco",
   "title": "San Francisco",
   "dek": "Tracks rents, office space and AI leasing, jobs, city finances, politics and downtown recovery in San Francisco.",
-  "state": "Office vacancy was 24.2% in Q3, AI firms drove about 39% of demand, and the median one-bedroom rent is $4,430.",
+  "state": "AI firms drove about 39% of office demand in Q3, but the Controller says job growth was largely flat over the past year.",
+  "story": {
+    "revised": "2026-11-29",
+    "lead": "Office leasing in San Francisco has picked up on AI demand while jobs have stayed flat. AI firms drove about 39% of office demand in Q3 and vacancy fell to 24.2%, CBRE reported for the Peninsula, while the Controller said job growth was largely flat over the past year. Zumper put the median one-bedroom rent at $4,430. [1, 2, 3]",
+    "body": [
+      "Leasing has been strong. Savills counted 3.9 million square feet leased in Q3, against 2.2 million a year earlier, and 12.1 million year to date. [4] CBRE reported net absorption of positive 138,000 square feet in Q3, after negative 160,000 in Q2, its strongest quarter since Q3 2024, with AI firms about 39% of demand. [1] CBRE's page does not define its boundaries. [1] At a Bisnow event, John Meany of Presidio Bay said vacancy \"down to 28%\" is \"misleading\" because of obsolete stock. [5]",
+      "Named AI leases are part of that. Bisnow reported on Apr 6 that Anthropic cemented a 240,000-square-foot lease on Howard Street. [6] On Nov 17 SFist, citing the San Francisco Chronicle, reported that OpenAI and Jony Ive's hardware venture were leasing 115,000 square feet at 475 Sansome Street. [7] Vacancy tells a split story: CBRE had it 30 basis points below Q2 but 90 above a year earlier, while a Controller slide, citing JLL, was headed office vacancy down 4.5% year over year without giving the underlying rates. [1, 2]",
+      "Rents tell a related story. Zumper's October report put the median one-bedroom rent at $4,430, up 26.2% from a year earlier. [3] Even so, the Controller, using ApartmentList data, said October saw a drop in asking rents of 1.0%, the biggest monthly drop since 2023, and that rapidly rising apartment rents may be peaking. [2]",
+      "Jobs have not followed the leases. The Controller said overall job growth was largely flat over the past year and unemployment had ticked up since the summer, to 4.0%. [2] The EDD put the county rate at 3.7% in October, not seasonally adjusted. [8] Layoffs continue in parallel: PG&E confirmed about 125 Bay Area cuts on Nov 17, mostly at its Oakland workplace per state regulators, and its statement cited affordability. [9]",
+      "On the city's finances, Lurie's budget closed a $643 million deficit and relies on about $696 million of one-time funding over two years. [10] The controller projects a long-term structural deficit above $1 billion by fiscal 2029-30, not yet updated for the new budget. [10] On Nov 3 voters passed the Muni parcel tax with 74.4% and a regional transit measure with 63.2%, results preliminary until Dec 3, which SFMTA says helps avoid service cuts. [11, 12] BART weekday ridership was 223,280 in September, up 14.3% on the year. [13]"
+    ],
+    "open_questions": [
+      "Whether October's 1.0% fall in apartment asking rents is the peak or a pause, set against a 26.2% annual rise in the median one-bedroom. [2, 3]",
+      "Whether AI leasing turns into hiring: job growth was flat, and EDD's November figures are due Dec 18. [2, 8]",
+      "How many Bay Area tech jobs are being cut: California WARN notices are the public record, but no 2026 total was confirmed. [14]",
+      "Which vacancy reading holds: CBRE's rise of 90 basis points on the year or the fall of 4.5% on a Controller slide citing JLL; neither source defines its market clearly. [1, 2]"
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "publisher": "CBRE",
+        "title": "San Francisco Peninsula Office Figures Q3 2026",
+        "url": "https://www.cbre.com/insights/figures/san-francisco-peninsula-office-figures-q3-2026",
+        "date": "2026-10-12",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 2,
+        "publisher": "San Francisco Controller",
+        "title": "Status of the San Francisco Economy 2026 Q3",
+        "url": "https://media.api.sf.gov/documents/Status_of_the_San_Francisco_Economy_2026Q3.pdf",
+        "date": "2026-11-05",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 3,
+        "publisher": "Zumper",
+        "title": "Zumper National Rent Report (October 2026)",
+        "url": "https://www.zumper.com/rent-research/national-rent-report",
+        "date": "2026-10-27",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 4,
+        "publisher": "Savills",
+        "title": "San Francisco office research, Q3 2026",
+        "url": "https://www.savills.com/research_articles/255800/394944-0",
+        "date": "2026-10-01",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 5,
+        "publisher": "Bisnow",
+        "title": "AI surge driving SF office market leasing to strongest totals in decades",
+        "url": "https://bisnow.com/news/san-francisco/office/ai-surge-driving-sf-office-market-leasing-to-strong-totals-in-decades",
+        "date": "2026-10-06",
+        "kind": "reporting",
+        "read": "full"
+      },
+      {
+        "n": 6,
+        "publisher": "Bisnow",
+        "title": "Anthropic Cements 240K SF Lease On Howard Street",
+        "url": "https://www.bisnow.com/news/san-francisco/office/anthropic-cements-240k-sf-lease-howard-street-133989",
+        "date": "2026-04-06",
+        "kind": "reporting",
+        "read": "full"
+      },
+      {
+        "n": 7,
+        "publisher": "SFist",
+        "title": "OpenAI and Jony Ive expand AI hardware venture with huge new FiDi office",
+        "url": "https://sfist.com/2026/11/17/openai-and-jony-ive-expand-ai-hardware-venture-with-huge-new-fidi-office",
+        "date": "2026-11-17",
+        "kind": "reporting",
+        "read": "full"
+      },
+      {
+        "n": 8,
+        "publisher": "California EDD",
+        "title": "California adds 47,100 jobs in October",
+        "url": "https://edd.ca.gov/en/about_edd/news_releases_and_announcements/unemployment-october-2026",
+        "date": "2026-11-20",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 9,
+        "publisher": "ABC30",
+        "title": "PG&E lays off hundreds of CA workers, including 125 in Bay Area, utility confirms",
+        "url": "https://abc30.com/post/pge-layoffs-hundreds-employees-laid-off-california-including-125-workers-bay-area-utility-confirms/20048872/",
+        "date": "2026-11-17",
+        "kind": "reporting",
+        "read": "full"
+      },
+      {
+        "n": 10,
+        "publisher": "The San Francisco Standard",
+        "title": "San Francisco balanced its budget. Does the fiscal crisis remain?",
+        "url": "https://sfstandard.com/2026/08/06/san-francisco-balanced-its-budget-does-fiscal-crisis-remain/",
+        "date": "2026-08-06",
+        "kind": "reporting",
+        "read": "full"
+      },
+      {
+        "n": 11,
+        "publisher": "The San Francisco Standard",
+        "title": "San Francisco election results, November 2026",
+        "url": "https://sfstandard.com/2026/11/03/san-francisco-election-results-november-2026/",
+        "date": "2026-11-04",
+        "kind": "reporting",
+        "read": "full"
+      },
+      {
+        "n": 12,
+        "publisher": "SFMTA",
+        "title": "The Bay Area Chooses Transit as Funding Measures Pass",
+        "url": "https://www.sfmta.com/index%2ephp/blog/bay-area-chooses-transit-funding-measures-pass",
+        "date": "2026-11-04",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 13,
+        "publisher": "BART",
+        "title": "September 2026 Monthly Ridership Snapshot",
+        "url": "https://www.bart.gov/sites/default/files/2026-10/202609%20Monthly%20Ridership%20Snapshot.pdf",
+        "date": "2026-10-01",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 14,
+        "publisher": "California Employment Development Department",
+        "title": "Layoff Services: WARN",
+        "url": "https://edd.ca.gov/en/jobs_and_training/layoff_services_warn",
+        "date": null,
+        "kind": "primary",
+        "read": "full"
+      }
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-29",
+        "note": "First written as a narrative."
+      }
+    ]
+  },
   "explainer": {
     "what": [
       {

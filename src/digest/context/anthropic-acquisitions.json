@@ -1,0 +1,65 @@
+{
+  "lead": "Anthropic disclosed two deals in October: it licensed Opaque Systems' confidential-AI technology and took on part of its team, and it bought Mithril Medicine, a one-person company working on two rare forms of muscular dystrophy. [1, 2]",
+  "body": [
+    "Constellation Research reported on Oct 13 that Anthropic would license Opaque Systems and bring on some of its team in an acquihire; terms were not disclosed. [1] Opaque CEO Aaron Fulkerson called it \"a new agreement with Anthropic that carries OPAQUE's work forward.\" [1] SecurityWeek called it an acquisition and said Opaque's website says its team is joining Anthropic while Opaque Systems winds down; it did not say what that means for customers. [3]",
+    "Anthropic's own post, published Oct 27, says it acquired Mithril Medicine, founded by Cody Tranbarger to develop treatments for two rare forms of muscular dystrophy. [2] Tranbarger used Claude to organize contracts, logistics and experiments with 11 external labs, and took one possible treatment for one form from idea to promising results in mice in under 18 months. He now works at Anthropic. [2] The post gives no acquisition date or price.",
+    "The post says Anthropic has begun its own drug discovery work, including programs for rare childhood forms of muscular dystrophy, and names six partners, among them BigHat Biosciences and Bristol Myers Squibb. The post says a drug could be ready for human trials as soon as late 2028 if Mithril's candidates continue to hold up. [2]"
+  ],
+  "open_questions": [
+    "What Anthropic paid for either deal and what happens to Opaque's customers; neither source says. [1, 3]",
+    "Whether Mithril's candidates continue to hold up, which the post ties to its late 2028 human-trials estimate. [2]"
+  ],
+  "key_dates": [
+    {
+      "date": "2026-10-13",
+      "event": "Constellation Research reports Anthropic's licensing and hiring deal with Opaque Systems.",
+      "src": 1
+    },
+    {
+      "date": "2026-10-27",
+      "event": "Anthropic publishes its post on Mithril Medicine and its drug discovery work.",
+      "src": 2
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "publisher": "Constellation Research",
+      "title": "Anthropic licenses, releases Opaque in acquihire",
+      "url": "https://constellationr.com/insights/news/anthropic-licenses-releases-opaque-acquihire",
+      "date": "2026-10-13",
+      "kind": "reporting",
+      "read": "full"
+    },
+    {
+      "n": 2,
+      "publisher": "Anthropic",
+      "title": "Early progress on accelerating drug development with Claude",
+      "url": "https://www.anthropic.com/research/early-progress-drug-development",
+      "date": "2026-10-27",
+      "kind": "primary",
+      "read": "full"
+    },
+    {
+      "n": 3,
+      "publisher": "SecurityWeek",
+      "title": "Anthropic acquires confidential AI startup Opaque Systems",
+      "url": "https://securityweek.com/anthropic-acquires-confidential-ai-startup-opaque-systems",
+      "date": null,
+      "kind": "reporting",
+      "read": "full"
+    }
+  ],
+  "conflicts": [
+    "Opaque deal: Constellation Research describes a license plus hiring some staff [1]; SecurityWeek describes an acquisition with the team joining and Opaque winding down [3]."
+  ],
+  "note": "The Information items that said Anthropic hired Opaque's CEO and CTO could not be opened, so no hires are named here. The date of the Mithril acquisition and Opaque's own announcement were not found.",
+  "as_of": "2026-11-29",
+  "revised": "2026-11-29",
+  "revisions": [
+    {
+      "date": "2026-11-29",
+      "note": "First written as a narrative."
+    }
+  ]
+}

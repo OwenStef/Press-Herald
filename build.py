@@ -626,17 +626,35 @@ def load_story_context(folder: Path, stories: dict) -> None:
         for s in srcs.values():
             if not str(s.get("url", "")).startswith("https://") or BAD_LINK.search(s["url"]):
                 sys.exit(f"context/{path.name}: source {s['n']} needs a clean https link")
-        text = " ".join(c.get("background", []) + [c.get("where_it_stands", "")] + c.get("conflicts", []) + c.get("open_questions", []))
-        for grp in re.findall(r"\[([\d,\s]+)\]", text):
-            for n in re.findall(r"\d+", grp):
-                if int(n) not in srcs:
-                    sys.exit(f"context/{path.name}: cites [{n}] but has no source {n}")
-        for d in c.get("key_dates", []):
-            if d.get("src") not in srcs:
-                sys.exit(f"context/{path.name}: key date {d.get('date')} cites a missing source")
-        if not c.get("as_of"):
-            sys.exit(f"context/{path.name}: needs 'as_of'")
+        check_story_refs(c, f"context/{path.name}")
+        if not (c.get("revised") or c.get("as_of")):
+            sys.exit(f"context/{path.name}: needs 'revised'")
         stories[key]["context"] = c
+
+
+def check_story_refs(c: dict, where: str) -> None:
+    """A running narrative (a thread's story file, or a Standing Story's "story"): every [n] names a
+    listed source and every source has a clean link. Style and length: scripts/check_story.py."""
+    srcs = {x.get("n"): x for x in c.get("sources", [])}
+    for x in srcs.values():
+        if not str(x.get("url", "")).startswith("https://") or BAD_LINK.search(x["url"]):
+            sys.exit(f"{where}: source {x.get('n')} needs a clean https link")
+    text = " ".join([c.get("lead", ""), c.get("where_it_stands", "")] + c.get("body", []) + c.get("background", [])
+                    + c.get("conflicts", []) + c.get("open_questions", []))
+    if URL_IN_TEXT.search(text):
+        sys.exit(f"{where}: no links in the story text; cite a numbered source instead")
+    for grp in re.findall(r"\[([\d,\s]+)\]", text):
+        for n in re.findall(r"\d+", grp):
+            if int(n) not in srcs:
+                sys.exit(f"{where}: cites [{n}] but has no source {n}")
+    for d in c.get("key_dates", []):
+        if d.get("src") not in srcs:
+            sys.exit(f"{where}: key date {d.get('date')} cites a missing source")
+    if c.get("lead") is not None:
+        if not c.get("body"):
+            sys.exit(f"{where}: a story with a lead needs a body")
+        if not c.get("revisions"):
+            sys.exit(f"{where}: a story needs at least one entry in 'revisions'")
 
 
 def cited(text: str, key: str) -> str:
@@ -647,7 +665,59 @@ def cited(text: str, key: str) -> str:
     return re.sub(r"\[([\d,\s]+)\]", one, esc(text))
 
 
+def numbered_sources(key: str, sources: list[dict], heading: str) -> str:
+    if not sources:
+        return ""
+    return (f'<section class="sources"><h2 class="label">{esc(heading)}</h2><ol>' + "".join(
+        f'<li id="{key}-s{x["n"]}">{esc(x.get("publisher", ""))}, '
+        f'{ext(x["url"], esc(x.get("title") or host(x["url"])))}'
+        + (f', {esc(long_date(dt.date.fromisoformat(x["date"])))}' if x.get("date") else "")
+        + (" (primary document)" if x.get("kind") == "primary" else "")
+        + (" (seen as a search result only)" if x.get("read") in ("snippet only", "search result only") else "")
+        + "</li>" for x in sources) + "</ol></section>")
+
+
+def narrative_html(key: str, s: dict) -> str:
+    """The running narrative: lead, body, what is still unknown, and how the story has changed."""
+    rev = s.get("revised") or s.get("as_of")
+    meta = f'<span class="meta">Revised {esc(long_date(dt.date.fromisoformat(rev)))}</span>' if rev else ""
+    body = "".join(f"<p>{cited(p, key)}</p>" for p in s.get("body", []))
+    oq = ""
+    if s.get("open_questions"):
+        oq = ('<section class="narr-open"><h3 class="label">What we don\'t know yet</h3><ul>'
+              + "".join(f"<li>{cited(q, key)}</li>" for q in s["open_questions"]) + "</ul></section>")
+    revs = s.get("revisions", [])
+
+    def rev_li(r: dict) -> str:
+        return (f'<li><span class="when">{esc(short_date(dt.date.fromisoformat(r["date"])))}</span>'
+                f'<span>{esc(r["note"])}</span></li>')
+    changes = ""
+    if revs:
+        more = ""
+        if len(revs) > 3:
+            more = (f'<details><summary>{len(revs) - 3} earlier change{"s" if len(revs) > 4 else ""}</summary>'
+                    f'<ol>{"".join(rev_li(r) for r in revs[3:])}</ol></details>')
+        changes = (f'<section class="narr-revs"><h3 class="label">How this story has changed</h3>'
+                   f'<ol>{"".join(rev_li(r) for r in revs[:3])}</ol>{more}</section>')
+    return (f'<section class="narrative" aria-labelledby="{key}-story-h">'
+            f'<div class="narr-head"><h2 class="label big" id="{key}-story-h">The story so far</h2>{meta}</div>'
+            f'<p class="narr-lead">{cited(s["lead"], key)}</p>{body}{oq}{changes}</section>')
+
+
 def story_context_html(key: str, c: dict) -> tuple[str, str]:
+    if c.get("lead"):
+        dates = ""
+        if c.get("key_dates"):
+            dates = '<section class="key-dates"><h2 class="label">Key dates</h2><ol>' + "".join(
+                f'<li><span class="when">{esc(short_date(dt.date.fromisoformat(d["date"])))}</span>'
+                f'<span>{esc(d["event"])}<sup class="cite"><a href="#{key}-s{d["src"]}">{d["src"]}</a></sup></span></li>'
+                for d in c["key_dates"]) + "</ol></section>"
+        conf = ""
+        if c.get("conflicts"):
+            conf = ('<aside class="callout"><span class="label accent">Sources disagree</span><ul>'
+                    + "".join(f"<li>{cited(x, key)}</li>" for x in c["conflicts"]) + "</ul></aside>")
+        note = f'<p class="meta narr-note">{esc(c["note"])}</p>' if c.get("note") else ""
+        return narrative_html(key, c) + note + conf + dates, numbered_sources(key, c.get("sources", []), "Sources for the story")
     bg = "".join(f"<p>{cited(p, key)}</p>" for p in c.get("background", []))
     stands = ""
     if c.get("where_it_stands"):
@@ -864,7 +934,9 @@ def story_page(key: str, stories: dict, uses: dict, dives: list[dict], links: Li
                  f'<p>Different issues gave these numbers differently. Check the linked sources before relying on one.</p>'
                  f'<ul>{lis}</ul></aside>')
     kicker = f'{sec_link(sec, links)} › Thread' if sec else "Thread"
-    so_far = f'<p class="so-far-line"><strong>So far:</strong> {esc(s["so_far"])}</p>' if s.get("so_far") else ""
+    has_story = bool(s.get("context", {}).get("lead"))
+    so_far = (f'<p class="so-far-line"><strong>So far:</strong> {esc(s["so_far"])}</p>'
+              if s.get("so_far") and not has_story else "")
     part = ""
     if sec and sec in CTX["standing"]:
         state = f" {esc(sec_state(sec))}" if sec_state(sec) else ""
@@ -875,7 +947,7 @@ def story_page(key: str, stories: dict, uses: dict, dives: list[dict], links: Li
   <header class="dive-head"><span class="label accent">{kicker}</span>
     <h1>{esc(s["title"])}</h1><p class="dek">{esc(s.get("dek", ""))}</p>{so_far}{part}
     <div class="byline"><span>{len(uses.get(key, []))} items in the digest</span></div></header>
-  <div class="issue-body">{ctx}{dive}<h2 class="label story-line-h">Every item in the digest, oldest first</h2><ol class="story-line">{rows}</ol>{ctx_srcs}</div>
+  <div class="issue-body">{ctx}{dive}<h2 class="label story-line-h">The record: every item in the digest, oldest first</h2><ol class="story-line">{rows}</ol>{ctx_srcs}</div>
 </article>
 {site_footer(links)}"""
 
@@ -939,6 +1011,10 @@ def load_standing() -> list[dict]:
                         if not re.fullmatch(r"\d{4}(-\d{2}(-\d{2})?)?", str(e.get("date", ""))):
                             sys.exit(f"standing/{path.name}: explainer.how date must be YYYY, YYYY-MM or YYYY-MM-DD")
                         partial_date(e["date"])
+        if st.get("story") is not None:
+            if not isinstance(st["story"], dict) or not st["story"].get("lead"):
+                sys.exit(f"standing/{path.name}: 'story' must be an object with a lead, body and sources")
+            check_story_refs(st["story"], f"standing/{path.name} story")
         st["updates"].sort(key=lambda u: u["date"], reverse=True)
         out.append(st)
     rank = {k: n for n, k in enumerate(STANDING_ORDER)}
@@ -1072,6 +1148,22 @@ def standing_page(st: dict, all_st: list[dict], issues: list[dict], links: Links
             f'<span class="meta">{esc(short_date(d["date"]))} · {d["minutes"]} min</span></li>' for d in mine)
         lr_html = f'<section class="rail-block"><h2 class="label">Long reads</h2><ul class="rail-items">{lis}</ul></section>'
     feed = standing_feed(st, issues, links, stories)
+    story = st.get("story")
+    if story:
+        lead_block = narrative_html(key, story)
+        glance = f'<section class="top glance"><h2 class="label">At a glance</h2><ul class="top-list">{summ}</ul></section>'
+        how = (st.get("explainer") or {}).get("how") or []
+        key_dates = ""
+        if how:
+            lis = "".join(
+                f'<li><span class="when">{esc(partial_date(h["date"]))}</span>'
+                f'<div>{esc(h["text"])}{src_links(h.get("sources", []))}</div></li>' for h in how)
+            key_dates = f'<section class="rail-block"><h2 class="label">Key dates</h2><ol class="key-dates how-list">{lis}</ol></section>'
+        story_srcs = numbered_sources(key, story.get("sources", []), "Sources for the story")
+    else:
+        lead_block = explainer_html(st)
+        glance = f'<section class="top"><h2 class="label">Where things stand</h2><ul class="top-list">{summ}</ul></section>'
+        key_dates, story_srcs = "", ""
     return f"""
 {site_header(links, key)}
 <article class="issue standing">
@@ -1081,19 +1173,20 @@ def standing_page(st: dict, all_st: list[dict], issues: list[dict], links: Links
     <span>{len(threads)} thread{"s" if len(threads) != 1 else ""}</span>
     <span>{len(mine)} long read{"s" if len(mine) != 1 else ""}</span></div></header>
   <div class="issue-body">
-    {explainer_html(st)}
-    <section class="top"><h2 class="label">Where things stand</h2><ul class="top-list">{summ}</ul></section>
+    {lead_block}
+    {glance}
     {numbers}
     <div class="standing-cols">
       <div class="standing-main">
         {feed}
-        <section class="updates"><h2 class="label">What changed, newest first</h2><ol class="key-dates up-list">{ups}</ol></section>
+        <section class="updates"><h2 class="label">The record: what changed, newest first</h2><ol class="key-dates up-list">{ups}</ol></section>
       </div>
-      <aside class="standing-rail">{thread_html}{lr_html}{watch}</aside>
+      <aside class="standing-rail">{thread_html}{lr_html}{watch}{key_dates}</aside>
     </div>
     {gaps}
     <p class="about">Every figure carries its own date and source. Where a figure has no free public source, the
       page says so rather than estimate it.</p>
+    {story_srcs}
   </div>
 </article>
 {site_footer(links, f"{len(all_st)} standing stories")}"""
