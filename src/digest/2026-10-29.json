@@ -1,0 +1,152 @@
+{
+  "date": "2026-10-29",
+  "edition": "",
+  "headline": "Anthropic's IPO filing shows $16.3B revenue and an $80.7B loss",
+  "top": [
+    "Front, a San Francisco AI customer-service company, announced layoffs.",
+    "Plato raised a Series A, and Vera Health and Tractian also raised rounds.",
+    "House Democrats asked AI labs to report misalignment incidents within 48 hours. It is a request, not a law."
+  ],
+  "sections": [
+    {
+      "lane": "startups",
+      "items": [
+        {
+          "headline": "Plato raises $16M Series A for simulated workplaces where AI agents train",
+          "url": "https://thenextweb.com/news/plato-16m-series-a-simulated-workplaces-ai-agents",
+          "source": "The Next Web",
+          "read": "headline",
+          "summary": "The startup was founded in 2025. Nava Ventures led the round, with Gradient Ventures and Mustafa Suleyman. It has raised $19M in total.",
+          "deeper": null
+        },
+        {
+          "headline": "Front, a San Francisco AI customer-service company, announces layoffs",
+          "url": "https://kron4.com/news/technology-ai/ceo-of-san-francisco-ai-company-announces-job-cuts-on-linkedin",
+          "source": "KRON4",
+          "read": "full",
+          "summary": "CEO Dan O'Connell announced the cuts in a LinkedIn post on Oct 27. The number of jobs was not disclosed.",
+          "deeper": null
+        },
+        {
+          "headline": "DoorDash agrees to buy Instacart for $17B in cash and stock",
+          "url": null,
+          "source": "DealBook (NYT)",
+          "read": "full",
+          "summary": "The price is an 11% premium over Instacart's prior close. The sources say nothing about layoffs or hiring.",
+          "deeper": {
+            "label": "Instacart had talked to DoorDash after Uber walked away",
+            "url": "https://techcrunch.com/2026/10/24/instacart-reportedly-discussed-selling-itself-with-doordash-and-uber/"
+          },
+          "story": "instacart-doordash"
+        }
+      ]
+    },
+    {
+      "lane": "overlooked",
+      "items": [
+        {
+          "headline": "Vera Health raises $28.5M Series A for clinical AI search",
+          "url": "https://mobihealthnews.com/news/vera-health-has-secured-285m-clinical-ai-search-platform",
+          "source": "MobiHealthNews",
+          "read": "headline",
+          "summary": "The company makes a search tool for clinicians. Threshold Ventures led, with Mantis VC and SV Angel. It has raised about $32M in total.",
+          "deeper": null
+        },
+        {
+          "headline": "Tractian raises $130M Series D at $1.4B for physical AI in factories",
+          "url": "https://tractian.com/en/tractian-happened-series-d",
+          "source": "Inside/VC",
+          "read": "headline",
+          "summary": "Sapphire and M&G led the round. Tractian has more than $100M in annual recurring revenue (ARR).",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "House Democrats ask AI labs to report incidents within 48 hours",
+          "url": "https://democrats-science.house.gov/news/press-releases/house-democratic-committee-leaders-request-frontier-ai-companies-report-misalignment-and-safety-incidents-to-congress-within-48-hours",
+          "source": "House Science Committee Democrats",
+          "read": "headline",
+          "summary": "The letter goes to Anthropic, Google, Meta, OpenAI and SpaceX AI. It asks for past incidents by Nov 11. It is a request, not a law, and a first push to make labs disclose incidents.",
+          "deeper": null,
+          "story": "congress-ai-bills"
+        },
+        {
+          "headline": "DOJ reportedly scrutinizing Nvidia's roughly $13B Hugging Face deal",
+          "url": null,
+          "source": "DealBook (NYT, citing Reuters)",
+          "read": "full",
+          "summary": "Unnamed sources say the Justice Department asked how the deal affects AI competition. It reportedly also examined Nvidia's Groq acquisition, even as Trump embraces Nvidia.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "markets",
+      "items": [
+        {
+          "headline": "Anthropic's S-1: $16.3B revenue in H1 2026, $80.7B loss",
+          "url": "https://tomtunguz.com/anthropics-s1-grew-eleven-fold/",
+          "source": "Inside/VC with Money Stuff",
+          "read": "full",
+          "summary": "The S-1 is the IPO filing. Columnist Matt Levine says the GAAP loss is mostly accounting, not cash. Anthropic could IPO as soon as November.",
+          "deeper": {
+            "label": "Money Stuff on the S-1",
+            "url": "https://www.bloomberg.com/opinion/newsletters/2026-10-28/not-your-keys-not-your-dat"
+          },
+          "story": "anthropic-financials"
+        }
+      ]
+    },
+    {
+      "lane": "events",
+      "items": [
+        {
+          "headline": "San Francisco Tech & AI Social, Wed Nov 4",
+          "url": "https://www.eventbrite.com/e/san-francisco-tech-ai-social-tickets-2003262049717",
+          "source": "Eventbrite",
+          "read": "full",
+          "summary": "General networking event for local technologists, 5-10 PM at Bella in San Francisco. It is ticketed; the listing does not give the cost.",
+          "deeper": null
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "The Fed held rates at 3.75-4.00% on a 10-2 vote; two dissenters wanted a hike. Alphabet fell about 10% after hours on earnings.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-oct-29-082000374.html"
+    },
+    {
+      "text": "Microsoft is offering voluntary exit packages to about 60,000 employees, 27% of staff.",
+      "url": "https://blogs.microsoft.com/blog/2026/10/26/introducing-a-voluntary-exit-offer/"
+    },
+    {
+      "text": "Meta is raising $95B in equity for its AI build-out, with Nvidia ($3B) and AMD ($1B) investing.",
+      "url": "https://www.cnbc.com/2026/10/27/nvidia-invest-meta.html"
+    }
+  ],
+  "learn": {
+    "title": "Mark-to-market accounting",
+    "paragraphs": [
+      "Mark-to-market means a company restates some items at today's value, not the value when they were created. Anthropic's S-1 shows why it matters. The company owes investors convertible notes (loans that can turn into shares) and preferred stock (shares with special rights).",
+      "When Anthropic's own value rises, those claims are worth more, so the company books a bigger liability. That hits the income statement as a loss, though no cash left. Levine says about $80B of the loss is this repricing. GAAP is the standard set of US accounting rules.",
+      "Two questions help: how much real cash moved, and how much is paper repricing? That is why companies publish \"adjusted\" profit, which strips out items like this. Critics question it because management chooses what to remove. Both numbers are worth reading side by side."
+    ],
+    "primer": {
+      "label": "Mark-to-market accounting (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mark-to-market_accounting"
+    }
+  },
+  "sources_read": [
+    "Inside/VC",
+    "The Information",
+    "Money Stuff",
+    "DealBook",
+    "California Today",
+    "web search"
+  ]
+}

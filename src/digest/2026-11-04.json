@@ -1,0 +1,147 @@
+{
+  "date": "2026-11-04",
+  "edition": "",
+  "headline": "Investors want Anthropic's IPO priced below $2 trillion",
+  "top": [
+    "Salesforce has spent or committed more than $25B on eight acquisitions in a year, including Cresta and Listen Labs.",
+    "Dulo, Sebastian Thrun's new AI engineering startup, raised $130M.",
+    "Investors want Anthropic's IPO priced below the $2T floated."
+  ],
+  "sections": [
+    {
+      "lane": "startups",
+      "items": [
+        {
+          "headline": "Salesforce has spent or committed $25B+ on eight acquisitions in a year",
+          "url": null,
+          "source": "The Information, The Briefing",
+          "read": "full",
+          "summary": "Cresta and Listen Labs are both on the list of deals.",
+          "deeper": null
+        },
+        {
+          "headline": "Datadog offers about $4B for security startup Upwind",
+          "url": null,
+          "source": "The Information, Startup News",
+          "read": "headline",
+          "summary": "Applied Intuition is also fielding offers at a $30B valuation. The piece is paywalled.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "events",
+      "items": [
+        {
+          "headline": "The Information and NYSE host an IPO panel on Nov 10",
+          "url": "https://www.theinformation.com/events/the-long-road-to-an-ipo",
+          "source": "The Information",
+          "read": "full",
+          "summary": "Tue Nov 10, 2026, 5:30pm PT, at The Howard, 661 Howard St, San Francisco. It is a cocktail reception and panel for people preparing IPOs in 18-24 months; invites by request. Cost not stated.",
+          "deeper": null
+        },
+        {
+          "headline": "AI Horizons Forum, Dec 12-13 in San Francisco",
+          "url": "https://www.aihorizonsforum.org/",
+          "source": "Web search",
+          "read": "headline",
+          "summary": "It is built for people working full-time on good AI futures across technical research, governance and field-building. Dec 12-13, 2026, at the San Francisco Marriott Marquis. Cost not stated.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "overlooked",
+      "items": [
+        {
+          "headline": "Retired 747 jet engines are becoming data-center generators",
+          "url": null,
+          "source": "NYT Climate Forward",
+          "read": "full",
+          "summary": "The generators emit more pollution than gas turbines. It shows how data-center power demand is pushing into unlikely equipment.",
+          "deeper": null
+        },
+        {
+          "headline": "Health AI startups raised $332.5M in eight big rounds since October",
+          "url": "https://fourweekmba.com/ai-8-health-ai-rounds-took-332-5m-since-october-openai-in-1/",
+          "source": "FourWeekMBA",
+          "read": "headline",
+          "summary": "Coherence Neuro's $45M seed included the OpenAI Startup Fund. Money is flowing into health AI.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "20+ states have governor candidates backing data-center moratoria",
+          "url": null,
+          "source": "The Information, The Briefing",
+          "read": "full",
+          "summary": "Data-center limits are now a campaign issue. PACs linked to Anthropic and to OpenAI president Greg Brockman reportedly put over $4M behind Byron Donalds in Florida.",
+          "deeper": null,
+          "story": "data-center-backlash"
+        },
+        {
+          "headline": "AI stocks fell after Democratic midterm wins on regulation fears",
+          "url": "https://abc.net.au/news/2026-11-04/asx-markets-business-live-news-nov-4/107343406",
+          "source": "NYT DealBook, ABC Australia",
+          "read": "headline",
+          "summary": "Markets are pricing stricter AI regulation. Japan's Nikkei hit a three-month low on the same worry, per ABC Australia.",
+          "deeper": null,
+          "story": "midterms-ai-regulation"
+        }
+      ]
+    },
+    {
+      "lane": "markets",
+      "items": [
+        {
+          "headline": "Investors want Anthropic's IPO priced near $1.5-1.6T, not $2T",
+          "url": "https://www.bloomberg.com/opinion/newsletters/2026-11-03/how-much-should-anthropic-pop",
+          "source": "Money Stuff (Bloomberg), citing WSJ",
+          "read": "full",
+          "summary": "WSJ reports institutions want a lower price to leave room for a first-day pop. OpenAI reportedly raised less than half its $30B target.",
+          "deeper": null,
+          "story": "anthropic-ipo"
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "Disney reportedly plans thousands of layoffs (Bloomberg via Money Stuff, headline only).",
+      "url": null
+    },
+    {
+      "text": "Binance says its $6.3B hack used fake job interviews with a fake \"assignment\" repo.",
+      "url": "https://www.bloomberg.com/opinion/newsletters/2026-11-03/how-much-should-anthropic-pop"
+    },
+    {
+      "text": "California's Prop 40 billionaire wealth tax appears to face defeat (NYT DealBook, headline only).",
+      "url": null
+    }
+  ],
+  "learn": {
+    "title": "Perpetual futures",
+    "paragraphs": [
+      "Perpetual futures, or perps, are contracts that let traders bet on an asset's price without owning it. Unlike ordinary futures, they have no expiry date. A trader can hold one as long as they like.",
+      "Without an expiry, something must keep the contract price near the asset's real price, called the spot price. That job falls to the funding rate, a payment passed between traders. When the rate is positive, traders betting on a rise (longs) pay traders betting on a fall (shorts). It is typically settled every 8 hours.",
+      "If the perp trades above spot, the payment makes holding it costlier and pushes the price back down. Negative rates work the other way.",
+      "This ties to the Anthropic IPO story above. Money Stuff says Hyperliquid's pre-IPO perps price Anthropic near $1.8T. The US Commodity Futures Trading Commission has approved perpetual futures on US stocks."
+    ],
+    "primer": {
+      "label": "Kraken on funding rates",
+      "url": "https://blog.kraken.com/product/quick-primer-on-funding-rates"
+    }
+  },
+  "sources_read": [
+    "Money Stuff",
+    "The Information",
+    "NYT Climate Forward",
+    "California Today",
+    "DealBook",
+    "web search"
+  ]
+}

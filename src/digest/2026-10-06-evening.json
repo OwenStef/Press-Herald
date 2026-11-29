@@ -1,0 +1,106 @@
+{
+  "date": "2026-10-06",
+  "edition": "Evening",
+  "headline": "Tech firms testify to New York City Council on AI risk",
+  "top": [],
+  "sections": [
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "Anthropic, OpenAI, Google and Meta testify under oath to the NYC Council on AI risk",
+          "url": "https://www.cnbc.com/2026/10/05/anthropic-openai-google-meta-execs-testify-nyc-council-ai-hearing.html",
+          "source": "CNBC, Route Fifty",
+          "read": "full",
+          "summary": "The full 51-member Council called the hearing after an Anthropic researcher resigned warning of catastrophic risk. Most companies agreed to attend only under threat of subpoena.",
+          "deeper": {
+            "label": "Route Fifty on why the Council summoned them",
+            "url": "https://www.route-fifty.com/artificial-intelligence/2026/09/nyc-council-summons-open-ai-and-anthropic-ai-hearing/416017/"
+          }
+        },
+        {
+          "headline": "Trump names DNI Jay Clayton AI czar to lead a \"Super Intelligence Force\"",
+          "url": "https://www.npr.org/2026/10/04/nx-s1-5990781/jay-clayton-ai-czar-trump",
+          "source": "NPR, Axios",
+          "read": "full",
+          "summary": "Clayton keeps his intelligence job and opposes calls to pause AI development. The task force has 120 days to report on risks and the federal role.",
+          "deeper": {
+            "label": "Axios on how the pick came together",
+            "url": "https://axios.com/2026/10/02/trump-new-ai-czar-jay-clayton-dni"
+          },
+          "story": "white-house-ai"
+        },
+        {
+          "headline": "Anthropic's IPO prospectus reportedly lists \"existential risks to humanity\" as a risk factor",
+          "url": "https://bloom.bg/4yaJZun",
+          "source": "Bloomberg Money Stuff",
+          "read": "full",
+          "summary": "Matt Levine notes what disclosure means if the risk comes true. The column also links to reports of a record $60bn chip financing for Broadcom and Anthropic, and OpenAI talks to raise $30bn.",
+          "deeper": {
+            "label": "$60bn chip deal",
+            "url": "https://bloom.bg/4rZz6tJ"
+          },
+          "story": "ai-risk-disclosures"
+        }
+      ]
+    },
+    {
+      "lane": "markets",
+      "items": [
+        {
+          "headline": "10-year Treasury yield hit its highest since 2002 on Monday, then eased Tuesday",
+          "url": "https://www.cnbc.com/2026/10/05/treasury-yields-bonds-fed-rates.html",
+          "source": "CNBC",
+          "read": "full",
+          "summary": "Yields rose even though a weak September jobs report (29,000 jobs against 90,000 expected) cut the odds of an October rate hike. Markets put about 80% on a hold.",
+          "deeper": {
+            "label": "Tuesday's update",
+            "url": "https://www.cnbc.com/2026/10/06/treasury-yields-fed-fomc-minutes.html"
+          },
+          "story": "rates-and-fed"
+        },
+        {
+          "headline": "Treasury futures might \"switch,\" and that could push long rates higher",
+          "url": "https://bloom.bg/4yaJZun",
+          "source": "Bloomberg Money Stuff",
+          "read": "full",
+          "summary": "Bond futures behave differently once 30-year yields pass 6%, and they are close. A switch could force funds to rebalance at once, which could push long rates higher.",
+          "deeper": {
+            "label": "Bloomberg's scenario analysis",
+            "url": "https://bloom.bg/4rMHaOg"
+          },
+          "story": "rates-and-fed"
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "What the data center boom looks like from the sky (NYT Climate Forward, visual piece).",
+      "url": null
+    },
+    {
+      "text": "EA bondholders allege a $1.4bn default after the $55bn buyout; rising rates, not credit, did most of the damage.",
+      "url": "https://bloom.bg/4jGXBtw"
+    }
+  ],
+  "learn": {
+    "title": "Why a 5.3% Treasury yield shapes startup hiring",
+    "paragraphs": [
+      "The 10-year Treasury yield is what the US government pays to borrow for ten years. Investors treat it as the \"risk-free\" return: money earned with almost no risk. Every riskier investment is priced against it.",
+      "A startup is valued on profits it expects years from now. To compare future money with money today, investors discount it: a dollar in 2032 is worth less than a dollar now, and the higher the risk-free rate, the less it is worth. So when the 10-year rises from 4% to 5.3%, the same future profits justify a lower valuation today. Investors write smaller checks or demand more ownership, and companies stretch their cash by hiring fewer people and asking for more experience.",
+      "That is why a bond-market story helps explain why entry-level startup roles are scarce."
+    ],
+    "primer": {
+      "label": "Investopedia on Treasury yields",
+      "url": "https://www.investopedia.com/terms/t/treasury-yield.asp"
+    }
+  },
+  "sources_read": [
+    "Bloomberg Money Stuff",
+    "NYT Climate Forward",
+    "NYT For You",
+    "Bloomberg \"10 companies to watch\"",
+    "NYT editor's picks"
+  ]
+}

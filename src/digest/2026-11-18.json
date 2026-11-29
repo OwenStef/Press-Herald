@@ -1,0 +1,146 @@
+{
+  "date": "2026-11-18",
+  "edition": "",
+  "headline": "Anthropic expected to price IPO above $1.4 trillion",
+  "top": [
+    "Anthropic is expected to price its IPO late today at a valuation above $1.4 trillion.",
+    "Qualcomm and PG&E filed California layoff notices, and both cut Bay Area jobs.",
+    "Geoffrey Hinton speaks in San Francisco on Nov 19. It is free, and registration closes that day."
+  ],
+  "sections": [
+    {
+      "lane": "startups",
+      "items": [
+        {
+          "headline": "Anthropic expected to price IPO above $1.4 trillion",
+          "url": "https://www.theinformation.com/briefings/anthropic-expected-price-1-4-trillion-valuation",
+          "source": "The Information",
+          "read": "full",
+          "summary": "Demand is at least six times the shares available. Pricing is expected late Wednesday, and a public listing is also a funding event.",
+          "deeper": null,
+          "story": "anthropic-ipo"
+        },
+        {
+          "headline": "Qualcomm and PG&E file California layoff notices",
+          "url": "https://sfchronicle.com/tech/article/qualcomm-layoffs-california-22536085.php",
+          "source": "SF Chronicle",
+          "read": "headline",
+          "summary": "Both companies are cutting jobs in the Bay Area. PG&E alone lists 125 there.",
+          "deeper": {
+            "label": "the PG&E story",
+            "url": "https://www.sfchronicle.com/california/article/pge-layoffs-bay-area-22536035.php"
+          },
+          "story": "bay-area-layoffs"
+        }
+      ]
+    },
+    {
+      "lane": "events",
+      "items": [
+        {
+          "headline": "Geoffrey Hinton talks on AI existential risk in San Francisco",
+          "url": "https://aisafety.com/events",
+          "source": "aisafety.com listing",
+          "read": "full",
+          "summary": "Thursday, Nov 19, free; register by Nov 19. Keynote and Q&A, then a panel with Buck Shlegeris, Daniel Kokotajlo and Malo Bourgon. The venue is not confirmed.",
+          "deeper": null
+        },
+        {
+          "headline": "Agentics Foundation holds an AI meetup in San Francisco",
+          "url": "https://techmeetups.io/san-francisco/events/november-2026",
+          "source": "techmeetups.io listing",
+          "read": "headline",
+          "summary": "Thursday, Nov 19, 6:00 PM. An evening on open-source and agentic AI (software that takes actions on its own) for developers, founders and enthusiasts. Venue and cost are not given.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "alignment",
+      "items": [
+        {
+          "headline": "OpenAI director sees \"reasonable\" chance of AI disaster within a year",
+          "url": "https://www.theinformation.com/briefings/openai-director-says-reasonable-chance-ai-disaster-within-year",
+          "source": "The Information",
+          "read": "full",
+          "summary": "Paul Christiano, who leads the Alignment Research Center, calls AI takeover risk \"more like a 10% risk than a 1% risk\" over the next year. The remarks were personal, not as a board member.",
+          "deeper": {
+            "label": "the interview with Dwarkesh Patel",
+            "url": "https://www.dwarkesh.com/p/paul-christiano-2"
+          }
+        }
+      ]
+    },
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "US restricts remote access to advanced AI chips",
+          "url": "https://wilmerhale.com/en/insights/client-alerts/20261117-us-government-restricts-remote-access-to-advanced-ai-chips-and-formally-rescinds-the-ai-diffusion-rule",
+          "source": "WilmerHale client alert",
+          "read": "headline",
+          "summary": "A Commerce Department interim rule requires licenses for remote access to advanced AI chips through overseas data centers. Federal Register publication is set for Nov 19.",
+          "deeper": null,
+          "story": "china-chip-controls"
+        },
+        {
+          "headline": "Newsom says California will announce AI \"kill switch\" steps",
+          "url": "https://benzinga.com/news/politics/26/11/63377565/gavin-newsom-says-trump-has-completely-failed-on-ai-as-california-prepares-kill-switch-and-tougher-safeguards-buck-stops-with-the-president",
+          "source": "Benzinga",
+          "read": "headline",
+          "summary": "The steps include independent verification and auditing standards, \"in the absence of federal regulations.\"",
+          "deeper": null,
+          "story": "state-ai-laws"
+        }
+      ]
+    },
+    {
+      "lane": "markets",
+      "items": [
+        {
+          "headline": "Nvidia guides 75% growth; Huang won't be reinstated",
+          "url": "https://www.theinformation.com/briefings/nvidia-says-revenue-rose-103-first-earnings-report-since-huang-departure",
+          "source": "The Information",
+          "read": "full",
+          "summary": "Interim CEO Colette Kress guided revenue up 75% for the 12 months ending Jan 31, 2028. Board chair Harvey Jones says Jensen Huang resigned over personal behavior. Heidrick & Struggles runs the CEO search.",
+          "deeper": {
+            "label": "the board chair's account",
+            "url": "https://www.theinformation.com/briefings/nvidia-board-chair-jensen-huangs-personal-behavior-doomed-reinstated"
+          },
+          "story": "nvidia-huang-ouster"
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "Salesforce caps employee AI spending at $100 to $1,000 a month, depending on role.",
+      "url": "https://www.theinformation.com/briefings/salesforce-memo-details-caps-employees-ai-spending"
+    },
+    {
+      "text": "US stocks fell Nov 17; the VIX, a gauge of expected market swings, rose to 25.46 and the 10-year yield sits near 5.1%.",
+      "url": "https://www.riotimesonline.com/global-economy-briefing-november-18-2026/"
+    },
+    {
+      "text": "Google's Gemini \"Tasks\" can call businesses, make purchases, and read and send email. It is free.",
+      "url": "https://www.theinformation.com/briefings/google-unveils-agentic-tools-within-gemini"
+    }
+  ],
+  "learn": {
+    "title": "What model weights are",
+    "paragraphs": [
+      "Weights are the numbers inside an AI model that hold what it learned. A model starts with random numbers. Training adjusts them over and over until its answers improve.",
+      "Picture a mixing board with a huge number of dials. Each dial sets how strongly one signal pushes on the next. The finished dial settings are the weights, and everything the model \"knows\" lives in them.",
+      "Whoever holds the weights can copy the model and change it. Anthropic and OpenAI don't give customers the weights. Customers send questions to a model the company runs. At Ignite in San Francisco, Microsoft said it will license its models' weights, so customers can build customized versions.",
+      "For a customer, the weights decide how much of the model they can reshape for their own work."
+    ],
+    "primer": {
+      "label": "Neural networks (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Neural_network_(machine_learning)"
+    }
+  },
+  "sources_read": [
+    "The Information AM",
+    "web search"
+  ]
+}

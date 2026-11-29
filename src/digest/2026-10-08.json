@@ -1,0 +1,78 @@
+{
+  "date": "2026-10-08",
+  "edition": "",
+  "headline": "Mistral says it will release a 1-trillion-parameter open model",
+  "top": [
+    "Mistral says it will release a 1-trillion-parameter open model by end of October, trained on its own European chips.",
+    "The SEC says a climate investor group may have broken securities law in the 2021 Exxon fight, with no enforcement action."
+  ],
+  "sections": [
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "Mistral will release a 1-trillion-parameter open model",
+          "url": "https://mistral.ai/news/mistral-large-4/",
+          "source": "Inside/VC",
+          "read": "headline",
+          "summary": "Mistral says the model's weights (its trained settings) ship by end of October, trained on its own European chips. A frontier-class model that runs without a US cloud sits outside any US-only slowdown pledge.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "markets",
+      "items": [
+        {
+          "headline": "SEC says climate investor group may have broken securities law",
+          "url": "https://bloom.bg/4zhJ7Vv",
+          "source": "Bloomberg Money Stuff",
+          "read": "full",
+          "summary": "The SEC report says coordinated pressure on Exxon in 2021 \"may have violated\" the law. It brought no enforcement action, and staff warned asset managers before the 2027 proxy season.",
+          "deeper": null
+        },
+        {
+          "headline": "Treasury lets donors give single stocks to children's Trump accounts",
+          "url": null,
+          "source": "NYT DealBook",
+          "read": "full",
+          "summary": "The statute limits the accounts to broad index funds. DealBook says Treasury now claims wide authority to accept shares, that donors may require five-year holds, and that legal challenges are possible.",
+          "deeper": null
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "Anthropic is giving young startups a free year of Claude Team plus $1,000 in API credits (Inside/VC).",
+      "url": "https://techcrunch.com/2026/10/06/anthropic-gives-startups-a-free-year-of-enterprise-service-and-1000-in-token-credits/"
+    },
+    {
+      "text": "Broadcom is reportedly arranging more than $50 billion in financing for chips it is building with OpenAI (DealBook).",
+      "url": null
+    },
+    {
+      "text": "DealBook: entry-level positions are shrinking in A.I.-exposed industries, even as top college majors post high pay.",
+      "url": null
+    }
+  ],
+  "learn": {
+    "title": "Why chips lose value, and why lenders care",
+    "paragraphs": [
+      "Depreciation is the accounting rule that spreads an asset's cost over its useful life. Under the straight-line method, a chip that costs $10 and is assumed to last five years is booked at $2 a year. Those numbers are made up, to show the arithmetic.",
+      "A DealBook story says A.I. chips lose value over a handful of years. It also says faster future chips could replace the last generation quickly. If so, a chip's real value falls faster than the books assume.",
+      "That matters because lenders are taking chips as collateral. The assumed useful life is the number to ask about when a company borrows to buy them."
+    ],
+    "primer": {
+      "label": "Cornell Law: straight-line depreciation",
+      "url": "https://law.cornell.edu/wex/straight-line_depreciation"
+    }
+  },
+  "sources_read": [
+    "NYT DealBook",
+    "NYT California Today",
+    "NYT Extra Credit",
+    "Bloomberg Money Stuff",
+    "Inside/VC"
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "date": "2026-11-23",
+  "edition": "",
+  "headline": "Tech selloff and Anthropic's slide dominate AI financing",
+  "top": [
+    "Tech stocks sold off hard last week and Anthropic's IPO shares slid; the AI financing question is the live story.",
+    "Layoffs at Crunchbase and Qualcomm add to the Bay Area jobs squeeze.",
+    "OpenAI's chief scientist called for shared limits on AI development, and California set out next steps on safety rules."
+  ],
+  "sections": [
+    {
+      "lane": "startups",
+      "items": [
+        {
+          "headline": "Crunchbase to cut 67 San Francisco jobs",
+          "url": "https://finance.yahoo.com/technology/articles/crunchbase-intel-add-wave-bay-001617481.html",
+          "source": "SF Chronicle via Yahoo Finance",
+          "read": "headline",
+          "summary": "Layoff notices keep landing in the Bay Area. Crunchbase will cut 67 jobs effective Jan 17, and Qualcomm 75 in the Bay Area.",
+          "deeper": null,
+          "story": "bay-area-layoffs"
+        }
+      ]
+    },
+    {
+      "lane": "alignment",
+      "items": [
+        {
+          "headline": "AI models now match humans on week-long tasks",
+          "url": "https://www.theinformation.com/briefings/ais-can-now-outperform-humans-week-length-tasks-ai-nonprofit-finds",
+          "source": "The Information",
+          "read": "full",
+          "summary": "METR says recent models finish tasks that take a person about a work week, and that this ability doubles every 3.6 months. METR also warns models could speed up their own development.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "OpenAI's chief scientist asks labs to agree on limits",
+          "url": "https://www.theinformation.com/briefings/openai-calls-leading-ai-firms-agree-ai-development-limits",
+          "source": "The Information",
+          "read": "full",
+          "summary": "Jakub Pachocki wants one industry standard: a first limit on development, lifted only after a set milestone in understanding and monitoring models. A lab asking for rules it cannot set alone is a classic prisoner's dilemma.",
+          "deeper": null
+        },
+        {
+          "headline": "California lays out next steps on mandatory AI safety rules",
+          "url": "https://www.gov.ca.gov/2026/11/18/governor-newsoms-nation-leading-ai-safety-framework-is-getting-even-stronger-as-california-releases-next-steps-on-mandatory-safety-standards-and-oversight/",
+          "source": "Office of the Governor",
+          "read": "full",
+          "summary": "Newsom's office recommends state baseline standards, independent oversight, emergency shutdown authority for dangerous models and limits on recursive self-improvement. It also urges Congress to adopt the framework as a floor.",
+          "deeper": null,
+          "story": "state-ai-laws"
+        }
+      ]
+    },
+    {
+      "lane": "markets",
+      "items": [
+        {
+          "headline": "Anthropic's stock falls back toward its IPO price",
+          "url": "https://www.cnbc.com/2026/11/21/anthropic-ipo-tech-selloff.html",
+          "source": "Inside/VC",
+          "read": "headline",
+          "summary": "Anthropic priced at $83, opened at $111.50 and closed Friday at $88.91. The Nasdaq lost 10% that week, and the next lock-up release is Dec 15.",
+          "deeper": null,
+          "story": "anthropic-ipo"
+        },
+        {
+          "headline": "SpaceX pays over 8% on $32 billion of chip debt",
+          "url": "https://www.theinformation.com/briefings/spacex-closes-32-billion-debt-deal-steep-yields",
+          "source": "The Information",
+          "read": "full",
+          "summary": "Goldman Sachs and Apollo led a deal to pay for Nvidia chips, at yields rarely seen in high-grade debt. It shows how nervous lenders are about AI returns.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "events",
+      "items": [
+        {
+          "headline": "AI Tech & Startup Night, San Francisco",
+          "url": "https://www.eventbrite.com/e/ai-tech-startup-night-san-francisco-tickets-2004859927011",
+          "source": "Eventbrite",
+          "read": "full",
+          "summary": "A casual mixer for people in AI and startups on Dec 2, 6-9pm, at The Liberties. Cost not confirmed.",
+          "deeper": null
+        },
+        {
+          "headline": "AI Tinkerers SF: Agent Infrastructure Night",
+          "url": "https://sf.aitinkerers.org/",
+          "source": "AI Tinkerers",
+          "read": "full",
+          "summary": "Builder demos on agent infrastructure on Dec 3. Cost not stated. RSVP asks for a LinkedIn, Twitter or GitHub profile.",
+          "deeper": null
+        },
+        {
+          "headline": "AI Horizons Forum, San Francisco",
+          "url": "https://www.aihorizonsforum.org/",
+          "source": "AI Horizons Forum",
+          "read": "full",
+          "summary": "A paid two-day conference on AI futures, Dec 12-13, at Marriott Marquis, 780 Mission St. The standard ticket is $500; applications close Nov 30.",
+          "deeper": null
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "Bending Spoons buys Mailchimp for $3.68 billion, about 69% below what Intuit paid in 2021.",
+      "url": "https://techcrunch.com/2026/11/20/bending-spoons-buys-mailchimp-for-3-68-billion/"
+    },
+    {
+      "text": "An Anthropic mathematician says he proved the Riemann Hypothesis with Claude; not yet verified.",
+      "url": "https://www.theinformation.com/briefings/anthropic-mathematician-says-proved-riemann-hypothesis"
+    },
+    {
+      "text": "Amazon nears a $7.5 billion purchase of Decart, an Israeli AI video startup.",
+      "url": "https://www.ft.com/content/dc7749dc-0f40-44a6-80bc-7f747d383616"
+    }
+  ],
+  "learn": {
+    "title": "What a time horizon measures",
+    "paragraphs": [
+      "Today's METR story rests on one idea. Researchers pick a task, time how long a skilled person takes, and ask whether the AI can finish it. The longest task an AI can do reliably is its \"time horizon.\"",
+      "METR now puts it at about a work week, and says it doubles every 3.6 months. The measure matters because it counts what a model can finish, not how it scores on a quiz.",
+      "It also explains the worry in the story. A model that can work for days could plausibly help build its own successor. That is why labs are being asked for shared limits.",
+      "One caveat: the tasks METR uses are mostly coding and others with clear goals, so a week-long horizon does not mean AI can do any week of work."
+    ],
+    "primer": {
+      "label": "METR's site, for the time-horizon method",
+      "url": "https://metr.org/"
+    }
+  },
+  "sources_read": [
+    "The Information",
+    "DealBook",
+    "Inside/VC",
+    "web search"
+  ]
+}

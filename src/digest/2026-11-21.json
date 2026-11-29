@@ -1,0 +1,101 @@
+{
+  "date": "2026-11-21",
+  "edition": "",
+  "headline": "Tech stocks fall hard as Nasdaq erases 2026 gains",
+  "top": [
+    "Tech stocks fell hard Friday, which may tighten startup funding and hiring.",
+    "Trump says the US opposes \"globalist regulation\" of AI, which makes a global slowdown harder to agree on.",
+    "Startup Pitch & Networking takes place Wednesday, Nov 25, in San Francisco."
+  ],
+  "sections": [
+    {
+      "lane": "startups",
+      "items": [
+        {
+          "headline": "Series A funding is up 60% this year, but not more companies",
+          "url": "https://fortune.com/2026/11/19/series-a-funding-skyrocketed-2026-founders-arent-getting-more-chances/",
+          "source": "Fortune Term Sheet",
+          "read": "full",
+          "summary": "US startups raised $42B in Series A rounds through October. The number of funded companies stayed near 1,200 a year, so money is pooling in fewer companies.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "events",
+      "items": [
+        {
+          "headline": "Startup Pitch & Networking, Wednesday Nov 25",
+          "url": "https://www.meetup.com/startups-and-tech-events-in-san-francisco/events/316580093/",
+          "source": "Meetup",
+          "read": "full",
+          "summary": "Eight early-stage startups pitch live, with investor questions and networking. 7 to 10 p.m. at AI Start Academy, 1769 15th Street. No general price is listed; registration is through Luma.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "Trump at APEC: US opposes \"globalist regulation\" of AI",
+          "url": "https://tribune.net.ph/2026/11/19/trump-opposes-globalist-regulation-of-ai",
+          "source": "AFP via Daily Tribune",
+          "read": "full",
+          "summary": "Trump said this ahead of talks with Xi Jinping. Canada's Mark Carney called the lack of global AI governance an \"enormous risk.\"",
+          "deeper": null,
+          "story": "white-house-ai"
+        },
+        {
+          "headline": "Trump floats a tax on US firms that build data centers abroad",
+          "url": null,
+          "source": "NYT The Evening",
+          "read": "headline",
+          "summary": "Trump called the idea \"in its infancy\" and promised to \"fight very hard for the data centers.\" Where chips and compute get built is now a tax and trade question.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "markets",
+      "items": [
+        {
+          "headline": "Nasdaq erases its 2026 gains as the S&P 500 enters correction",
+          "url": "https://nbcnews.com/business/markets/anthropic-shares-markets-selloff-nasdaq-rcna610394",
+          "source": "NBC News",
+          "read": "full",
+          "summary": "The Nasdaq fell 5.3% Friday and the S&P 500 fell 3.7%. Anthropic's stock dropped 9% a day after its IPO, and Nvidia fell about 14% on a report that regulators are examining its accounting.",
+          "deeper": {
+            "label": "what a correction is",
+            "url": "https://www.investopedia.com/terms/c/correction.asp"
+          },
+          "story": "ai-bubble-selloff"
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "Musk told DealBook his roughly $500M of midterm donations \"failed\" and backed a possible Tesla-SpaceX merger (NYT DealBook).",
+      "url": null
+    }
+  ],
+  "learn": {
+    "title": "What a market correction is",
+    "paragraphs": [
+      "A stock market \"correction\" means an index has dropped at least 10% from its recent high. It is a label, not a forecast. Corrections are common and many end within months. A \"bear market\" is the harder label, a fall of 20% or more.",
+      "The S&P 500 is a basket of about 500 large US companies, so a correction there says investors are repricing risk broadly. It does not say any one company is failing. The NBC story calls it an \"AI repricing\" because AI-heavy stocks led the drop.",
+      "When public markets fall, venture investors tend to slow down and startups hire more carefully. A company's last funding round shows how much runway it has."
+    ],
+    "primer": {
+      "label": "Investopedia on corrections",
+      "url": "https://www.investopedia.com/terms/c/correction.asp"
+    }
+  },
+  "sources_read": [
+    "NYT",
+    "The Information",
+    "Matt Shumer's newsletter",
+    "web search"
+  ]
+}

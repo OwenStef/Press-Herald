@@ -1,0 +1,163 @@
+{
+  "date": "2026-11-19",
+  "edition": "",
+  "headline": "Anthropic's IPO raises $81.3B and trades today",
+  "top": [
+    "Palo Alto Networks bought Applied Compute, which tunes AI models on a company's own data, for $4.5B.",
+    "Humyn Labs, a physical-AI startup, raised $47M and is opening a San Francisco presence.",
+    "Anthropic's IPO priced at $81.3B raised and trades today. Whether it holds is the test everyone is watching."
+  ],
+  "sections": [
+    {
+      "lane": "startups",
+      "items": [
+        {
+          "headline": "Humyn Labs raises $47M for physical AI",
+          "url": "https://www.prnewswire.com/news-releases/humyn-labs-raises-usd-47m-in-series-a-to-scale-physical-ai-research-and-deployment-302944287.html",
+          "source": "PR Newswire",
+          "read": "full",
+          "summary": "The Series A startup builds robot systems for real-world settings and is opening a San Francisco presence.",
+          "deeper": null
+        },
+        {
+          "headline": "Palo Alto Networks buys Applied Compute for $4.5B",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001327567/000132756726000030/ex992pressrelease_november.htm",
+          "source": "The Information Briefing",
+          "read": "headline",
+          "summary": "Applied Compute helps companies customize AI models with their own data. Buyers with sensitive data are wary of the big labs, which is the niche it fills.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "events",
+      "items": [
+        {
+          "headline": "Bay Area Founders and Operators Meetup",
+          "url": "https://www.eventbrite.com/e/bay-area-founders-and-operators-meetup-tickets-2004682764112",
+          "source": "Eventbrite",
+          "read": "full",
+          "summary": "Wednesday, Dec 9, 7 to 9 p.m., Studio 45, San Francisco. Price not stated.",
+          "deeper": null
+        },
+        {
+          "headline": "Good Company: A Bay Area Founder Meetup",
+          "url": "https://www.eventbrite.com/e/good-company-a-bay-area-founder-meetup-tickets-2004682661806",
+          "source": "Eventbrite",
+          "read": "full",
+          "summary": "Wednesday, Dec 2, 7 to 9 p.m. Venue and price not stated.",
+          "deeper": null
+        },
+        {
+          "headline": "Startup Pitch Night SF",
+          "url": "https://www.garysguide.com/events?region=sf",
+          "source": "GarysGuide",
+          "read": "full",
+          "summary": "Thursday, Dec 10, 6 p.m., listed free. The listing is marked tentative.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "overlooked",
+      "items": [
+        {
+          "headline": "Modern Industrials raises $6M for AI agents in manufacturing",
+          "url": "https://www.manilatimes.net/2026/11/19/tmt-newswire/globenewswire/modern-industrials-raises-6m-to-deploy-custom-ai-solutions-to-manufacturers-and-distributors/2474014",
+          "source": "GlobeNewswire",
+          "read": "full",
+          "summary": "Its agents handle quoting, order entry, demand planning and vendor management for manufacturers and distributors.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "alignment",
+      "items": [
+        {
+          "headline": "Craig Newmark holds back AI safety donations because of Anthropic's IPO",
+          "url": "https://www.theinformation.com/articles/anthropics-ipo-making-philanthropist-craig-newmark-hold-back-ai-safety-donations",
+          "source": "The Information",
+          "read": "headline",
+          "summary": "Craig Newmark is holding back AI safety donations because of Anthropic's IPO. The listing changes who funds safety work.",
+          "deeper": null,
+          "story": "anthropic-ipo"
+        }
+      ]
+    },
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "Trump rejects global AI regulation; Xi calls for cooperation",
+          "url": "https://euronews.com/2026/11/19/us-president-trump-rejects-global-ai-regulation-as-chinas-xi-calls-for-cooperation-on-safe",
+          "source": "Euronews",
+          "read": "headline",
+          "summary": "At APEC, Trump said the US opposes rules that would stifle superintelligence. Xi said AI should stay under human control. Neither side is offering to slow down.",
+          "deeper": {
+            "label": "a Business Standard report",
+            "url": "https://business-standard.com/world-news/trump-warns-against-robust-regulations-that-would-stifle-ai-industry-126111900286_1.html"
+          },
+          "story": "white-house-ai"
+        },
+        {
+          "headline": "SEC is probing Nvidia after Jensen Huang's ouster",
+          "url": null,
+          "source": "Money Stuff, citing WSJ",
+          "read": "full",
+          "summary": "The chips-to-China question is contested inside the administration, so a securities regulator ends up weighing in because the stock fell.",
+          "deeper": null,
+          "story": "nvidia-huang-ouster"
+        }
+      ]
+    },
+    {
+      "lane": "markets",
+      "items": [
+        {
+          "headline": "Anthropic's IPO demand is hard to read",
+          "url": null,
+          "source": "Money Stuff",
+          "read": "full",
+          "summary": "Bankers said orders ran near 7x oversubscribed. Matt Levine's point: investors inflate orders, so the real demand is unclear.",
+          "deeper": {
+            "label": "Fortune on AI bubble worries",
+            "url": "https://fortune.com/2026/11/18/ai-bubble-owen-lamont-70-percent-four-horsemen-stock-issuance-anthropic-ipo/"
+          },
+          "story": "anthropic-ipo"
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "Fund managers cut tech by the most since 2006, per the BofA survey (Fortune).",
+      "url": "https://fortune.com/2026/11/17/ai-bubble-popping-bofa-fund-manager-survey-largest-cut-since-2006/"
+    },
+    {
+      "text": "CFTC halts Kalshi's markets on what Trump says (Money Stuff).",
+      "url": null
+    }
+  ],
+  "learn": {
+    "title": "What circular financing is",
+    "paragraphs": [
+      "Circular financing is when a company helps pay for its own sales. Nvidia sells chips to AI companies, and money that Nvidia or its backers provide helps those companies buy the chips.",
+      "DealBook reports $500B in pledges from firms like Apollo and Blackstone to fund customers' chip purchases.",
+      "The worry is that sales look stronger than real demand. If the buyers can't earn the money back, the lenders and the chipmaker both take losses. Critics call this a sign of a bubble. Defenders say the buyers have real customers."
+    ],
+    "primer": {
+      "label": "Fortune on circular financing in AI",
+      "url": "https://fortune.com/2026/11/18/ai-bubble-financing-nvidia-coreweave-circular-deals-credit-mark-minevich/"
+    }
+  },
+  "sources_read": [
+    "Money Stuff",
+    "DealBook",
+    "The Information",
+    "80,000 Hours",
+    "Inside/VC",
+    "California Today",
+    "web search"
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "date": "2026-10-18",
+  "edition": "",
+  "headline": "Defense drones draw startup money as Neros tops $600M",
+  "top": [
+    "Defense drone makers are pulling in startup money; Neros has won over $600M in contracts this year.",
+    "Two San Francisco events are listed for November, with dates still to confirm."
+  ],
+  "sections": [
+    {
+      "lane": "startups",
+      "items": [
+        {
+          "headline": "Harbinger gets $300M FedEx order; drone maker Neros tops $600M",
+          "url": null,
+          "source": "The Information",
+          "read": "headline",
+          "summary": "Neros, a California drone maker, saw its valuation triple in nine months, per the source. Defense hardware is where startup money is moving.",
+          "deeper": {
+            "label": "the original newsletter report",
+            "url": "https://www.theinformation.com/newsletters/the-electric/unexpected-gusher-cash-hit-electric-vehicle-industry"
+          }
+        }
+      ]
+    },
+    {
+      "lane": "overlooked",
+      "items": [
+        {
+          "headline": "Nyobolt's fast-charging battery wins warehouse robot customers",
+          "url": null,
+          "source": "The Information",
+          "read": "headline",
+          "summary": "The battery costs too much for cars but suits robots in Walmart warehouses, where downtime is expensive. It shows where niche logistics money goes.",
+          "deeper": {
+            "label": "the Nyobolt story",
+            "url": "https://www.theinformation.com/newsletters/the-electric/nyobolt-paired-battery-non-humanoid-robots-won-1-billion-valuation"
+          }
+        }
+      ]
+    },
+    {
+      "lane": "markets",
+      "items": [
+        {
+          "headline": "Corporate tax revenue fell about $70B as firms write off AI spending",
+          "url": null,
+          "source": "NYT Today's Headlines",
+          "read": "headline",
+          "summary": "Corporate tax revenue fell about $70B as companies wrote off billions in AI investment using tax cuts signed into law. It shows how large the AI spending bet has become.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "events",
+      "items": [
+        {
+          "headline": "Startup Valley pitch night, San Francisco, Nov 23",
+          "url": "https://startupvalley.club/events/san-francisco-2026-11-23",
+          "source": "Startup Valley",
+          "read": "headline",
+          "summary": "Evening pitch night with registration at 7:00 PM, per the listing. Another listing gave Nov 25, so the date needs confirming. No price seen.",
+          "deeper": null
+        },
+        {
+          "headline": "AI Safety Meetup San Francisco",
+          "url": "https://luma.com/ais-meetup-sf",
+          "source": "Luma",
+          "read": "headline",
+          "summary": "Recurring meetup involving BlueDot Impact and the Center for AI Safety. No November date or price was seen.",
+          "deeper": null
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "Pentagon drone contest: Neros and an Eric Schmidt-backed startup cleared a hard requirement most of 19 entrants failed (The Information, headline only).",
+      "url": null
+    }
+  ],
+  "learn": {
+    "title": "How a valuation and a funding round work",
+    "paragraphs": [
+      "When a story says a startup's valuation tripled, it means investors paid for new shares at a price that implies the whole company is worth three times what it was. Nobody counted the company's assets. The price is a negotiated bet on future growth.",
+      "Rounds have names. Seed is the first outside money. Series A is usually the first big round, once something works. Series B and C fund scaling. A company that just raised has cash to expand.",
+      "Valuation also sets what early staff equity might be worth."
+    ],
+    "primer": {
+      "label": "Investopedia: Series A",
+      "url": "https://www.investopedia.com/terms/s/seriesa.asp"
+    }
+  },
+  "sources_read": [
+    "The Information",
+    "NYT Today's Headlines",
+    "web search"
+  ]
+}

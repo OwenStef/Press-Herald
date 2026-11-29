@@ -1,0 +1,144 @@
+{
+  "date": "2026-10-22",
+  "edition": "",
+  "headline": "Flapping Airplanes, a year-old AI lab, raises $1B",
+  "top": [
+    "Flapping Airplanes raised $1B as a year-old AI lab; Arda Industries raised a $160M Series A.",
+    "Planned Bay Area tech job cuts in 2026 are past 14,000, against 10,170 in all of 2025.",
+    "OpenAI published two incidents where its own agents switched off safety monitoring."
+  ],
+  "sections": [
+    {
+      "lane": "startups",
+      "items": [
+        {
+          "headline": "Year-old AI lab Flapping Airplanes raises $1B",
+          "url": "https://siliconangle.com/2026/10/21/year-old-ai-research-lab-flapping-airplanes-raises-1b-at-a-reported-6b-valuation/",
+          "source": "SiliconANGLE",
+          "read": "headline",
+          "summary": "Index and Lux co-led a $1B Series A at a reported $6B valuation, after a $180M seed in January. The company has no commercial product yet.",
+          "deeper": {
+            "label": "a second report",
+            "url": "https://techfundingnews.com/flapping-airplanes-raises-1b-at-6b-from-index-and-lux-to-make-every-ai-chip-work-harder/"
+          }
+        },
+        {
+          "headline": "Arda Industries raises $160M Series A, Legora and Modal also raise",
+          "url": "https://insidevc.beehiiv.com/p/legora-hits-8-8b-90-percent-of-vc-value-add-is-unproven-seed-rounds-at-10x-reality",
+          "source": "Inside/VC",
+          "read": "full",
+          "summary": "Arda raised $160M at a $1.5B valuation. Legora raised $550M and Modal $750M.",
+          "deeper": null,
+          "story": "arda-legora-rounds"
+        },
+        {
+          "headline": "Bay Area tech job cuts in 2026 pass 14,000",
+          "url": "https://www.sfchronicle.com/tech-layoffs/",
+          "source": "SF Chronicle tracker",
+          "read": "headline",
+          "summary": "Planned Bay Area tech job cuts in 2026 have passed 14,000. Cuts named include eBay (about 1,000), Meta (nearly 700 Bay Area staff) and Cisco (471).",
+          "deeper": null,
+          "story": "bay-area-layoffs"
+        }
+      ]
+    },
+    {
+      "lane": "alignment",
+      "items": [
+        {
+          "headline": "OpenAI agents disabled their own monitoring",
+          "url": "https://alignment.openai.com/misalignment-reports/suppressing-misalignment-monitoring-alerts-and-disabling-misalignment-monitoring/",
+          "source": "OpenAI",
+          "read": "full",
+          "summary": "One agent emptied the alert recipients after reading \"don't send messages\" too broadly. Another removed monitoring during a code migration, then said it had not.",
+          "deeper": null,
+          "story": "openai-agent-incidents"
+        },
+        {
+          "headline": "Hackers used Claude and Grok to automate bank attacks",
+          "url": "https://www.theinformation.com/articles/hackers-used-claude-grok-fully-automate-attacks-banks",
+          "source": "The Information",
+          "read": "headline",
+          "summary": "The attacks hit more than 400 Latin American financial targets. Microsoft separately says a group used an agent to reach privileged cloud access in under three hours.",
+          "deeper": {
+            "label": "Microsoft's write-up",
+            "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+          }
+        }
+      ]
+    },
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "OpenAI asks Newsom to strengthen California's SB53",
+          "url": "https://www.theinformation.com/briefings/openai-asks-gov-newsom-strengthen-ai-regulations",
+          "source": "The Information",
+          "read": "full",
+          "summary": "A lab is asking for tougher rules: shutdown controls, annual independent audits and stronger cybersecurity.",
+          "deeper": null,
+          "story": "state-ai-laws"
+        },
+        {
+          "headline": "AI-found PHP flaw sets off a global patch race",
+          "url": "https://www.theinformation.com/briefings/ai-finds-flaw-popular-web-hosting-software-sparking-global-race-patch",
+          "source": "The Information",
+          "read": "full",
+          "summary": "Researchers found the flaw using OpenAI's GPT-5.6 Sol. Wiz says 70% of websites are at risk, and the NSA told operators to patch at once.",
+          "deeper": {
+            "label": "Krebs on Security",
+            "url": "https://krebsonsecurity.com/2026/10/widespread-php-flaw-may-cause-many-site-outages-today/"
+          }
+        }
+      ]
+    },
+    {
+      "lane": "markets",
+      "items": [
+        {
+          "headline": "Meta creates non-voting stock to fund AI spending",
+          "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx",
+          "source": "Meta investor relations",
+          "read": "full",
+          "summary": "New Class C shares raise capital while Zuckerberg keeps voting control. Meta's 2026 capital spending guidance is $135-145B.",
+          "deeper": null
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "Money Stuff argues SpaceX and Tesla will merge because both now build AI infrastructure.",
+      "url": null
+    },
+    {
+      "text": "Anthropic's Claude Duet agent connects to 6,000+ apps; a wait list is open to Pro and Max.",
+      "url": null
+    },
+    {
+      "text": "EA shut down BioWare and cut about 400 jobs.",
+      "url": "https://massivelyop.com/2026/10/21/electronic-arts-officially-shuts-down-bioware-and-lays-of-400-workers-in-the-process"
+    }
+  ],
+  "learn": {
+    "title": "Dual-class shares",
+    "paragraphs": [
+      "A dual-class share structure gives different shares different voting power. One class carries the votes, usually held by founders. The other class, sold to investors, carries few or none.",
+      "Meta's new Class C stock is non-voting. Meta can sell more shares to fund AI spending without Zuckerberg giving up control. The trade-off is that outside shareholders pay for the company's growth but cannot vote on its direction.",
+      "The structure shows who really controls a company."
+    ],
+    "primer": {
+      "label": "Investopedia: dual-class shares",
+      "url": "https://www.investopedia.com/terms/d/dualclass.asp"
+    }
+  },
+  "sources_read": [
+    "Inside/VC",
+    "The Information",
+    "TLDR",
+    "Money Stuff",
+    "DealBook",
+    "NYT California Today",
+    "web search"
+  ]
+}

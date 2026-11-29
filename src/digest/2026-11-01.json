@@ -1,0 +1,114 @@
+{
+  "date": "2026-11-01",
+  "edition": "",
+  "headline": "Front and Dropbox cut 110 San Francisco jobs",
+  "top": [
+    "Front and Dropbox are cutting 110 San Francisco jobs, and Bay Area tech layoff filings already top all of 2025.",
+    "Dream, a startup using AI to design buildings, raised a $17M seed round.",
+    "Anthropic is targeting a Nasdaq debut the week of Nov 16."
+  ],
+  "sections": [
+    {
+      "lane": "startups",
+      "items": [
+        {
+          "headline": "Front and Dropbox cut 110 San Francisco jobs",
+          "url": "https://sfchronicle.com/bayarea/article/front-dropbox-techlayoffs-22502946.php",
+          "source": "SF Chronicle",
+          "read": "headline",
+          "summary": "Bay Area tech layoff filings in 2026 already top all of 2025. Dropbox's 57 San Francisco cuts take effect Nov 18.",
+          "deeper": null,
+          "story": "bay-area-layoffs"
+        },
+        {
+          "headline": "Dream raises $17M seed for AI that designs buildings",
+          "url": "https://thenextweb.com/news/dream-17m-seed-ai-building-design",
+          "source": "The Next Web",
+          "read": "headline",
+          "summary": "Dream is a newly funded startup with ex-Palantir founders, applying AI to construction. Investors include a16z and SV Angel.",
+          "deeper": {
+            "label": "Wowtale's report",
+            "url": "https://en.wowtale.net/2026/11/01/235811/"
+          }
+        }
+      ]
+    },
+    {
+      "lane": "events",
+      "items": [
+        {
+          "headline": "Startup Pitch Night & Tech Networking, Wed Nov 4",
+          "url": "https://startupvalley.club/events/san-francisco-2026-11-04",
+          "source": "startupvalley.club",
+          "read": "headline",
+          "summary": "The evening has pitches, investor Q&A and open networking at Frontier Tower in San Francisco. It is ticketed; the price was not found.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "Anthropic targets Nasdaq debut the week of Nov 16",
+          "url": "https://www.theinformation.com/articles/anthropics-rapid-slowing-growth-weigh-ipo-valuation",
+          "source": "The Information",
+          "read": "headline",
+          "summary": "Labs compete on price, and Anthropic's high margins give OpenAI room to attack with discounts. Investors also heard of slowing growth in a private meeting.",
+          "deeper": {
+            "label": "Anthropic's margin, OpenAI's opportunity",
+            "url": "https://www.theinformation.com/articles/anthropics-margin-openais-opportunity"
+          },
+          "story": "anthropic-ipo"
+        },
+        {
+          "headline": "Commentary: what a Democratic Congress would mean for AI",
+          "url": "https://socialnews.xyz/2026/11/01/if-democrats-take-both-houses-what-it-would-mean-for-silicon-valley-and-the-ai-money-loop",
+          "source": "socialnews.xyz",
+          "read": "full",
+          "summary": "A Democratic Congress could not pass major tech rules alone before 2029 while a Republican president holds the veto. It could still pressure labs through oversight, safety bills and antitrust.",
+          "deeper": null,
+          "story": "midterms-ai-regulation"
+        }
+      ]
+    },
+    {
+      "lane": "markets",
+      "items": [
+        {
+          "headline": "US jobs pickup may keep the Fed on track to hike again",
+          "url": "https://www.business-standard.com/amp/world-news/us-jobs-pickup-may-keep-federal-reserve-on-track-to-hike-rates-again-126110100063_1.html",
+          "source": "Business Standard",
+          "read": "headline",
+          "summary": "The October jobs report is due Friday, Nov 6. September's payrolls missed forecasts, and two Fed members favored a hike on Oct 28.",
+          "deeper": null,
+          "story": "rates-and-fed"
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "Meta built a roughly 106-pound humanoid prototype with Chinese robotics firm Fourier.",
+      "url": "https://www.theinformation.com/articles/meta-built-humanoid-prototype-chinese-startup-ramp-robotics-push"
+    }
+  ],
+  "learn": {
+    "title": "Gross margin",
+    "paragraphs": [
+      "Gross margin is the share of revenue left after paying the direct cost of delivering the product. If a company sells $100 of service and spends $30 to run it, its gross margin is 70 percent.",
+      "For an AI model company, that running cost is mostly the computing power needed to answer requests. A high gross margin means each sale leaves a lot of money after that cost.",
+      "That is why a high margin invites competition. A rival with a similar product can cut its price and still make money. Or it can accept lower profit to win customers. Buyers who can switch easily will follow the lower price. The Information reports that OpenAI is attacking Anthropic's high margins with discounts.",
+      "Gross margin is not profit. Salaries, research and sales costs come out after it. It does show how much room a company has to fight on price."
+    ],
+    "primer": {
+      "label": "Investopedia on gross margin",
+      "url": "https://www.investopedia.com/terms/g/grossmargin.asp"
+    }
+  },
+  "sources_read": [
+    "The Information",
+    "NYT",
+    "web search"
+  ]
+}

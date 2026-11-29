@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-15",
+  "edition": "",
+  "headline": "Anthropic tells IPO investors quarterly revenue hit $16.8 billion",
+  "top": [
+    "Anthropic told IPO investors its quarterly revenue hit $16.8 billion, and an IPO could come next month.",
+    "Anthropic licenses technology from Opaque Systems.",
+    "Two San Francisco events: a free AI agent summit on Nov 16 and a pitch night on Nov 4."
+  ],
+  "sections": [
+    {
+      "lane": "startups",
+      "items": [
+        {
+          "headline": "Anthropic tells IPO investors quarterly revenue hit $16.8 billion",
+          "url": null,
+          "source": "NYT DealBook",
+          "read": "full",
+          "summary": "Revenue rose about 45% from the prior quarter, and an IPO is possible as soon as next month. The profit figure is adjusted, not GAAP (standard accounting rules).",
+          "deeper": null,
+          "story": "anthropic-financials"
+        },
+        {
+          "headline": "Anthropic licenses technology and hires engineers from Opaque Systems",
+          "url": null,
+          "source": "The Information Briefing",
+          "read": "full",
+          "summary": "Opaque Systems is a five-year-old startup that secures confidential data for AI agents. An Anthropic spokesperson confirmed the deal.",
+          "deeper": null,
+          "story": "anthropic-acquisitions"
+        },
+        {
+          "headline": "Netflix cuts about 1,000 jobs, roughly 6% of staff",
+          "url": null,
+          "source": "NYT DealBook, TLDR",
+          "read": "full",
+          "summary": "TLDR says most cuts fall on product, tech, legal and HR.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "events",
+      "items": [
+        {
+          "headline": "Cloud Security Alliance hosts Verifiable Agent Summit in San Francisco Nov 16",
+          "url": "https://cloudsecurityalliance.org/events/",
+          "source": "Web search listing",
+          "read": "full",
+          "summary": "The in-person event is free, with limited space. The topic is verifying what AI agents do, who authorised it and whether to trust it.",
+          "deeper": null
+        },
+        {
+          "headline": "Startup Pitch Night and Tech Networking, Nov 4, Frontier Tower",
+          "url": "https://startupvalley.club/events/san-francisco-2026-11-04",
+          "source": "startupvalley.club listing",
+          "read": "full",
+          "summary": "Wednesday Nov 4, 7:00 PM, at 995 Market St, San Francisco. Tickets are on Luma; the price is not stated.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "overlooked",
+      "items": [
+        {
+          "headline": "Suki raises $90 million to automate prior authorizations",
+          "url": "https://www.techtimes.com/articles/328988/20261014/suki-raises-90m-automate-referrals-prior-auths-not-just-clinical-notes.htm",
+          "source": "TechTimes, Oct 14",
+          "read": "full",
+          "summary": "Suki began with clinical notes and is moving into prior authorizations and scheduling referrals. Healthier Capital led the Series E.",
+          "deeper": null
+        },
+        {
+          "headline": "Otter Health launches with $8 million for AI prior authorization",
+          "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/otter-health-launches-8m-take-prior-authorization",
+          "source": "Fierce Healthcare",
+          "read": "full",
+          "summary": "Fika Ventures and Evidenced Capital co-led the seed round. The tool compares clinical decisions with evidence-based standards.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "Hawley and Murphy plan bill making AI developers liable for hacking capabilities",
+          "url": "https://insurancejournal.com/news/national/2026/10/14/888927.htm",
+          "source": "Insurance Journal, Oct 14",
+          "read": "full",
+          "summary": "The bill amends the Computer Fraud and Abuse Act, a federal law, adding civil and criminal liability for failing to impose reasonable safeguards. Rep. Trahan separately released a draft holding developers responsible for harm even with reasonable care.",
+          "deeper": null,
+          "story": "congress-ai-bills"
+        },
+        {
+          "headline": "UK financial regulator to unveil its response to frontier AI next week",
+          "url": null,
+          "source": "Bloomberg Money Stuff",
+          "read": "full",
+          "summary": "Frontier models are the most advanced AI systems. Per the FT, the UK Financial Conduct Authority plans to use AI to automate much of its supervision and enforcement, aiming to \"intervene at scale\".",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "markets",
+      "items": [
+        {
+          "headline": "Levine says exposure to AI has become market \"beta\"",
+          "url": null,
+          "source": "Bloomberg Money Stuff",
+          "read": "full",
+          "summary": "Beta means moving with the overall market. Funding comes largely through private credit and infrastructure funds. A Monroe Capital executive calls Apollo's daily private credit pricing \"an illusion of precision\".",
+          "deeper": null,
+          "story": "ai-bubble-selloff"
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "CoreWeave fell 15% on hot inflation and debt worries; Nebius and Iren fell more than 10% (NYT DealBook).",
+      "url": null
+    },
+    {
+      "text": "Character.AI filed Chapter 11 and will sell assets plus a tech licence to Disney for $20M (Inside/VC).",
+      "url": "https://techcrunch.com/2026/10/13/just-5-years-in-interactive-chatbot-platform-character-ai-files-for-bankruptcy/"
+    },
+    {
+      "text": "Anduril is in talks for an employee share sale at about $94.80 a share, capped near $1.3B, closing early November (The Information, Bloomberg).",
+      "url": null
+    }
+  ],
+  "learn": {
+    "title": "Prior authorization",
+    "paragraphs": [
+      "Prior authorization means an insurer must approve a treatment or drug before it will cover it. A clinic sends the request, often with clinical notes attached, and waits for a decision.",
+      "That makes it slow and paperwork-heavy. Staff gather records, fill in forms and chase answers. Each step is routine, which is why startups like Suki and Otter Health aim to automate it.",
+      "Suki is moving into submitting prior authorizations. Otter Health compares clinical decisions with evidence-based standards."
+    ],
+    "primer": null
+  },
+  "sources_read": [
+    "Bloomberg Money Stuff",
+    "Inside/VC",
+    "The Information Briefing",
+    "TLDR",
+    "NYT DealBook",
+    "NYT Climate Forward",
+    "NYT California Today",
+    "web search"
+  ]
+}

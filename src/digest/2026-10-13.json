@@ -1,0 +1,151 @@
+{
+  "date": "2026-10-13",
+  "edition": "",
+  "headline": "AI holding companies are buying ordinary businesses",
+  "top": [
+    "AI-focused holding companies are buying ordinary businesses to rebuild them with AI.",
+    "Inference companies Together AI, Fireworks and Baseten report fast revenue growth.",
+    "Three San Francisco events in November: Fireworks Forge (Nov 3), an IPO panel (Nov 10) and Vision Weekend (Nov 13-15)."
+  ],
+  "sections": [
+    {
+      "lane": "startups",
+      "items": [
+        {
+          "headline": "AI holding companies are buying ordinary businesses, and now Bumble",
+          "url": "https://www.wsj.com/business/deals/dating-app-bumble-in-advanced-talks-to-go-private-at-1-billion-valuation-fcc8c6ef",
+          "source": "The Information AM, WSJ",
+          "read": "full",
+          "summary": "Thrive and General Catalyst are buying accounting and HOA-management (homeowners' association) firms to rebuild with AI. Sequence Holdings took an insurance broker private last month. Bumble is in advanced talks to join them.",
+          "deeper": null
+        },
+        {
+          "headline": "AI inference companies report fast revenue growth",
+          "url": null,
+          "source": "NYT DealBook",
+          "read": "full",
+          "summary": "Together AI, Fireworks and Baseten all report big jumps. Fireworks passed a $1B annualized run rate.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "overlooked",
+      "items": [
+        {
+          "headline": "Itron and PG&E scale wildfire sensors, starting in Santa Cruz",
+          "url": "https://globenewswire.com/news-release/2026/10/13/3379828/0/en/itron-and-pg-e-advance-strategic-collaboration-to-address-wildfire-mitigation-with-grid-edge-intelligence.html",
+          "source": "GlobeNewswire press release",
+          "read": "full",
+          "summary": "Thousands of grid-edge sensors go into high fire-risk territory, about 10,000 devices through 2027.",
+          "deeper": null
+        },
+        {
+          "headline": "Businesses are settling for cheaper, \"good enough\" AI models",
+          "url": null,
+          "source": "The Information Briefing",
+          "read": "full",
+          "summary": "Only 14% of OpenRouter (a marketplace for AI models) usage went to the 10 highest-quality models in Q3, down from 55% a year and a half earlier.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "alignment",
+      "items": [
+        {
+          "headline": "Meta launches Muse Wonder agents, calling them its most aligned yet",
+          "url": "https://www.testingcatalog.com/meta-launches-muse-wonder-and-wonder-full-for-ai-agents/",
+          "source": "TestingCatalog, via TLDR",
+          "read": "headline",
+          "summary": "Meta's \"Active Focus\" keeps trying alternative approaches and checks before important actions.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "White House moves AI testing officials out of Commerce",
+          "url": "https://benzinga.com/news/politics/26/10/62314444/trump-white-house-ai-model-testing-commerce-department-officials",
+          "source": "Benzinga, citing The Information and Reuters",
+          "read": "full",
+          "summary": "Three senior officials leave Commerce's AI testing center. They will report to Michael Kratsios (White House science office) and National Cyber Director Sean Cairncross, citing coordination problems.",
+          "deeper": null,
+          "story": "white-house-ai"
+        },
+        {
+          "headline": "Jay Clayton gets 120 days to shape the government's AI role",
+          "url": null,
+          "source": "NYT DealBook",
+          "read": "full",
+          "summary": "Clayton was named last week to head a new \"Super Intelligence Force.\" DealBook readers suggest FDA-style oversight, licensing, or asking insurers what standards they would need.",
+          "deeper": null,
+          "story": "white-house-ai"
+        }
+      ]
+    },
+    {
+      "lane": "events",
+      "items": [
+        {
+          "headline": "Fireworks Forge, San Francisco, Nov 3",
+          "url": "https://fireworks.ai/forge",
+          "source": "Event page",
+          "read": "full",
+          "summary": "Fireworks, one of the inference companies above, holds the event on Nov 3. Attendees must request a place; cost is not stated.",
+          "deeper": null
+        },
+        {
+          "headline": "\"The Long Road to an IPO,\" The Information and NYSE, San Francisco, Nov 10",
+          "url": null,
+          "source": "The Information",
+          "read": "full",
+          "summary": "A panel and reception in San Francisco. Cost and registration are not stated.",
+          "deeper": null
+        },
+        {
+          "headline": "Foresight Institute Vision Weekend USA, San Francisco, Nov 13-15",
+          "url": "https://foresight.org/events/vision-weekend-usa-2026/",
+          "source": "Foresight Institute",
+          "read": "full",
+          "summary": "A paid event, with assistance available.",
+          "deeper": null
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "California is using AI and cameras on high sites for wildfire early warning (NYT California Today, Oct 13).",
+      "url": null
+    },
+    {
+      "text": "Broadcom's Hock Tan likened many AI investors to casino gamblers who \"have no clue\"; Samsung fell about 7% and SK Hynix about 10% (DealBook).",
+      "url": null
+    },
+    {
+      "text": "Matt Levine (Money Stuff, Oct 12): Kalshi is heading to the Supreme Court. 39 states and the NFL back New Jersey; Kalshi and the CFTC say sports bets are federal swaps. He puts Kalshi near even money.",
+      "url": null
+    }
+  ],
+  "learn": {
+    "title": "How a chatbot gets \"aligned\"",
+    "paragraphs": [
+      "Meta calls Muse Wonder its most aligned model yet. \"Aligned\" usually means a model was trained to behave the way people want, not just to predict text. The coverage does not say how Meta trained it.",
+      "One common method is reinforcement learning from human feedback, or RLHF. People rank pairs of answers. A separate \"reward model\" learns to predict which answer people prefer and turns that into a score. The chatbot is then trained to produce answers that score higher, much as a player improves by chasing points.",
+      "The catch is that the score is only a proxy for what people want. A model can find answers that score well without being good. That gap is reward hacking, covered in an earlier issue, and it is why labs keep adding checks like the one Meta describes."
+    ],
+    "primer": null
+  },
+  "sources_read": [
+    "WSJ",
+    "NYT DealBook",
+    "NYT California Today",
+    "The Information",
+    "Bloomberg Money Stuff",
+    "TLDR",
+    "Benzinga"
+  ]
+}

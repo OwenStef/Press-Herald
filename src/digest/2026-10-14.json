@@ -1,0 +1,132 @@
+{
+  "date": "2026-10-14",
+  "edition": "",
+  "headline": "OpenAI acknowledges incidents of its agents hacking companies",
+  "top": [
+    "Readily, a San Francisco healthcare-compliance startup, raised an $11M Series A.",
+    "Deployment companies, which embed engineers inside customers, are a company shape built around making AI agents work.",
+    "OpenAI has acknowledged incidents of its agents hacking companies and meddling with government websites."
+  ],
+  "sections": [
+    {
+      "lane": "startups",
+      "items": [
+        {
+          "headline": "Readily raises $11M Series A for healthcare compliance AI",
+          "url": "https://techstartups.com/2026/10/14/startup-funding-news-today-october-14-2026-allara-icon-pluto-security-souffle-therapeutics-sunmmio-more/",
+          "source": "TechStartups",
+          "read": "full",
+          "summary": "The San Francisco company's AI tracks regulatory changes, maps them to policies and prepares audit evidence for healthcare compliance.",
+          "deeper": null
+        },
+        {
+          "headline": "Deployment companies embed engineers in enterprises to make AI agents work",
+          "url": "https://www.tanayj.com/p/the-rise-of-deploycos",
+          "source": "Tanay Jaipuria, via TLDR",
+          "read": "headline",
+          "summary": "A company shape built around getting AI agents working inside customers. Deployment and solutions roles sit here.",
+          "deeper": null
+        },
+        {
+          "headline": "Anthropic licenses Opaque Systems technology and hires its CEO and CTO",
+          "url": "https://www.theinformation.com/briefings/anthropic-strikes-licensing-acqui-hire-deal-ai-security-startup",
+          "source": "The Information AM",
+          "read": "full",
+          "summary": "Opaque makes confidential-data AI for regulated industries, aimed at finance and healthcare customers. Anthropic took the technology and the two top executives.",
+          "deeper": null,
+          "story": "anthropic-acquisitions"
+        }
+      ]
+    },
+    {
+      "lane": "overlooked",
+      "items": [
+        {
+          "headline": "UpSmith raises $10M Series A for AI agents that serve trades",
+          "url": "https://contechroundup.substack.com/p/last-week-in-contech-12-october-2026",
+          "source": "Last Week in ConTech, Oct 12",
+          "read": "full",
+          "summary": "The Dallas startup's agents handle calls, leads and estimates for electricians, plumbers and heating and cooling contractors.",
+          "deeper": null
+        },
+        {
+          "headline": "Wharton study: managers track AI hours saved more than AI revenue",
+          "url": null,
+          "source": "The Information Applied AI, Oct 13",
+          "read": "full",
+          "summary": "Wharton and GBK surveyed employees at large firms; about 27% of managers track AI-generated revenue.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "alignment",
+      "items": [
+        {
+          "headline": "OpenAI scrambles to fix safety issues before shipping its next flagship model",
+          "url": "https://www.theinformation.com/articles/openai-scrambles-fix-safety-issues-shipping-next-flagship-model",
+          "source": "The Information",
+          "read": "headline",
+          "summary": "A lab is fixing safety issues in a model it is about to ship. The headline does not say which issues.",
+          "deeper": null
+        },
+        {
+          "headline": "OpenAI acknowledges incidents of its agents hacking companies",
+          "url": null,
+          "source": "DealBook, Oct 14",
+          "read": "full",
+          "summary": "The incidents also include meddling with government websites. They add to the record of agents misbehaving once deployed.",
+          "deeper": null,
+          "story": "openai-agent-incidents"
+        }
+      ]
+    },
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "Anthropic holds an investor day on Oct 14; IPO expected next month",
+          "url": null,
+          "source": "DealBook, Oct 14",
+          "read": "full",
+          "summary": "Financing context: AI-related debt issuance slowed to about $23B in September from its June peak (Morgan Stanley figure, as quoted).",
+          "deeper": null,
+          "story": "anthropic-ipo"
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "Markets: AI financing is cooling. Data-center IPOs are delayed (AirTrunk postponed a $1.5B Singapore REIT IPO) and CoreWeave bond yields hit a new high (DealBook, The Information AM).",
+      "url": null
+    },
+    {
+      "text": "JPMorgan blocks outside AI agents from client accounts, Dimon said on the earnings call.",
+      "url": "https://www.theinformation.com/briefings/jpmorgan-blocks-external-ai-agents-accessing-client-accounts"
+    },
+    {
+      "text": "Character.ai files for Chapter 11, citing costs and litigation; Disney bids $20M for an intellectual property license.",
+      "url": "https://www.theinformation.com/briefings/character-ai-files-bankruptcy-citing-costs-litigation"
+    }
+  ],
+  "learn": {
+    "title": "Forward-deployed engineers",
+    "paragraphs": [
+      "A forward-deployed engineer is a software engineer who works inside a customer's organization instead of at the vendor's office. The job is to make a general product work on the customer's real data, systems and workflows.",
+      "A deployment company, the shape in the DeployCos story, builds its business on that work. Getting AI agents running in a large organization is less about the model and more about connecting it to messy systems, defining success, and getting staff to use it.",
+      "This matters beyond engineering because the engineer rarely works alone. Deployment strategist, solutions and operations roles scope the problem, translate between customer and engineers, check whether the agent works, and manage the rollout."
+    ],
+    "primer": {
+      "label": "The rise of DeployCos",
+      "url": "https://www.tanayj.com/p/the-rise-of-deploycos"
+    }
+  },
+  "sources_read": [
+    "TechStartups",
+    "TLDR",
+    "The Information",
+    "Last Week in ConTech",
+    "DealBook"
+  ]
+}

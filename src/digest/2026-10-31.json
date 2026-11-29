@@ -1,0 +1,124 @@
+{
+  "date": "2026-10-31",
+  "edition": "",
+  "headline": "Major AI labs plan to honor one AI scraper opt-out",
+  "top": [
+    "Dream, a San Francisco startup applying AI to building design, raised a $17M seed.",
+    "A tech selloff over AI spending doubts gave the Nasdaq its worst month in over a year.",
+    "Google, Microsoft, Anthropic and OpenAI plan to honor one standard for blocking AI scrapers."
+  ],
+  "sections": [
+    {
+      "lane": "startups",
+      "items": [
+        {
+          "headline": "Ex-Palantir founders raise $17M for AI building design",
+          "url": "https://thenextweb.com/news/dream-17m-seed-ai-building-design",
+          "source": "The Next Web",
+          "read": "full",
+          "summary": "Dream is a San Francisco startup using AI to design and engineer commercial buildings. It says it has been architect of record on 10 projects.",
+          "deeper": null
+        },
+        {
+          "headline": "Sebastian Thrun raises $130M for AI engineering startup Dulo",
+          "url": "https://www.theinformation.com/articles/sebastian-thrun-raises-130-million-ai-engineering-startup-dulo",
+          "source": "The Information",
+          "read": "headline",
+          "summary": "The source gives no detail on location or roles.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "events",
+      "items": [
+        {
+          "headline": "\"Let's talk about Power Concentration!\" discussion, San Francisco",
+          "url": "https://aisafety.com/events",
+          "source": "aisafety.com",
+          "read": "headline",
+          "summary": "Nov 11, free. A small-group talk on how advanced AI could give a few companies or governments outsized control. Venue not stated.",
+          "deeper": null
+        },
+        {
+          "headline": "Vision Weekend USA, Foresight Institute, San Francisco",
+          "url": "https://aisafety.com/events",
+          "source": "aisafety.com",
+          "read": "headline",
+          "summary": "Nov 13-15, paid with assistance available; price not stated. About 300 attendees, with a Secure & Sovereign AI track.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "Google, Anthropic and others back a new AI crawling opt-out",
+          "url": "https://siliconangle.com/2026/10/30/google-anthropic-and-others-to-support-new-ai-crawling-opt-out-standard",
+          "source": "SiliconANGLE",
+          "read": "full",
+          "summary": "Google, Microsoft, Anthropic and OpenAI plan to honor one robots.txt entry that blocks AI training scrapers. Meta supports the idea but has not committed.",
+          "deeper": null
+        },
+        {
+          "headline": "Anthropic's S-1 takeaways: giant compute commitments, complex lock-ups",
+          "url": "https://www.theinformation.com/articles/anthropics-s-1-takeaways-giant-compute-commitments-complex-lock-ups",
+          "source": "The Information",
+          "read": "headline",
+          "summary": "It is the first public look at how large Anthropic's compute commitments are. Compute spending is what pushes labs to race.",
+          "deeper": null,
+          "story": "anthropic-ipo"
+        },
+        {
+          "headline": "11 predictions for the next few years in AI",
+          "url": "https://something-big-is-happening.beehiiv.com/p/11-predictions-for-the-next-few-years-in-ai",
+          "source": "Something Big",
+          "read": "full",
+          "summary": "Matt Shumer gives opinions, not reporting: labs keep their best models in-house, and AI becomes the biggest political issue.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "markets",
+      "items": [
+        {
+          "headline": "Nasdaq has its worst month in over a year as AI nerves hit markets",
+          "url": "https://cnn.com/2026/10/30/investing/us-stocks-ai-investment",
+          "source": "CNN",
+          "read": "headline",
+          "summary": "Doubts about AI spending drove a tech selloff; Alphabet fell about 12.6% on Thursday. Funding for AI startups may tighten.",
+          "deeper": null,
+          "story": "ai-bubble-selloff"
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "DoorDash agrees to buy SF-based Instacart for about $17B.",
+      "url": "https://www.theinformation.com/newsletters/dealmaker/instacart-ended-doordashs-cart"
+    }
+  ],
+  "learn": {
+    "title": "What robots.txt is",
+    "paragraphs": [
+      "Every website can host a small text file called robots.txt. It tells automated visitors, called crawlers, which pages they may read. Search engines have followed it for decades.",
+      "It is a request, not a lock. Nothing technical stops a crawler from ignoring it. It works because big companies choose to honor it.",
+      "Today's story is about adding one standard line that says \"do not use my pages to train AI.\" Google, Microsoft, Anthropic and OpenAI say they plan to honor it. The commitments are voluntary.",
+      "It shows how AI rivals can agree on a rule without a law, and how fragile such a rule is."
+    ],
+    "primer": {
+      "label": "The robots.txt standard",
+      "url": "https://www.robotstxt.org/robotstxt.html"
+    }
+  },
+  "sources_read": [
+    "The Information",
+    "80,000 Hours",
+    "Something Big",
+    "DealBook",
+    "web search"
+  ]
+}

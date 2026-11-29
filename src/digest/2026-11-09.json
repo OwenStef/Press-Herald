@@ -1,0 +1,145 @@
+{
+  "date": "2026-11-09",
+  "edition": "",
+  "headline": "Anthropic goes ahead with IPO roadshow as AI stocks weaken",
+  "top": [
+    "Anthropic starts its IPO roadshow next week, while an Nvidia probe and weak AI stocks cloud the pricing.",
+    "Money keeps flowing to AI sales and inference startups, including Nooks and Fireworks.",
+    "Two AI events in San Francisco are set for Nov 20 and 21."
+  ],
+  "sections": [
+    {
+      "lane": "startups",
+      "items": [
+        {
+          "headline": "Nooks takes $500M from General Catalyst for a share of returns, not equity",
+          "url": "https://www.reuters.com/business/finance/ai-sales-startup-nooks-secures-500-million-funding-expansion-2026-11-04/",
+          "source": "Inside/VC, citing Reuters",
+          "read": "headline",
+          "summary": "An AI sales startup took $500M from General Catalyst in exchange for a share of returns rather than equity. The deal shows how much capital sales-focused AI companies can raise.",
+          "deeper": null
+        },
+        {
+          "headline": "Meta strategy chief Dave Wehner becomes CFO of Fireworks, which starts a raise next week",
+          "url": "https://www.theinformation.com/briefings/exclusive-meta-strategy-chief-dave-wehner-become-fireworks-cfo",
+          "source": "The Information AM",
+          "read": "full",
+          "summary": "Fireworks builds AI inference and targets a valuation of at least $30B. It starts its raise next week, with a senior finance hire in place.",
+          "deeper": null
+        },
+        {
+          "headline": "Seed and Series A roundup: Journify, Arcade, Larridin and Nyquis",
+          "url": "https://techstartups.com/2026/11/04/startup-funding-news-today-november-4-2026-fal-traversal-lingchuan-technology-more/",
+          "source": "Tech Startups",
+          "read": "headline",
+          "summary": "Larridin raised $30M and is listed in South San Francisco. Nyquis raised a $6.3M seed for AI grid monitoring. Stages and locations are only partly confirmed.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "Anthropic goes ahead with IPO roadshow next week",
+          "url": "https://www.theinformation.com/briefings/anthropic-proceed-ipo-roadshow-next-week",
+          "source": "The Information AM",
+          "read": "full",
+          "summary": "Anthropic still targets listing the week of Nov 16. It was expected to raise over $80B at a $1.5T valuation, but weak AI stocks could force a lower price.",
+          "deeper": null,
+          "story": "anthropic-ipo"
+        },
+        {
+          "headline": "Nvidia's board opens an investigation into CEO Jensen Huang",
+          "url": "https://www.theinformation.com/briefings/nvidia-board-launching-investigation-reporting-ceo-targeted-chinese-informant",
+          "source": "The Information AM, DealBook",
+          "read": "full",
+          "summary": "Nvidia invests in and lends to Anthropic and OpenAI. DealBook calls it the 'central bank of A.I.' and says the turmoil could hit Anthropic's IPO.",
+          "deeper": null,
+          "story": "nvidia-huang-ouster"
+        },
+        {
+          "headline": "Data centers lost 45 of 46 local ballot measures on election night",
+          "url": "https://www.wsj.com/tech/ai/the-election-day-revolt-that-threatens-americas-ai-boom-03a53b52",
+          "source": "Inside/VC, citing WSJ",
+          "read": "headline",
+          "summary": "Voters are pushing back on AI buildout, a brake on the race that no lab chose. The newsletter says the Nasdaq fell 5.5% the next day.",
+          "deeper": null,
+          "story": "data-center-backlash"
+        }
+      ]
+    },
+    {
+      "lane": "markets",
+      "items": [
+        {
+          "headline": "Anthropic's filing shows a $567M Q3 operating loss as GPU costs jump",
+          "url": "https://tomtunguz.com/the-financial-engineering-essential-for-ai-in-2027/",
+          "source": "Inside/VC, citing Tomasz Tunguz",
+          "read": "headline",
+          "summary": "By Tunguz's math, the cost per GPU hour rose from $3.10 to $5.65 in two quarters. Compute is the cost to watch for AI companies.",
+          "deeper": null,
+          "story": "anthropic-financials"
+        },
+        {
+          "headline": "CoreWeave reports Tuesday as financing for AI cloud companies tightens",
+          "url": null,
+          "source": "The Information Briefing",
+          "read": "full",
+          "summary": "CoreWeave's stock is down about 50% in a month, and analysts expect a $10.7B cash burn. It is a gauge of AI-infrastructure credit.",
+          "deeper": null,
+          "story": "neocloud-strain"
+        }
+      ]
+    },
+    {
+      "lane": "events",
+      "items": [
+        {
+          "headline": "AI Tinkerers San Francisco x Google Cloud, Nov 20",
+          "url": "https://sf.aitinkerers.org/",
+          "source": "AI Tinkerers listing",
+          "read": "full",
+          "summary": "A builders' meetup in San Francisco from 6 to 9 PM. Cost is not stated.",
+          "deeper": null
+        },
+        {
+          "headline": "The Commons Problem, Playtest 3 (AI ecosystem megagame), Nov 21",
+          "url": "https://aisafety.com/events",
+          "source": "aisafety.com listing",
+          "read": "full",
+          "summary": "A free game about AI-ecosystem dynamics. The place is not confirmed in the listing.",
+          "deeper": null
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "Thinking Machines is reported to close about $5B led by Accel at $40B pre-money, after a third of its early team left (Inside/VC, citing Business Insider).",
+      "url": null
+    },
+    {
+      "text": "Palo Alto Networks is in talks to buy AI-agent security startup Clutch for $500M (Inside/VC, citing TechCrunch).",
+      "url": null
+    }
+  ],
+  "learn": {
+    "title": "What an IPO roadshow is",
+    "paragraphs": [
+      "A roadshow is the sales tour before a company lists its shares. Executives present to big investors, such as pension funds, over about one to two weeks. They are testing demand.",
+      "Investors' orders help set the share price. If demand looks weak, the company can lower its price range or delay. That is why the AI-stock sell-off could change Anthropic's valuation.",
+      "After the roadshow, the underwriting banks set the final price the night before trading begins."
+    ],
+    "primer": {
+      "label": "Initial public offering (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Initial_public_offering"
+    }
+  },
+  "sources_read": [
+    "The Information",
+    "DealBook",
+    "Inside/VC",
+    "web search"
+  ]
+}

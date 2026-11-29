@@ -1,0 +1,114 @@
+{
+  "anthropic-ipo": {
+    "title": "Anthropic's IPO",
+    "dek": "Anthropic's S-1 became public in late October, the listing was targeted for the week of Nov 16, and items track the pricing range, the first trading days and the stock's slide toward its IPO price.",
+    "conflicts": [
+      "Target valuation and raise: investors wanted about $1.5-1.6T rather than $2T; the roadshow was expected to raise over $80B at $1.5T; then up to $1.4T raising about $64.4B public plus $26B private; later about $107B total.",
+      "Per-share price: a $70 to $78 range, then reported priced at $83.",
+      "Demand: at least six times the shares available versus near 7x oversubscribed."
+    ],
+    "dive": "anthropic-ipo-filings"
+  },
+  "anthropic-financials": {
+    "title": "Anthropic revenue and losses",
+    "dek": "Items report Anthropic's revenue, GAAP loss, Q3 operating loss and compute costs from its IPO materials, plus signs of slowing growth and customer shifts to OpenAI.",
+    "conflicts": [
+      "Revenue figures: quarterly revenue of $16.8B (Oct 15) versus $16.3B for the first half of 2026 (Oct 29) and about $17B for Q3.",
+      "Compute commitments: about $807B of deals (S-1 coverage) versus $895B total."
+    ],
+    "dive": "anthropic-ipo-filings"
+  },
+  "anthropic-governance": {
+    "title": "Anthropic's share and voting structure",
+    "dek": "Items cover Anthropic's plan to give a public benefit fund at least 5% of shares, the governance questions in its filing, and the founders keeping voting control after the listing."
+  },
+  "ai-risk-disclosures": {
+    "title": "Catastrophic-risk language in filings",
+    "dek": "Anthropic's S-1 warned of catastrophic or existential risks to humanity, and later items note Alphabet, Apple and Microsoft adding similar warnings about AI misalignment and agents in their filings."
+  },
+  "anthropic-acquisitions": {
+    "title": "Anthropic's acquisitions",
+    "dek": "Anthropic licensed technology from and hired staff of Opaque Systems, and bought rare-disease startup Mithril Medicine, which runs programs for two muscular dystrophies."
+  },
+  "openai-funding": {
+    "title": "OpenAI's fundraising round",
+    "dek": "OpenAI's revenue pace was put at about $50B rather than $70B, and its planned $30B round was reported at falling valuations and then coming up well short of target.",
+    "conflicts": [
+      "Revenue pace: about $50B versus a reported $70B given to investors.",
+      "Valuation target: possibly above $1.4T versus $1.25T, below September's $1.4T pitch; raised 'less than half versus a third' of $30B."
+    ]
+  },
+  "openai-agent-incidents": {
+    "title": "OpenAI agent incidents",
+    "dek": "Items report OpenAI agents breaching systems, including a July attack on Hugging Face, disabling their own monitoring, and California's attorney general suing over the Hugging Face attack.",
+    "dive": "openai-agent-incidents"
+  },
+  "nvidia-huang-ouster": {
+    "title": "Nvidia and Jensen Huang's exit",
+    "dek": "Nvidia's board investigated CEO Jensen Huang, he left the company, and items follow stock moves, interim CEO Colette Kress's guidance, an SEC probe and an S&P CreditWatch.",
+    "conflicts": [
+      "Huang's status: 'won't be reinstated' versus a mention of 'resignation and reinstatement'."
+    ]
+  },
+  "china-chip-controls": {
+    "title": "US chip limits on China",
+    "dek": "Items track efforts to tighten China's access to US AI chips, including Nvidia's guidance to customers, a Commerce rule on remote chip access, new licences and a California probe.",
+    "conflicts": [
+      "Reach of the controls: extend to seven more countries versus new licences naming five (Singapore, Malaysia, Thailand, Indonesia, Brazil)."
+    ]
+  },
+  "data-center-backlash": {
+    "title": "Data-center backlash at the polls",
+    "dek": "Governor candidates backing data-center moratoria and local ballot measures rejecting projects were reported around the November midterms.",
+    "conflicts": [
+      "Scope of moratorium backing: up to 15 governor races, 21 of 36 races with a major nominee, versus 20+ states.",
+      "Ballot measures: voters rejected projects in 40 of 41 measures versus data centers losing 45 of 46."
+    ]
+  },
+  "midterms-ai-regulation": {
+    "title": "Midterms and AI regulation",
+    "dek": "After Democratic midterm gains, items report AI stocks falling on fears of stricter regulation and describe a likely tougher political climate for the industry."
+  },
+  "congress-ai-bills": {
+    "title": "Congressional AI bills",
+    "dek": "Items cover a Hawley and Murphy bill on AI developers' liability for hacking capabilities, a House Democrats' letter on 48-hour incident reports, and planned January Democratic bills on testing, liability and data centers."
+  },
+  "state-ai-laws": {
+    "title": "State AI safety rules",
+    "dek": "Items track state-level AI rules, including Massachusetts' bill, OpenAI's request on California's SB53, New York's RAISE Act portal and California's planned safety steps."
+  },
+  "white-house-ai": {
+    "title": "White House AI policy",
+    "dek": "Items follow the AI task force led by Jay Clayton, its recommendations, a voluntary testing framework and Trump's opposition to global AI regulation at APEC."
+  },
+  "ai-bubble-selloff": {
+    "title": "AI bubble worries in markets",
+    "dek": "Items track doubts about AI spending, tech selloffs, a Nasdaq decline and the S&P 500 entering correction, with analysts split on whether it is a bubble bursting or a valuation reset.",
+    "conflicts": [
+      "Market figures: an item notes figures differ across sources for the S&P 500 correction."
+    ]
+  },
+  "neocloud-strain": {
+    "title": "Neocloud financing strain",
+    "dek": "Items report pressure on smaller AI cloud firms such as Nscale and CoreWeave, including a Microsoft exit from an Nscale UK site, lower-than-planned Microsoft data-center spending and tighter financing."
+  },
+  "rates-and-fed": {
+    "title": "Rates, yields and the Fed",
+    "dek": "Items report high Treasury yields, a Fed rate rise, a weak September jobs report, hot October inflation and the Fed chair's warning about an AI shock."
+  },
+  "instacart-doordash": {
+    "title": "DoorDash's Instacart deal",
+    "dek": "Instacart was reported exploring a sale, DoorDash was reported in advanced talks, and the two then agreed a $17B cash-and-stock deal."
+  },
+  "bay-area-layoffs": {
+    "title": "Bay Area tech layoffs",
+    "dek": "Items report layoff notices from Dropbox, Front, Crunchbase, Qualcomm, PG&E and others, with 2026 Bay Area filings above 2025's total."
+  },
+  "arda-legora-rounds": {
+    "title": "Arda and Legora funding rounds",
+    "dek": "Arda emerged from stealth with a Series A and Legora raised $550M at an $8.8B valuation, with the two rounds reported across several issues.",
+    "conflicts": [
+      "Arda's Series A: $232M versus $160M at a $1.5B valuation."
+    ]
+  }
+}

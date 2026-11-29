@@ -1,0 +1,138 @@
+{
+  "date": "2026-10-17",
+  "edition": "",
+  "headline": "Battery money shifts from electric cars to drones and robots",
+  "top": [
+    "Battery investment moved from electric cars to drones, trucks and warehouse robots.",
+    "Fragment raised a $12M Series A for financial-operations agents.",
+    "Three startup events are listed for San Francisco on Nov 2, Nov 4 and Nov 18."
+  ],
+  "sections": [
+    {
+      "lane": "startups",
+      "items": [
+        {
+          "headline": "EV sales stalled; the money moved to drones",
+          "url": "https://www.theinformation.com/newsletters/the-electric/unexpected-gusher-cash-hit-electric-vehicle-industry",
+          "source": "The Information",
+          "read": "full",
+          "summary": "Dozens of US battery startups shut down as electric-vehicle demand stalled. Neros, Harbinger Motors, Nyobolt and Amprius are among the companies named.",
+          "deeper": {
+            "label": "the Nyobolt story",
+            "url": "https://www.theinformation.com/newsletters/the-electric/nyobolt-paired-battery-non-humanoid-robots-won-1-billion-valuation"
+          }
+        },
+        {
+          "headline": "Fragment raises $12M Series A for financial-operations agents",
+          "url": "https://theaiinsider.tech/2026/10/16/fragment-raises-12m-series-a-to-turn-agents-into-financial-operators/",
+          "source": "The AI Insider",
+          "read": "headline",
+          "summary": "Fragment raised a $12M Series A to turn agents into financial operators. The company's location is not confirmed.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "events",
+      "items": [
+        {
+          "headline": "Startup pitch and networking mixer, Mon Nov 2, The Treasury",
+          "url": "https://www.meetup.com/sanfrancisco-startup-pitch-and-networking/events/316694044/",
+          "source": "Meetup",
+          "read": "headline",
+          "summary": "Evening event, 7 to 10 PM in San Francisco, capped at 50 people. Tickets are sold through the official ticket link. Price not confirmed.",
+          "deeper": null
+        },
+        {
+          "headline": "Startup Valley pitch night, Wed Nov 4, Frontier Tower",
+          "url": "https://startupvalley.club/events/san-francisco-2026-11-04",
+          "source": "Startup Valley",
+          "read": "headline",
+          "summary": "Four to six founders pitch, with networking before and after, from 7 to 10 PM in San Francisco. One other listing shows a different venue. Price not confirmed.",
+          "deeper": null
+        },
+        {
+          "headline": "Founder networking night, Wed Nov 18, Rick & Roxy's",
+          "url": "https://ascentvalley.com/events/city/san-francisco",
+          "source": "Ascent Valley",
+          "read": "headline",
+          "summary": "Five 5-minute founder pitches with live feedback, 7 to 10 PM at Rick & Roxy's (Marina), San Francisco. Price not confirmed.",
+          "deeper": null
+        }
+      ]
+    },
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "Conservative group proposes export controls and mandatory AI testing",
+          "url": "https://semafor.com/article/10/15/2026/conservative-ai-safety-group-proposes-export-controls-visa-restrictions",
+          "source": "Semafor",
+          "read": "headline",
+          "summary": "Humans First proposes an \"America First AI Policy\" with export controls, mandatory independent testing and incident reporting.",
+          "deeper": null
+        },
+        {
+          "headline": "Massachusetts bill could bring some of the strictest US AI rules",
+          "url": "https://www.wbur.org/news/2026/10/16/ai-regulation-tech-economic-development-bill",
+          "source": "WBUR",
+          "read": "headline",
+          "summary": "The state Senate's economic-development bill carries AI rules, including independent model evaluations.",
+          "deeper": null,
+          "story": "state-ai-laws"
+        },
+        {
+          "headline": "Microsoft cuts its internal Claude spending by a third",
+          "url": "https://www.theinformation.com/articles/meta-microsoft-work-wean-staff-anthropics-claude",
+          "source": "The Information",
+          "read": "headline",
+          "summary": "Microsoft is reported to have cut its internal spending on Anthropic's Claude by a third. The article is paywalled, so only the headline was read.",
+          "deeper": null,
+          "story": "anthropic-financials"
+        }
+      ]
+    },
+    {
+      "lane": "markets",
+      "items": [
+        {
+          "headline": "Fed Chair Warsh warns of an AI \"shock\" to the economy",
+          "url": "https://abcnews.com/Business/fed-chair-kevin-warsh-warns-ai-shock-economy/story?id=137315708",
+          "source": "ABC News",
+          "read": "headline",
+          "summary": "Fed Chair Kevin Warsh warned of an AI shock to the economy and pledged to contain inflation. The remarks are dated Oct 16, in Bangkok.",
+          "deeper": null,
+          "story": "rates-and-fed"
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "Google is paying about 100 digital publishers for AI Overviews (headline only)",
+      "url": "https://www.theinformation.com/articles/google-paying-100-digital-publishers-ai-overviews"
+    },
+    {
+      "text": "Tesla's Optimus hits snags in hands and suppliers (headline only)",
+      "url": "https://www.theinformation.com/articles/teslas-optimus-hits-snags-hands-suppliers-scale-up-begins"
+    }
+  ],
+  "learn": {
+    "title": "Run rate: a quick way to estimate a year of revenue",
+    "paragraphs": [
+      "\"Run rate\" is a quick way to estimate a year of revenue from a recent period. Multiply the latest month by 12, or the latest quarter by 4. Young companies use it because they change fast and may lack a full year of history.",
+      "It is not the same as ARR, annual recurring revenue. ARR excludes one-time revenue; run rate may not.",
+      "Run rate has limits. It assumes the recent period will repeat, so it misses a company that is growing or shrinking fast. One large one-time deal can inflate it.",
+      "It appears whenever AI companies announce revenue and valuations. Useful questions are which period it was built from, and whether one-time revenue is in it."
+    ],
+    "primer": {
+      "label": "Stripe: revenue run rate 101",
+      "url": "https://stripe.com/en-jp/resources/more/revenue-run-rate-101-what-it-means-for-businesses"
+    }
+  },
+  "sources_read": [
+    "DealBook",
+    "The Information",
+    "web search"
+  ]
+}
