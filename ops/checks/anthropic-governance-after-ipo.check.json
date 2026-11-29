@@ -1,0 +1,42 @@
+{
+ "checked": 112,
+ "fixed": [
+  "5% fund stockholder approval: S-1 Note 17 (subsequent events) says stockholders approved issuing up to 846.8 million Class N shares; text no longer calls approval unconfirmed, only the who/when/vote",
+  "80% pledge: S-1 says pledges are 'voluntary, revocable expressions' that 'do not constitute legally binding obligations'; replaced 'S-1 does not say' wording",
+  "Trading start: Nov 19 trading confirmed by Al Jazeera/Reuters (11:50am NY, $111.50 at start, $97.17 close); added to timeline and gaps now says single-report basis",
+  "'Class A elects other three directors' now says Class A and Class F voting together; Founder LLC elect/remove wording matches S-1",
+  "Stockholders' Agreement tense: the company 'will enter into' it before the offering closes",
+  "'collaborated closely' replaced with the S-1's exact wording",
+  "Trustee pay: $25,000 is listed separately for Shah as chair, not stated as 'more'",
+  "Benjamin Mann: S-1 says 'is often referred to as a co-founder'; quoted",
+  "2% founder-removal test: tied to Class A held at completion of the offering",
+  "Founders' 'voting control will remain unchanged' now carries the S-1 condition (minimum retained ownership)",
+  "Class E holder cell: S-1 says none outstanding after the offering",
+  "Class N conversion wording: 'sale or transfer to an unaffiliated third party'",
+  "Fund shares may be sold in a registered public offering or private placement (S-1 wording)",
+  "Milestone test: 90 of the TRAILING 120 trading days; first milestone derived from IPO price per S-1",
+  "Derived figures recomputed and labelled: 846,840,960 x $83 = $70,287,799,680 (about $70.3B, illustration not market value); Nov 18 + 30 days = Dec 18 (post gives length, not end date); $83 x 1.5 = $124.50; 90th trading day from Nov 19 = Apr 1, 2027 (holidays counted), 120th = May 13, 2027, so 'about April 2027' is earliest only",
+  "Fund-value row: Chronicle (Oct 29) and Morningstar (undated) figures dated; Decrypt not used for the range",
+  "Pledge row: Fortune's 98% is a structural limit on giving away shares, not a pledge; reworded",
+  "Source 9 title corrected to 'Ben Bernanke appointed to Anthropic's Long-Term Benefit Trust'",
+  "Source 12: bylaws state they were amended Sep 29, 2026; source 11/12 described as linked from the investor site",
+  "Bylaws nomination window: 'before the first anniversary of the preceding annual meeting' (Sec 2.4(a)(ii)); dropped '2027 annual meeting' label",
+  "'Who owns the economics' gap: S-1 does have a beneficial ownership table; text no longer says none was found",
+  "Fund governance gap: S-1 says board decides allocations until a structure is approved and decisions are expected to move to designated managers",
+  "Offering row adds 23,648,646 shares sold by selling stockholders (956,351,354 + 23,648,646 = 980,000,000)",
+  "Gaps: S-1 now stated as fully run through the fetch tool (summarised excerpts); Amendment No. 1 read in three slices, purpose note not seen; dropped Morningstar index-eligibility sentence the text never made"
+ ],
+ "cut": [
+  "AP claims (describes commitment without mentioning approval; 'five other cofounders'; 80% of wealth) and the co-founder-count conflict row, because the only AP copy opened was a mirror",
+  "S-1 'directors shielded from liability' claim: not found in S-1; replaced with the Delaware statute text (Sec 365(b))",
+  "'Any report of a stockholder vote' watch item: S-1 already reports approval",
+  "Prediction that the first proxy statement will show the director slate",
+  "'Design separates control from ownership on purpose': intent not supported; now labelled as this piece's reading",
+  "'Should appear in company filings' on vacant seats softened to 'any filing that names'"
+ ],
+ "sources_removed": [
+  "Associated Press story read on ABC News (abcnews.com wireStory): a copy of another outlet's story; AP's own page not found",
+  "Source list renumbered 1-20; Al Jazeera/Reuters Nov 19 story added as 21 for the trading start"
+ ],
+ "unresolved": []
+}

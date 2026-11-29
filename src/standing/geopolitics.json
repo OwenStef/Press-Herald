@@ -863,18 +863,6 @@
  ],
  "watch": [
   {
-   "date": "2026-11-19",
-   "event": "Scheduled Federal Register publication and effective date of the remote-access rule (confirm publication)",
-   "source": {
-    "publisher": "Federal Register (public inspection)",
-    "title": "Addressing Remote Access to Advanced Semiconductors, Doc. 2026-23529",
-    "url": "https://public-inspection.federalregister.gov/2026-23529.pdf",
-    "date": "2026-11-19",
-    "kind": "primary",
-    "read": "full"
-   }
-  },
-  {
    "date": "2027-01-10",
    "event": "China's suspension of expanded rare earth controls ends unless extended",
    "source": {

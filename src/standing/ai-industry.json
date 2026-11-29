@@ -1035,6 +1035,7 @@
     "Alphabet's Q3 capex and Microsoft's capex guidance were seen only on a secondary site and were removed.",
     "CoreWeave and Nebius closing prices on the data site stop before Nov 27 (Nov 20 and Nov 13).",
     "Next earnings dates for Nvidia and Oracle were not on their investor pages when read.",
-    "Share-price source is a market-data site; Nasdaq's historical page returned no data."
+    "Share-price source is a market-data site; Nasdaq's historical page returned no data.",
+    "CoreWeave (CRWV): the StockAnalysis price table read on Nov 29 showed no rows after Nov 20, so no later close was read; the Nov 20 value stands as the latest read."
   ]
 }

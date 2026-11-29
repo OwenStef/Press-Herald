@@ -23,7 +23,8 @@
   "anthropic-governance": {
     "title": "Anthropic's share and voting structure",
     "dek": "Items cover Anthropic's plan to give a public benefit fund at least 5% of shares, the governance questions in its filing, and the founders keeping voting control after the listing.",
-    "so_far": "Anthropic is public and its seven co-founders keep voting control through a special share class, while a trust still picks most of the board."
+    "so_far": "Anthropic is public and its seven co-founders keep voting control through a special share class, while a trust still picks most of the board.",
+    "dive": "anthropic-governance-after-ipo"
   },
   "ai-risk-disclosures": {
     "title": "Catastrophic-risk language in filings",

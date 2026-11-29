@@ -579,13 +579,13 @@
       "unit": "%",
       "availability": "free, updated monthly",
       "current": {
-        "value": "4.0%",
-        "date": "2026-10-16",
+        "value": "3.7%",
+        "date": "2026-11-20",
         "source": {
           "publisher": "California EDD",
-          "title": "Unemployment, September 2026",
-          "url": "https://edd.ca.gov/en/about_edd/news_releases_and_announcements/unemployment-september-2026/",
-          "date": "2026-10-16",
+          "title": "California adds 47,100 jobs in October",
+          "url": "https://edd.ca.gov/en/about_edd/news_releases_and_announcements/unemployment-october-2026",
+          "date": "2026-11-20",
           "kind": "primary",
           "read": "full"
         }
@@ -616,16 +616,29 @@
             "kind": "primary",
             "read": "full"
           }
+        },
+        {
+          "date": "2026-11-20",
+          "value": "3.7%",
+          "note": "October 2026; the page does not label county figures preliminary",
+          "source": {
+            "publisher": "California EDD",
+            "title": "California adds 47,100 jobs in October",
+            "url": "https://edd.ca.gov/en/about_edd/news_releases_and_announcements/unemployment-october-2026",
+            "date": "2026-11-20",
+            "kind": "primary",
+            "read": "full"
+          }
         }
       ],
       "next": {
-        "date": "2026-11-20",
-        "event": "EDD scheduled the October 2026 data for this date; the result was not read in this run",
+        "date": "2026-12-18",
+        "event": "EDD releases November 2026 data",
         "source": {
           "publisher": "California EDD",
-          "title": "Unemployment, September 2026",
-          "url": "https://edd.ca.gov/en/about_edd/news_releases_and_announcements/unemployment-september-2026/",
-          "date": "2026-10-16",
+          "title": "California adds 47,100 jobs in October",
+          "url": "https://edd.ca.gov/en/about_edd/news_releases_and_announcements/unemployment-october-2026",
+          "date": "2026-11-20",
           "kind": "primary",
           "read": "full"
         }
@@ -754,6 +767,20 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-11-29",
+      "text": "EDD's October release put San Francisco County's unemployment rate at 3.7%, down from 4.0% in September. California's seasonally adjusted rate fell to 5.0%, its lowest since November 2023.",
+      "sources": [
+        {
+          "publisher": "California EDD",
+          "title": "California adds 47,100 jobs in October",
+          "url": "https://edd.ca.gov/en/about_edd/news_releases_and_announcements/unemployment-october-2026",
+          "date": "2026-11-20",
+          "kind": "primary",
+          "read": "full"
+        }
+      ]
+    },
     {
       "date": "2026-11-17",
       "text": "OpenAI and Jony Ive's hardware venture were reported to be leasing 115,000 square feet at 475 Sansome Street. SFist cited the San Francisco Chronicle.",
@@ -977,13 +1004,13 @@
       }
     },
     {
-      "date": "2026-11-20",
-      "event": "EDD October jobs data was scheduled for this date; check the San Francisco County figure.",
+      "date": "2026-12-18",
+      "event": "EDD releases November 2026 unemployment data, including the San Francisco County rate.",
       "source": {
         "publisher": "California EDD",
-        "title": "Unemployment, September 2026",
-        "url": "https://edd.ca.gov/en/about_edd/news_releases_and_announcements/unemployment-september-2026/",
-        "date": "2026-10-16",
+        "title": "California adds 47,100 jobs in October",
+        "url": "https://edd.ca.gov/en/about_edd/news_releases_and_announcements/unemployment-october-2026",
+        "date": "2026-11-20",
         "kind": "primary",
         "read": "full"
       }
