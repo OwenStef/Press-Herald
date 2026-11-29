@@ -1,0 +1,70 @@
+{
+  "lead": "Arda announced a $160M Series A at a $1.5B valuation, $232M counting its seed, on Oct 20, and Legora announced a $550m Series E at an $8.8bn valuation on Oct 21. [1, 2]",
+  "body": [
+    "Arda announced on Oct 20 that it had raised $232M in all: a $160M Series A at a $1.5B valuation co-led by Altimeter, Accel and Khosla Ventures, and a $72M seed led by Accel and Founders Fund. [1] The $232M is the total; the $1.5B is the Series A valuation. [1] Bob McGrew, who left OpenAI as chief research officer in September 2024, started the company in 2025. Its software reads CAD files and plans assembly lines, and Anduril was its first customer. [1]",
+    "Legora announced a $550m Series E on Oct 21 at an $8.8bn valuation, led by Atreides Management, with annual recurring revenue above $200m and more than 1,000 staff. [2] On Mar 10 it had confirmed a $550 million Series D at $5.55 billion, led by Accel, after Bloomberg News reported it first. [3] Non-Billable said the US is now Legora's largest market and noted that Harvey was valued at $15.5bn after a September round. [2]"
+  ],
+  "open_questions": [
+    "Whether Arda's planned automated, reconfigurable assembly lines reach customers; the company describes them as the next step. [1]",
+    "How Legora's $8.8bn valuation compares with Harvey's $15.5bn after its September round. [2]"
+  ],
+  "key_dates": [
+    {
+      "date": "2026-03-10",
+      "event": "Legora confirms a $550 million Series D at a $5.55 billion valuation",
+      "src": 3
+    },
+    {
+      "date": "2026-10-20",
+      "event": "Arda emerges from stealth with a $160M Series A and $72M seed",
+      "src": 1
+    },
+    {
+      "date": "2026-10-21",
+      "event": "Legora announces a $550m Series E at an $8.8bn valuation",
+      "src": 2
+    }
+  ],
+  "conflicts": [
+    "Arda's round: $232M is the total of a $160M Series A and a $72M seed, and the $1.5B valuation is the Series A's [1]; this site's Oct 20 digest item called it a $232M Series A.",
+    "Legora's March valuation: $5.55 billion [3] versus $5.6bn [2]; both describe the same March round."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "publisher": "The Next Web",
+      "title": "Ex-OpenAI research chief Bob McGrew's Arda raises $232M for US factories",
+      "url": "https://thenextweb.com/news/arda-bob-mcgrew-232m-1-5bn-ai-manufacturing",
+      "date": "2026-10-20",
+      "kind": "reporting",
+      "read": "full"
+    },
+    {
+      "n": 2,
+      "publisher": "Non-Billable",
+      "title": "Legora raises another $550m, says US is now its biggest market",
+      "url": "https://www.nonbillable.co.uk/news/legora-raises-550m-series-e-round",
+      "date": "2026-10-21",
+      "kind": "reporting",
+      "read": "full"
+    },
+    {
+      "n": 3,
+      "publisher": "Bloomberg Law",
+      "title": "Legal AI Startup Legora Raises $550 Million for US Expansion",
+      "url": "https://news.bloomberglaw.com/antitrust/legal-ai-startup-legora-raises-550-million-for-us-expansion",
+      "date": "2026-03-10",
+      "kind": "reporting",
+      "read": "full"
+    }
+  ],
+  "note": "Reports of a Modal funding round of $750M appeared in a digest item but no source for it was opened, so it is left out. Arda's revenue and customers beyond Anduril were not found. The company posts for both rounds were not opened; the figures rest on the trade press named above.",
+  "as_of": "2026-11-29",
+  "revised": "2026-11-29",
+  "revisions": [
+    {
+      "date": "2026-11-29",
+      "note": "First written as a narrative; the Arda $232M versus $160M disagreement resolved from The Next Web's breakdown, and Legora's March round added."
+    }
+  ]
+}

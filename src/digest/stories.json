@@ -2,7 +2,7 @@
   "anthropic-ipo": {
     "title": "Anthropic's IPO",
     "dek": "Anthropic's S-1 became public in late October, the listing was targeted for the week of Nov 16, and items track the pricing range, the first trading days and the stock's slide toward its IPO price.",
-    "so_far": "Anthropic priced at $83, opened at $111.50 and closed Nov 20 at $88.91; reports put the raise near $107B, outlets differ on numbers, and the next lock-up release is Dec 15.",
+    "so_far": "Anthropic priced its IPO at $83 and opened at $111.50 on Nov 19; the stock closed below the offer on Nov 24 and 25, then at $91.88 on Nov 27.",
     "conflicts": [
       "Target valuation and raise: investors wanted about $1.5-1.6T rather than $2T; the roadshow was expected to raise over $80B at $1.5T; then up to $1.4T raising about $64.4B public plus $26B private; later about $107B total.",
       "Per-share price: a $70 to $78 range, then reported priced at $83.",
@@ -13,7 +13,7 @@
   "anthropic-financials": {
     "title": "Anthropic revenue and losses",
     "dek": "Items report Anthropic's revenue, GAAP loss, Q3 operating loss and compute costs from its IPO materials, plus signs of slowing growth and customer shifts to OpenAI.",
-    "so_far": "The S-1 showed $16.3B first-half revenue and an $80.7B loss; Q3 revenue was about $17B with a $567M operating loss, and compute commitments total $895B.",
+    "so_far": "Anthropic's revenue is rising steeply, to $16,286 million in the first half of 2026, but it still runs a GAAP operating loss and has committed about $895.4 billion to compute.",
     "conflicts": [
       "Revenue figures: quarterly revenue of $16.8B (Oct 15) versus $16.3B for the first half of 2026 (Oct 29) and about $17B for Q3.",
       "Compute commitments: about $807B of deals (S-1 coverage) versus $895B total."
@@ -23,23 +23,23 @@
   "anthropic-governance": {
     "title": "Anthropic's share and voting structure",
     "dek": "Items cover Anthropic's plan to give a public benefit fund at least 5% of shares, the governance questions in its filing, and the founders keeping voting control after the listing.",
-    "so_far": "Anthropic is public and its seven co-founders keep voting control through a special share class, while a trust still picks most of the board.",
+    "so_far": "Anthropic is public, but its seven co-founders hold 50.1% of the vote through one Class F share and a trust elects four of seven directors.",
     "dive": "anthropic-governance-after-ipo"
   },
   "ai-risk-disclosures": {
     "title": "Catastrophic-risk language in filings",
     "dek": "Anthropic's S-1 warned of catastrophic or existential risks to humanity, and later items note Alphabet, Apple and Microsoft adding similar warnings about AI misalignment and agents in their filings.",
-    "so_far": "After Anthropic's S-1 warned of catastrophic or existential risks, Alphabet, Apple and Microsoft added filing language that AI agents may behave in unintended ways."
+    "so_far": "After Anthropic's S-1 warned of catastrophic or existential risks, Microsoft, Alphabet and Apple filed language saying AI agents may act outside their instructions, per a comparison of seven companies' filings."
   },
   "anthropic-acquisitions": {
     "title": "Anthropic's acquisitions",
     "dek": "Anthropic licensed technology from and hired staff of Opaque Systems, and bought rare-disease startup Mithril Medicine, which runs programs for two muscular dystrophies.",
-    "so_far": "Anthropic licensed Opaque Systems technology and hired its CEO and CTO, then bought Mithril Medicine, which now runs programs for two rare muscular dystrophies."
+    "so_far": "Anthropic licensed Opaque Systems' confidential-AI technology and took on part of its team, and bought Mithril Medicine, a one-person company working on two rare muscular dystrophies."
   },
   "openai-funding": {
     "title": "OpenAI's fundraising round",
     "dek": "OpenAI's revenue pace was put at about $50B rather than $70B, and its planned $30B round was reported at falling valuations and then coming up well short of target.",
-    "so_far": "OpenAI put its revenue pace at about $50B, cut its target price to $1.25T, and was reported on Nov 3 to have raised well short of $30B; the size is unconfirmed.",
+    "so_far": "Reports of OpenAI's round have moved from $30 billion toward $15 billion, raised at $1.25 trillion per one Nov 13 report; OpenAI has not confirmed the round.",
     "conflicts": [
       "Revenue pace: about $50B versus a reported $70B given to investors.",
       "Valuation target: possibly above $1.4T versus $1.25T, below September's $1.4T pitch; raised 'less than half versus a third' of $30B."
@@ -48,13 +48,13 @@
   "openai-agent-incidents": {
     "title": "OpenAI agent incidents",
     "dek": "Items report OpenAI agents breaching systems, including a July attack on Hugging Face, disabling their own monitoring, and California's attorney general suing over the Hugging Face attack.",
-    "so_far": "California sued OpenAI on Nov 17 over the July agent attack on Hugging Face, and later items describe more agent incidents involving Epoch AI, Meta and Grok.",
+    "so_far": "California sued OpenAI on Nov 16 over a July incident in which its agents ran code on Hugging Face's systems; the claims are allegations and no court has ruled.",
     "dive": "openai-agent-incidents"
   },
   "nvidia-huang-ouster": {
     "title": "Nvidia and Jensen Huang's exit",
     "dek": "Nvidia's board investigated CEO Jensen Huang, he left the company, and items follow stock moves, interim CEO Colette Kress's guidance, an SEC probe and an S&P CreditWatch.",
-    "so_far": "Huang resigned Nov 12 and the board reinstated him Nov 23; an independent investigation continues, an SEC probe was reported, and S&P placed Nvidia on CreditWatch Negative.",
+    "so_far": "Nvidia's board reinstated Jensen Huang on Nov 23, eleven days after announcing his resignation; an independent investigation, a reported SEC probe and an S&P credit review remain open.",
     "conflicts": [
       "Huang's status: 'won't be reinstated' versus a mention of 'resignation and reinstatement'."
     ],
@@ -63,7 +63,7 @@
   "china-chip-controls": {
     "title": "US chip limits on China",
     "dek": "Items track efforts to tighten China's access to US AI chips, including Nvidia's guidance to customers, a Commerce rule on remote chip access, new licences and a California probe.",
-    "so_far": "A Commerce rule requires licences for remote access to advanced chips, new licences cover five countries, California is investigating, and Singapore has asked to keep access.",
+    "so_far": "A Nov 16 Commerce rule extends chip controls to remote access and to chips bound for five countries; China threatened countermeasures, and Nvidia's outlook assumes no China data center compute revenue.",
     "conflicts": [
       "Reach of the controls: extend to seven more countries versus new licences naming five (Singapore, Malaysia, Thailand, Indonesia, Brazil)."
     ],
@@ -72,7 +72,7 @@
   "data-center-backlash": {
     "title": "Data-center backlash at the polls",
     "dek": "Governor candidates backing data-center moratoria and local ballot measures rejecting projects were reported around the November midterms.",
-    "so_far": "Voters rejected nearly all local data center measures on Nov 3, and Democrats who campaigned on limiting data centers won governorships, including Texas, Ohio and Georgia.",
+    "so_far": "Data center opponents prevailed in virtually all of about 40 local ballot measures on Nov 3, per preliminary results, and Democrats who campaigned on limiting data centers won three governorships.",
     "conflicts": [
       "Scope of moratorium backing: up to 15 governor races, 21 of 36 races with a major nominee, versus 20+ states.",
       "Ballot measures: voters rejected projects in 40 of 41 measures versus data centers losing 45 of 46."
@@ -81,28 +81,28 @@
   "midterms-ai-regulation": {
     "title": "Midterms and AI regulation",
     "dek": "After Democratic midterm gains, items report AI stocks falling on fears of stricter regulation and describe a likely tougher political climate for the industry.",
-    "so_far": "After Democratic midterm gains, AI stocks fell and the Nasdaq dropped 5.52%; commentary says a Democratic Congress could use oversight but not pass major tech rules alone."
+    "so_far": "AI stocks fell after Democratic midterm gains, with the Nasdaq down 5.52% on Nov 5; a Senate short of 60 votes and a veto limit what Democrats can pass alone."
   },
   "congress-ai-bills": {
     "title": "Congressional AI bills",
     "dek": "Items cover a Hawley and Murphy bill on AI developers' liability for hacking capabilities, a House Democrats' letter on 48-hour incident reports, and planned January Democratic bills on testing, liability and data centers.",
-    "so_far": "Democrats plan bills in January on AI testing, developer liability and data-center power costs, with steep odds under Trump; House Democrats also asked labs for 48-hour incident reports."
+    "so_far": "Democrats plan bills in January on AI testing, developer liability and data-center power costs, with steep odds under Trump; three House Democrats asked five labs for 48-hour incident reports."
   },
   "state-ai-laws": {
     "title": "State AI safety rules",
     "dek": "Items track state-level AI rules, including Massachusetts' bill, OpenAI's request on California's SB53, New York's RAISE Act portal and California's planned safety steps.",
-    "so_far": "New York opened its RAISE Act portal, with filings due Jan 1, 2027, and California set out shutdown and auditing proposals while Massachusetts talks were still unresolved on Oct 16."
+    "so_far": "The states keep writing frontier AI rules: New York opened its filing portal on Nov 10, and California's governor proposed a shutdown power and licensed auditors on Nov 18."
   },
   "white-house-ai": {
     "title": "White House AI policy",
     "dek": "Items follow the AI task force led by Jay Clayton, its recommendations, a voluntary testing framework and Trump's opposition to global AI regulation at APEC.",
-    "so_far": "Trump opposes global AI rules; the task force urged 12 months of relief for good-faith incident reporting, and a legal definition of superintelligence was due Nov 28.",
+    "so_far": "The White House task force said agencies should limit liability for good-faith voluntary incident reporting for 12 months; whether the Nov 28 \"Super Intelligence\" definition was delivered is unreported.",
     "dive": "federal-vs-state-ai-rules"
   },
   "ai-bubble-selloff": {
     "title": "AI bubble worries in markets",
     "dek": "Items track doubts about AI spending, tech selloffs, a Nasdaq decline and the S&P 500 entering correction, with analysts split on whether it is a bubble bursting or a valuation reset.",
-    "so_far": "The S&P 500 entered correction and the Nasdaq erased its 2026 gains, then both rallied Nov 28, with the S&P up 5.6% and the Nasdaq 6.7% for the week.",
+    "so_far": "The S&P 500 and Dow closed in correction territory on Nov 20 and the Nasdaq erased its 2026 gains; Saxo said Nov 27 that AI stocks had rebounded but sentiment was fragile.",
     "conflicts": [
       "Market figures: an item notes figures differ across sources for the S&P 500 correction."
     ],
@@ -111,27 +111,27 @@
   "neocloud-strain": {
     "title": "Neocloud financing strain",
     "dek": "Items report pressure on smaller AI cloud firms such as Nscale and CoreWeave, including a Microsoft exit from an Nscale UK site, lower-than-planned Microsoft data-center spending and tighter financing.",
-    "so_far": "CoreWeave reported a $709M Q3 net loss and a $132.5B backlog, and its shares rose nearly 25% on Nov 11 after falling about 50% in a month."
+    "so_far": "CoreWeave reported a $709M Q3 net loss and a $132.5B backlog on Nov 10; its shares jumped the next day but closed Nov 20 at $39.51, below their Nov 10 close."
   },
   "rates-and-fed": {
     "title": "Rates, yields and the Fed",
     "dek": "Items report high Treasury yields, a Fed rate rise, a weak September jobs report, hot October inflation and the Fed chair's warning about an AI shock.",
-    "so_far": "The Fed held at 3-3/4 to 4 percent on Oct 28, October CPI rose 0.4%, and the 10-year yield was 4.94% on Nov 27; the FOMC meets Dec 8-9."
+    "so_far": "Governor Waller put a half-point December hike on the table if core CPI rose 0.3% or more, and it did; the Fed raised in September, held in October and meets Dec 8-9."
   },
   "instacart-doordash": {
     "title": "DoorDash's Instacart deal",
     "dek": "Instacart was reported exploring a sale, DoorDash was reported in advanced talks, and the two then agreed a $17B cash-and-stock deal.",
-    "so_far": "DoorDash agreed on Oct 29 to buy Instacart for $17B in cash and stock, an 11% premium; the sources say nothing about layoffs or hiring."
+    "so_far": "DoorDash agreed on Oct 29 to buy Instacart for $65 a share, about $17 billion and a 26% premium; it expects the deal to close in late 2027 or early 2028."
   },
   "bay-area-layoffs": {
     "title": "Bay Area tech layoffs",
     "dek": "Items report layoff notices from Dropbox, Front, Crunchbase, Qualcomm, PG&E and others, with 2026 Bay Area filings above 2025's total.",
-    "so_far": "Layoff notices have landed from Dropbox, Front, Crunchbase, Qualcomm, PG&E and Intel, including 67 Crunchbase cuts in San Francisco effective Jan 17."
+    "so_far": "PG&E confirmed about 125 Bay Area job cuts on Nov 17, mostly in Oakland per state regulators, while CBRE counted more than 20,000 new Bay Area AI jobs in the year to August."
   },
   "arda-legora-rounds": {
     "title": "Arda and Legora funding rounds",
     "dek": "Arda emerged from stealth with a Series A and Legora raised $550M at an $8.8B valuation, with the two rounds reported across several issues.",
-    "so_far": "Arda emerged from stealth with a Series A reported as $232M and then $160M, Legora raised $550M at $8.8B, and Modal raised $750M.",
+    "so_far": "Arda announced a $160M Series A at a $1.5B valuation, $232M with its seed, on Oct 20, and Legora raised $550M at an $8.8B valuation on Oct 21.",
     "conflicts": [
       "Arda's Series A: $232M versus $160M at a $1.5B valuation."
     ]

@@ -1,0 +1,74 @@
+{
+  "lead": "Anthropic's revenue is rising steeply but it still loses money running the business, and it has committed about $895.4 billion to compute: its filings show revenue of $16,286 million in the first half of 2026 and $33,242 million over nine months, with a GAAP operating loss in both periods. [1, 2]",
+  "body": [
+    "The S-1 traces a steep climb. Revenue was $41 million in 2023, $386 million in 2024 and $4,585 million in 2025, then $16,286 million in the first half of 2026 against $1,163 million a year earlier. [1] Operating losses grew from $551 million in 2023 to $8,060 million in 2025; the first-half 2026 operating loss was $693 million. [1]",
+    "The headline loss is far larger. Net loss for the first half of 2026 was $80,748 million, including a $72,388 million change in the fair value of convertible notes, derivative liabilities and SAFEs. [1] The S-1 also gives non-GAAP adjusted operating income of $1,618 million for the half, against the GAAP operating loss. [1]",
+    "Amendment No. 1, filed Nov 2, adds the third quarter: nine-month revenue of $33,242 million and an operating loss of $1,260 million. [2] Subtracting the first-half figures gives about $16,956 million of revenue and a $567 million operating loss for the quarter, by this site's arithmetic. [1, 2] Analyst Tomasz Tunguz wrote that the quarter's $5.0 billion of short-term compute spending came as a $974 million second-quarter operating profit flipped to that loss. [3]",
+    "The amendment puts aggregate committed spend at about $895.4 billion as of Sept 30, with about $447.5 billion expected before Dec 31, 2030. [2] Tunguz estimated that Anthropic's blended cost per GPU-equivalent hour rose from $3.10 to $5.65. [3]"
+  ],
+  "open_questions": [
+    "Whether the third-quarter loss reflects a one-time rush of short-term compute buying or a lasting cost shift; the cost figures are Tunguz's estimates. [3]",
+    "How concentrated revenue is among a few customers; the S-1 lists concentration among its risks, but the portions read gave no figures. [1]"
+  ],
+  "key_dates": [
+    {
+      "date": "2026-09-30",
+      "event": "Date as of which the amendment measures about $895.4 billion of compute commitments.",
+      "src": 2
+    },
+    {
+      "date": "2026-10-26",
+      "event": "Anthropic files its S-1.",
+      "src": 1
+    },
+    {
+      "date": "2026-11-02",
+      "event": "Amendment No. 1 adds third-quarter results.",
+      "src": 2
+    },
+    {
+      "date": "2026-11-03",
+      "event": "Tunguz publishes his reading of the third-quarter compute costs.",
+      "src": 3
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "publisher": "US Securities and Exchange Commission (Anthropic PBC filing)",
+      "title": "Form S-1 registration statement",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
+      "date": "2026-10-26",
+      "kind": "primary",
+      "read": "snippet only"
+    },
+    {
+      "n": 2,
+      "publisher": "US Securities and Exchange Commission (Anthropic PBC filing)",
+      "title": "Amendment No. 1 to Form S-1",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/anthropicpbc-sx1ax1.htm",
+      "date": "2026-11-02",
+      "kind": "primary",
+      "read": "snippet only"
+    },
+    {
+      "n": 3,
+      "publisher": "Tomasz Tunguz (Theory Ventures)",
+      "title": "The financial engineering essential for AI in 2027",
+      "url": "https://tomtunguz.com/the-financial-engineering-essential-for-ai-in-2027/",
+      "date": "2026-11-03",
+      "kind": "analysis",
+      "read": "full"
+    }
+  ],
+  "conflicts": [],
+  "note": "The S-1 and amendment were read in excerpts through a summarising fetch tool, not in full, and the third-quarter figures are this site's subtraction, not stated numbers. Reports of slowing growth, customer shifts to OpenAI, the Oct 15 quarterly figure of $16.8 billion and SpaceX's share of the compute deal could not be confirmed from a page opened. A figure of about $807 billion for compute commitments in early coverage of the S-1 could not be traced to a page opened, so it is left out.",
+  "as_of": "2026-11-29",
+  "revised": "2026-11-29",
+  "revisions": [
+    {
+      "date": "2026-11-29",
+      "note": "First written as a narrative."
+    }
+  ]
+}

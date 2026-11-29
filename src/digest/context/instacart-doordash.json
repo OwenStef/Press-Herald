@@ -1,0 +1,96 @@
+{
+  "lead": "DoorDash agreed on Oct 29 to buy Instacart for $65 a share, about $17 billion in equity value and a 26% premium to its Oct 22 close. DoorDash expects closing at the end of 2027 or in the first half of 2028. [1]",
+  "body": [
+    "The sale came together within a week. Supermarket News, citing Bloomberg, reported on Oct 26 that Instacart was exploring a sale and that earlier talks with Uber had broken off; Semafor, citing Bloomberg, said Uber's interest had cooled. [2, 3] On Oct 26 Semafor reported that DoorDash was in exclusive talks, noting that Instacart had a valuation of roughly $12 billion and that a deal was far from certain. [3] The Wall Street Journal reported \"advanced talks\" that could value Instacart at $17 billion, NRN said on Oct 27. [4]",
+    "The signed terms let each Instacart holder choose $65 in cash, 0.3372 DoorDash shares, or $48.75 plus 0.0843 shares, with at least 75% of the consideration in cash. [1] DoorDash said the combined reach would increase density across the grocery store network and saw a multi-year path to $500 million or more in annual synergies, net of investments. [5] NRN reported that DoorDash's share of delivery-app spending rose from 44% in Q2 2021 to 59% in Q3 2026, while Instacart's fell from 26% to 18%. [4]",
+    "Closing depends on Instacart stockholders, with holders of about 19% of shares already committed to vote in favor, on expiry of the HSR waiting period and on other approvals including Canada and Israel. [1] Semafor wrote on Oct 26 that dealmakers expected the Trump administration's light-touch approach to mergers to close or shift as a window if Democrats succeeded at the ballot box the next month. [3]"
+  ],
+  "open_questions": [
+    "Whether US and other regulators clear the deal, and on what timetable; the release names HSR, Canada and Israel. [1]",
+    "Who will lead the combined company; the release does not say. [1]",
+    "What happens to Instacart's workforce; the sources read say nothing about layoffs or hiring. [1, 5]"
+  ],
+  "key_dates": [
+    {
+      "date": "2026-10-22",
+      "event": "Instacart's last close before media reports of a deal, the base for the 26% premium",
+      "src": 1
+    },
+    {
+      "date": "2026-10-26",
+      "event": "Supermarket News, citing Bloomberg, reports Instacart's talks with Uber have broken off",
+      "src": 2
+    },
+    {
+      "date": "2026-10-26",
+      "event": "Semafor reports DoorDash in exclusive talks to acquire Instacart",
+      "src": 3
+    },
+    {
+      "date": "2026-10-29",
+      "event": "DoorDash announces the $17 billion agreement alongside its Q3 results",
+      "src": 5
+    }
+  ],
+  "conflicts": [
+    "Premium: the company release gives 26% over Instacart's Oct 22 close, the last trading day before media reports [1]; an earlier digest item gave 11%, and no source opened says what that was a premium to.",
+    "Uber's interest: Semafor says Bloomberg reported it had cooled [3]; Supermarket News says Bloomberg reported that talks had broken off [2].",
+    "Instacart's share reaction: NRN says its stock surged on the news [4]; Supermarket News says shares slid to about $54 at midday on Oct 26 from an all-time high above $57 on Oct 23 [2]. The reports describe different times."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "publisher": "DoorDash (Form 8-K exhibit 99.1)",
+      "title": "DoorDash to Acquire Instacart to Help Local Stores Win",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001792789/000114036126041111/ef20084547_ex99-1.htm",
+      "date": "2026-10-29",
+      "kind": "primary",
+      "read": "full"
+    },
+    {
+      "n": 2,
+      "publisher": "Supermarket News",
+      "title": "Instacart said to explore sale, other options",
+      "url": "https://www.supermarketnews.com/grocery-technology/instacart-said-to-explore-sale-other-options",
+      "date": "2026-10-26",
+      "kind": "reporting",
+      "read": "full"
+    },
+    {
+      "n": 3,
+      "publisher": "Semafor",
+      "title": "Exclusive / DoorDash in exclusive talks to acquire Instacart",
+      "url": "https://www.semafor.com/article/10/26/2026/doordash-in-exclusive-talks-to-acquire-instacart",
+      "date": "2026-10-26",
+      "kind": "reporting",
+      "read": "full"
+    },
+    {
+      "n": 4,
+      "publisher": "Nation's Restaurant News",
+      "title": "DoorDash is nearing a deal to buy Instacart, report says",
+      "url": "https://www.nrn.com/restaurant-technology/doordash-is-nearing-a-deal-to-buy-instacart-report-says",
+      "date": "2026-10-27",
+      "kind": "reporting",
+      "read": "full"
+    },
+    {
+      "n": 5,
+      "publisher": "DoorDash (Form 8-K exhibit 99.1)",
+      "title": "DoorDash Releases Third Quarter 2026 Financial Results",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001792789/000179278926000062/proddashex991-pressrelease.htm",
+      "date": "2026-10-29",
+      "kind": "primary",
+      "read": "full"
+    }
+  ],
+  "note": "The Information's and Bloomberg's own reports on the sale process, and the Wall Street Journal's report on advanced talks, were not opened; they are described through Semafor, Supermarket News and NRN. Share-price moves on the announcement day and any statement from Instacart on jobs were not found.",
+  "as_of": "2026-11-29",
+  "revised": "2026-11-29",
+  "revisions": [
+    {
+      "date": "2026-11-29",
+      "note": "First written as a narrative; the 26% premium from DoorDash's release replaces the 11% figure carried earlier, and the sale process and approvals are added."
+    }
+  ]
+}

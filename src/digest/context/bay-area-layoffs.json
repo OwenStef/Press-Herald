@@ -1,38 +1,64 @@
 {
-  "background": [],
-  "where_it_stands": "PG&E confirmed to ABC7 on Nov 17 that about 125 Bay Area jobs are being cut, most at its Oakland workplace; the company said its position eliminations affect less than 1% of its employees. [1] California requires employers with 75 or more employees to give 60 days' written notice before a mass layoff, which the state defines in part as a layoff of 50 or more employees within 30 days. [2]",
+  "lead": "Bay Area employers are cutting jobs even as the region adds AI work: PG&E confirmed on Nov 17 about 125 Bay Area job cuts, mostly at its Oakland workplace per state regulators, after CBRE counted more than 20,000 new AI jobs in the year to August. [1, 2]",
+  "body": [
+    "In August, CBRE's Scoring Tech Talent report said the Bay Area added more than 20,000 AI jobs over the past year and that AI made up 57% of tech postings, up from 20% in 2022. [2] The same report said the region's overall tech talent workforce shrank 6% since 2022. [2]",
+    "PG&E confirmed to ABC7 on Nov 17 that about 125 Bay Area jobs are being cut. State regulators said the cuts mostly affect its Oakland workplace and that PG&E is laying off hundreds of employees across California, at 65 locations. [1] The company said the position eliminations affect less than 1% of its employees and called affordability \"one of the most significant challenges facing our customers.\" [1]",
+    "California requires employers with 75 or more employees to give 60 days' written notice before a mass layoff, defined in part as a layoff of 50 or more employees within 30 days. [3] The state's Employment Development Department publishes WARN reports for July 1 to June 30 periods. [3]"
+  ],
+  "open_questions": [
+    "What the current total of 2026 Bay Area tech layoff notices is. [3]",
+    "Which Bay Area employers have filed new WARN notices since Nov 17. [3]",
+    "When the PG&E cuts take effect; the report gives no date. [1]"
+  ],
   "key_dates": [
+    {
+      "date": "2026-08-18",
+      "event": "CBRE reports the Bay Area added more than 20,000 AI jobs in a year while overall tech talent fell 6% since 2022",
+      "src": 2
+    },
     {
       "date": "2026-11-17",
       "event": "PG&E confirms about 125 Bay Area layoffs",
       "src": 1
     }
   ],
-  "open_questions": [
-    "What is the current total of 2026 Bay Area tech layoff notices?",
-    "Which Bay Area employers have filed new WARN notices since Nov 17?"
-  ],
   "conflicts": [],
-  "note": "Background left empty on purpose: the San Francisco Chronicle original pages were blocked and the story's other claims (Front, Dropbox, Crunchbase, Intel, Qualcomm and the 14,500 total) rested only on Yahoo Finance copies of Chronicle articles, which were removed. Only the PG&E report and the state WARN guidance remain; not enough for a backgrounder until the Chronicle or the state's WARN data can be read directly.",
   "sources": [
     {
       "n": 1,
-      "title": "PG&E lays off hundreds of CA workers, including 125 in Bay Area, utility confirms",
       "publisher": "ABC30 / ABC7",
-      "date": "2026-11-17",
+      "title": "PG&E lays off hundreds of CA workers, including 125 in Bay Area, utility confirms",
       "url": "https://abc30.com/post/pge-layoffs-hundreds-employees-laid-off-california-including-125-workers-bay-area-utility-confirms/20048872/",
+      "date": "2026-11-17",
       "kind": "reporting",
       "read": "full"
     },
     {
       "n": 2,
-      "title": "Layoff Services: WARN",
+      "publisher": "CBRE",
+      "title": "Bay Area's AI Job Growth Offsets Broader Tech Pullback, CBRE Annual Scoring Tech Talent Report Shows",
+      "url": "https://www.cbre.com/press-releases/bay-areas-ai-job-growth-offsets-broader-tech-pullback-cbre-annual-scoring-tech-talent-report-shows",
+      "date": "2026-08-18",
+      "kind": "data",
+      "read": "full"
+    },
+    {
+      "n": 3,
       "publisher": "California Employment Development Department",
-      "date": null,
+      "title": "Layoff Services: WARN",
       "url": "https://edd.ca.gov/en/jobs_and_training/layoff_services_warn",
+      "date": null,
       "kind": "primary",
       "read": "full"
     }
   ],
-  "as_of": "2026-11-29"
+  "note": "The San Francisco Chronicle pages could not be opened, and the claims about Front, Dropbox, Crunchbase, Intel, Qualcomm, Meta and the 14,000-plus tally rested only on those pages or on Yahoo Finance copies, so they are left out. This thread is short until the Chronicle or the state's WARN data can be read directly.",
+  "as_of": "2026-11-29",
+  "revised": "2026-11-29",
+  "revisions": [
+    {
+      "date": "2026-11-29",
+      "note": "First written as a narrative; background and where it stands folded into lead and body."
+    }
+  ]
 }

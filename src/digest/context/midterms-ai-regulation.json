@@ -1,0 +1,85 @@
+{
+  "lead": "AI stocks fell after Democratic gains in the Nov 3 midterms, with the Nasdaq down 5.52% on Nov 5, and sources weigh regulation fears differently. As of Nov 6 reports, a Senate short of 60 votes and a presidential veto limit what Democrats can pass alone. [1, 2]",
+  "body": [
+    "Asian markets moved first. On Nov 4 ABC's live blog said AI-related shares tumbled on concerns that Democratic gains could lead to tighter regulation, and Japan's Nikkei fell to its lowest since July 29. [3] GCI Asset Management's Takamasa Ikeda said Democratic wins \"fuelled caution for stricter regulations on AI infrastructure investment,\" while Kazuaki Shimada of IwaiCosmo Securities said strong earnings at chip-equipment makers should help underpin valuations. [3]",
+    "On Nov 5 the Nasdaq fell 5.52% to 24,315 and the S&P 500 fell 4.33%. [2] Motley Fool listed semiconductor de-risking after the midterm results, doubts about returns on AI data centers and potential restrictions on data-center development, and said the sell-off \"doesn't necessarily signal weakening demand for AI.\" [2]",
+    "What Democrats can do is limited. Tech Times reported they won the Senate on Nov 3 and hold about 54 seats, six short of the 60 needed to end debate on most bills, and that hearings, subpoenas and confirmations do not require 60 votes. [1] Fox 17 reported on Nov 6 that the industry faces a \"significantly stricter regulatory environment\" and that a nationwide data-center moratorium faces long odds in Congress and is certain to be vetoed. [4]"
+  ],
+  "open_questions": [
+    "How much of the sell-off reflects regulation fears and how much a reassessment of AI spending; the sources weigh them differently. [3, 2]",
+    "Whether Democrats can reach 60 Senate votes on an AI bill, and whether states keep their own rules. [1]",
+    "Whether the hearings, investigations and subpoenas Fox 17 expects follow once the Democratic majority takes over in January. [4]"
+  ],
+  "key_dates": [
+    {
+      "date": "2026-11-03",
+      "event": "Democrats win the Senate, per Tech Times",
+      "src": 1
+    },
+    {
+      "date": "2026-11-04",
+      "event": "AI stocks fall in Asia on midterm worries",
+      "src": 3
+    },
+    {
+      "date": "2026-11-05",
+      "event": "Nasdaq falls 5.52%",
+      "src": 2
+    },
+    {
+      "date": "2026-11-06",
+      "event": "Fox 17 reports an expected stricter climate for AI",
+      "src": 4
+    }
+  ],
+  "conflicts": [
+    "Cause of the sell-off: ABC's live blog attributes Nov 4 AI share losses to concerns about tighter regulation [3], while Motley Fool lists semiconductor de-risking and doubts about AI data-center returns alongside potential regulatory restrictions [2]."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "publisher": "Tech Times",
+      "title": "Democrats Win Senate but Lack 60 Votes for AI Regulation: Cantwell Pushes Federal Model Testing",
+      "url": "https://www.techtimes.com/articles/330158/20261106/democrats-win-senate-lack-60-votes-ai-regulation-cantwell-pushes-federal-model-testing.htm",
+      "date": "2026-11-06",
+      "kind": "reporting",
+      "read": "full"
+    },
+    {
+      "n": 2,
+      "publisher": "Motley Fool",
+      "title": "Stock Market Today, Nov. 5: Nasdaq suffers worst day in 18 months as AI trade comes under fire",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/05/stock-market-today-nov-5-nasdaq-suffers-worst-day-in-18-months-as-ai-trade-comes-under-fire/",
+      "date": "2026-11-05",
+      "kind": "reporting",
+      "read": "full"
+    },
+    {
+      "n": 3,
+      "publisher": "ABC News (Australia)",
+      "title": "ASX markets business live news, Nov 4",
+      "url": "https://abc.net.au/news/2026-11-04/asx-markets-business-live-news-nov-4/107343406",
+      "date": "2026-11-04",
+      "kind": "reporting",
+      "read": "full"
+    },
+    {
+      "n": 4,
+      "publisher": "Fox 17",
+      "title": "AI industry faces new political reality after Democratic gains in midterms",
+      "url": "https://fox17.com/news/connect-to-congress/ai-industry-faces-new-political-reality-after-democratic-gains-in-midterms-data-centers-moratorium-regulations",
+      "date": "2026-11-06",
+      "kind": "reporting",
+      "read": "full"
+    }
+  ],
+  "note": "The Motley Fool article's headline says worst day in 18 months while its body says worst session since early 2025, so its comparisons are not used. The Nov 1 commentary item (socialnews.xyz) was not used. Fox 17's page is dated Nov 6; the digest listed it under Nov 8.",
+  "as_of": "2026-11-29",
+  "revised": "2026-11-29",
+  "revisions": [
+    {
+      "date": "2026-11-29",
+      "note": "First written as a narrative."
+    }
+  ]
+}

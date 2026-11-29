@@ -1,0 +1,105 @@
+{
+  "lead": "Anthropic's seven co-founders hold 50.1% of the vote through one Class F share, and a trust elects four of seven directors, so, as the S-1 warns, holders of the Class A shares sold in the Nov 18 IPO generally cannot affect stockholder votes. [1, 2]",
+  "body": [
+    "The trust came first. On Sep 19, 2023 Anthropic announced the Long-Term Benefit Trust, five financially disinterested members, and its Class T stock. [3] Anthropic is a Delaware public benefit corporation. [1]",
+    "The S-1 filed Oct 26 sets out five share classes. [1] Class A, the class sold in the IPO, carries one vote a share. [1, 2] One Class F share, held by an LLC of the seven co-founders, carries 50.1% of total voting power on general matters. [1] The Trust's Class T share elects four of the board's seven seats; Class A and Class F holders voting together elect the other three. [1] The filing warns that Class A holders generally cannot affect stockholder votes. [1]",
+    "On Oct 18 Anthropic said it would commit 5% of its shares to a new Public Benefit Fund, subject to stockholder approval. [4] The S-1, filed eight days later, says Anthropic contributed 846,840,960 Class N shares, 5% of fully diluted shares on June 30, 2026, and a note says stockholders approved the issuance; the board decides allocations until it approves a structure. [1]",
+    "Steven Dean, a Boston University law professor, said of Anthropic's plans for the fund, \"They're being vague because they want to be.\" [5] Decrypt reported that Elon Musk recommended giving the shares directly to the public. [6]"
+  ],
+  "open_questions": [
+    "How the fund will be governed; Anthropic said it would share more \"in the coming months\". [4]",
+    "Which decisions the Trust can block; the S-1 passages read do not list them. [1]",
+    "Why one trustee seat and one Class T board seat are vacant, and when they will be filled; the passages read give no reason. [1]"
+  ],
+  "key_dates": [
+    {
+      "date": "2023-09-19",
+      "event": "Anthropic announces the Long-Term Benefit Trust.",
+      "src": 3
+    },
+    {
+      "date": "2026-10-18",
+      "event": "Anthropic announces the 5% Public Benefit Fund.",
+      "src": 4
+    },
+    {
+      "date": "2026-10-26",
+      "event": "S-1 filed, describing five share classes.",
+      "src": 1
+    },
+    {
+      "date": "2026-11-18",
+      "event": "980 million Class A shares priced at $83.",
+      "src": 2
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "publisher": "US Securities and Exchange Commission (Anthropic PBC filing)",
+      "title": "Form S-1 registration statement",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
+      "date": "2026-10-26",
+      "kind": "primary",
+      "read": "snippet only"
+    },
+    {
+      "n": 2,
+      "publisher": "Anthropic",
+      "title": "Anthropic prices initial public offering",
+      "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+      "date": "2026-11-18",
+      "kind": "primary",
+      "read": "full"
+    },
+    {
+      "n": 3,
+      "publisher": "Anthropic",
+      "title": "The Long-Term Benefit Trust",
+      "url": "https://www.anthropic.com/news/the-long-term-benefit-trust",
+      "date": "2023-09-19",
+      "kind": "primary",
+      "read": "full"
+    },
+    {
+      "n": 4,
+      "publisher": "Anthropic",
+      "title": "Investing in the public benefit",
+      "url": "https://www.anthropic.com/news/public-benefit-fund",
+      "date": "2026-10-18",
+      "kind": "primary",
+      "read": "full"
+    },
+    {
+      "n": 5,
+      "publisher": "Chronicle of Philanthropy",
+      "title": "Anthropic's $300 billion promise leaves nonprofit leaders asking who decides and when",
+      "url": "https://www.philanthropy.com/news/anthropics-300-billion-promise-leaves-nonprofit-leaders-asking-who-decides-and-when/",
+      "date": "2026-10-29",
+      "kind": "reporting",
+      "read": "full"
+    },
+    {
+      "n": 6,
+      "publisher": "Decrypt",
+      "title": "Anthropic Gives 5% of Itself to the Public. Musk Answers by Giving Away SpaceX Shares",
+      "url": "https://decrypt.co/381371/anthropic-gives-public-musk-answers-spacex-shares",
+      "date": "2026-10-19",
+      "kind": "reporting",
+      "read": "full"
+    }
+  ],
+  "conflicts": [
+    "Fund approval: the Oct 18 post said the commitment was subject to stockholder approval [4]; a note in the S-1 says stockholders approved the issuance, without saying which stockholders or when [1].",
+    "Fund value: the Chronicle of Philanthropy wrote that the fund was likely to be valued at $75 to $100 billion based on the expected IPO price [5]; 846,840,960 shares at the $83 offer price multiply to about $70.3 billion, an illustration only because Class N shares are not listed [1, 2]."
+  ],
+  "note": "The S-1 was read in excerpts, so exact wording of long provisions should be checked against the filing. Which stockholders approved the fund issuance, the Trust's own agreement and the Stockholders' Agreement could not be confirmed. The Musk comment rests on one Decrypt report, not seen on X.",
+  "as_of": "2026-11-29",
+  "revised": "2026-11-29",
+  "revisions": [
+    {
+      "date": "2026-11-29",
+      "note": "First written as a narrative."
+    }
+  ]
+}

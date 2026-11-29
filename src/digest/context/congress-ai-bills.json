@@ -1,0 +1,83 @@
+{
+  "lead": "Democrats, who take control of Congress in January, plan bills on independent AI testing, developer liability and data-center electricity costs, Reuters reported on Nov 6, and face steep odds under Trump; three House Democratic ranking members have already asked five labs for incident reports within 48 hours. [1, 2]",
+  "body": [
+    "The push began before the election. On Oct 14 Insurance Journal reported that Sens. Josh Hawley and Chris Murphy planned a bill amending the Computer Fraud and Abuse Act to make AI developers civilly and criminally liable for failing to impose reasonable safeguards on a model's hacking capabilities. Rep. Lori Trahan released a draft that would hold developers responsible for harm even with reasonable care. [3]",
+    "On Oct 28 Reps. Frank Pallone, Zoe Lofgren and Jamie Raskin wrote to Anthropic, Google, Meta, OpenAI and SpaceXSI. They asked for an account of past incidents by Nov 11 and notice within 48 hours of new ones, or 24 hours if critical infrastructure appears involved, saying voluntary disclosure \"relies too heavily on the consistent goodwill of all AI companies.\" [1]",
+    "After the Nov 3 election, Reuters reported on Nov 6 that Democrats intend to introduce bills in January on independent testing, liability and data-center electricity costs. [2] It said any legislation would face \"steep odds\" while Trump is president, while Ed Mills of Raymond James said the probability of legislation is \"much higher than people anticipate.\" [2] Tech Times reported the same day that Democrats hold about 54 Senate seats, six short of the 60 needed to end debate on most bills. [4]"
+  ],
+  "open_questions": [
+    "Whether the Hawley and Murphy bill and Trahan's draft are introduced; the Oct 14 report gave no date. [3]",
+    "Whether Democrats can find the six votes they are short of to end debate on an AI bill. [4]",
+    "Whether the five labs answered the Nov 11 request; no source says. [1]"
+  ],
+  "key_dates": [
+    {
+      "date": "2026-10-14",
+      "event": "Hawley and Murphy plan an AI hacking-liability bill; Trahan releases a draft",
+      "src": 3
+    },
+    {
+      "date": "2026-10-28",
+      "event": "House Democrats send incident-reporting letters to five AI labs",
+      "src": 1
+    },
+    {
+      "date": "2026-11-06",
+      "event": "Reuters reports Democrats' plans for January AI and data-center bills",
+      "src": 2
+    },
+    {
+      "date": "2026-11-11",
+      "event": "Deadline the House Democrats set for labs' accounting of past incidents",
+      "src": 1
+    }
+  ],
+  "conflicts": [],
+  "sources": [
+    {
+      "n": 1,
+      "publisher": "House Science Committee Democrats",
+      "title": "House Democratic Committee Leaders Request Frontier AI Companies Report Misalignment and Safety Incidents to Congress Within 48 Hours",
+      "url": "https://democrats-science.house.gov/news/press-releases/house-democratic-committee-leaders-request-frontier-ai-companies-report-misalignment-and-safety-incidents-to-congress-within-48-hours",
+      "date": "2026-10-28",
+      "kind": "primary",
+      "read": "full"
+    },
+    {
+      "n": 2,
+      "publisher": "Reuters (carried by Investing.com)",
+      "title": "Democrats planning flood of AI bills when they take control of Congress",
+      "url": "https://investing.com/news/stock-market-news/democrats-planning-flood-of-ai-bills-when-they-take-control-of-congress-5007213",
+      "date": "2026-11-06",
+      "kind": "reporting",
+      "read": "full"
+    },
+    {
+      "n": 3,
+      "publisher": "Insurance Journal",
+      "title": "Hawley, Murphy plan AI hacking liability bill",
+      "url": "https://insurancejournal.com/news/national/2026/10/14/888927.htm",
+      "date": "2026-10-14",
+      "kind": "reporting",
+      "read": "full"
+    },
+    {
+      "n": 4,
+      "publisher": "Tech Times",
+      "title": "Democrats Win Senate but Lack 60 Votes for AI Regulation: Cantwell Pushes Federal Model Testing",
+      "url": "https://www.techtimes.com/articles/330158/20261106/democrats-win-senate-lack-60-votes-ai-regulation-cantwell-pushes-federal-model-testing.htm",
+      "date": "2026-11-06",
+      "kind": "reporting",
+      "read": "full"
+    }
+  ],
+  "note": "The digest dated the House letter Oct 29; the committee page gives Oct 28. The Reuters report was read through Investing.com, not Reuters' own site. Neither the Hawley and Murphy bill nor Trahan's draft has been confirmed as introduced. Futurism's Nov 7 piece was read and adds nothing beyond Reuters.",
+  "as_of": "2026-11-29",
+  "revised": "2026-11-29",
+  "revisions": [
+    {
+      "date": "2026-11-29",
+      "note": "First written as a narrative."
+    }
+  ]
+}

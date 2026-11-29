@@ -2,7 +2,221 @@
   "key": "markets-economy",
   "title": "Markets and the economy",
   "dek": "Tracks Fed policy, inflation and jobs data, Treasury yields, stock indexes and whether AI-heavy stocks are holding up against the market.",
-  "state": "The Fed's range is 3-3/4 to 4 percent, the 10-year yield is 4.94%, and Saxo says a December hike is all but priced in.",
+  "state": "The Fed raised in September and held in October; Saxo says a December hike is all but priced in after the AI stock sell-off.",
+  "story": {
+    "revised": "2026-11-29",
+    "lead": "The Fed is raising rates again: it raised in September and held in October with two votes for another rise, and Saxo said on Nov 27 that a hike at the Dec 8-9 meeting is \"all but priced in,\" after AI-linked stocks sold off through October and November. [1, 2, 3, 4]",
+    "body": [
+      "The Fed raised its range to 1/4 to 1/2 percent on Mar 16, 2022 and to 5-1/4 to 5-1/2 percent on Jul 26, 2023, [5, 6] then cut a quarter point to 3-1/2 to 3-3/4 percent on Dec 10, 2025, in a 9 to 3 vote. [7] On Sep 16, 2026 it raised the range to 3-3/4 to 4 percent in a 12-0 vote. ABC News called that its first increase since 2023 and, citing BLS, reported that prices rose 3.7% in September; it said the Iran war had caused a historic oil supply shock that accelerated price increases. [1, 8]",
+      "The data since pointed both ways. September payrolls rose 29,000 (later revised to 60,000), unemployment was 4.2% and July and August were revised down by 60,000 combined. [9, 10] On Oct 28 the committee held in a 10-2 vote: Lisa Cook and Beth Hammack wanted a quarter-point increase, and the statement said \"Inflation remains elevated.\" [2] October payrolls then rose 165,000 with unemployment at 4.1%, [10] and October consumer prices rose 0.4%, core 0.3%, after 0.6% in September. [11]",
+      "That left December to settle. On Nov 10 Governor Christopher Waller said he would back a half-point December hike if core CPI rose 0.3% or more, and otherwise lean toward a quarter point. [12] Core then came in at 0.3%, the threshold he had named. [11, 12] Saxo said on Nov 27 that a December hike is \"all but priced in.\" [3]",
+      "Long-term yields moved in a wide band. The 10-year Treasury par yield reached 5.31% on Oct 5, and was 4.96% on Oct 22, down from 5.13% the day before. [13] It touched 5.15% on Nov 13, the highest in the November table, and was 4.94% on Nov 27. [14]",
+      "Fed Chair Kevin Warsh also spoke about AI. On Oct 16 in Bangkok he said of AI spending, \"you've got to recognize this as a shock.\" [8] On Oct 22 the Nasdaq fell 2.6%, the semiconductor index 6.7% and the S&P 500 1.21%, which the Reuters headline tied to AI spending fears. [15] On Nov 5 the S&P 500 fell 4.4%, its worst day since April 2025; AP said AI-linked stocks had swung on worries about borrowing costs, critics' bubble talk and the chance that Democratic wins lead governments to force pauses. [4] Axios reported that Warsh described on Nov 16 a scenario in which weak AI returns lower stock valuations. [16]",
+      "Stock ownership is concentrated at the top. The top 1% held $32.9T of corporate equities and mutual fund shares in Q2 2026, up from $27.9T in Q1, [17] and the top 1% share of household net worth reached 32.5%, the highest reading since the Fed's series began in 1989. [18] The BLS put the labor share of nonfarm business income at 52.8% in Q2 2026, the lowest since records began in 1947. [19]"
+    ],
+    "open_questions": [
+      "Whether the FOMC raises on Dec 9 and by how much; Waller named a quarter-point and a half-point as possibilities. [12, 20]",
+      "Whether October's pace of price increases continues; BLS publishes November jobs data on Dec 4. [11, 21]",
+      "Whether the AI-linked sell-off spreads into the economy, the question Warsh's scenarios pose and no source has answered. [16]"
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "publisher": "Federal Reserve",
+        "title": "FOMC statement, September 16, 2026",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+        "date": "2026-09-16",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 2,
+        "publisher": "Federal Reserve",
+        "title": "FOMC statement, October 28, 2026",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+        "date": "2026-10-28",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 3,
+        "publisher": "Saxo Bank",
+        "title": "Market Quick Take, 27 November 2026",
+        "url": "https://www.home.saxo/en-ch/content/articles/macro/market-quick-take---brent-tops-usd-97-and-asian-stocks-extend-rebound---27-november-2026-27112026",
+        "date": "2026-11-27",
+        "kind": "analysis",
+        "read": "full"
+      },
+      {
+        "n": 4,
+        "publisher": "Associated Press (carried by KPTV)",
+        "title": "A brutal sell-off for AI stocks sends Wall Street reeling",
+        "url": "https://www.kptv.com/2026/11/05/brutal-sell-off-ai-stocks-sends-wall-street-reeling-sp-500-sees-worst-day-since-2025-liberation-day-tariffs/",
+        "date": "2026-11-05",
+        "kind": "reporting",
+        "read": "full"
+      },
+      {
+        "n": 5,
+        "publisher": "Federal Reserve",
+        "title": "FOMC statement, March 16, 2022",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220316a.htm",
+        "date": "2022-03-16",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 6,
+        "publisher": "Federal Reserve",
+        "title": "FOMC statement, July 26, 2023",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230726a.htm",
+        "date": "2023-07-26",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 7,
+        "publisher": "Federal Reserve",
+        "title": "FOMC statement, December 10, 2025",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm",
+        "date": "2025-12-10",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 8,
+        "publisher": "ABC News",
+        "title": "Fed Chair Kevin Warsh warns of AI shock to the economy",
+        "url": "https://abcnews.com/Business/fed-chair-kevin-warsh-warns-ai-shock-economy/story?id=137315708",
+        "date": "2026-10-16",
+        "kind": "reporting",
+        "read": "full"
+      },
+      {
+        "n": 9,
+        "publisher": "US Bureau of Labor Statistics",
+        "title": "The Employment Situation: September 2026",
+        "url": "https://www.bls.gov/news.release/archives/empsit_10022026.htm",
+        "date": "2026-10-02",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 10,
+        "publisher": "US Bureau of Labor Statistics (via Department of Labor)",
+        "title": "The Employment Situation: October 2026",
+        "url": "https://www.dol.gov/newsroom/economicdata/empsit_11062026.pdf",
+        "date": "2026-11-06",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 11,
+        "publisher": "US Bureau of Labor Statistics",
+        "title": "Consumer Price Index: October 2026",
+        "url": "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
+        "date": "2026-11-10",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 12,
+        "publisher": "MarketWatch (via Morningstar)",
+        "title": "Fed's Waller puts half-point rate hike into the mix for December",
+        "url": "https://www.morningstar.com/news/marketwatch/2026111022/feds-waller-puts-half-point-rate-hike-into-the-mix-for-december",
+        "date": "2026-11-10",
+        "kind": "reporting",
+        "read": "full"
+      },
+      {
+        "n": 13,
+        "publisher": "US Department of the Treasury",
+        "title": "Daily Treasury Par Yield Curve Rates, October 2026",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610",
+        "date": null,
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 14,
+        "publisher": "US Department of the Treasury",
+        "title": "Daily Treasury Par Yield Curve Rates, November 2026",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611",
+        "date": null,
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 15,
+        "publisher": "Reuters (carried by Honolulu Star-Advertiser)",
+        "title": "Nasdaq plunges 2.6% as AI spending fears spark tech selloff",
+        "url": "https://www.staradvertiser.com/2026/10/22/breaking-news/nasdaq-plunges-2-6-as-ai-spending-fears-spark-tech-selloff/",
+        "date": "2026-10-22",
+        "kind": "reporting",
+        "read": "full"
+      },
+      {
+        "n": 16,
+        "publisher": "Axios",
+        "title": "Fed's Warsh sees risk of stock bust if AI boom disappoints",
+        "url": "https://axios.com/2026/11/16/fed-warsh-ai-boom-stocks",
+        "date": "2026-11-16",
+        "kind": "reporting",
+        "read": "full"
+      },
+      {
+        "n": 17,
+        "publisher": "Federal Reserve Board (Distributional Financial Accounts, via FRED)",
+        "title": "Corporate Equities and Mutual Fund Shares Held by the Top 1% (WFRBLT01014)",
+        "url": "https://fred.stlouisfed.org/series/WFRBLT01014",
+        "date": null,
+        "kind": "data",
+        "read": "full"
+      },
+      {
+        "n": 18,
+        "publisher": "Federal Reserve Board (Distributional Financial Accounts, via FRED)",
+        "title": "Share of Net Worth Held by the Top 1% (WFRBST01134), data through Q2 2026",
+        "url": "https://fred.stlouisfed.org/series/WFRBST01134",
+        "date": null,
+        "kind": "data",
+        "read": "full"
+      },
+      {
+        "n": 19,
+        "publisher": "Bureau of Labor Statistics",
+        "title": "Labor share at its lowest level, 52.8 percent, in second quarter 2026",
+        "url": "https://www.bls.gov/opub/ted/2026/labor-share-at-its-lowest-level-52-8-percent-in-second-quarter-2026.htm",
+        "date": null,
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 20,
+        "publisher": "Federal Reserve",
+        "title": "FOMC meeting calendar, 2026",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "date": null,
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 21,
+        "publisher": "Bureau of Labor Statistics",
+        "title": "Employment Situation release schedule",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "date": null,
+        "kind": "primary",
+        "read": "full"
+      }
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-29",
+        "note": "First written as a narrative."
+      }
+    ]
+  },
   "explainer": {
     "what": [
       {
@@ -209,7 +423,7 @@
       },
       {
         "date": "2026-11-10",
-        "text": "October consumer prices rose 0.4% seasonally adjusted, and Governor Waller said before the release he would back a quarter-point hike in December.",
+        "text": "October consumer prices rose 0.4% seasonally adjusted, and Governor Waller said before the release he would back a half-point hike in December if core prices rose 0.3% or more, and otherwise lean toward a quarter point. (Correction, Nov 29: an earlier version said he would back a quarter-point hike.)",
         "sources": [
           {
             "publisher": "Bureau of Labor Statistics",
@@ -223,6 +437,14 @@
             "publisher": "TheStreet",
             "title": "Stock market today, Nov. 10, 2026",
             "url": "https://thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-nov-10-2026",
+            "date": "2026-11-10",
+            "kind": "reporting",
+            "read": "full"
+          },
+          {
+            "publisher": "MarketWatch (via Morningstar)",
+            "title": "Fed's Waller puts half-point rate hike into the mix for December",
+            "url": "https://www.morningstar.com/news/marketwatch/2026111022/feds-waller-puts-half-point-rate-hike-into-the-mix-for-december",
             "date": "2026-11-10",
             "kind": "reporting",
             "read": "full"
@@ -968,12 +1190,20 @@
     },
     {
       "date": "2026-11-10",
-      "text": "Per TheStreet, core CPI rose 0.3% against 0.2% expected. Governor Waller said before the release he would back a quarter-point hike in December.",
+      "text": "Per TheStreet, core CPI rose 0.3% against 0.2% expected. Governor Waller said before the release he would back a half-point hike in December if core prices rose 0.3% or more, and otherwise lean toward a quarter point. (Correction, Nov 29: an earlier version said he would back a quarter-point hike.)",
       "sources": [
         {
           "publisher": "TheStreet",
           "title": "Stock market today, Nov. 10, 2026",
           "url": "https://thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-nov-10-2026",
+          "date": "2026-11-10",
+          "kind": "reporting",
+          "read": "full"
+        },
+        {
+          "publisher": "MarketWatch (via Morningstar)",
+          "title": "Fed's Waller puts half-point rate hike into the mix for December",
+          "url": "https://www.morningstar.com/news/marketwatch/2026111022/feds-waller-puts-half-point-rate-hike-into-the-mix-for-december",
           "date": "2026-11-10",
           "kind": "reporting",
           "read": "full"

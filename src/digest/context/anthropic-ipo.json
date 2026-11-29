@@ -1,0 +1,132 @@
+{
+  "lead": "Anthropic's shares have traded around their $83 IPO price since the Nov 19 debut: they opened at $111.50, closed the first day at $97.17, closed below the offer price on Nov 24 ($81.91) and Nov 25 ($82.79), and closed at $91.88 on Nov 27, the latest close in the data. [1, 2, 3, 4]",
+  "body": [
+    "Anthropic said on Oct 26 that it had filed its S-1 and planned to list Class A shares under the symbol ANT. [5] The Nov 10 roadshow offered 825 million shares at an expected $70 to $78. [6] The Information reported a tentative valuation of $1.26 trillion to $1.4 trillion, below the $1.5 trillion expected the month before. [7]",
+    "On Nov 18 Anthropic priced 980 million Class A shares at $83, with a 30-day option for up to 147 million more. [1] The Associated Press reported about $81 billion from the offering and a separate $26 billion private sale, $107 billion in all; The Next Web, citing Bloomberg and CNBC, reported $107.3 billion. [2, 8]",
+    "Trading began the next day. The shares opened at $111.50, 34% above the offer price, then dropped toward $93 before closing at $97.17. [3] Decrypt gave no cause for the fade; it reported the Nasdaq Composite down 2.06% by the afternoon amid investor doubts about AI spending. [3] Decrypt said the open briefly put the diluted valuation past $2 trillion; Futurism put the market value at over $1.3 trillion. [3, 9] Closes were $81.91 on Nov 24, $82.79 on Nov 25 and $91.88 on Nov 27. [4]"
+  ],
+  "open_questions": [
+    "Whether the stock holds above its $83 offer price after closing at $91.88 on Nov 27. [4]",
+    "Whether the underwriters take the option on up to 147 million more shares, which runs 30 days from pricing. [1]",
+    "When insiders can sell; no lock-up terms were found in the pages opened."
+  ],
+  "key_dates": [
+    {
+      "date": "2026-10-26",
+      "event": "Anthropic says it has filed its S-1 and plans to list as ANT.",
+      "src": 5
+    },
+    {
+      "date": "2026-11-10",
+      "event": "Roadshow opens at an expected $70 to $78 a share.",
+      "src": 6
+    },
+    {
+      "date": "2026-11-18",
+      "event": "IPO priced at $83 a share, 980 million shares.",
+      "src": 1
+    },
+    {
+      "date": "2026-11-19",
+      "event": "Trading begins; opens at $111.50 and closes at $97.17.",
+      "src": 2
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "publisher": "Anthropic",
+      "title": "Anthropic prices initial public offering",
+      "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+      "date": "2026-11-18",
+      "kind": "primary",
+      "read": "full"
+    },
+    {
+      "n": 2,
+      "publisher": "Associated Press (via ITV News)",
+      "title": "Anthropic begins trading in the biggest IPO on record despite the many fears surrounding AI",
+      "url": "https://www.itv.com/news/2026-11-19/anthropic-begins-trading-in-the-biggest-ipo-on-record",
+      "date": "2026-11-19",
+      "kind": "reporting",
+      "read": "full"
+    },
+    {
+      "n": 3,
+      "publisher": "Decrypt",
+      "title": "Nvidia, AMD, Micron Sink as Anthropic Closes 17% Above IPO Price",
+      "url": "https://decrypt.co/383669/nvidia-amd-micron-ai-stocks-sink-anthropic-ipo-price",
+      "date": "2026-11-19",
+      "kind": "reporting",
+      "read": "full"
+    },
+    {
+      "n": 4,
+      "publisher": "StockAnalysis (market data)",
+      "title": "ANT historical prices",
+      "url": "https://stockanalysis.com/stocks/ant/history/",
+      "date": "2026-11-27",
+      "kind": "data",
+      "read": "full"
+    },
+    {
+      "n": 5,
+      "publisher": "Anthropic",
+      "title": "S-1 SEC",
+      "url": "https://anthropic.com/news/s1-sec",
+      "date": "2026-10-26",
+      "kind": "primary",
+      "read": "full"
+    },
+    {
+      "n": 6,
+      "publisher": "Anthropic",
+      "title": "Roadshow launch",
+      "url": "https://anthropic.com/news/roadshow-launch",
+      "date": "2026-11-10",
+      "kind": "primary",
+      "read": "full"
+    },
+    {
+      "n": 7,
+      "publisher": "The Information",
+      "title": "Anthropic's IPO filing sets a lower valuation target",
+      "url": "https://www.theinformation.com/briefings/anthropic-sets-lower-expected-valuation-seeks-raise-64-billion-ipo",
+      "date": null,
+      "kind": "reporting",
+      "read": "snippet only"
+    },
+    {
+      "n": 8,
+      "publisher": "The Next Web (citing Bloomberg and CNBC)",
+      "title": "Anthropic raises $107.3bn in the biggest IPO ever",
+      "url": "https://thenextweb.com/news/anthropic-raises-107-3bn-in-the-biggest-ipo-ever",
+      "date": "2026-11-26",
+      "kind": "reporting",
+      "read": "full"
+    },
+    {
+      "n": 9,
+      "publisher": "Futurism",
+      "title": "Anthropic stock sputters after historic IPO",
+      "url": "https://futurism.com/artificial-intelligence/anthropic-stock-sputters-after-historic-ipo",
+      "date": "2026-11-19",
+      "kind": "reporting",
+      "read": "full"
+    }
+  ],
+  "conflicts": [
+    "Price: an expected $70 to $78 on Nov 10 [6]; priced at $83 on Nov 18 [1]. Both were right on their dates.",
+    "Total raised: the Associated Press gave about $81 billion from the offering plus a $26 billion private sale, $107 billion in all [2]; The Next Web gave $107.3 billion [8].",
+    "Valuation after the debut: Decrypt said the open briefly put the fully diluted valuation past $2 trillion [3]; Futurism gave a market value of over $1.3 trillion [9]. The two do not say they measure the same thing."
+  ],
+  "note": "Closing prices are from StockAnalysis through Nov 27. The Dec 15 lock-up date, the roughly 6x and 7x demand figures and the WSJ report of investors wanting a lower price could not be confirmed: a CNBC page and a second Information page did not open, and the newsletters are paywalled or bar automated reading. The Information's valuation item was read only as a short summary with no date.",
+  "as_of": "2026-11-29",
+  "revised": "2026-11-29",
+  "revisions": [
+    {
+      "date": "2026-11-29",
+      "note": "First written as a narrative; the lead now follows the stock past its first day."
+    }
+  ]
+}

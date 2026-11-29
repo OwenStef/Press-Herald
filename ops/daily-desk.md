@@ -33,21 +33,55 @@ For each file in `src/standing/` (see `src/standing/README.md` for the shape):
    source (primary first, as in the digest rules) and add one `updates` entry at the top: today's
    date, one or two plain sentences, its sources. At most three new entries per page per day. A day
    with nothing new adds nothing.
-4. **Where things stand.** Rewrite a `summary` line only when one of its facts changed; keep three
-   to five lines, each sourced. Then make `state` (one sentence, 25 words at most, the front page's
-   line for this section) match the summary; it restates facts on the page and adds none.
+4. **Revise the story.** The `story` at the top of each page is a running narrative (EDITORIAL.md,
+   "Narratives"). For each page that logged an update today, read its story whole, then decide what
+   the news does to it:
+   - *It changes where the story is going* (a reversal, a decision, a first, a number that breaks a
+     trend): rewrite the lead so it says where the story stands now and why that matters.
+   - *It moves the story along:* fold the fact into the body paragraph it belongs to and rewrite that
+     paragraph so it still makes one point, in order: what happened, then what followed. Put it where
+     it belongs in the arc, never as a new paragraph tacked on at the end.
+   - *It answers an open question:* move the answer into the body and drop the question. *It raises
+     one:* add it (four at most), saying who will settle it and when, if a source says.
+   - *It makes a sentence untrue:* rewrite that sentence in the past tense with its dates ("Huang
+     resigned on Nov 11; eleven days later the board reinstated him"). If the old sentence was an
+     error rather than overtaken by events, also follow the corrections rule.
+   - *It adds a fact but does not change the story:* leave the narrative alone; the log has it.
+   Link facts by cause only when a source says so; otherwise by time or contrast. Attribute every
+   view. Cite each new fact with the source you opened in step 3, added at the end of `sources`. When
+   the story passes its length limit, cut older detail that no longer explains the present (it stays
+   in the log and key dates), never today's turn. Then run
+   `python3 scripts/check_story.py src/standing/<key>.json --fix-numbers --today <today>`, which
+   renumbers the sources in order and drops any nothing cites. Set `revised` to today and put a
+   note at the top of `revisions`: one sentence on how the story changed, not a list of what was
+   added ("The question is no longer whether Anthropic lists but whether its stock holds the $83
+   IPO price"). Keep 12 notes; drop the oldest. A page whose story did not change keeps its
+   `revised` date.
+5. **At a glance and the front-page line.** Rewrite a `summary` line only when one of its facts
+   changed; keep three to five lines, each sourced. Then make `state` (one sentence, 25 words at
+   most, the front page's line for this section) say what the story's lead says; it adds no fact.
    Keep `"headline": true` on the two indicators that best show the story, each with a current value.
-5. **Explainer.** Leave `explainer` alone on most days. When a development is a turning point a
-   reader would need to understand the story a year from now, add it to `explainer.how` (dated,
-   one sentence, sourced, oldest first, 10 milestones at most; merge or drop the least important).
-6. **Threads.** For each thread with an item today, rewrite its `so_far` in
-   `src/digest/stories.json` if the item changed where the thread stands (EDITORIAL.md, Threads).
-7. **Watch.** Remove events dated before today; add scheduled events found today, each sourced.
-8. Set `as_of` to today on every page you looked at, changed or not.
-9. Budget: about 25 page opens across all seven pages. Spend them on indicators due today first.
+6. **Key dates.** Leave `explainer.how` alone on most days. When a development is a turning point a
+   reader would need a year from now, add it (dated, one sentence, sourced, oldest first, 10 at most;
+   merge or drop the least important).
+7. **Threads.** Each thread's story is `src/digest/context/<key>.json`, the same shape as a page's
+   `story` with `key_dates`, `conflicts` and `note` beside it. For each thread with an item today,
+   open the item's source (primary first) and revise the thread's story exactly as in step 4 (lead
+   at most 50 words, two to four paragraphs). A new thread gets its story file the day it opens: a
+   lead, two paragraphs, one open question, its sources, and the revision note "First written."
+   Then rewrite the thread's `so_far` in `src/digest/stories.json` to say what its lead says, in one
+   sentence of at most 35 words.
+8. **Sundays: rewrite whole.** Once a week, reread each page's and each active thread's story from
+   the top as a new reader would, and rewrite it so it reads as one piece rather than a pile of
+   patches: one lead, an arc in order, no repeats, within its limit. Add the revision note "Weekly
+   rewrite" plus anything that changed in substance.
+9. **Watch.** Remove events dated before today; add scheduled events found today, each sourced.
+10. Set `as_of` to today on every page you looked at, changed or not.
+11. Budget: about 25 page opens across all seven pages. Spend them on indicators due today first.
 
-Then run `python3 scripts/check_standing.py src/standing/*.json --today <today>` and fix every
-ERROR by correcting or removing the entry. Never keep a figure the checker rejects.
+Then run `python3 scripts/check_standing.py src/standing/*.json --today <today>` and
+`python3 scripts/check_story.py src/standing/*.json src/digest/context/*.json --today <today>`, and fix
+every ERROR by correcting or removing the entry. Never keep a figure or a sentence the checkers reject.
 
 ## 2. The long read (at most one)
 
@@ -85,8 +119,9 @@ ERROR by correcting or removing the entry. Never keep a figure the checker rejec
    your own words, with no links. If the piece is later held at the gate, add "- Held: <reason>".
 4. **Brief.** Write `ops/work/<slug>-in.json` with the story's key and title, the Standing Story it
    belongs to (its home section in `feeds.json`, given as `standing`), its digest items
-   (date, headline, summary, link), its background from `src/digest/context/<key>.json` if any, and
-   the matching Standing Story updates. For a follow-up, add the earlier piece's slug and the
+   (date, headline, summary, link), the matching Standing Story updates, and the thread's
+   narrative from `src/digest/context/<key>.json` (its lead, body and open questions) as the frame
+   the piece should deepen. For a follow-up, add the earlier piece's slug and the
    dated developments since it. The slug is 2 to 5 kebab words.
 5. **Draft.** Hand `ops/longread-brief.md` to a subagent with the input path and the output path
    `src/dives/<slug>.md`. One subagent, one draft.

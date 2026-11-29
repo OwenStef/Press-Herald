@@ -1,121 +1,138 @@
 {
-  "background": [
-    "Data centers became a campaign issue in 2026 governor races. [3] The Associated Press reported in August that governors were tightening rules. Pennsylvania's Josh Shapiro said the state would stop giving data center projects priority for construction permits, Texas's Greg Abbott ordered regulators to ensure Texans are not paying higher electricity bills because of data centers, and New York's Kathy Hochul ordered a one-year ban on large data centers. [3] Local zoning boards had rejected many projects. Cited concerns included farmland, noise, water supply and higher electricity bills. [3]",
-    "Counts of candidates backing moratoria differed by tracker. Newsweek reported on July 21 that governor candidates in at least a dozen states were coming out in support of AI data center moratoriums. [2] MultiState, on September 18, said 16 states had at least one gubernatorial candidate calling for a temporary moratorium; its table lists 20 candidates, 14 Democratic and 6 Republican, among 36 governor races. [1] The Information's headline said candidates backing data-center pauses could win in up to 15 governor races. [8]",
-    "On November 3, voters in 10 states decided about 40 local data center measures. Route Fifty, citing preliminary results, reported that opponents won virtually all of them. [4] Harwood, North Dakota, was the one place where data centers prevailed. [4] In Wilmington, Ohio, voters rejected four zoning ordinances that would have rezoned 545 acres for data centers. [5] Some measures were advisory. [4]"
+  "lead": "Data center opponents prevailed in virtually all of about 40 local ballot measures on Nov 3, according to preliminary results, and Democrats who had campaigned on pausing or limiting data centers won governorships in Texas, Ohio and Georgia. [1, 2]",
+  "body": [
+    "The issue built over the summer. In August the Associated Press reported governors tightening rules: Pennsylvania's Josh Shapiro would no longer put data center projects at the head of the line for construction permits, Texas's Greg Abbott ordered regulators to ensure Texans were not paying higher electricity bills because of data centers, and New York's Kathy Hochul ordered a one-year ban on large data centers. [3] Residents cited farmland, noise, water and bills. [3]",
+    "Counts of the pause push differed. Newsweek reported on July 21 that governor candidates in at least a dozen states supported moratoriums, [4] MultiState counted 20 candidates backing a temporary moratorium, 14 Democratic and 6 Republican, in a Sept 18 analysis of 36 governor races, [5] and The Information's headline said candidates backing data-center pauses could win 15 governors' races. [6]",
+    "On Nov 3, voters in 10 states decided about 40 local measures; Route Fifty, citing preliminary results, reported that opponents won virtually all, with Harwood, North Dakota the one exception, and noted that some votes were advisory and not binding. [1] In Wilmington, Ohio, voters rejected four zoning ordinances that would have opened 545 acres to data center use. [7] Redbud Consulting, cited by AP, counted restrictions approved in 44 of the 45 elections where counting was complete. [8]",
+    "Democrats Gina Hinojosa in Texas, Amy Acton in Ohio and Keisha Lance Bottoms in Georgia won governorships after campaigning for moratoriums, pauses or limits on data centers. [2] AP reported on Nov 6 that Democrats flipped at least five governors' offices and that 32 of the 34 winning candidates tracked by Data Center Watch support stronger regulation or restrictions. [8] On Nov 5 the Nasdaq fell 5.52%; Motley Fool cited potential regulatory restrictions on data-center development among several factors and said the sell-off does not necessarily signal weaker AI demand. [9]"
   ],
-  "where_it_stands": "As of Nov 6, the Associated Press reported that Democrats flipped at least five governorships. [6] Data Center Watch, as cited by AP, found 32 of 34 winning candidates it tracked supported stronger regulation or restrictions and 12 supported bans or moratoria. [6] Redbud Consulting tracked 47 referendums in 44 municipalities, with restrictions approved in 44 of the 45 contests where counting was complete. [6] Democrats Gina Hinojosa in Texas, Amy Acton in Ohio and Keisha Lance Bottoms in Georgia won governor's races after campaigning on pausing or reining in data centers. [7] More votes were expected in December in Arkansas and North Dakota. [4]",
+  "open_questions": [
+    "Whether the new governors enact the moratoria they proposed. [2, 8]",
+    "What the votes Route Fifty said were expected in Arkansas and North Dakota the following month will decide. [1]",
+    "How far the advisory measures, which Route Fifty says are not binding, will shape what local officials do. [1]"
+  ],
   "key_dates": [
     {
       "date": "2026-07-21",
       "event": "Newsweek reports governor candidates in at least a dozen states back data center moratoria",
-      "src": 2
+      "src": 4
     },
     {
       "date": "2026-09-18",
       "event": "MultiState lists 20 candidates backing moratoria across 36 governor races",
-      "src": 1
+      "src": 5
     },
     {
       "date": "2026-11-03",
       "event": "Election Day: local data center measures decided in 10 states",
-      "src": 4
+      "src": 1
     },
     {
       "date": "2026-11-03",
       "event": "Hinojosa defeats Gov. Abbott in Texas, 57% to 41% in unofficial results",
-      "src": 7
+      "src": 2
     },
     {
       "date": "2026-11-06",
       "event": "AP reports Democrats flipped at least five governorships and 32 of 34 winners tracked favor stronger regulation",
-      "src": 6
+      "src": 8
     }
   ],
-  "open_questions": [
-    "Will newly elected governors enact the moratoria they proposed? [6][7]",
-    "What will the remaining votes in Arkansas and North Dakota decide? [4]",
-    "How binding are the advisory measures on local officials? [4]"
-  ],
   "conflicts": [
-    "Candidates backing moratoria: candidates in \"at least a dozen states\" (Newsweek, source 2); 16 states in MultiState's text but 17 in its table, which lists 20 candidates (source 1); up to 15 governor races won (The Information headline, source 8).",
-    "Local measures: about 40 across 10 states, with the summary saying more than 40 (Route Fifty, source 4); 41 (Fierce Network, source 5); 47 referendums in 44 municipalities across 12 states (Redbud via AP, source 6).",
-    "Winners backing bans or moratoria: 12 of 34 winning candidates tracked by Data Center Watch (via AP, source 6)."
+    "Candidates backing moratoria: candidates in \"at least a dozen states\" (Newsweek) [4]; 16 states in MultiState's text but 17 in its table, which lists 20 candidates [5]; up to 15 governor races won (The Information headline) [6].",
+    "Local measures: about 40 across 10 states (Route Fifty) [1]; 41 on the agenda (Fierce Network) [7]; 47 referendums in 44 municipalities across 12 states (Redbud via AP) [8].",
+    "Winners' positions (Data Center Watch via AP): 32 of 34 victorious governor candidates support stronger regulation or restrictions, and 12 of 34 support bans or moratoria. [8]"
   ],
   "sources": [
     {
       "n": 1,
-      "title": "Gubernatorial Candidates Split on Data Center Policy in 2026",
-      "publisher": "MultiState",
-      "date": "2026-09-18",
-      "url": "https://www.multistate.us/insider/2026/9/18/gubernatorial-candidates-split-on-data-center-policy-in-2026",
-      "kind": "analysis",
+      "publisher": "Route Fifty",
+      "title": "Voters reject data centers in local ballot initiatives",
+      "url": "https://www.route-fifty.com/artificial-intelligence/2026/11/voters-reject-data-centers-local-ballot-initiatives/417033/",
+      "date": "2026-11-04",
+      "kind": "reporting",
       "read": "full"
     },
     {
       "n": 2,
-      "title": "Map shows states where governor candidates support data center moratoriums",
-      "publisher": "Newsweek",
-      "date": "2026-07-21",
-      "url": "https://www.newsweek.com/map-shows-states-where-governor-candidates-support-data-center-moratoriums-12225115",
+      "publisher": "Scripps News (via Denver7)",
+      "title": "Voters elected governors to curb data centers",
+      "url": "https://www.denver7.com/politics/america-votes/voters-elected-governors-to-curb-data-centers-lowering-bills-for-gas-and-groceries-is-harder",
+      "date": "2026-11-04",
       "kind": "reporting",
       "read": "full"
     },
     {
       "n": 3,
-      "title": "Governors' races are being increasingly buffeted by the toxic politics of data centers",
       "publisher": "Associated Press (via WTOP)",
-      "date": "2026-08-18",
+      "title": "Governors' races are being increasingly buffeted by the toxic politics of data centers",
       "url": "https://wtop.com/national/2026/08/governors-races-are-being-increasingly-buffeted-by-the-toxic-politics-of-data-centers/",
+      "date": null,
       "kind": "reporting",
       "read": "full"
     },
     {
       "n": 4,
-      "title": "Voters reject data centers in local ballot initiatives",
-      "publisher": "Route Fifty",
-      "date": "2026-11-04",
-      "url": "https://www.route-fifty.com/artificial-intelligence/2026/11/voters-reject-data-centers-local-ballot-initiatives/417033/",
+      "publisher": "Newsweek",
+      "title": "Map shows states where governor candidates support data center moratoriums",
+      "url": "https://www.newsweek.com/map-shows-states-where-governor-candidates-support-data-center-moratoriums-12225115",
+      "date": "2026-07-21",
       "kind": "reporting",
       "read": "full"
     },
     {
       "n": 5,
-      "title": "Data centers hit a wall at the ballot box",
-      "publisher": "Fierce Network",
-      "date": null,
-      "url": "https://www.fierce-network.com/cloud/data-centers-hit-wall-ballot-box",
-      "kind": "reporting",
+      "publisher": "MultiState",
+      "title": "Gubernatorial Candidates Split on Data Center Policy in 2026",
+      "url": "https://www.multistate.us/insider/2026/9/18/gubernatorial-candidates-split-on-data-center-policy-in-2026",
+      "date": "2026-09-18",
+      "kind": "analysis",
       "read": "full"
     },
     {
       "n": 6,
-      "title": "AI data centers took a beating in the midterm elections",
-      "publisher": "Associated Press (via OPB)",
-      "date": "2026-11-06",
-      "url": "https://www.opb.org/article/2026/11/06/ai-data-centers-took-a-beating-in-the-midterm-elections-a-reckoning-may-be-ahead-for-tech-giants/",
+      "publisher": "The Information",
+      "title": "Candidates backing data-center pauses could win 15 governors' races",
+      "url": "https://www.theinformation.com/articles/candidates-backing-data-center-pauses-win-15-governors-races",
+      "date": null,
       "kind": "reporting",
-      "read": "full"
+      "read": "snippet only"
     },
     {
       "n": 7,
-      "title": "Voters elected governors to curb data centers",
-      "publisher": "Scripps News (via Denver7)",
-      "date": "2026-11-04",
-      "url": "https://www.denver7.com/politics/america-votes/voters-elected-governors-to-curb-data-centers-lowering-bills-for-gas-and-groceries-is-harder",
+      "publisher": "Fierce Network",
+      "title": "Data centers hit a wall at the ballot box",
+      "url": "https://www.fierce-network.com/cloud/data-centers-hit-wall-ballot-box",
+      "date": null,
       "kind": "reporting",
       "read": "full"
     },
     {
       "n": 8,
-      "title": "Candidates backing data-center pauses could win 15 governors' races",
-      "publisher": "The Information",
-      "date": null,
-      "url": "https://www.theinformation.com/articles/candidates-backing-data-center-pauses-win-15-governors-races",
+      "publisher": "Associated Press (via OPB)",
+      "title": "AI data centers took a beating in the midterm elections",
+      "url": "https://www.opb.org/article/2026/11/06/ai-data-centers-took-a-beating-in-the-midterm-elections-a-reckoning-may-be-ahead-for-tech-giants/",
+      "date": "2026-11-06",
       "kind": "reporting",
-      "read": "snippet only"
+      "read": "full"
+    },
+    {
+      "n": 9,
+      "publisher": "The Motley Fool",
+      "title": "Stock Market Today, Nov. 5: Nasdaq suffers worst day in 18 months as AI trade comes under fire",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/05/stock-market-today-nov-5-nasdaq-suffers-worst-day-in-18-months-as-ai-trade-comes-under-fire/",
+      "date": "2026-11-05",
+      "kind": "reporting",
+      "read": "full"
     }
   ],
-  "note": "Digest figures of 40 of 41 (DealBook) and 45 of 46 (Inside/VC citing WSJ) and '20+ states' could not be confirmed: the WSJ page was blocked and The Information pages were paywalled. The Information headline is the only content read from source 8. The AP piece of August (source 3) shows only 'Tuesday', so no exact date is given. Fierce Network and The Information pages show no date. Newsweek's earlier 13 candidates in 10 states was the project's own tally, not Newsweek's figure, and was removed.",
-  "as_of": "2026-11-29"
+  "note": "Digest figures of 40 of 41 (DealBook), 45 of 46 (Inside/VC citing WSJ) and \"20+ states\" could not be confirmed: the WSJ page was blocked and The Information pages were paywalled. The Information headline is the only content read from its page. The AP piece of August shows only \"Tuesday\", so no exact date is given. Fierce Network and The Information pages show no date. The Motley Fool piece lists several causes for the Nov 5 fall and does not isolate data-center regulation.",
+  "as_of": "2026-11-29",
+  "revised": "2026-11-29",
+  "revisions": [
+    {
+      "date": "2026-11-29",
+      "note": "First written as a narrative; background and where it stands folded into lead and body."
+    }
+  ]
 }

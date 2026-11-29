@@ -1,0 +1,100 @@
+{
+  "lead": "Reports of OpenAI's funding round have moved from $30 billion toward $15 billion: 24/7 Wall St. reported on Nov 13, citing unnamed people familiar, that OpenAI raised $15 billion at $1.25 trillion, and said OpenAI has not confirmed the round. [1, 2]",
+  "body": [
+    "On Oct 8 Axios reported that OpenAI's annualized revenue was $50 billion, about $20 billion less than the $70 billion widely reported in September. [3] Axios, citing unnamed sources, said the larger figure was an attempt to match Anthropic's accounting; accounting professor Francine McKenna told it Anthropic can record the full amount a customer pays through a cloud provider. [3]",
+    "On Oct 20 Reuters, citing two people familiar, said OpenAI was trying to close about $30 billion quickly, before Anthropic's planned market debut, at a valuation of over $1.4 trillion. [4] It was last valued at $852 billion in March. [4] Two days later TechCrunch reported up to $30 billion at $1.25 trillion pre-money, saying Coatue led and UAE investors took part, per sources cited by CNBC. [5]",
+    "On Nov 2 The Paypers, compiling reports, wrote that the Financial Times said OpenAI had cut its target from $30 billion to $20 billion and that the Wall Street Journal said it had secured $11 billion; it reported no OpenAI response. [1] On Nov 12, per 24/7 Wall St., people familiar put the raise at $15 billion at $1.25 trillion. It said OpenAI had not confirmed the round and that no one had confirmed whether the figure includes the $11 billion first close reported Nov 6. [2]"
+  ],
+  "open_questions": [
+    "Whether OpenAI confirms the round's size and investors; 24/7 Wall St. said on Nov 13 that it had not. [2]",
+    "Whether weak IPO markets delay OpenAI's planned 2027 listing, which Reuters said could slip. [4]"
+  ],
+  "key_dates": [
+    {
+      "date": "2026-10-08",
+      "event": "Axios reports OpenAI's annualized revenue at about $50 billion.",
+      "src": 3
+    },
+    {
+      "date": "2026-10-20",
+      "event": "Reuters reports a $30 billion round sought before Anthropic's debut.",
+      "src": 4
+    },
+    {
+      "date": "2026-10-22",
+      "event": "TechCrunch reports up to $30 billion at $1.25 trillion pre-money.",
+      "src": 5
+    },
+    {
+      "date": "2026-11-02",
+      "event": "The Paypers reports the FT's $20 billion target and the WSJ's $11 billion secured.",
+      "src": 1
+    },
+    {
+      "date": "2026-11-13",
+      "event": "24/7 Wall St. reports, citing unnamed people, $15 billion raised at $1.25 trillion; OpenAI has not confirmed.",
+      "src": 2
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "publisher": "The Paypers (compiling FT, WSJ and TechCrunch reporting)",
+      "title": "OpenAI reportedly cuts funding round target to USD 20 billion",
+      "url": "https://thepaypers.com/fintech/news/openai-reportedly-cuts-funding-round-target-to-usd-20-billion",
+      "date": "2026-11-02",
+      "kind": "reporting",
+      "read": "full"
+    },
+    {
+      "n": 2,
+      "publisher": "24/7 Wall St.",
+      "title": "OpenAI Raised Only $15 Billion, Half What It Wanted",
+      "url": "https://247wallst.com/investing/2026/11/13/openai-raised-only-15-billion-half-what-it-wanted/",
+      "date": "2026-11-13",
+      "kind": "reporting",
+      "read": "full"
+    },
+    {
+      "n": 3,
+      "publisher": "Axios",
+      "title": "OpenAI annualized revenue $20 billion less than previously reported",
+      "url": "https://axios.com/2026/10/08/openai-50-billion-arr-anthropic-revenue-accounting",
+      "date": "2026-10-08",
+      "kind": "reporting",
+      "read": "full"
+    },
+    {
+      "n": 4,
+      "publisher": "Reuters (via CP24)",
+      "title": "OpenAI seeks to accelerate fundraising ahead of Anthropic IPO, sources say",
+      "url": "https://cp24.com/news/money/2026/10/20/openai-seeks-to-accelerate-fundraising-ahead-of-anthropic-ipo-sources-say-reuters-exclusive",
+      "date": "2026-10-20",
+      "kind": "reporting",
+      "read": "full"
+    },
+    {
+      "n": 5,
+      "publisher": "TechCrunch",
+      "title": "OpenAI working on new $30B raise at $1.25T valuation ahead of IPO",
+      "url": "https://techcrunch.com/2026/10/22/openai-working-on-new-30b-raise-at-1-25t-valuation-ahead-of-ipo/",
+      "date": "2026-10-22",
+      "kind": "reporting",
+      "read": "full"
+    }
+  ],
+  "conflicts": [
+    "Revenue pace: Axios reported about $50 billion [3] against the $70 billion widely reported in September [3].",
+    "Valuation: possibly above $1.4 trillion on Oct 20 [4] versus $1.25 trillion pre-money on Oct 22 [5].",
+    "Amount raised: the WSJ, via The Paypers, said $11 billion secured [1]; 24/7 Wall St. cited people familiar for $15 billion on Nov 12 and said whether it includes the first close is unconfirmed [2]."
+  ],
+  "note": "OpenAI's own confirmation was not found: 24/7 Wall St. says it has not confirmed the round, and The Paypers reports no response. The FT, WSJ and CNBC originals and the Nov 6 first-close report could not be opened, so those figures rest on The Paypers, TechCrunch and 24/7 Wall St. The Wall Street Journal and newsletter reports of Nov 3 that the round fell short could not be opened. No source dated after Nov 13 was found.",
+  "as_of": "2026-11-29",
+  "revised": "2026-11-29",
+  "revisions": [
+    {
+      "date": "2026-11-29",
+      "note": "First written as a narrative."
+    }
+  ]
+}

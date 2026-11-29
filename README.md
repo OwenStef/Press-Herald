@@ -72,7 +72,7 @@ build.py            builds docs/ (and preview/, a one-page version, ignored by g
 charts.py           draws the charts as theme-aware SVG into src/charts/
 src/dives/          one Markdown file per deep dive
 src/digest/         one JSON file per daily digest issue, plus stories.json
-src/digest/context/ dated, sourced background for running stories
+src/digest/context/ each thread's running narrative (checked by scripts/check_story.py)
 src/standing/       the Standing Story pages, plus feeds.json
 ops/                the daily desk procedure, briefs, editor's queue and fact-check reports
 scripts/            checkers and the long-read picker (stdlib only), and make_share_images.py
