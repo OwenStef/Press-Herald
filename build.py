@@ -379,6 +379,10 @@ def standing_block(st: dict, issues: list[dict], dives: list[dict], links: "Link
         rows.append(f'<li><span class="when">{short_date(i["date"])}</span><div>'
                     f'<a href="{links.issue(i, it["anchor"])}">{esc(it["headline"])}</a></div></li>')
     latest = (f'<span class="label">Latest</span><ul class="latest">{"".join(rows)}</ul>') if rows else ""
+    top_f = next((f for f in (st.get("story") or {}).get("forecasts", []) if f.get("status", "open") == "open"), None)
+    if top_f:
+        fig_html = (f'<p class="sf-odds"><span class="label">Our odds</span> {esc(top_f["claim"])} '
+                    f'<b>{pct(top_f["p"])}</b></p>') + fig_html
     return (f'<section class="sf-block" aria-labelledby="sf-{key}"><div class="sf-head">'
             f'<h2 id="sf-{key}"><a href="{links.standing(key)}">{esc(st["title"])}</a></h2>'
             f'<span class="meta">Updated {esc(iso(st["as_of"]))}</span></div>'
@@ -556,6 +560,9 @@ class Links:
     def standards(self) -> str:
         return self._p("standards/", "standards")
 
+    def scorecard(self) -> str:
+        return self._p("standing/scorecard/", "scorecard")
+
     def standing(self, key: str = "") -> str:
         return self._p(f"standing/{key}/" if key else "standing/", f"standing-{key}" if key else "standing")
 
@@ -639,8 +646,9 @@ def check_story_refs(c: dict, where: str) -> None:
     for x in srcs.values():
         if not str(x.get("url", "")).startswith("https://") or BAD_LINK.search(x["url"]):
             sys.exit(f"{where}: source {x.get('n')} needs a clean https link")
-    text = " ".join([c.get("lead", ""), c.get("where_it_stands", "")] + c.get("body", []) + c.get("background", [])
-                    + c.get("conflicts", []) + c.get("open_questions", []))
+    text = " ".join([c.get("lead", ""), c.get("where_it_stands", ""), c.get("against", ""), c.get("assumes", "")] + c.get("body", [])
+                    + c.get("background", []) + c.get("conflicts", []) + c.get("open_questions", [])
+                    + c.get("signposts", []) + [f.get("base", "") + " " + f.get("why", "") + " " + f.get("outcome", "") for f in c.get("forecasts", [])])
     if URL_IN_TEXT.search(text):
         sys.exit(f"{where}: no links in the story text; cite a numbered source instead")
     for grp in re.findall(r"\[([\d,\s]+)\]", text):
@@ -702,6 +710,135 @@ def narrative_html(key: str, s: dict) -> str:
     return (f'<section class="narrative" aria-labelledby="{key}-story-h">'
             f'<div class="narr-head"><h2 class="label big" id="{key}-story-h">The story so far</h2>{meta}</div>'
             f'<p class="narr-lead">{cited(s["lead"], key)}</p>{body}{oq}{changes}</section>')
+
+
+# Estimative words, from the US intelligence community's analytic standard (ICD 203).
+ODDS = [(0.05, "almost no chance"), (0.20, "very unlikely"), (0.45, "unlikely"), (0.55, "roughly even"),
+        (0.80, "likely"), (0.95, "very likely"), (1.01, "almost certain")]
+
+
+def odds_words(p: float) -> str:
+    return next(w for top, w in ODDS if p < top)
+
+
+def pct(p: float) -> str:
+    return f"{round(p * 100)}%"
+
+
+def forecast_li(key: str, f: dict) -> str:
+    hist = f.get("history", [])
+    moved = ""
+    if len(hist) > 1 and hist[0]["p"] != f["p"]:
+        moved = (f'<span class="fc-was">was {pct(hist[0]["p"])} on '
+                 f'{esc(short_date(dt.date.fromisoformat(hist[0]["date"])))}</span>')
+    by = esc(long_date(dt.date.fromisoformat(f["by"])))
+    if f.get("status", "open") == "open":
+        verdict = (f'<span class="fc-odds"><b>{pct(f["p"])}</b> {esc(odds_words(f["p"]))}</span>{moved}')
+    else:
+        verdict = (f'<span class="fc-odds"><b>{pct(f["p"])}</b> · '
+                   f'{"Happened" if f["status"] == "yes" else "Did not happen" if f["status"] == "no" else "Void"}</span>')
+    extra = f'<p class="fc-why"><b>Base rate.</b> {cited(f["base"], key)}</p>' if f.get("base") else ""
+    extra += f'<p class="fc-why"><b>Why.</b> {cited(f["why"], key)}</p>' if f.get("why") else ""
+    if f.get("outcome"):
+        extra += f'<p class="fc-why">{cited(f["outcome"], key)}</p>'
+    return (f'<li class="fc fc-{esc(f.get("status", "open"))}" id="{esc(f["id"])}"><div class="fc-claim">{esc(f["claim"])}'
+            f'<span class="fc-by">By {by}. Settled by: {esc(f["resolves"])}</span></div>{verdict}{extra}</li>')
+
+
+def view_html(key: str, s: dict, links: "Links") -> str:
+    """A Standing Story that takes a view: the desk's call, its dated odds, the argument, the case
+    against, what would change it, and how it has changed. Rules: EDITORIAL.md, "The desk's view"."""
+    rev = s.get("revised")
+    conf = s.get("confidence", "")
+    meta = (f'<span class="meta">{esc(conf.capitalize())} confidence · Revised '
+            f'{esc(long_date(dt.date.fromisoformat(rev)))}</span>')
+    fcs = s.get("forecasts", [])
+    open_f = [f for f in fcs if f.get("status", "open") == "open"]
+    done_f = [f for f in fcs if f.get("status", "open") != "open"]
+    odds = (f'<section class="forecasts"><h3 class="label">Our forecasts</h3><ol class="fc-list">'
+            + "".join(forecast_li(key, f) for f in open_f) + "</ol>"
+            + (f'<details class="fc-done"><summary>{len(done_f)} settled forecast{"s" if len(done_f) != 1 else ""}</summary>'
+               f'<ol class="fc-list">{"".join(forecast_li(key, f) for f in done_f)}</ol></details>' if done_f else "")
+            + f'<p class="fc-note">Every forecast is scored when it is settled. <a href="{links.scorecard()}">'
+              f'See the scorecard</a>.</p></section>')
+    body = "".join(f"<p>{cited(p, key)}</p>" for p in s.get("body", []))
+    against = (f'<section class="against"><h3 class="label">The case against our call</h3>'
+               f'<p>{cited(s["against"], key)}</p></section>') if s.get("against") else ""
+    signs = ""
+    if s.get("signposts"):
+        signs = ('<section class="narr-open"><h3 class="label">What would change our call</h3><ul>'
+                 + "".join(f"<li>{cited(q, key)}</li>" for q in s["signposts"]) + "</ul></section>")
+    revs = s.get("revisions", [])
+
+    def rev_li(r: dict) -> str:
+        return (f'<li><span class="when">{esc(short_date(dt.date.fromisoformat(r["date"])))}</span>'
+                f'<span>{esc(r["note"])}</span></li>')
+    changes = ""
+    if revs:
+        more = ""
+        if len(revs) > 3:
+            more = (f'<details><summary>{len(revs) - 3} earlier change{"s" if len(revs) > 4 else ""}</summary>'
+                    f'<ol>{"".join(rev_li(r) for r in revs[3:])}</ol></details>')
+        changes = (f'<section class="narr-revs"><h3 class="label">How our view has changed</h3>'
+                   f'<ol>{"".join(rev_li(r) for r in revs[:3])}</ol>{more}</section>')
+    assumes = (f'<p class="view-assumes"><b>The call assumes</b> {cited(s["assumes"], key)}</p>'
+               if s.get("assumes") else "")
+    return (f'<section class="narrative view" aria-labelledby="{key}-view-h">'
+            f'<div class="narr-head"><h2 class="label big" id="{key}-view-h"><span class="accent">Analysis</span> · Our call</h2>{meta}</div>'
+            f'<p class="view-label">The desk\'s own judgment, argued from the sourced record on this page. '
+            f'Facts carry numbered sources; the call, the odds and the reasoning are ours.</p>'
+            f'<p class="narr-lead">{cited(s["lead"], key)}</p>{assumes}{odds}'
+            f'<h3 class="label view-sub">Why we think so</h3>{body}{against}{signs}{changes}</section>')
+
+
+def all_forecasts() -> list[tuple[str, dict]]:
+    return [(k, f) for k, st in CTX["standing"].items() for f in (st.get("story") or {}).get("forecasts", [])]
+
+
+def scorecard_page(all_st: list[dict], links: "Links") -> str:
+    rows = all_forecasts()
+    done = [(k, f) for k, f in rows if f.get("status") in ("yes", "no")]
+    brier = (sum((f["p"] - (1 if f["status"] == "yes" else 0)) ** 2 for _, f in done) / len(done)) if done else None
+    score = (f'<p class="fc-score">Brier score over {len(done)} settled forecast{"s" if len(done) != 1 else ""}: '
+             f'<b>{brier:.3f}</b>. Lower is better: 0 is perfect, 0.25 is what always saying 50% earns.</p>'
+             if done else '<p class="fc-score">No forecast has been settled yet. The first ones fall due in the '
+             'weeks ahead; each is scored here when it does.</p>')
+    if done:
+        bands = []
+        for lo, hi in ((0, 20), (20, 40), (40, 60), (60, 80), (80, 101)):
+            xs = [f for _, f in done if lo <= round(f["p"] * 100) < hi]
+            if xs:
+                hit = sum(1 for f in xs if f["status"] == "yes")
+                bands.append(f'<tr><td>{lo} to {min(hi, 100)}%</td><td>{len(xs)}</td><td>{round(100 * hit / len(xs))}%</td></tr>')
+        score += ('<div class="table-wrap"><table class="fc-table"><thead><tr><th>Odds we gave</th><th>Settled</th>'
+                  f'<th>Share that happened</th></tr></thead><tbody>{"".join(bands)}</tbody></table></div>')
+
+    def table(items: list[tuple[str, dict]]) -> str:
+        if not items:
+            return '<p class="meta">None yet.</p>'
+        trs = "".join(
+            f'<tr><td><a href="{links.standing(k)}#{esc(f["id"])}">{esc(sec_name(k))}</a></td><td>{esc(f["claim"])}</td>'
+            f'<td>{esc(iso(f["by"]))}</td><td>{pct(f["p"])}</td>'
+            f'<td>{"Open" if f.get("status", "open") == "open" else "Happened" if f["status"] == "yes" else "Did not happen" if f["status"] == "no" else "Void"}</td></tr>'
+            for k, f in sorted(items, key=lambda kf: kf[1]["by"]))
+        return (f'<div class="table-wrap"><table class="fc-table"><thead><tr><th>Section</th><th>Forecast</th>'
+                f'<th>By</th><th>Odds</th><th>Result</th></tr></thead><tbody>{trs}</tbody></table></div>')
+    open_rows = [(k, f) for k, f in rows if f.get("status", "open") == "open"]
+    settled = [(k, f) for k, f in rows if f.get("status", "open") != "open"]
+    return f"""
+{site_header(links, None)}
+<div class="wrap">
+  <header class="dive-head"><span class="label accent"><a href="{links.standing()}">{STANDING_NAME}</a></span>
+    <h1>The scorecard</h1><p class="dek">Every forecast the desk has made, the odds it gave, and how it turned out.</p></header>
+  <div class="issue-body">
+    {score}
+    <section><h2 class="label big">Open forecasts</h2>{table(open_rows)}</section>
+    <section><h2 class="label big">Settled</h2>{table(settled)}</section>
+    <p class="about">A forecast is settled when its event happens or its date passes. Misses stay on this page.
+      Odds move as evidence arrives; each section's page shows where a forecast started.</p>
+  </div>
+</div>
+{site_footer(links)}"""
 
 
 def story_context_html(key: str, c: dict) -> tuple[str, str]:
@@ -967,6 +1104,9 @@ def _src_ok(src: dict, where: str) -> None:
         sys.exit(f"standing/{where}: every source needs a publisher")
 
 
+FORECAST_IDS: set[str] = set()
+
+
 def load_standing() -> list[dict]:
     """src/standing/<key>.json, in STANDING_ORDER. Every figure and update carries a date and a source."""
     folder = SRC / "standing"
@@ -1015,6 +1155,13 @@ def load_standing() -> list[dict]:
             if not isinstance(st["story"], dict) or not st["story"].get("lead"):
                 sys.exit(f"standing/{path.name}: 'story' must be an object with a lead, body and sources")
             check_story_refs(st["story"], f"standing/{path.name} story")
+            for f in st["story"].get("forecasts", []):
+                for k in ("id", "claim", "made", "by", "p", "resolves"):
+                    if k not in f:
+                        sys.exit(f"standing/{path.name}: every forecast needs '{k}'")
+                if f["id"] in FORECAST_IDS:
+                    sys.exit(f"standing/{path.name}: forecast id {f['id']} is used twice")
+                FORECAST_IDS.add(f["id"])
         st["updates"].sort(key=lambda u: u["date"], reverse=True)
         out.append(st)
     rank = {k: n for n, k in enumerate(STANDING_ORDER)}
@@ -1150,7 +1297,7 @@ def standing_page(st: dict, all_st: list[dict], issues: list[dict], links: Links
     feed = standing_feed(st, issues, links, stories)
     story = st.get("story")
     if story:
-        lead_block = narrative_html(key, story)
+        lead_block = view_html(key, story, links) if story.get("forecasts") else narrative_html(key, story)
         glance = f'<section class="top glance"><h2 class="label">At a glance</h2><ul class="top-list">{summ}</ul></section>'
         how = (st.get("explainer") or {}).get("how") or []
         key_dates = ""
@@ -1205,7 +1352,8 @@ def standing_index(all_st: list[dict], links: Links) -> str:
 {site_header(links, None)}
 <div class="wrap">
   <header class="dive-head"><span class="label accent">{SITE_NAME}</span>
-    <h1>{STANDING_NAME}</h1><p class="dek">{esc(STANDING_DEK)}</p></header>
+    <h1>{STANDING_NAME}</h1><p class="dek">{esc(STANDING_DEK)}</p>
+    <p class="meta"><a href="{links.scorecard()}">The scorecard: every forecast the desk has made and how it turned out →</a></p></header>
   <div class="standing-cards">{cards}</div>
 </div>
 {site_footer(links)}"""
@@ -1347,6 +1495,8 @@ def build_docs(dives: list[dict], issues: list[dict], stories: dict, uses: dict,
     if standing:
         write_page("standing", f"{STANDING_NAME} | {SITE_NAME}", STANDING_DEK, standing_index(standing, sub))
         deep2 = Links("../../")
+        write_page("standing/scorecard", f"The scorecard | {STANDING_NAME}",
+                   "Every forecast the desk has made, the odds it gave, and how it turned out.", scorecard_page(standing, deep2))
         for st in standing:
             write_page(f'standing/{st["key"]}', f'{st["title"]} | {STANDING_NAME}', st["dek"],
                        standing_page(st, standing, issues, deep2))
@@ -1370,6 +1520,7 @@ def build_preview(dives: list[dict], issues: list[dict], stories: dict, uses: di
         views += [(f"story-{k}", story_page(k, stories, uses, dives, links)) for k in stories if uses.get(k)]
     if standing:
         views.append(("standing", standing_index(standing, links)))
+        views.append(("scorecard", scorecard_page(standing, links)))
         views += [(f'standing-{st["key"]}', standing_page(st, standing, issues, links)) for st in standing]
     names = {n for n, _ in views}
     sections = []

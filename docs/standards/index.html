@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..700&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=UnifrakturMaguntia&display=swap">
-<link rel="stylesheet" href="../assets/style.css?v=16870a0a0c">
+<link rel="stylesheet" href="../assets/style.css?v=ce86761494">
 </head>
 <body>
 
@@ -43,7 +43,7 @@
 <li><strong>The Daily Digest.</strong> Six to ten items a morning from newsletters and the web, sorted into lanes (Leads, Bay Area events, AI in overlooked industries, Alignment, AI policy and race dynamics, Markets and economy), plus a short “Learn” explainer. It is the public edition of the editor’s private morning briefing, with his personal notes taken out. It is compiled by an AI agent each morning and posted without a person reading it first; it says so on every issue.</li>
 <li><strong>Deep dives.</strong> Long, researched pieces with numbered sources, charts and timelines.</li>
 <li><strong>Briefs.</strong> Shorter researched pieces on one question.</li>
-<li><strong>Standing Stories.</strong> The site’s seven sections, kept current every morning: AI industry, AI safety, politics, geopolitics, jobs and AI, San Francisco, and markets and the economy. Each opens with its story: a sourced narrative of where the subject stands, how it got there and what is still unknown, revised as news comes in (see “Narratives”). Below the story is the record: an at-a-glance summary, tracked indicators with dated values, key dates and a dated log.</li>
+<li><strong>Standing Stories.</strong> The site’s seven sections, kept current every morning: AI industry, AI safety, politics, geopolitics, jobs and AI, San Francisco, and markets and the economy. Each opens with the desk’s call, labelled as analysis: a thesis about where the subject is heading, argued from the sourced evidence, the strongest case against it, what would change it, and two to four dated forecasts with odds that are scored when they settle (see “The desk’s view”). Below the call is the record: an at-a-glance summary, tracked indicators with dated values, key dates and a dated log. A scorecard page lists every forecast and how it turned out.</li>
 <li><strong>Threads.</strong> Pages on one developing story: a short sourced narrative, revised as items arrive, over the record of every digest item on it, in order. Every thread belongs to one Standing Story, and every digest item and long read shows the section and thread it belongs to, so a day’s news sits inside its story.</li>
 <li><strong>The daily long read.</strong> Most mornings, one 1,800 to 2,800 word deep dive on a story that has developed over weeks. Some mornings there is none, because no story passed the test below.</li>
 </ul>
@@ -78,6 +78,7 @@
 <li><strong>Why it matters</strong>, which is our judgment, printed under its own label so it is never mistaken for the report. It says what the development changes or signals for the story, the industry or the policy fight, in general terms. It never addresses a reader and never carries a claim the source does not support.</li>
 </ul>
 <p>Hype words (“game-changing”, “massive”, “stunning”) are not used. Plain words, short sentences, and one number per item at most unless the point depends on more.</p>
+<p>A Standing Story goes further and takes a position: it is labelled as analysis and says what the desk thinks will happen and how likely it is. The same split holds inside it. Reported facts are stated plainly with their sources; the desk’s judgments are marked by phrasing (“we think”, “we expect”) and are never passed off as fact or put in a source’s mouth. See “The desk’s view”.</p>
 <h2 id="structure">Length and structure of each piece</h2>
 <table>
 <colgroup>
@@ -112,8 +113,8 @@
 <td>120 to 200 words in short paragraphs, on a concept one of the day’s stories depends on, with one primer link.</td>
 </tr>
 <tr class="even">
-<td>Standing Story narrative</td>
-<td>A lead of 60 words or fewer; three to six paragraphs of 40 to 110 words; one to four open questions; 650 words in all. Every paragraph cites a numbered source.</td>
+<td>Standing Story call</td>
+<td>The call in 60 words or fewer; the assumption it rests on; three to five paragraphs of 40 to 110 words; the case against in 50 to 120 words; one to four signposts; 760 words in all; two to four open forecasts, each with a date, whole-percent odds, a base rate and what settles it. Every paragraph cites a numbered source.</td>
 </tr>
 <tr class="odd">
 <td>Thread narrative</td>
@@ -140,12 +141,12 @@
 <li><strong>Primary data first.</strong> Government data and releases (BLS, the Fed, Treasury, Census, city portals), filings and company releases come before reporting. A copy, relay or aggregator is never the source of a figure.</li>
 <li><strong>No free source, no number.</strong> Some measures, such as credit default swap spreads, have no free public feed. The page says so, and shows only values a dated public article reports, labelled as reported. It never estimates, interpolates or carries a stale value forward as current.</li>
 <li><strong>The log is dated and short.</strong> An update is one or two sentences on a development, newest first, with its sources. A day with no real development adds nothing.</li>
-<li><strong>“At a glance” changes only when a fact does.</strong> Three to five lines, each citing its source and date. The front page’s line for the section (<code>state</code>) says what the story’s lead says.</li>
+<li><strong>“At a glance” changes only when a fact does.</strong> Three to five lines, each citing its source and date. The front page’s line for the section (<code>state</code>) says the desk’s call in short.</li>
 <li><strong>What to watch is scheduled and checkable.</strong> A release, a vote, a ruling or an earnings date, with its source; past dates are removed.</li>
 <li><strong>Checked before it is posted.</strong> <code>scripts/check_standing.py</code> must report no errors: every value sourced and dated, no weak or tracking links, no personal wording. A page more than three days stale is flagged.</li>
 </ol>
 <h2 id="narratives">Narratives</h2>
-<p>Every Standing Story and thread opens with its story. The editor’s standard, in his words: “the information creates a narrative and that narrative is adjusted as new information comes in. It should be a story with facts to back it up, not organized facts.” The record below the story (the log, the indicators, the digest items) holds the facts; the story says what they add up to.</p>
+<p>Every thread opens with its story, and so did every Standing Story until it took a view (next section). A Standing Story keeps rules 5 to 9 below; its lead and body follow “The desk’s view”. The editor’s standard, in his words: “the information creates a narrative and that narrative is adjusted as new information comes in. It should be a story with facts to back it up, not organized facts.” The record below the story (the log, the indicators, the digest items) holds the facts; the story says what they add up to.</p>
 <ol type="1">
 <li><strong>A lead that says where things stand.</strong> One or two sentences a reader could stop after and know the state of play and why it matters. A news sentence, never “This page tracks …”.</li>
 <li><strong>A body that runs as one argument.</strong> Each paragraph makes one point and backs it with dated, cited facts, and each leads to the next: this happened, then that, so the question now is this. Start as far back as the story needs; spend most words on the recent turn.</li>
@@ -156,6 +157,24 @@
 <li><strong>Every revision is noted.</strong> A dated note says how the story changed, in one sentence (“The question is no longer whether it lists but whether the stock holds its IPO price”), not what was added. The page shows the latest notes; the rest stay a click away. A correction still follows the corrections rule below.</li>
 <li><strong>Rewritten whole once a week.</strong> On Sundays each story is reread from the top as a new reader would and rewritten so it reads as one piece, not a pile of patches.</li>
 <li><strong>Checked before it is posted.</strong> <code>scripts/check_story.py</code> must report no errors: limits, every reference has a source and every source is cited, no weak hosts, no URLs or dashes in the text, revisions dated and newest first.</li>
+</ol>
+<h2 id="view">The desk’s view</h2>
+<p>The editor’s standard for the Standing Stories, in his words: “The jobs of these sections is to use all the available data and make a decision and prediction about what the future holds.” Other people’s views are inputs: “you can’t parrot those opinions.” The method behind these rules, with its sources, is in <code>ops/making-the-call.md</code>. It draws on investigative reporting’s habit of stating a hypothesis the evidence can kill [28], the intelligence community’s analytic standards and estimative language [29, 30, 31], and forecasting research on base rates, precise odds and small frequent updates [32].</p>
+<ol type="1">
+<li><strong>Lead with the call.</strong> One or two sentences in the desk’s own voice (“We expect”, “We think”) saying what will happen and why, that a fact could prove wrong. A summary of the facts is not a call, and “may”, “could” or “might” is not a call either: uncertainty goes in the odds.</li>
+<li><strong>Say what it rests on.</strong> The one assumption the call depends on, in its own sentence, and the desk’s confidence in the evidence (high, moderate or low), stated apart from the odds [29].</li>
+<li><strong>Argue it.</strong> The body makes the case: the evidence for the call, strongest first; only the history the argument needs; then where others stand and where the desk differs. Cut any fact that would be equally true if the call were false.</li>
+<li><strong>Beat a rival.</strong> Before settling on a call, write at least one rival thesis and keep the one the evidence contradicts least, using the fact that best tells them apart [31].</li>
+<li><strong>Give the case against its due.</strong> The strongest counterargument, put so its holders would accept the summary, then what limits it or how it lowers confidence.</li>
+<li><strong>Name what would change it.</strong> One to four signposts: observable developments, dated where possible, that would move the call, each saying which way.</li>
+<li><strong>Others are inputs, not verdicts.</strong> Name who agrees and who disagrees, with their numbers and dates, including a market price where one is reported. Where the desk’s odds differ from theirs by more than ten points, say why on the evidence. Never take a position because it differs from the consensus or because it matches it.</li>
+<li><strong>Forecasts that can be scored.</strong> Two to four open at any time, each written so two strangers would settle it the same way: the event, the threshold, the source that settles it and the date. At least one settles within about six weeks and at least one in three to twelve months. Odds in whole percent, starting from a stated base rate for a named comparison class, then adjusted for the specifics [32]. In prose, odds use the words of ICD 203: almost no chance, very unlikely, unlikely, roughly even, likely, very likely, almost certain [29].</li>
+<li><strong>Judgment is marked; facts are sourced.</strong> Judgments read as the desk’s (“our read is”); facts carry their [n]. The desk may argue a cause as its own judgment, plainly marked; a cause stated as fact still needs a source that states it.</li>
+<li><strong>Contested subjects.</strong> On politics the desk forecasts what will happen and judges whether actors’ claims hold up against the evidence. It does not endorse parties, candidates or policies or tell readers how to vote. On markets it forecasts and never advises buying, selling or holding anything.</li>
+<li><strong>Labelled as analysis.</strong> The call carries an “Analysis” label and one line saying the call, the odds and the reasoning are the desk’s own [33].</li>
+<li><strong>Revised as evidence arrives, never rewritten to look right.</strong> Odds move in small steps with a dated note; the opening odds stay visible. When a forecast settles it is marked as happened, did not happen or void, with a sourced outcome, and stays on the scorecard. A miss is reported in the next revision note: what we said, what happened, what we got wrong. When the evidence turns, the call changes and the note says so (“We had expected a December hike; the jobs report changed that”).</li>
+<li><strong>Scored in public.</strong> The scorecard lists every forecast and its result, with a running Brier score and how often calls in each band of odds came true.</li>
+<li><strong>Checked before it is posted.</strong> <code>scripts/check_story.py</code> enforces the parts, the limits and the forecast fields: a call in the desk’s voice, an assumption, a confidence, a case against, signposts, two to four open forecasts with whole-percent odds, a base rate, a sourced reason and a history that starts at the odds they were made at, and no open forecast past its date.</li>
 </ol>
 <h2 id="corrections">Dates, updates and corrections</h2>
 <ol type="1">
@@ -216,7 +235,8 @@
 <li>Running-story tags are set; deep-dive candidates are noted.</li>
 <li>Nothing from the privacy list above appears anywhere on the page or in a link.</li>
 <li>Any change to a published fact carries a dated correction or update note.</li>
-<li>The automatic checks pass: <code>scripts/deepdive_check.py</code> for the digest (in the private repo that compiles it), <code>scripts/check_dive.py</code> for a deep dive and <code>scripts/check_standing.py</code> for the Standing Stories.</li>
+<li>The automatic checks pass: <code>scripts/deepdive_check.py</code> for the digest (in the private repo that compiles it), <code>scripts/check_dive.py</code> for a deep dive, and <code>scripts/check_standing.py</code> and <code>scripts/check_story.py</code> for the Standing Stories and threads.</li>
+<li>Every Standing Story’s call is labelled as analysis, its judgments are marked as the desk’s, and no open forecast is past its date.</li>
 </ol>
 <h2 id="sources-1">Sources</h2>
 <ol type="1">
@@ -247,11 +267,17 @@
 <li>Poynter, public AI ethics guidelines (2025). <a href="https://www.poynter.org/wp-content/uploads/2025/06/public_ai_ethics_guidelines.pdf" class="uri">https://www.poynter.org/wp-content/uploads/2025/06/public_ai_ethics_guidelines.pdf</a></li>
 <li>Fortune on the Associated Press’s 2023 AI guidelines. <a href="https://fortune.com/2023/08/17/associated-press-ai-guidelines-no-publishable-content-images/" class="uri">https://fortune.com/2023/08/17/associated-press-ai-guidelines-no-publishable-content-images/</a></li>
 <li>Poynter, “A lot has changed since we created AI ethics guidelines for newsrooms” (2025). <a href="https://www.poynter.org/ethics-trust/2025/a-lot-has-changed-since-we-created-ai-ethics-guidelines-for-newsrooms-heres-what-you-need-to-know-now/" class="uri">https://www.poynter.org/ethics-trust/2025/a-lot-has-changed-since-we-created-ai-ethics-guidelines-for-newsrooms-heres-what-you-need-to-know-now/</a></li>
+<li>Mark Lee Hunter et al., <em>Story-Based Inquiry: A Manual for Investigative Journalists</em>, 2nd edition (Centre for Investigative Journalism). <a href="https://tcij.org/wp-content/uploads/2026/05/Story-Based-Inquiry-2d-edition-2026.pdf" class="uri">https://tcij.org/wp-content/uploads/2026/05/Story-Based-Inquiry-2d-edition-2026.pdf</a></li>
+<li>Office of the Director of National Intelligence, Intelligence Community Directive 203, “Analytic Standards”. <a href="https://archive.dni.gov/files/documents/ICD/ICD-203.pdf" class="uri">https://archive.dni.gov/files/documents/ICD/ICD-203.pdf</a></li>
+<li>Sherman Kent, “Words of Estimative Probability” (CIA Center for the Study of Intelligence). <a href="https://www.cia.gov/resources/csi/static/Words-of-Estimative-Probability.pdf" class="uri">https://www.cia.gov/resources/csi/static/Words-of-Estimative-Probability.pdf</a></li>
+<li>CIA, “A Tradecraft Primer: Structured Analytic Techniques for Improving Intelligence Analysis”, on Analysis of Competing Hypotheses. <a href="https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf" class="uri">https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf</a></li>
+<li>Good Judgment, “Philip Tetlock’s 10 Commandments of Superforecasting”. <a href="https://goodjudgment.com/philip-tetlocks-10-commandments-of-superforecasting/" class="uri">https://goodjudgment.com/philip-tetlocks-10-commandments-of-superforecasting/</a></li>
+<li>Poynter, “News or opinion online? It’s hard to tell”. <a href="https://www.poynter.org/ethics-trust/2017/news-or-opinion-online-its-hard-to-tell/" class="uri">https://www.poynter.org/ethics-trust/2017/news-or-opinion-online-its-hard-to-tell/</a></li>
 </ol>
 </div>
   </div>
 </article>
 <footer class="colophon wrap"><nav class="foot-links" aria-label="Site links"><a href="../standing/">Standing Stories</a><a href="../long-reads/">Long Reads</a><a href="../digest/">Archive</a><a href="../standards/">Standards</a></nav><span>Updated Sunday, November 29, 2026</span></footer><p class="fine-print wrap">Researched and drafted with AI under the editor's direction; every item links its source, and errors are corrected with a dated note. <a href="../standards/">Standards and corrections</a>.</p>
-<script src="../assets/site.js?v=16870a0a0c"></script>
+<script src="../assets/site.js?v=ce86761494"></script>
 </body>
 </html>

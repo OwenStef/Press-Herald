@@ -48,7 +48,7 @@ The site's standards are in `EDITORIAL.md`, published as the Standards page.
 
 ## Standing Stories and the daily long read
 
-`src/standing/` holds seven pages kept current every morning (format: `src/standing/README.md`).
+`src/standing/` holds seven pages kept current every morning, each opening with the desk's call and dated forecasts, scored on `/standing/scorecard/` (format: `src/standing/README.md`).
 `ops/daily-desk.md` is the morning procedure that updates them and writes at most one long read;
 `ops/longread-queue.txt` is the editor's list of topics to take first. Before anything goes out:
 

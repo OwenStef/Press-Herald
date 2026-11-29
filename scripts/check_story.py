@@ -5,7 +5,8 @@ Usage:
 
 FILE is a Standing Story (src/standing/<key>.json, the narrative is its "story" object) or a
 thread's story file (src/digest/context/<key>.json, the narrative is the file itself).
-The rules are EDITORIAL.md, "Narratives". --fix-numbers renumbers sources in order of first
+The rules are EDITORIAL.md, "Narratives" and, for a Standing Story, "The desk's view": its lead is
+the desk's call, and it carries a case against, signposts and two to four open dated forecasts. --fix-numbers renumbers sources in order of first
 citation, drops sources nothing cites, and rewrites every [n] to match. Exit code 1 on any ERROR.
 """
 import datetime as dt
@@ -24,11 +25,14 @@ KINDS = {"primary", "reporting", "data", "analysis"}
 READS = {"full", "snippet only", "search result only", "summary only"}
 
 LIMITS = {  # lead words, body paragraphs (min, max), paragraph words (min, max), total words, revisions
-    "standing": {"lead": 60, "paras": (3, 6), "para_words": (40, 110), "total": 650},
+    "standing": {"lead": 60, "paras": (3, 5), "para_words": (40, 110), "total": 760},
     "thread": {"lead": 50, "paras": (2, 4), "para_words": (30, 100), "total": 380},
 }
 MAX_REVISIONS = 12
 MAX_OPEN = 4
+CALL = re.compile(r"\b[Ww]e (think|expect|judge|doubt|believe|see|estimate|put|reckon|bet)\b|\b[Oo]ur (call|view|read|bet)\b")
+CONFIDENCE = {"low", "moderate", "high"}
+SETTLED = {"yes", "no", "void"}
 
 
 def words(text: str) -> int:
@@ -48,12 +52,125 @@ def story_of(path: Path, data: dict):
 def cited_texts(s: dict):
     """Every place a [n] may appear, as (label, text)."""
     yield "lead", s.get("lead", "")
+    if s.get("assumes"):
+        yield "assumption", s["assumes"]
     for i, p in enumerate(s.get("body", []), 1):
         yield f"body {i}", p
     for i, q in enumerate(s.get("open_questions", []), 1):
         yield f"open question {i}", q
     for i, c in enumerate(s.get("conflicts", []), 1):
         yield f"conflict {i}", c
+    if s.get("against"):
+        yield "case against", s["against"]
+    for i, q in enumerate(s.get("signposts", []), 1):
+        yield f"signpost {i}", q
+    for f in s.get("forecasts", []):
+        yield f"forecast {f.get('id')} base", f.get("base", "")
+        yield f"forecast {f.get('id')} why", f.get("why", "")
+        if f.get("outcome"):
+            yield f"forecast {f.get('id')} outcome", f["outcome"]
+
+
+def check_view(s: dict, today: dt.date, errs: list[str], warns: list[str]) -> int:
+    """The desk's call on a Standing Story. Returns the words it adds to the story's total."""
+    lead = s.get("lead") or ""
+    if lead and not CALL.search(lead):
+        errs.append("lead must state the desk's call in its own voice ('We expect ...', 'We think ...')")
+    am = s.get("assumes")
+    if not isinstance(am, str) or not am.strip() or words(am) > 40:
+        errs.append("needs 'assumes': the one assumption the call rests on, at most 40 words")
+    if s.get("confidence") not in CONFIDENCE:
+        errs.append(f"confidence must be one of {sorted(CONFIDENCE)}")
+    ag = s.get("against")
+    extra = 0
+    if not isinstance(ag, str) or not ag.strip():
+        errs.append("needs 'against': the strongest case against the call, and what the desk makes of it")
+    else:
+        w = words(ag)
+        extra += w
+        if not 50 <= w <= 120:
+            errs.append(f"against is {w} words; 50 to 120")
+        if not refs(ag):
+            errs.append("against needs at least one [n]")
+    sp = s.get("signposts")
+    if not isinstance(sp, list) or not 1 <= len(sp) <= 4:
+        errs.append("signposts: 1 to 4 entries, each saying what would change the call")
+        sp = sp if isinstance(sp, list) else []
+    for i, q in enumerate(sp, 1):
+        extra += words(q)
+        if words(q) > 40:
+            errs.append(f"signpost {i} is {words(q)} words; at most 40")
+    fcs = s.get("forecasts")
+    if not isinstance(fcs, list):
+        errs.append("needs 'forecasts'")
+        return extra
+    ids = [f.get("id") for f in fcs]
+    if len(set(ids)) != len(ids):
+        errs.append("forecast ids must be unique")
+    opened = [f for f in fcs if f.get("status", "open") == "open"]
+    if not 2 <= len(opened) <= 4:
+        errs.append(f"{len(opened)} open forecasts; keep 2 to 4 open")
+    soon = 0
+    for f in fcs:
+        fid = f.get("id", "?")
+        claim = str(f.get("claim", ""))
+        if not claim or words(claim) > 35:
+            errs.append(f"forecast {fid}: claim needs 1 to 35 words")
+        if refs(claim) or URL.search(claim) or DASH.search(claim):
+            errs.append(f"forecast {fid}: the claim carries no [n], URL or dash; put evidence in 'why'")
+        res = str(f.get("resolves", ""))
+        if not res or words(res) > 35:
+            errs.append(f"forecast {fid}: 'resolves' must say in at most 35 words what settles it")
+        why = str(f.get("why", ""))
+        if not refs(why) or words(why) > 60:
+            errs.append(f"forecast {fid}: 'why' needs a [n] and at most 60 words")
+        base = str(f.get("base", ""))
+        if not base.strip() or words(base) > 45:
+            errs.append(f"forecast {fid}: 'base' must give the comparison class and its rate (or say none was found) in at most 45 words")
+        p = f.get("p")
+        if not isinstance(p, (int, float)) or not 0.02 <= p <= 0.98 or abs(p * 100 - round(p * 100)) > 1e-9:
+            errs.append(f"forecast {fid}: p must be a whole percent from 0.02 to 0.98")
+            p = None
+        try:
+            made = dt.date.fromisoformat(f.get("made", ""))
+            by = dt.date.fromisoformat(f.get("by", ""))
+        except (TypeError, ValueError):
+            errs.append(f"forecast {fid}: 'made' and 'by' must be YYYY-MM-DD")
+            continue
+        if made > today:
+            errs.append(f"forecast {fid}: made after today")
+        if by <= made or (by - made).days > 400:
+            errs.append(f"forecast {fid}: 'by' must fall 1 to 400 days after 'made'")
+        status = f.get("status", "open")
+        if status == "open":
+            if by < today:
+                errs.append(f"forecast {fid}: its date has passed; settle it (status yes, no or void)")
+            if (by - today).days <= 45:
+                soon += 1
+        elif status in SETTLED:
+            if not f.get("resolved") or not refs(f.get("outcome", "")):
+                errs.append(f"forecast {fid}: a settled forecast needs 'resolved' and a sourced 'outcome'")
+        else:
+            errs.append(f"forecast {fid}: status must be open, yes, no or void")
+        hist = f.get("history")
+        if not isinstance(hist, list) or not hist:
+            errs.append(f"forecast {fid}: needs 'history', starting with the odds it was made at")
+            continue
+        if len(hist) > 12:
+            errs.append(f"forecast {fid}: at most 12 history entries")
+        if hist[0].get("date") != f.get("made"):
+            errs.append(f"forecast {fid}: the first history entry's date must equal 'made'")
+        hd = [h.get("date", "") for h in hist]
+        if hd != sorted(hd):
+            errs.append(f"forecast {fid}: history must be oldest first")
+        if p is not None and hist[-1].get("p") != p:
+            errs.append(f"forecast {fid}: p must equal the newest history entry's p")
+        for h in hist:
+            if not str(h.get("note", "")).strip():
+                errs.append(f"forecast {fid}: every history entry needs a note saying why the odds are what they are")
+    if opened and not soon:
+        warns.append("no open forecast settles within 45 days; add a near one so the scorecard fills")
+    return extra
 
 
 def check(path: Path, today: dt.date) -> tuple[list[str], list[str]]:
@@ -88,11 +205,16 @@ def check(path: Path, today: dt.date) -> tuple[list[str], list[str]]:
             warns.append(f"body {i} is {w} words; usually at least {plo}")
         if not refs(p):
             errs.append(f"body {i} needs at least one [n]")
-    oq = s.get("open_questions", [])
-    if not isinstance(oq, list) or not 1 <= len(oq) <= MAX_OPEN:
-        errs.append(f"open_questions: 1 to {MAX_OPEN} entries")
-        oq = oq if isinstance(oq, list) else []
-    total = words(lead) + sum(words(p) for p in body) + sum(words(q) for q in oq)
+    extra = 0
+    if kind == "standing":
+        extra = check_view(s, today, errs, warns)
+        oq = s.get("open_questions", []) or []
+    else:
+        oq = s.get("open_questions", [])
+        if not isinstance(oq, list) or not 1 <= len(oq) <= MAX_OPEN:
+            errs.append(f"open_questions: 1 to {MAX_OPEN} entries")
+            oq = oq if isinstance(oq, list) else []
+    total = words(lead) + sum(words(p) for p in body) + sum(words(q) for q in oq) + extra
     if total > lim["total"]:
         errs.append(f"story is {total} words; at most {lim['total']}")
 
@@ -200,9 +322,16 @@ def fix_numbers(path: Path) -> None:
 
     s["lead"] = sub(s.get("lead", ""))
     s["body"] = [sub(p) for p in s.get("body", [])]
-    for k in ("open_questions", "conflicts"):
+    for k in ("open_questions", "conflicts", "signposts"):
         if k in s:
             s[k] = [sub(t) for t in s[k]]
+    for k in ("against", "assumes"):
+        if k in s:
+            s[k] = sub(s[k])
+    for f in s.get("forecasts", []):
+        for k in ("base", "why", "outcome"):
+            if k in f:
+                f[k] = sub(f[k])
     for d in s.get("key_dates", []):
         d["src"] = new_of.get(d.get("src"), d.get("src"))
     s["sources"] = [dict(old[o], n=new_of[o]) for o in order]

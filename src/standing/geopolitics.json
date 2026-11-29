@@ -2,39 +2,115 @@
  "key": "geopolitics",
  "title": "Geopolitics of AI and Chips",
  "dek": "Tracks US chip export controls, China's countermeasures and model releases, Taiwan and TSMC, and allied and international action on AI.",
- "state": "A Nov 16 US rule extends chip controls to remote access, and China says it will take countermeasures if the US persists.",
+ "state": "We expect the US and China to extend their trade truce past Jan 10 and the US to keep its AI chip controls through mid-2027.",
  "story": {
   "revised": "2026-11-29",
-  "lead": "The US has extended its AI chip controls from shipments to remote access: a Nov 16 rule covers cloud rentals and chips bound for five countries. The next day China's commerce ministry said it will take countermeasures if the US persists, and Nvidia said its outlook assumes no China data center compute revenue. [1, 2, 3, 4]",
+  "lead": "We expect the US and China to extend their trade truce before it lapses on Jan 10, 2027, and the US to keep its chip controls through mid-2027. Controls cost Nvidia little, with $2.4 billion of China Hopper shipments against $115.8 billion of revenue, and Beijing has so far answered the Nov 16 rule with words. [1, 2, 3, 4]",
+  "assumes": "that Beijing prizes the tariff truce more than a rare earth reprisal for the Nov 16 rule, and that Washington adds no tariff above 20% and no new major chip control before Jan 10. [5]",
+  "confidence": "moderate",
   "body": [
-   "US policy has moved back and forth. The Biden administration published the AI Diffusion Rule on Jan 15, 2025, to extend chip licensing to nearly every country except close allies, and on May 13, 2025 the Trump administration said BIS would not enforce it. [5] After President Trump announced on Dec 8, 2025 that H200 and similar chips could ship to approved Chinese customers, BIS moved on Jan 13, 2026 to case-by-case licence review for H200-class chips. [6]",
-   "Licensed sales followed. House Foreign Affairs Committee data, reported Nov 20, showed Commerce approved 879,000 AI chip shipments to Chinese firms from December 2025 to May 2026, against 3.4 million requested, and it is unclear how many were delivered. [7] Nvidia told the press it has since stopped shipping H200s to China. [7] In guidance reported on Jun 1, BIS had already said its licence rules reach Chinese-headquartered firms operating outside China. [8]",
-   "The Nov 16 rule extends the controls to remote access; WilmerHale dates it Nov 15. [1, 5] BIS said it is designed to ensure existing restrictions cannot be circumvented. [1] It requires a licence when a data center supplies more than 12,000,000 aggregate TPP to firms headquartered in Macau or D:5 countries, and for advanced chips going to Indonesia, Malaysia, Singapore, Thailand and Brazil, with an exception for US-headquartered recipients where the supplier files monthly reports with BIS. [2, 5] Existing data centers serving covered customers have 90 days from the effective date to get a licence. [9] The Semiconductor Industry Association welcomed the end of the AI Diffusion Rule and the more targeted approach. [10]",
-   "The cost to Nvidia is stated narrowly. It reported $2.4 billion of Data Center Hopper shipments to China in the quarter ended Oct 25, out of $115.8 billion of total revenue, and its Q4 outlook of $130.0 billion, plus or minus 3%, assumes no Data Center compute revenue from China. [4, 11] On Nov 17 Beijing's foreign ministry called the rule \"typical economic coercion\" and its commerce ministry said that, should the US \"insist on going its own way,\" China \"will take countermeasures\". [12, 3] Eight days earlier China had extended its suspension of controls on five rare earths to Jan 10, 2027, while its April 2025 controls on seven others stayed in force. [13]",
-   "Two other data points sit beside the dispute. TSMC reported October revenue of NT$586.89 billion, up 59.7% from a year earlier. [14] On the Artificial Analysis index, which shows no update date, the top Chinese model, Kimi K3.1 Pro, scored 47 against 65 for the top model overall. [15]"
+   "We think the chip controls will hold because holding them costs the US little. Nvidia reported $2.4 billion of Data Center Hopper shipments to China in the quarter ended Oct 25, against $115.8 billion of total revenue, and guided fourth-quarter revenue to $130.0 billion, plus or minus 3%, assuming no China Data Center compute revenue. [1, 2] Nvidia told the press it had stopped shipping H200s to China. [6] The usual pull toward loosening, lost sales, is weak. US prosecutors also opened a criminal investigation of Singapore-based Megaspeed on Nov 16, which we read as enforcement tightening. [4]",
+   "The nearer test is the truce. China's suspension of expanded rare earth controls and the trade truce both run to Jan 10, 2027. [7, 4] The administration announced a truce extension on Sept 23, and China extended the rare earth suspension on Nov 9, the day before its Nov 10 expiry. [8, 7] In the week after the Nov 18 to 19 Shenzhen summit, the administration announced a 20% Section 301 duty on China, a rate Al Jazeera reports is within the truce's bounds. [5]",
+   "Beijing's answer has been words. On Nov 17 its commerce ministry said China would take countermeasures if the US persisted, and its foreign ministry called the rule \"typical economic coercion\". [3, 9] On the duty, the ministry said it \"reserves the right\" to retaliate. [5] The Center for Strategic and International Studies says China's rare earth exports to the US remain about 75% below normal. [4] We read that as Beijing already holding a throttle it can turn without letting the suspension lapse, so a formal break buys it little extra leverage.",
+   "Others are less sure the arrangement lasts. CIGI's Einar Tangen called the September extension \"a temporary sandbag holding back a structural flood\", and ESSEC's Phillippe Le Corre said shorter extensions show the sides have not found common ground. [8] Georgetown's Dennis Wilder doubted on Nov 18 that an extension would be announced in Shenzhen. [4] We agree the truce is fragile and differ on its next test. Deadlines so far ended in extensions, and China's threat was conditional. We think the sceptics underweight how little a lapse would add to a rare earth flow already depressed.",
+   "The larger risk to our call is a US reversal on chips. Trump announced on Dec 8, 2025 that H200 chips could ship to approved Chinese buyers, BIS moved to case-by-case review on Jan 13, 2026, and the Nov 16 rule then tightened access. [10, 11] Nvidia's board reinstated Huang on Nov 23 and formed an export control committee after consulting senior US government levels. [12] We think a third reversal before Sep 30, 2027 is unlikely, though a Trump and Xi meeting is due at the G20 in Miami in December. [5]"
   ],
-  "open_questions": [
-   "Whether China names its countermeasures, and whether it lets the rare earth suspension lapse after Jan 10, 2027. [3, 13]",
-   "Whether the rule took effect as scheduled: the public inspection document set publication for Nov 19, which this page could not confirm, with comments due about Jan 18, 2027. [2, 9]",
-   "How many of the 879,000 approved chips were actually delivered, and what Nvidia's H200 stop means for them. [7]",
-   "Whether Singapore keeps access to advanced chips: The Information reported (summary only) that its deputy prime minister said Singapore is in talks with the US. [16]"
+  "against": "The strongest case against holds that this is a series of short ceasefires, not a settlement. CIGI's Tangen and ESSEC's Le Corre read two-month extensions as a lack of common ground, and the Nov 16 rule and the 20% duty arrived within days of the Shenzhen summit. [8, 5] On that reading Beijing must answer a rule it calls economic coercion, and Natixis's Alicia Garcia-Herrero says rare earths remain its sharpest tool. [9, 5] The limit is that the Hinrich Foundation's Deborah Elms says Beijing is probably ok with a 20% tariff, though less comfortable with the wider approach. [5] We put a lapse at one in four, which is why our confidence is moderate.",
+  "signposts": [
+   "If China's commerce ministry has announced no extension of the rare earth suspension by Jan 9, 2027, we would shift to a lapse call and expect fresh controls on both sides.",
+   "If Trump and Xi announce a chip or tariff package at the G20 summit in Miami in December 2026, we would raise the odds of resumed Nvidia shipments to China.",
+   "If the US raises the Section 301 duty on China above 20%, or BIS adds destinations to the Nov 16 rule, before Jan 10, we would cut the odds of an extension."
+  ],
+  "forecasts": [
+   {
+    "id": "geopolitics-1",
+    "claim": "China announces by Jan 13, 2027 that its suspension of expanded rare earth export controls is extended beyond Jan 10, 2027.",
+    "made": "2026-11-29",
+    "by": "2027-01-13",
+    "p": 0.75,
+    "resolves": "A China commerce ministry announcement, or a report of one by S&P Global or Reuters, dated on or before Jan 13, 2027.",
+    "base": "No clean base rate. The suspension's one earlier deadline, Nov 10, 2026, was extended on Nov 9, 2026. [7]",
+    "why": "From one prior extension to 75%: the 20% duty sits inside the truce and Beijing is reported comfortable with it, but the deadline coincides with new tariffs and chip rules. No market price found. [5]",
+    "status": "open",
+    "history": [
+     {
+      "date": "2026-11-29",
+      "p": 0.75,
+      "note": "Opening odds."
+     }
+    ]
+   },
+   {
+    "id": "geopolitics-2",
+    "claim": "China's commerce ministry adds a US semiconductor or AI company to its Unreliable Entity List or export control list between Dec 1, 2026 and Apr 30, 2027.",
+    "made": "2026-11-29",
+    "by": "2027-04-30",
+    "p": 0.25,
+    "resolves": "A commerce ministry announcement of such a listing dated in that window.",
+    "base": "No clean base rate found. China promised countermeasures on Nov 17, 2026 and had named none by Nov 29. [3]",
+    "why": "Beijing's threat is conditional on the US persisting, and it answered the duty with a reserved right, not an action. [3, 5] A listing is the targeted step we think likeliest, but we expect words and licensing delays first.",
+    "status": "open",
+    "history": [
+     {
+      "date": "2026-11-29",
+      "p": 0.25,
+      "note": "Opening odds."
+     }
+    ]
+   },
+   {
+    "id": "geopolitics-3",
+    "claim": "Nvidia or the US Commerce Department says licensed shipments of Nvidia Data Center GPUs to China-headquartered customers have resumed, between Dec 1, 2026 and Sep 30, 2027.",
+    "made": "2026-11-29",
+    "by": "2027-09-30",
+    "p": 0.15,
+    "resolves": "An Nvidia earnings release or SEC filing, or a BIS announcement, dated in that window.",
+    "base": "US policy reversed twice in 11 months: H200 reopening Dec 8, 2025, tightening Nov 16, 2026. No clean base rate. [10, 11]",
+    "why": "A third reversal is possible with a Trump and Xi meeting due in December. We stay at 15% because Nvidia's outlook assumes no China revenue, its board added an export control committee and it halted H200 shipments. [2, 12, 6]",
+    "status": "open",
+    "history": [
+     {
+      "date": "2026-11-29",
+      "p": 0.15,
+      "note": "Opening odds."
+     }
+    ]
+   },
+   {
+    "id": "geopolitics-4",
+    "claim": "The additional US Section 301 duty on Chinese goods announced in November 2026 is set at 40% or more and in effect on Mar 31, 2027.",
+    "made": "2026-11-29",
+    "by": "2027-03-31",
+    "p": 0.13,
+    "resolves": "USTR or Federal Register notices, or a major outlet, giving the Section 301 duty rate on China in effect on Mar 31, 2027. A rate of 40% or more settles yes.",
+    "base": "No clean base rate. The administration set the rate at 20% and threatened 40% if talks break down. [5]",
+    "why": "The 40% rate is a stated threat tied to talks breaking down. Our call has talks continuing, so we set it at about half our 25% chance of a lapse, since a lapse need not trigger the higher duty at once. [5]",
+    "status": "open",
+    "history": [
+     {
+      "date": "2026-11-29",
+      "p": 0.13,
+      "note": "Opening odds."
+     }
+    ]
+   }
   ],
   "sources": [
    {
     "n": 1,
-    "publisher": "Bureau of Industry and Security",
-    "title": "BIS Issues Rule Addressing Remote Access to American Super Intelligence Technology",
-    "url": "https://bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology",
-    "date": "2026-11-16",
+    "publisher": "NVIDIA",
+    "title": "CFO Commentary on Third Quarter Fiscal 2027 Results",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm",
+    "date": "2026-11-17",
     "kind": "primary",
     "read": "full"
    },
    {
     "n": 2,
-    "publisher": "Federal Register (public inspection)",
-    "title": "Addressing Remote Access to Advanced Semiconductors, Doc. 2026-23529",
-    "url": "https://public-inspection.federalregister.gov/2026-23529.pdf",
-    "date": "2026-11-19",
+    "publisher": "NVIDIA",
+    "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
+    "date": "2026-11-17",
     "kind": "primary",
     "read": "full"
    },
@@ -49,33 +125,24 @@
    },
    {
     "n": 4,
-    "publisher": "NVIDIA",
-    "title": "CFO Commentary on Third Quarter Fiscal 2027 Results",
-    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm",
-    "date": "2026-11-17",
-    "kind": "primary",
+    "publisher": "Al Jazeera",
+    "title": "As Trump arrives in China, low expectations for breakthroughs in rivalry",
+    "url": "https://www.aljazeera.com/economy/2026/11/18/as-trump-arrives-in-china-low-expectations-for-breakthroughs-in-rivalry",
+    "date": "2026-11-18",
+    "kind": "reporting",
     "read": "full"
    },
    {
     "n": 5,
-    "publisher": "WilmerHale",
-    "title": "US Government Restricts Remote Access to Advanced AI Chips and Formally Rescinds the AI Diffusion Rule",
-    "url": "https://www.wilmerhale.com/en/insights/client-alerts/20261117-us-government-restricts-remote-access-to-advanced-ai-chips-and-formally-rescinds-the-ai-diffusion-rule",
-    "date": "2026-11-17",
+    "publisher": "Al Jazeera",
+    "title": "Trump embraced Xi, then slapped new tariffs on China: What's his game plan?",
+    "url": "https://www.aljazeera.com/features/2026/11/27/trump-embraced-xi-then-slapped-new-tariffs-on-china-whats-his-game-plan",
+    "date": "2026-11-27",
     "kind": "reporting",
     "read": "full"
    },
    {
     "n": 6,
-    "publisher": "Bureau of Industry and Security, US Department of Commerce",
-    "title": "Department of Commerce Revises License Review Policy for Semiconductors Exported to China",
-    "url": "https://bis.gov/press-release/department-commerce-revises-license-review-policy-semiconductors-exported-china",
-    "date": "2026-01-13",
-    "kind": "primary",
-    "read": "full"
-   },
-   {
-    "n": 7,
     "publisher": "The Standard (Hong Kong)",
     "title": "US signed off on sales of nearly 900,000 AI chips to China in six months, committee says",
     "url": "https://www.thestandard.com.hk/world/article/349075/US-signed-off-on-sales-of-nearly-900000-AI-chips-to-China-in-six-months-committee-says",
@@ -84,52 +151,7 @@
     "read": "full"
    },
    {
-    "n": 8,
-    "publisher": "Al Jazeera",
-    "title": "US says ban on AI chip shipments applies to Chinese firms outside China",
-    "url": "https://www.aljazeera.com/economy/2026/6/1/us-says-ban-on-ai-chip-shipments-applies-to-chinese-firms-outside-china",
-    "date": "2026-06-01",
-    "kind": "reporting",
-    "read": "full"
-   },
-   {
-    "n": 9,
-    "publisher": "Morgan Lewis",
-    "title": "Commerce Targets Remote Access to Advanced Semiconductors in New Interim Final Rule",
-    "url": "https://www.morganlewis.com/pubs/2026/11/commerce-targets-remote-access-to-advanced-semiconductors-in-new-interim-final-rule",
-    "date": "2026-11-18",
-    "kind": "reporting",
-    "read": "full"
-   },
-   {
-    "n": 10,
-    "publisher": "Semiconductor Industry Association",
-    "title": "SIA Statement on New Export Control Rule to Address Remote Access to Advanced Semiconductors",
-    "url": "https://www.semiconductors.org/?p=32008",
-    "date": "2026-11-16",
-    "kind": "primary",
-    "read": "full"
-   },
-   {
-    "n": 11,
-    "publisher": "NVIDIA",
-    "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
-    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
-    "date": "2026-11-17",
-    "kind": "primary",
-    "read": "full"
-   },
-   {
-    "n": 12,
-    "publisher": "People's Daily Online",
-    "title": "U.S. chip export restrictions 'typical economic coercion': Chinese foreign ministry",
-    "url": "https://en.people.cn/n3/2026/1117/c90000-20520115.html",
-    "date": "2026-11-17",
-    "kind": "reporting",
-    "read": "full"
-   },
-   {
-    "n": 13,
+    "n": 7,
     "publisher": "S&P Global",
     "title": "China extends rare earth export suspension to January 2027",
     "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027",
@@ -138,34 +160,56 @@
     "read": "full"
    },
    {
-    "n": 14,
-    "publisher": "TSMC",
-    "title": "TSMC October 2026 Revenue Report",
-    "url": "https://pr.tsmc.com/english/news/3349",
-    "date": "2026-11-10",
+    "n": 8,
+    "publisher": "Al Jazeera",
+    "title": "'Hostile, but hooked': What's behind the US-China trade truce extension?",
+    "url": "https://www.aljazeera.com/amp/news-analysis/2026/9/24/hostile-but-hooked-whats-behind-the-us-china-trade-truce-extension",
+    "date": "2026-09-24",
+    "kind": "analysis",
+    "read": "full"
+   },
+   {
+    "n": 9,
+    "publisher": "People's Daily Online",
+    "title": "U.S. chip export restrictions 'typical economic coercion': Chinese foreign ministry",
+    "url": "https://en.people.cn/n3/2026/1117/c90000-20520115.html",
+    "date": "2026-11-17",
+    "kind": "reporting",
+    "read": "full"
+   },
+   {
+    "n": 10,
+    "publisher": "Bureau of Industry and Security, US Department of Commerce",
+    "title": "Department of Commerce Revises License Review Policy for Semiconductors Exported to China",
+    "url": "https://bis.gov/press-release/department-commerce-revises-license-review-policy-semiconductors-exported-china",
+    "date": "2026-01-13",
     "kind": "primary",
     "read": "full"
    },
    {
-    "n": 15,
-    "publisher": "Artificial Analysis",
-    "title": "Intelligence Index model leaderboard",
-    "url": "https://artificialanalysis.ai/leaderboards/models",
-    "date": null,
-    "kind": "data",
+    "n": 11,
+    "publisher": "Bureau of Industry and Security",
+    "title": "BIS Issues Rule Addressing Remote Access to American Super Intelligence Technology",
+    "url": "https://bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology",
+    "date": "2026-11-16",
+    "kind": "primary",
     "read": "full"
    },
    {
-    "n": 16,
-    "publisher": "The Information",
-    "title": "Singapore talks with US to keep AI chip access",
-    "url": "https://www.theinformation.com/briefings/singapore-talks-u-s-keep-ai-chip-access",
-    "date": "2026-11-27",
-    "kind": "reporting",
-    "read": "search result only"
+    "n": 12,
+    "publisher": "NVIDIA",
+    "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+    "date": "2026-11-23",
+    "kind": "primary",
+    "read": "full"
    }
   ],
   "revisions": [
+   {
+    "date": "2026-11-29",
+    "note": "Rewritten to take a view: the desk's call, the case against it and dated forecasts."
+   },
    {
     "date": "2026-11-29",
     "note": "First written as a narrative."
@@ -813,6 +857,20 @@
   }
  ],
  "updates": [
+  {
+   "date": "2026-11-27",
+   "text": "The Trump administration announced a 20% Section 301 duty on China, which Al Jazeera describes as within the trade truce's bounds. Washington has threatened 40% if talks break down, and Beijing said it reserves the right to retaliate.",
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Trump embraced Xi, then slapped new tariffs on China: What's his game plan?",
+     "url": "https://www.aljazeera.com/features/2026/11/27/trump-embraced-xi-then-slapped-new-tariffs-on-china-whats-his-game-plan",
+     "date": "2026-11-27",
+     "kind": "reporting",
+     "read": "full"
+    }
+   ]
+  },
   {
    "date": "2026-11-27",
    "text": "Singapore's deputy prime minister said Singapore is in talks with the US to keep chip access and is reviewing safeguards against illicit chip trade.",

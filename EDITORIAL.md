@@ -21,9 +21,11 @@ well-regarded digests work; the sources are listed at the end.
 - **Briefs.** Shorter researched pieces on one question.
 - **Standing Stories.** The site's seven sections, kept current every morning: AI industry,
   AI safety, politics, geopolitics, jobs and AI, San Francisco, and markets and the economy. Each
-  opens with its story: a sourced narrative of where the subject stands, how it got there and what
-  is still unknown, revised as news comes in (see "Narratives"). Below the story is the record: an
-  at-a-glance summary, tracked indicators with dated values, key dates and a dated log.
+  opens with the desk's call, labelled as analysis: a thesis about where the subject is heading,
+  argued from the sourced evidence, the strongest case against it, what would change it, and two
+  to four dated forecasts with odds that are scored when they settle (see "The desk's view").
+  Below the call is the record: an at-a-glance summary, tracked indicators with dated values, key
+  dates and a dated log. A scorecard page lists every forecast and how it turned out.
 - **Threads.** Pages on one developing story: a short sourced narrative, revised as items arrive,
   over the record of every digest item on it, in order. Every thread belongs to one Standing Story, and every digest item and
   long read shows the section and thread it belongs to, so a day's news sits inside its story.
@@ -79,6 +81,11 @@ the news and the reporter's view [10]:
 Hype words ("game-changing", "massive", "stunning") are not used. Plain words, short sentences,
 and one number per item at most unless the point depends on more.
 
+A Standing Story goes further and takes a position: it is labelled as analysis and says what the
+desk thinks will happen and how likely it is. The same split holds inside it. Reported facts are
+stated plainly with their sources; the desk's judgments are marked by phrasing ("we think", "we
+expect") and are never passed off as fact or put in a source's mouth. See "The desk's view".
+
 ## Length and structure of each piece {#structure}
 
 | Piece | Shape |
@@ -88,7 +95,7 @@ and one number per item at most unless the point depends on more.
 | Digest item | A headline of 12 words or fewer that says what happened; a summary of 20 to 60 words, facts only; a "Why it matters" line of 35 words or fewer; one number unless the point needs more; "Go deeper" only for a primary document or a long read. |
 | Also happening | Three one-line items at most, each linked. |
 | Learn | 120 to 200 words in short paragraphs, on a concept one of the day's stories depends on, with one primer link. |
-| Standing Story narrative | A lead of 60 words or fewer; three to six paragraphs of 40 to 110 words; one to four open questions; 650 words in all. Every paragraph cites a numbered source. |
+| Standing Story call | The call in 60 words or fewer; the assumption it rests on; three to five paragraphs of 40 to 110 words; the case against in 50 to 120 words; one to four signposts; 760 words in all; two to four open forecasts, each with a date, whole-percent odds, a base rate and what settles it. Every paragraph cites a numbered source. |
 | Thread narrative | A lead of 50 words or fewer; two to four paragraphs of 30 to 100 words; one to four open questions; 380 words in all; three to six key dates. |
 | Deep dive | The answer first, then the evidence; numbered sources; dated charts; a section on what is not known. |
 
@@ -121,7 +128,7 @@ and one number per item at most unless the point depends on more.
 4. **The log is dated and short.** An update is one or two sentences on a development, newest first,
    with its sources. A day with no real development adds nothing.
 5. **"At a glance" changes only when a fact does.** Three to five lines, each citing its source and
-   date. The front page's line for the section (`state`) says what the story's lead says.
+   date. The front page's line for the section (`state`) says the desk's call in short.
 6. **What to watch is scheduled and checkable.** A release, a vote, a ruling or an earnings date,
    with its source; past dates are removed.
 7. **Checked before it is posted.** `scripts/check_standing.py` must report no errors: every value
@@ -130,7 +137,8 @@ and one number per item at most unless the point depends on more.
 
 ## Narratives {#narratives}
 
-Every Standing Story and thread opens with its story. The editor's standard, in his words: "the
+Every thread opens with its story, and so did every Standing Story until it took a view (next
+section). A Standing Story keeps rules 5 to 9 below; its lead and body follow "The desk's view". The editor's standard, in his words: "the
 information creates a narrative and that narrative is adjusted as new information comes in. It
 should be a story with facts to back it up, not organized facts." The record below the story (the
 log, the indicators, the digest items) holds the facts; the story says what they add up to.
@@ -163,6 +171,62 @@ log, the indicators, the digest items) holds the facts; the story says what they
 9. **Checked before it is posted.** `scripts/check_story.py` must report no errors: limits, every
    reference has a source and every source is cited, no weak hosts, no URLs or dashes in the text,
    revisions dated and newest first.
+
+## The desk's view {#view}
+
+The editor's standard for the Standing Stories, in his words: "The jobs of these sections is to
+use all the available data and make a decision and prediction about what the future holds." Other
+people's views are inputs: "you can't parrot those opinions." The method behind these rules, with
+its sources, is in `ops/making-the-call.md`. It draws on investigative reporting's habit of stating
+a hypothesis the evidence can kill [28], the intelligence community's analytic standards and
+estimative language [29, 30, 31], and forecasting research on base rates, precise odds and small
+frequent updates [32].
+
+1. **Lead with the call.** One or two sentences in the desk's own voice ("We expect", "We think")
+   saying what will happen and why, that a fact could prove wrong. A summary of the facts is not a
+   call, and "may", "could" or "might" is not a call either: uncertainty goes in the odds.
+2. **Say what it rests on.** The one assumption the call depends on, in its own sentence, and the
+   desk's confidence in the evidence (high, moderate or low), stated apart from the odds [29].
+3. **Argue it.** The body makes the case: the evidence for the call, strongest first; only the
+   history the argument needs; then where others stand and where the desk differs. Cut any fact
+   that would be equally true if the call were false.
+4. **Beat a rival.** Before settling on a call, write at least one rival thesis and keep the one
+   the evidence contradicts least, using the fact that best tells them apart [31].
+5. **Give the case against its due.** The strongest counterargument, put so its holders would
+   accept the summary, then what limits it or how it lowers confidence.
+6. **Name what would change it.** One to four signposts: observable developments, dated where
+   possible, that would move the call, each saying which way.
+7. **Others are inputs, not verdicts.** Name who agrees and who disagrees, with their numbers and
+   dates, including a market price where one is reported. Where the desk's odds differ from theirs
+   by more than ten points, say why on the evidence. Never take a position because it differs from
+   the consensus or because it matches it.
+8. **Forecasts that can be scored.** Two to four open at any time, each written so two strangers
+   would settle it the same way: the event, the threshold, the source that settles it and the
+   date. At least one settles within about six weeks and at least one in three to twelve months.
+   Odds in whole percent, starting from a stated base rate for a named comparison class, then
+   adjusted for the specifics [32]. In prose, odds use the words of ICD 203: almost no chance,
+   very unlikely, unlikely, roughly even, likely, very likely, almost certain [29].
+9. **Judgment is marked; facts are sourced.** Judgments read as the desk's ("our read is"); facts
+   carry their [n]. The desk may argue a cause as its own judgment, plainly marked; a cause stated
+   as fact still needs a source that states it.
+10. **Contested subjects.** On politics the desk forecasts what will happen and judges whether
+    actors' claims hold up against the evidence. It does not endorse parties, candidates or
+    policies or tell readers how to vote. On markets it forecasts and never advises buying,
+    selling or holding anything.
+11. **Labelled as analysis.** The call carries an "Analysis" label and one line saying the call,
+    the odds and the reasoning are the desk's own [33].
+12. **Revised as evidence arrives, never rewritten to look right.** Odds move in small steps with a
+    dated note; the opening odds stay visible. When a forecast settles it is marked as happened,
+    did not happen or void, with a sourced outcome, and stays on the scorecard. A miss is reported
+    in the next revision note: what we said, what happened, what we got wrong. When the evidence
+    turns, the call changes and the note says so ("We had expected a December hike; the jobs
+    report changed that").
+13. **Scored in public.** The scorecard lists every forecast and its result, with a running Brier
+    score and how often calls in each band of odds came true.
+14. **Checked before it is posted.** `scripts/check_story.py` enforces the parts, the limits and
+    the forecast fields: a call in the desk's voice, an assumption, a confidence, a case against,
+    signposts, two to four open forecasts with whole-percent odds, a base rate, a sourced reason
+    and a history that starts at the odds they were made at, and no open forecast past its date.
 
 ## Dates, updates and corrections {#corrections}
 
@@ -265,8 +329,10 @@ why.
 7. Nothing from the privacy list above appears anywhere on the page or in a link.
 8. Any change to a published fact carries a dated correction or update note.
 9. The automatic checks pass: `scripts/deepdive_check.py` for the digest (in the private repo that
-   compiles it), `scripts/check_dive.py` for a deep dive and `scripts/check_standing.py` for the
-   Standing Stories.
+   compiles it), `scripts/check_dive.py` for a deep dive, and `scripts/check_standing.py` and
+   `scripts/check_story.py` for the Standing Stories and threads.
+10. Every Standing Story's call is labelled as analysis, its judgments are marked as the desk's,
+    and no open forecast is past its date.
 
 ## Sources
 
@@ -297,3 +363,9 @@ why.
 25. Poynter, public AI ethics guidelines (2025). <https://www.poynter.org/wp-content/uploads/2025/06/public_ai_ethics_guidelines.pdf>
 26. Fortune on the Associated Press's 2023 AI guidelines. <https://fortune.com/2023/08/17/associated-press-ai-guidelines-no-publishable-content-images/>
 27. Poynter, "A lot has changed since we created AI ethics guidelines for newsrooms" (2025). <https://www.poynter.org/ethics-trust/2025/a-lot-has-changed-since-we-created-ai-ethics-guidelines-for-newsrooms-heres-what-you-need-to-know-now/>
+28. Mark Lee Hunter et al., *Story-Based Inquiry: A Manual for Investigative Journalists*, 2nd edition (Centre for Investigative Journalism). <https://tcij.org/wp-content/uploads/2026/05/Story-Based-Inquiry-2d-edition-2026.pdf>
+29. Office of the Director of National Intelligence, Intelligence Community Directive 203, "Analytic Standards". <https://archive.dni.gov/files/documents/ICD/ICD-203.pdf>
+30. Sherman Kent, "Words of Estimative Probability" (CIA Center for the Study of Intelligence). <https://www.cia.gov/resources/csi/static/Words-of-Estimative-Probability.pdf>
+31. CIA, "A Tradecraft Primer: Structured Analytic Techniques for Improving Intelligence Analysis", on Analysis of Competing Hypotheses. <https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf>
+32. Good Judgment, "Philip Tetlock's 10 Commandments of Superforecasting". <https://goodjudgment.com/philip-tetlocks-10-commandments-of-superforecasting/>
+33. Poynter, "News or opinion online? It's hard to tell". <https://www.poynter.org/ethics-trust/2017/news-or-opinion-online-its-hard-to-tell/>
