@@ -45,7 +45,7 @@
     if (el) showTip(el); else hideTip();
   });
 
-  // Archive filters by desk.
+  // Long Reads filters by section.
   document.querySelectorAll(".filters").forEach(function (group) {
     group.addEventListener("click", function (e) {
       var chip = e.target.closest(".chip");
@@ -62,12 +62,12 @@
     });
   });
 
-  // Desk links on the front page filter the archive.
-  document.querySelectorAll(".desks a[data-desk]").forEach(function (a) {
-    a.addEventListener("click", function () {
-      var chip = document.querySelector('.chip[data-filter="' + a.getAttribute("data-desk") + '"]');
-      if (chip) chip.click();
-    });
+  // On a phone the navigation row scrolls inside itself: bring the current item into view, without animation.
+  document.querySelectorAll(".sitenav").forEach(function (nav) {
+    var cur = nav.querySelector('[aria-current="page"]');
+    if (!cur || nav.scrollWidth <= nav.clientWidth) return;
+    nav.scrollLeft = Math.max(0, cur.offsetLeft - (nav.clientWidth - cur.offsetWidth) / 2);
+    try { cur.scrollIntoView({ inline: "center", block: "nearest", behavior: "auto" }); } catch (e) { /* older browsers */ }
   });
 
   // Highlight the current section in the contents rail.

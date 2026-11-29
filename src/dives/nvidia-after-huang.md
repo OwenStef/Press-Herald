@@ -3,6 +3,7 @@ title: "Nvidia's CEO Resigned, Then Returned Within Eleven Days"
 dek: "Nvidia's filings show Jensen Huang resigned on Nov 11 and was reinstated on Nov 22. The reasons, the investigations and the credit-rating response remain only partly confirmed."
 date: 2026-11-29
 section: "Markets"
+standing: "ai-industry"
 ---
 
 ## Summary

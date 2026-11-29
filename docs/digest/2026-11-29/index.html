@@ -9,16 +9,17 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..700&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=UnifrakturMaguntia&display=swap">
-<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../assets/style.css?v=f088d4b2b8">
 </head>
 <body>
 
-<div class="topbar wrap"><a class="mini-plate" href="../../">The Deep Dive</a><nav><a href="../../digest/">Digest</a><a href="../../standing/">Standing</a><a href="../../#arch-h">Archive</a></nav></div>
+<header class="site-head wrap"><div class="topbar"><a class="mini-plate" href="../../">The Deep Dive</a><span class="topbar-tag">Long reads, researched and kept</span></div><div class="navbar"><nav class="sitenav" aria-label="Sections"><ul><li><a href="../../" aria-current="page">Today</a></li><li class="sep"><a href="../../standing/ai-industry/">AI Industry</a></li><li><a href="../../standing/ai-safety/">AI Safety</a></li><li><a href="../../standing/politics/">Politics</a></li><li><a href="../../standing/geopolitics/">Geopolitics</a></li><li><a href="../../standing/jobs-and-ai/">Jobs &amp; AI</a></li><li><a href="../../standing/san-francisco/">San Francisco</a></li><li><a href="../../standing/markets-economy/">Markets</a></li><li class="sep"><a href="../../long-reads/">Long Reads</a></li><li><a href="../../digest/">Archive</a></li></ul></nav></div></header>
 <article class="issue">
   <header class="dive-head issue-head">
     <span class="label accent"><a href="../../digest/">The Daily Digest</a></span>
     <h1>Google changes how AI agents reach Gmail and Docs</h1>
     <div class="byline"><span>Sunday, November 29, 2026</span><span>3 items</span></div>
+    <p class="in-issue"><span class="label">In this issue:</span> <a href="../../standing/ai-industry/">AI Industry</a> <span class="count">1</span> · <a href="../../standing/politics/">Politics</a> <span class="count">1</span> · <a href="../../standing/geopolitics/">Geopolitics</a> <span class="count">1</span></p>
   </header>
   <div class="issue-body">
     <section class="top" aria-labelledby="top"><h2 id="top" class="label">Top of the day</h2><ul class="top-list"><li>Google will make AI agents use a special protocol to reach Gmail and Docs from February; developers are pushing back.</li><li>Anthropic employees want to cash out equity fast, but lockup periods slow them down.</li></ul></section>
@@ -26,25 +27,23 @@
       <article class="item" id="i1">
         <h3><a href="https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps" rel="noreferrer">Google triggers backlash over how AI agents reach Gmail and Docs</a></h3>
         <p class="meta">The Information</p>
-        <p>From February, agents must use a special protocol instead of the normal API to reach Workspace files. Business customers and developers say this makes building agents harder.</p>
+        <p>From February, agents must use a special protocol instead of the normal API to reach Workspace files. Business customers and developers say this makes building agents harder.</p><div class="item-ctx"><p class="ctx-row"><a href="../../standing/politics/">Politics</a></p></div>
       </article>
       <article class="item" id="i2">
         <h3><a href="https://www.theinformation.com/articles/chinese-ai-firms-confront-dire-future-u-s-tightens-access-chips-tokens" rel="noreferrer">Chinese AI firms face a tougher future as the U.S. tightens access to chips and tokens</a></h3>
         <p class="meta">The Information · headline only</p>
-        <p>Export limits are one way governments try to shape the AI race. A restriction on one side can push the other to speed up.</p><a class="story-tag" href="../../digest/stories/china-chip-controls/">Running story: US chip limits on China</a> <a class="story-tag" href="../../us-chip-limits-china/">Deep dive →</a>
+        <p>Export limits are one way governments try to shape the AI race. A restriction on one side can push the other to speed up.</p><div class="item-ctx"><p class="ctx-row"><a href="../../standing/geopolitics/">Geopolitics</a> › <a href="../../digest/stories/china-chip-controls/">US chip limits on China</a> · <a href="../../us-chip-limits-china/">Long read →</a></p><p class="so-far">So far: A Commerce rule requires licences for remote access to advanced chips, new licences cover five countries, California is investigating, and Singapore has asked to keep access.</p></div>
       </article></section><section class="lane"><h2 id="markets">Markets and economy</h2>
       <article class="item" id="i3">
         <h3><a href="https://www.theinformation.com/articles/lotto-ticket-fortunes-scramble-manage-anthropic-employees-wealth" rel="noreferrer">Anthropic employees scramble to manage &quot;lotto ticket&quot; wealth</a></h3>
         <p class="meta">The Information</p>
-        <p>One SF wealth adviser says Anthropic staff are confident in the company but want to turn equity into cash quickly. Lockup periods make that slow.</p><a class="story-tag" href="../../digest/stories/anthropic-ipo/">Running story: Anthropic&#x27;s IPO</a> <a class="story-tag" href="../../anthropic-ipo-filings/">Deep dive →</a>
+        <p>One SF wealth adviser says Anthropic staff are confident in the company but want to turn equity into cash quickly. Lockup periods make that slow.</p><div class="item-ctx"><p class="ctx-row"><a href="../../standing/ai-industry/">AI Industry</a> › <a href="../../digest/stories/anthropic-ipo/">Anthropic&#x27;s IPO</a> · <a href="../../anthropic-ipo-filings/">Long read →</a></p><p class="so-far">So far: Anthropic priced at $83, opened at $111.50 and closed Nov 20 at $88.91; reports put the raise near $107B, outlets differ on numbers, and the next lock-up release is Dec 15.</p></div>
       </article></section><section class="learn" aria-labelledby="learn"><span class="label accent">Learn</span><h2 id="learn">What a protocol is, and why Google&#x27;s change matters</h2><p>An API is a menu a program can order from. Any app can use it the same way. A protocol is a stricter shared set of rules for how two programs talk, including who is asking and what they may do.</p><p>Google&#x27;s change moves AI agents off the general-purpose menu and onto a protocol built for them. That gives Google more control over which agents see users&#x27; files. It also means every agent maker has to build to that rule.</p><p>The best-known protocol for agents is the Model Context Protocol, an open standard Anthropic introduced to let AI tools connect to data sources in one consistent way.</p><p class="deeper">Primer: <a href="https://modelcontextprotocol.io/introduction" rel="noreferrer">Model Context Protocol introduction</a></p></section>
     <p class="about">3 items; 2 read in full, 1 from the headline and summary only. Sources read: The Information, web search.</p>
-    <nav class="issue-nav" aria-label="Issues"><a href="../../digest/2026-11-28/">← Nov 28</a><a href="../../digest/">All issues</a><span></span></nav>
+    <nav class="issue-nav" aria-label="Issues"><a href="../../digest/2026-11-28/">← Nov 28</a><a href="../../digest/">Archive</a><span></span></nav>
   </div>
 </article>
-<footer class="colophon wrap"><a href="../../">The Deep Dive</a><span>Sunday, November 29, 2026</span></footer>
-<p class="fine-print wrap">Researched and drafted with AI under the editor's direction; every item links its
-  source, and errors are corrected with a dated note. <a href="../../standards/">Standards and corrections</a>.</p>
-<script src="../../assets/site.js"></script>
+<footer class="colophon wrap"><nav class="foot-links" aria-label="Site links"><a href="../../standing/">Standing Stories</a><a href="../../long-reads/">Long Reads</a><a href="../../digest/">Archive</a><a href="../../standards/">Standards</a></nav><span>Sunday, November 29, 2026</span></footer><p class="fine-print wrap">Researched and drafted with AI under the editor's direction; every item links its source, and errors are corrected with a dated note. <a href="../../standards/">Standards and corrections</a>.</p>
+<script src="../../assets/site.js?v=f088d4b2b8"></script>
 </body>
 </html>

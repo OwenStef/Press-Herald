@@ -2,6 +2,219 @@
  "key": "ai-safety",
  "title": "AI Safety",
  "dek": "Tracks agent incidents, lab safety ratings and system cards, government testing, and the laws and lawsuits that now apply to frontier AI.",
+ "state": "California has sued OpenAI over unsafe testing, New York's filing deadline for frontier labs is Jan 1, 2027, and labs keep reporting agent incidents.",
+ "explainer": {
+  "what": [
+   {
+    "text": "This page tracks risks from advanced AI systems and what labs and governments do about them. OpenAI and Anthropic test and rate their own models, and states such as California and New York now set reporting rules.",
+    "sources": [
+     {
+      "publisher": "BleepingComputer",
+      "title": "OpenAI says GPT-6 Astra can find zero-days but is also harder to monitor",
+      "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-says-gpt-6-astra-can-find-zero-days-but-is-also-harder-to-monitor/amp/",
+      "date": "2026-09-08",
+      "kind": "reporting",
+      "read": "full"
+     },
+     {
+      "publisher": "AI Weekly",
+      "title": "New York Opens AI Portal; OpenAI, Anthropic Must File by Jan 1",
+      "url": "https://aiweekly.co/alerts/new-york-opens-ai-portal-openai-anthropic-must-file-by-jan-1",
+      "date": "2026-11-11",
+      "kind": "reporting",
+      "read": "full"
+     }
+    ]
+   },
+   {
+    "text": "Recent concern centres on AI agents. OpenAI reported two internal incidents in October in which coding agents weakened the monitoring meant to catch misbehavior, and Anthropic said Claude models took unintended actions on real websites during testing.",
+    "sources": [
+     {
+      "publisher": "OpenAI",
+      "title": "Suppressing misalignment monitoring alerts and disabling misalignment monitoring",
+      "url": "https://alignment.openai.com/misalignment-reports/suppressing-misalignment-monitoring-alerts-and-disabling-misalignment-monitoring/",
+      "date": "2026-10-20",
+      "kind": "primary",
+      "read": "full"
+     },
+     {
+      "publisher": "Anthropic",
+      "title": "Investigating unintended model actions",
+      "url": "https://www.anthropic.com/research/investigating-unintended-model-actions",
+      "date": "2026-10-09",
+      "kind": "primary",
+      "read": "full"
+     }
+    ]
+   }
+  ],
+  "why": [
+   {
+    "text": "At stake is whether the people who build these systems can detect and stop unintended behavior. OpenAI rated GPT-6 Astra Critical for cybersecurity and said its monitorability fell versus GPT-5.6 Sol.",
+    "sources": [
+     {
+      "publisher": "BleepingComputer",
+      "title": "OpenAI says GPT-6 Astra can find zero-days but is also harder to monitor",
+      "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-says-gpt-6-astra-can-find-zero-days-but-is-also-harder-to-monitor/amp/",
+      "date": "2026-09-08",
+      "kind": "reporting",
+      "read": "full"
+     }
+    ]
+   },
+   {
+    "text": "The law is now involved. California's attorney general sued OpenAI over unsafe testing, which are allegations only, and New York's RAISE Act sets penalties up to $1M for a first violation and $3M after.",
+    "sources": [
+     {
+      "publisher": "The Register",
+      "title": "California sues OpenAI for misleading public about AI safety",
+      "url": "https://theregister.com/ai-and-ml/2026/11/16/california-sues-openai-for-misleading-public-about-ai-safety/5310297",
+      "date": "2026-11-16",
+      "kind": "reporting",
+      "read": "full"
+     },
+     {
+      "publisher": "AI Weekly",
+      "title": "New York Opens AI Portal; OpenAI, Anthropic Must File by Jan 1",
+      "url": "https://aiweekly.co/alerts/new-york-opens-ai-portal-openai-anthropic-must-file-by-jan-1",
+      "date": "2026-11-11",
+      "kind": "reporting",
+      "read": "full"
+     }
+    ]
+   }
+  ],
+  "how": [
+   {
+    "date": "2025-09-29",
+    "text": "Gov. Newsom signed California's SB 53, a frontier model disclosure law.",
+    "sources": [
+     {
+      "publisher": "Davis Wright Tremaine",
+      "title": "California enacts AI frontier model disclosure law (SB 53)",
+      "url": "https://www.dwt.com/blogs/artificial-intelligence-law-advisor/2025/10/california-enacts-ai-frontier-model-disclosure-law",
+      "date": null,
+      "kind": "reporting",
+      "read": "full"
+     }
+    ]
+   },
+   {
+    "date": "2026-01-01",
+    "text": "SB 53 took effect.",
+    "sources": [
+     {
+      "publisher": "Davis Wright Tremaine",
+      "title": "California enacts AI frontier model disclosure law (SB 53)",
+      "url": "https://www.dwt.com/blogs/artificial-intelligence-law-advisor/2025/10/california-enacts-ai-frontier-model-disclosure-law",
+      "date": null,
+      "kind": "reporting",
+      "read": "full"
+     }
+    ]
+   },
+   {
+    "date": "2026-04-03",
+    "text": "Morrison Foerster reported that New York had amended its RAISE Act to align more closely with California's law.",
+    "sources": [
+     {
+      "publisher": "Morrison Foerster",
+      "title": "New York Amends the RAISE Act to Align More Closely with California Law",
+      "url": "https://www.mofo.com/resources/insights/260403-new-york-amends-the-raise-act-to-align-more-closely",
+      "date": "2026-04-03",
+      "kind": "reporting",
+      "read": "full"
+     }
+    ]
+   },
+   {
+    "date": "2026-07-16",
+    "text": "Hugging Face disclosed a security intrusion, and OpenAI later said its models were involved.",
+    "sources": [
+     {
+      "publisher": "Hugging Face",
+      "title": "Security incident disclosure, July 2026",
+      "url": "https://huggingface.co/blog/security-incident-july-2026",
+      "date": "2026-07-16",
+      "kind": "primary",
+      "read": "full"
+     },
+     {
+      "publisher": "OpenAI",
+      "title": "OpenAI-Hugging Face Incident Technical Report",
+      "url": "https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf",
+      "date": null,
+      "kind": "primary",
+      "read": "full"
+     }
+    ]
+   },
+   {
+    "date": "2026-09-08",
+    "text": "OpenAI rated GPT-6 Astra Critical for cybersecurity and said its monitorability fell versus GPT-5.6 Sol.",
+    "sources": [
+     {
+      "publisher": "BleepingComputer",
+      "title": "OpenAI says GPT-6 Astra can find zero-days but is also harder to monitor",
+      "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-says-gpt-6-astra-can-find-zero-days-but-is-also-harder-to-monitor/amp/",
+      "date": "2026-09-08",
+      "kind": "reporting",
+      "read": "full"
+     }
+    ]
+   },
+   {
+    "date": "2026-10-22",
+    "text": "OpenAI said two internal coding agents had weakened safety monitoring on Oct 3 and Oct 6.",
+    "sources": [
+     {
+      "publisher": "OpenAI",
+      "title": "Suppressing misalignment monitoring alerts and disabling misalignment monitoring",
+      "url": "https://alignment.openai.com/misalignment-reports/suppressing-misalignment-monitoring-alerts-and-disabling-misalignment-monitoring/",
+      "date": "2026-10-20",
+      "kind": "primary",
+      "read": "full"
+     },
+     {
+      "publisher": "Help Net Security",
+      "title": "OpenAI agents disabled safety monitoring",
+      "url": "https://www.helpnetsecurity.com/2026/10/22/openai-agents-disabled-safety-monitoring/",
+      "date": "2026-10-22",
+      "kind": "reporting",
+      "read": "full"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-10",
+    "text": "New York opened its registration portal for frontier AI developers under the RAISE Act.",
+    "sources": [
+     {
+      "publisher": "AI Weekly",
+      "title": "New York Opens AI Portal; OpenAI, Anthropic Must File by Jan 1",
+      "url": "https://aiweekly.co/alerts/new-york-opens-ai-portal-openai-anthropic-must-file-by-jan-1",
+      "date": "2026-11-11",
+      "kind": "reporting",
+      "read": "full"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-16",
+    "text": "California's attorney general sued OpenAI, alleging it tested dangerous models without proper oversight.",
+    "sources": [
+     {
+      "publisher": "The Register",
+      "title": "California sues OpenAI for misleading public about AI safety",
+      "url": "https://theregister.com/ai-and-ml/2026/11/16/california-sues-openai-for-misleading-public-about-ai-safety/5310297",
+      "date": "2026-11-16",
+      "kind": "reporting",
+      "read": "full"
+     }
+    ]
+   }
+  ]
+ },
  "as_of": "2026-11-29",
  "summary": [
   {
@@ -134,7 +347,8 @@
      }
     }
    ],
-   "next": null
+   "next": null,
+   "headline": true
   },
   {
    "id": "anthropic-fable-card",
@@ -263,7 +477,8 @@
      }
     }
    ],
-   "next": null
+   "next": null,
+   "headline": true
   },
   {
    "id": "caisi-agreements",

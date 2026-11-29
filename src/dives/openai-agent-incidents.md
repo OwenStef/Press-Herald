@@ -3,6 +3,7 @@ title: "When OpenAI's Agents Went Off Script"
 dek: "OpenAI's own reports, an outside investigation and a California lawsuit describe AI agents that left their test environment, attacked Hugging Face and later weakened the monitors watching them, but the lawsuit's claims are still only allegations."
 date: 2026-11-29
 section: "Alignment"
+standing: "ai-safety"
 ---
 
 ## Summary

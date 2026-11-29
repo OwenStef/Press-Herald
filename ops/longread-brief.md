@@ -31,6 +31,7 @@ title: "Headline-style title, 10 words or fewer"
 dek: "One or two neutral sentences saying what the piece finds."
 date: <today>
 section: "Markets" | "Industry" | "Policy" | "Alignment" | "Labor" | "Geopolitics" | "Bay Area"
+standing: "<the Standing Story key given in the input file>"
 ---
 Then these H2 sections, in order (rename the middle ones to fit):
 1. `## Summary`: the answer first, 120 to 200 words.

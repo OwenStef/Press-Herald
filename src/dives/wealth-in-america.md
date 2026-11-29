@@ -3,6 +3,7 @@ title: "Who Owns America? Four Centuries of Wealth"
 dek: "From colonial farms to AI fortunes, the top 1% has risen, fallen and risen again. Here is what drove each swing, and what it suggests about what comes next."
 date: 2026-11-29
 section: "History"
+standing: "markets-economy"
 lead: true
 figure: "top1-wealth-share"
 ---

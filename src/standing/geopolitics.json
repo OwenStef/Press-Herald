@@ -2,6 +2,235 @@
  "key": "geopolitics",
  "title": "Geopolitics of AI and Chips",
  "dek": "Tracks US chip export controls, China's countermeasures and model releases, Taiwan and TSMC, and allied and international action on AI.",
+ "state": "A Nov 16 US rule limits remote chip access for China-based firms, China threatens countermeasures, and Nvidia's outlook assumes no China data center revenue.",
+ "explainer": {
+  "what": [
+   {
+    "text": "This page tracks the contest over advanced AI chips: US export controls on who can buy or rent them, China's responses, and TSMC's results. The main actors are the Commerce Department's Bureau of Industry and Security, China's ministries, Nvidia and TSMC.",
+    "sources": [
+     {
+      "publisher": "Bureau of Industry and Security",
+      "title": "BIS Issues Rule Addressing Remote Access to American Super Intelligence Technology",
+      "url": "https://bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology",
+      "date": "2026-11-16",
+      "kind": "primary",
+      "read": "full"
+     },
+     {
+      "publisher": "People's Daily Online",
+      "title": "U.S. chip export restrictions 'typical economic coercion': Chinese foreign ministry",
+      "url": "https://en.people.cn/n3/2026/1117/c90000-20520115.html",
+      "date": "2026-11-17",
+      "kind": "reporting",
+      "read": "full"
+     },
+     {
+      "publisher": "TSMC",
+      "title": "TSMC October 2026 Revenue Report",
+      "url": "https://pr.tsmc.com/english/news/3349",
+      "date": "2026-11-10",
+      "kind": "primary",
+      "read": "full"
+     }
+    ]
+   },
+   {
+    "text": "On Nov 16, BIS issued an interim rule requiring licences for remote access to advanced chips by firms headquartered in China, Macau or other D:5 countries, and for advanced chip exports to Indonesia, Malaysia, Singapore, Thailand and Brazil.",
+    "sources": [
+     {
+      "publisher": "Bureau of Industry and Security",
+      "title": "BIS Issues Rule Addressing Remote Access to American Super Intelligence Technology",
+      "url": "https://bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology",
+      "date": "2026-11-16",
+      "kind": "primary",
+      "read": "full"
+     },
+     {
+      "publisher": "Federal Register (public inspection)",
+      "title": "Addressing Remote Access to Advanced Semiconductors, Doc. 2026-23529",
+      "url": "https://public-inspection.federalregister.gov/2026-23529.pdf",
+      "date": "2026-11-19",
+      "kind": "primary",
+      "read": "full"
+     }
+    ]
+   }
+  ],
+  "why": [
+   {
+    "text": "Money and supply are at stake. Nvidia reported $2.4 billion of Data Center Hopper shipments to China in its latest quarter and said its Q4 outlook assumes no Data Center compute revenue from China.",
+    "sources": [
+     {
+      "publisher": "NVIDIA",
+      "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
+      "date": "2026-11-17",
+      "kind": "primary",
+      "read": "full"
+     },
+     {
+      "publisher": "NVIDIA",
+      "title": "CFO Commentary on Third Quarter Fiscal 2027 Results",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm",
+      "date": "2026-11-17",
+      "kind": "primary",
+      "read": "full"
+     }
+    ]
+   },
+   {
+    "text": "China's commerce ministry said it would take countermeasures if the US persists, and China's suspension of some rare earth export controls runs to Jan 10, 2027.",
+    "sources": [
+     {
+      "publisher": "Global Times",
+      "title": "Report on China's Ministry of Commerce remarks on the US rule",
+      "url": "https://www.globaltimes.cn/page/202611/1374476.shtml",
+      "date": "2026-11-17",
+      "kind": "reporting",
+      "read": "full"
+     },
+     {
+      "publisher": "S&P Global",
+      "title": "China extends rare earth export suspension to January 2027",
+      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027",
+      "date": "2026-11-09",
+      "kind": "reporting",
+      "read": "full"
+     }
+    ]
+   }
+  ],
+  "how": [
+   {
+    "date": "2025-01-15",
+    "text": "The Biden administration published the AI Diffusion Rule, which would have extended chip licensing to nearly every country with exceptions for close allies.",
+    "sources": [
+     {
+      "publisher": "WilmerHale",
+      "title": "US Government Restricts Remote Access to Advanced AI Chips and Formally Rescinds the AI Diffusion Rule",
+      "url": "https://www.wilmerhale.com/en/insights/client-alerts/20261117-us-government-restricts-remote-access-to-advanced-ai-chips-and-formally-rescinds-the-ai-diffusion-rule",
+      "date": "2026-11-17",
+      "kind": "reporting",
+      "read": "full"
+     }
+    ]
+   },
+   {
+    "date": "2025-12-08",
+    "text": "President Trump announced that H200 and similar chips could ship to approved customers in China.",
+    "sources": [
+     {
+      "publisher": "Bureau of Industry and Security, US Department of Commerce",
+      "title": "Department of Commerce Revises License Review Policy for Semiconductors Exported to China",
+      "url": "https://bis.gov/press-release/department-commerce-revises-license-review-policy-semiconductors-exported-china",
+      "date": "2026-01-13",
+      "kind": "primary",
+      "read": "full"
+     }
+    ]
+   },
+   {
+    "date": "2026-01-13",
+    "text": "BIS revised its licence review policy to case-by-case review for H200-class chips exported to China.",
+    "sources": [
+     {
+      "publisher": "Bureau of Industry and Security, US Department of Commerce",
+      "title": "Department of Commerce Revises License Review Policy for Semiconductors Exported to China",
+      "url": "https://bis.gov/press-release/department-commerce-revises-license-review-policy-semiconductors-exported-china",
+      "date": "2026-01-13",
+      "kind": "primary",
+      "read": "full"
+     }
+    ]
+   },
+   {
+    "date": "2026-06-01",
+    "text": "Al Jazeera reported that the US said its ban on AI chip shipments applies to Chinese firms outside China.",
+    "sources": [
+     {
+      "publisher": "Al Jazeera",
+      "title": "US says ban on AI chip shipments applies to Chinese firms outside China",
+      "url": "https://www.aljazeera.com/economy/2026/6/1/us-says-ban-on-ai-chip-shipments-applies-to-chinese-firms-outside-china",
+      "date": "2026-06-01",
+      "kind": "reporting",
+      "read": "full"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-09",
+    "text": "China extended its suspension of some rare earth export controls to Jan 10, 2027, while controls on seven other rare earths from April 2025 stayed in force.",
+    "sources": [
+     {
+      "publisher": "S&P Global",
+      "title": "China extends rare earth export suspension to January 2027",
+      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027",
+      "date": "2026-11-09",
+      "kind": "reporting",
+      "read": "full"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-16",
+    "text": "BIS issued the interim final rule on remote access to advanced chips, which rescinds the AI Diffusion Rule.",
+    "sources": [
+     {
+      "publisher": "Bureau of Industry and Security",
+      "title": "BIS Issues Rule Addressing Remote Access to American Super Intelligence Technology",
+      "url": "https://bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology",
+      "date": "2026-11-16",
+      "kind": "primary",
+      "read": "full"
+     },
+     {
+      "publisher": "Federal Register (public inspection)",
+      "title": "Addressing Remote Access to Advanced Semiconductors, Doc. 2026-23529",
+      "url": "https://public-inspection.federalregister.gov/2026-23529.pdf",
+      "date": "2026-11-19",
+      "kind": "primary",
+      "read": "full"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-17",
+    "text": "China's foreign and commerce ministries criticised the rule, and the commerce ministry said China would take countermeasures.",
+    "sources": [
+     {
+      "publisher": "People's Daily Online",
+      "title": "U.S. chip export restrictions 'typical economic coercion': Chinese foreign ministry",
+      "url": "https://en.people.cn/n3/2026/1117/c90000-20520115.html",
+      "date": "2026-11-17",
+      "kind": "reporting",
+      "read": "full"
+     },
+     {
+      "publisher": "Global Times",
+      "title": "Report on China's Ministry of Commerce remarks on the US rule",
+      "url": "https://www.globaltimes.cn/page/202611/1374476.shtml",
+      "date": "2026-11-17",
+      "kind": "reporting",
+      "read": "full"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-20",
+    "text": "House Foreign Affairs Committee data showed Commerce approved 879,000 AI chip shipments to Chinese firms from December 2025 to May 2026.",
+    "sources": [
+     {
+      "publisher": "The Standard (Hong Kong)",
+      "title": "US signed off on sales of nearly 900,000 AI chips to China in six months, committee says",
+      "url": "https://www.thestandard.com.hk/world/article/349075/US-signed-off-on-sales-of-nearly-900000-AI-chips-to-China-in-six-months-committee-says",
+      "date": "2026-11-20",
+      "kind": "reporting",
+      "read": "full"
+     }
+    ]
+   }
+  ]
+ },
  "as_of": "2026-11-29",
  "summary": [
   {
@@ -245,7 +474,8 @@
      }
     }
    ],
-   "next": null
+   "next": null,
+   "headline": true
   },
   {
    "id": "nvidia-china-exposure",

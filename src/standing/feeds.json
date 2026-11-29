@@ -6,14 +6,13 @@
       "openai-funding",
       "anthropic-acquisitions",
       "neocloud-strain",
+      "ai-bubble-selloff",
       "nvidia-huang-ouster",
       "anthropic-governance",
       "arda-legora-rounds",
       "instacart-doordash"
     ],
-    "lanes": [
-      "startups"
-    ]
+    "lanes": []
   },
   "ai-safety": {
     "stories": [
@@ -32,7 +31,9 @@
       "midterms-ai-regulation",
       "data-center-backlash"
     ],
-    "lanes": []
+    "lanes": [
+      "policy"
+    ]
   },
   "geopolitics": {
     "stories": [
@@ -50,9 +51,7 @@
     "stories": [
       "bay-area-layoffs"
     ],
-    "lanes": [
-      "events"
-    ]
+    "lanes": []
   },
   "markets-economy": {
     "stories": [

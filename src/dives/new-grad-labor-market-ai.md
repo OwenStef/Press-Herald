@@ -3,6 +3,7 @@ title: "A Weak, Slow Market for New Grads, and AI's Part in It"
 dek: "Hiring is low and careful rather than collapsing, and the clearest AI effect is fewer junior hires in the most exposed jobs."
 date: 2026-11-29
 section: "Labor"
+standing: "jobs-and-ai"
 ---
 
 ## Summary

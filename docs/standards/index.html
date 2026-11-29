@@ -9,11 +9,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..700&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=UnifrakturMaguntia&display=swap">
-<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/style.css?v=f088d4b2b8">
 </head>
 <body>
 
-<div class="topbar wrap"><a class="mini-plate" href="../">The Deep Dive</a><nav><a href="../digest/">Digest</a><a href="../standing/">Standing</a><a href="../#arch-h">Archive</a></nav></div>
+<header class="site-head wrap"><div class="topbar"><a class="mini-plate" href="../">The Deep Dive</a><span class="topbar-tag">Long reads, researched and kept</span></div><div class="navbar"><nav class="sitenav" aria-label="Sections"><ul><li><a href="../">Today</a></li><li class="sep"><a href="../standing/ai-industry/">AI Industry</a></li><li><a href="../standing/ai-safety/">AI Safety</a></li><li><a href="../standing/politics/">Politics</a></li><li><a href="../standing/geopolitics/">Geopolitics</a></li><li><a href="../standing/jobs-and-ai/">Jobs &amp; AI</a></li><li><a href="../standing/san-francisco/">San Francisco</a></li><li><a href="../standing/markets-economy/">Markets</a></li><li class="sep"><a href="../long-reads/">Long Reads</a></li><li><a href="../digest/">Archive</a></li></ul></nav></div></header>
 <article class="dive standards-page">
   <header class="dive-head"><span class="label">Standards</span>
     <h1>How The Deep Dive Works</h1><p class="dek">The rules this site runs on: where facts come from, how sources are linked, how mistakes are fixed, and when a story earns a deep dive.</p>
@@ -25,8 +25,8 @@
 <li><strong>The Daily Digest.</strong> Six to ten items a morning from newsletters and the web, sorted into lanes (Leads, Bay Area events, AI in overlooked industries, Alignment, AI policy and race dynamics, Markets and economy), plus a short “Learn” explainer. It is the public edition of the editor’s private morning briefing, with his personal notes taken out. It is compiled by an AI agent each morning and posted without a person reading it first; it says so on every issue.</li>
 <li><strong>Deep dives.</strong> Long, researched pieces with numbered sources, charts and timelines.</li>
 <li><strong>Briefs.</strong> Shorter researched pieces on one question.</li>
-<li><strong>Running stories.</strong> Pages that collect every digest item on one ongoing story, in order, under a dated, sourced background.</li>
-<li><strong>Standing Stories.</strong> Seven pages kept current every morning on the big subjects: AI industry, AI safety, politics, geopolitics, jobs and AI, San Francisco, and markets and the economy. Each has a short “where things stand”, tracked indicators with dated values, and a dated log.</li>
+<li><strong>Standing Stories.</strong> The site’s seven sections, kept current every morning: AI industry, AI safety, politics, geopolitics, jobs and AI, San Francisco, and markets and the economy. Each opens with a short sourced explainer (what this is, why it matters, how we got here), then “where things stand”, tracked indicators with dated values, and a dated log.</li>
+<li><strong>Threads.</strong> Pages that collect every digest item on one developing story, in order, under a dated, sourced background. Every thread belongs to one Standing Story, and every digest item and long read shows the section and thread it belongs to, so a day’s news sits inside its story.</li>
 <li><strong>The daily long read.</strong> Most mornings, one 1,800 to 2,800 word deep dive on a story that has developed over weeks. Some mornings there is none, because no story passed the test below.</li>
 </ul>
 <h2 id="sources">Sources and links</h2>
@@ -103,12 +103,14 @@
 </tr>
 </tbody>
 </table>
-<h2 id="stories">Running stories</h2>
+<h2 id="stories">Threads</h2>
+<p>(Threads were called running stories; the data still uses <code>story</code> keys.)</p>
 <ol type="1">
-<li>Tag an item with a running story only when it is a development in that story, not a passing mention.</li>
-<li>Open a new running story when two or more items within 14 days follow the same thread and no existing story fits. Its title is six words or fewer; its dek is one neutral sentence.</li>
+<li>Tag an item with a thread only when it is a development in that story, not a passing mention.</li>
+<li>Open a new thread when two or more items within 14 days follow the same development and no existing thread fits. Its title is six words or fewer; its dek is one neutral sentence. Add it at once to one Standing Story’s <code>stories</code> list in <code>src/standing/feeds.json</code>; the build fails on a thread with no section.</li>
+<li>A thread’s <code>so_far</code> is one sentence, 35 words at most, on where it stands now, drawn only from its items and background. Rewrite it when an item changes where the thread stands.</li>
 <li>When a new item gives a figure that differs from an earlier issue’s, add both to the story’s “figures that changed or disagree” list, with their dates [15, 21].</li>
-<li>A story’s background is dated. It is revisited when the story changes direction, and at least when it becomes a deep-dive candidate.</li>
+<li>A thread’s background is dated. It is revisited when the story changes direction, and at least when it becomes a deep-dive candidate.</li>
 </ol>
 <h2 id="standing">Standing Stories</h2>
 <ol type="1">
@@ -141,7 +143,7 @@
 <li><strong>The test.</strong> A candidate gets a deep dive only if it passes three questions [23]: <em>Significance</em>: does it matter, and why now? <em>Feasibility</em>: can primary sources and data answer it? <em>Originality</em>: would it tell the reader something the coverage has not?</li>
 <li><strong>One a day at most, and none rather than a thin one.</strong> If no candidate passes, the day has no long read, and the log says why.</li>
 <li><strong>Follow-ups say what is new</strong> [22]. A running-story page or a follow-up dive answers “what do we know now that we did not before?”, and says so plainly when the answer is “nothing”.</li>
-<li>Once a deep dive exists, the running story links to it and the dive links back.</li>
+<li>Once a deep dive exists, its thread links to it and the dive links back. Every long read names its Standing Story in front matter (<code>standing:</code>); the build fails on an unknown key.</li>
 </ol>
 <h2 id="process">How a deep dive is made</h2>
 <ol type="1">
@@ -214,9 +216,7 @@
 </div>
   </div>
 </article>
-<footer class="colophon wrap"><a href="../">The Deep Dive</a><span>Updated Sunday, November 29, 2026</span></footer>
-<p class="fine-print wrap">Researched and drafted with AI under the editor's direction; every item links its
-  source, and errors are corrected with a dated note. <a href="../standards/">Standards and corrections</a>.</p>
-<script src="../assets/site.js"></script>
+<footer class="colophon wrap"><nav class="foot-links" aria-label="Site links"><a href="../standing/">Standing Stories</a><a href="../long-reads/">Long Reads</a><a href="../digest/">Archive</a><a href="../standards/">Standards</a></nav><span>Updated Sunday, November 29, 2026</span></footer><p class="fine-print wrap">Researched and drafted with AI under the editor's direction; every item links its source, and errors are corrected with a dated note. <a href="../standards/">Standards and corrections</a>.</p>
+<script src="../assets/site.js?v=f088d4b2b8"></script>
 </body>
 </html>

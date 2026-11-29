@@ -3,6 +3,7 @@ title: "US Closes the Remote-Access Route to AI Chips"
 dek: "A November 2026 Commerce rule extends chip controls to cloud rentals and five Asian and Latin American countries. Nvidia says it now assumes no China data center revenue."
 date: 2026-11-29
 section: "Policy"
+standing: "geopolitics"
 ---
 
 ## Summary

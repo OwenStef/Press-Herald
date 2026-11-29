@@ -3,6 +3,7 @@ title: "Jobs, San Francisco and AI: Forecasts to 2031"
 dek: "One variable, whether AI revenue keeps compounding, drives the entry-level job market, San Francisco rents and AI safety funding alike."
 date: 2026-11-29
 section: "Forecasts"
+standing: "jobs-and-ai"
 ---
 
 ## Bottom line
