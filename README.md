@@ -75,12 +75,17 @@ src/digest/         one JSON file per daily digest issue, plus stories.json
 src/digest/context/ dated, sourced background for running stories
 src/standing/       the Standing Story pages, plus feeds.json
 ops/                the daily desk procedure, briefs, editor's queue and fact-check reports
-scripts/            checkers and the long-read picker (stdlib only)
+scripts/            checkers and the long-read picker (stdlib only), and make_share_images.py
 EDITORIAL.md        the site's standards (also the /standards/ page)
 src/charts/         generated figure snippets
-src/assets/         style.css and site.js
+src/assets/         style.css, site.js, the link-preview card and the icons
 docs/               the built site (do not edit by hand)
 ```
+
+Link previews: every page carries Open Graph and Twitter tags (title, description, and the card
+`src/assets/share-card.png`), so a shared link shows the nameplate card. `SITE_URL` in build.py
+must match the live address. To redraw the card or icons, run
+`python3 scripts/make_share_images.py FONT_DIR` (needs Pillow and the site's fonts; see the script).
 
 `robots.txt` in `docs/` is a backstop only: crawlers read robots.txt at a domain's root, so on a
 project site the noindex tag is what keeps pages out of search results.

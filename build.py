@@ -56,6 +56,11 @@ PREVIEW = ROOT / "preview"
 
 SITE_NAME = "The Deep Dive"
 TAGLINE = "Long reads, researched and kept"
+# Link previews (iMessage, Slack, email) need absolute URLs, so the public address lives here.
+SITE_URL = "https://owenstef.github.io/Press-Herald/"
+HOME_DESC = ("A morning paper on AI, politics, markets and San Francisco: The Daily Digest, long reads, "
+             "and seven Standing Stories that put each day's news in context.")
+SHARE_IMAGES = ("share-card.png", "apple-touch-icon.png", "favicon-32.png", "favicon.ico")
 FONTS = ("https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..700"
          "&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700"
          "&family=UnifrakturMaguntia&display=swap")
@@ -1147,7 +1152,42 @@ def story_candidates(stories: dict, uses: dict, today: dt.date) -> list[str]:
 ASSET_V = hashlib.sha1(b"".join((SRC / "assets" / n).read_bytes() for n in ("style.css", "site.js"))).hexdigest()[:10]
 
 
-def full_document(title: str, desc: str, body: str, rel: str) -> str:
+def clip(text: str, limit: int = 200) -> str:
+    """Trim a description at a word boundary so previews don't cut mid-word."""
+    text = " ".join(text.split())
+    if len(text) <= limit:
+        return text
+    return text[:limit].rsplit(" ", 1)[0].rstrip(",;:") + "\u2026"
+
+
+def share_tags(title: str, desc: str, rel: str, path: str, kind: str) -> str:
+    """Open Graph and Twitter tags for link previews, and the site icons."""
+    url = SITE_URL + (path.strip("/") + "/" if path else "")
+    short = title.rsplit(" | ", 1)[0]
+    img = SITE_URL + "assets/share-card.png"
+    alt = f"{SITE_NAME}: a morning paper on AI, politics, markets and San Francisco"
+    return f"""<meta property="og:site_name" content="{SITE_NAME}">
+<meta property="og:type" content="{kind}">
+<meta property="og:title" content="{esc(short)}">
+<meta property="og:description" content="{esc(desc)}">
+<meta property="og:url" content="{url}">
+<meta property="og:image" content="{img}">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{esc(alt)}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(short)}">
+<meta name="twitter:description" content="{esc(desc)}">
+<meta name="twitter:image" content="{img}">
+<meta name="twitter:image:alt" content="{esc(alt)}">
+<link rel="icon" href="{rel}assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="{rel}assets/favicon-32.png">
+<link rel="apple-touch-icon" href="{rel}assets/apple-touch-icon.png">"""
+
+
+def full_document(title: str, desc: str, body: str, rel: str, path: str = "", kind: str = "website") -> str:
+    desc = clip(desc)
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -1156,6 +1196,7 @@ def full_document(title: str, desc: str, body: str, rel: str) -> str:
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="description" content="{esc(desc)}">
 <title>{esc(title)}</title>
+{share_tags(title, desc, rel, path, kind)}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{FONTS}">
@@ -1169,18 +1210,18 @@ def full_document(title: str, desc: str, body: str, rel: str) -> str:
 """
 
 
-def write_page(rel_dir: str, title: str, desc: str, body: str) -> None:
+def write_page(rel_dir: str, title: str, desc: str, body: str, kind: str = "website") -> None:
     out = DOCS / rel_dir if rel_dir else DOCS
     out.mkdir(parents=True, exist_ok=True)
     rel = "../" * (rel_dir.count("/") + 1) if rel_dir else ""
-    (out / "index.html").write_text(full_document(title, desc, body, rel))
+    (out / "index.html").write_text(full_document(title, desc, body, rel, rel_dir, kind))
 
 
 def build_docs(dives: list[dict], issues: list[dict], stories: dict, uses: dict, standing: list[dict] | None = None) -> None:
     if DOCS.exists():
         shutil.rmtree(DOCS)
     (DOCS / "assets").mkdir(parents=True)
-    for name in ("style.css", "site.js"):
+    for name in ("style.css", "site.js") + SHARE_IMAGES:
         shutil.copy(SRC / "assets" / name, DOCS / "assets" / name)
     (DOCS / ".nojekyll").write_text("")
     (DOCS / "robots.txt").write_text(
@@ -1188,11 +1229,11 @@ def build_docs(dives: list[dict], issues: list[dict], stories: dict, uses: dict,
         "# Every page also carries <meta name=\"robots\" content=\"noindex\">, which is what keeps it out of search.\n"
         "User-agent: *\nDisallow: /\n")
     root = Links("")
-    write_page("", SITE_NAME, TAGLINE, front_page(dives, root, issues, stories, uses))
+    write_page("", SITE_NAME, HOME_DESC, front_page(dives, root, issues, stories, uses))
     sub = Links("../")
     for d in dives:
-        write_page(d["slug"], f'{d["title"]} | {SITE_NAME}', d["dek"], dive_page(d, dives, sub))
-    write_page("long-reads", f"Long Reads | {SITE_NAME}", "Every long read on file, newest first.", long_reads_page(dives, sub))
+        write_page(d["slug"], f'{d["title"]} | {SITE_NAME}', d["dek"], dive_page(d, dives, sub), "article")
+    write_page("long-reads", f"Long Reads | {SITE_NAME}", "Every long read in The Deep Dive, newest first, by section.", long_reads_page(dives, sub))
     std = standards_page(sub)
     if std:
         write_page("standards", f"{std[0]} | {SITE_NAME}", "How The Deep Dive is reported, written and corrected.", std[1])
@@ -1200,13 +1241,16 @@ def build_docs(dives: list[dict], issues: list[dict], stories: dict, uses: dict,
         write_page("digest", f"Archive | {SITE_NAME}", DIGEST_DEK, digest_index(issues, stories, uses, sub))
         deep = Links("../../")
         for i in issues:
+            lead = " ".join((i.get("top") or [])[:2])
             write_page(f'digest/{i["slug"]}', f'{i["headline"]} | {DIGEST_NAME}',
-                       f'{DIGEST_NAME}, {issue_name(i)}', issue_page(i, issues, stories, dives, deep))
+                       f'{DIGEST_NAME}, {issue_name(i)}. {lead}'.strip(), issue_page(i, issues, stories, dives, deep),
+                       "article")
         deeper = Links("../../../")
         for k in stories:
             if uses.get(k):
                 write_page(f"digest/stories/{k}", f'{stories[k]["title"]} | {DIGEST_NAME}',
-                           stories[k].get("dek", ""), story_page(k, stories, uses, dives, deeper))
+                           stories[k].get("so_far") or stories[k].get("dek") or f"A thread in {DIGEST_NAME}.",
+                           story_page(k, stories, uses, dives, deeper))
     if standing:
         write_page("standing", f"{STANDING_NAME} | {SITE_NAME}", STANDING_DEK, standing_index(standing, sub))
         deep2 = Links("../../")
