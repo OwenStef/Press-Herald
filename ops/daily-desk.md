@@ -51,29 +51,54 @@ ERROR by correcting or removing the entry. Never keep a figure the checker rejec
 
 ## 2. The long read (at most one)
 
-1. **Pick.** Run `python3 scripts/pick_story.py --today <today>`. If `queue` is set, that topic is
-   today's piece. Otherwise go down `candidates` and take the first that passes all three questions:
+1. **Read before you pick.** Run `python3 scripts/pick_story.py --today <today>` and read all of
+   its output: the queue, the ranked `candidates` (each with its Standing Story), and `context`:
+   - `archive`: every long read so far, newest first, with its Standing Story and thread;
+   - `digest_last_7_days`: every headline of the last week, with its thread and lane;
+   - `watch_next_14_days`: each Standing Story's scheduled events in the next two weeks;
+   - `standing_updates_last_7_days`: what each Standing Story logged this week;
+   - `picks_log_recent`: the last 14 entries of `ops/picks-log.md`, with their runners-up.
+   Then read `ops/editor-notes.md` in full. Open a source file only when the printout is not enough.
+2. **Pick.** If `queue` is set, that topic is today's piece. Otherwise the field is the ranked
+   candidates, any runner-up from a recent log entry whose reason still holds, and any theme the
+   context shows across several threads or tied to a watch event within the next 7 days. Take the
+   strongest one that passes all three questions:
    - *Developed:* at least three dated turns over at least two weeks, or a sharp turn since its last
      deep dive (`items_since_last_dive`).
    - *Answerable:* at least four primary sources can be found for it (filings, data, official
      records, company posts).
-   - *New:* the piece would tell a reader something the digest items and the running-story page do
-     not already say: cause, consequence, or the numbers in context.
-   If none passes, skip to step 3 and log "no long read: <reason>".
-2. **Brief.** Write `ops/work/<slug>-in.json` with the story's key and title, the Standing Story it
+   - *New:* the piece would tell a reader something the digest items, the running-story page and
+     the archive do not already say: cause, consequence, or the numbers in context.
+   Among those that pass, weigh in this order:
+   - *No repeats.* Check `archive`. A story that already has a long read qualifies only as a
+     follow-up, and only when a dated item, update or filing after that piece's date changes it;
+     the brief then names the earlier piece and what is new.
+   - *The editor's notes.* Prefer what `ops/editor-notes.md` lists as most wanted. A wanted topic
+     never makes a thin piece pass.
+   - *Timing.* A watch event within the next 7 days is a reason to explain a story now.
+   - *Continuity.* Build on recent log entries: a runner-up that keeps developing comes before a
+     new name, and the log shows which Standing Stories have had long reads lately.
+   The `score` only orders the list; do not pick by it alone.
+3. **Log the pick.** Append today's entry to `ops/picks-log.md` in its format: the pick and a
+   one-line reason, then the two strongest runners-up with one line each on why not today. With no
+   pick, write "- Pick: none: <reason>", still name two runners-up, and skip to section 3. Write in
+   your own words, with no links. If the piece is later held at the gate, add "- Held: <reason>".
+4. **Brief.** Write `ops/work/<slug>-in.json` with the story's key and title, the Standing Story it
    belongs to (its home section in `feeds.json`, given as `standing`), its digest items
    (date, headline, summary, link), its background from `src/digest/context/<key>.json` if any, and
-   the matching Standing Story updates. The slug is 2 to 5 kebab words.
-3. **Draft.** Hand `ops/longread-brief.md` to a subagent with the input path and the output path
+   the matching Standing Story updates. For a follow-up, add the earlier piece's slug and the
+   dated developments since it. The slug is 2 to 5 kebab words.
+5. **Draft.** Hand `ops/longread-brief.md` to a subagent with the input path and the output path
    `src/dives/<slug>.md`. One subagent, one draft.
-4. **Fact-check.** Hand `ops/check-brief.md` to a second, separate subagent that did not write the
+6. **Fact-check.** Hand `ops/check-brief.md` to a second, separate subagent that did not write the
    draft, with the draft's path. It edits the draft in place and writes
    `ops/checks/<slug>.check.json`.
-5. **Gate.** Run `python3 scripts/check_dive.py src/dives/<slug>.md --longread --report
+7. **Gate.** Run `python3 scripts/check_dive.py src/dives/<slug>.md --longread --report
    ops/checks/<slug>.check.json`. Fix every ERROR. A WARN about length or sources may stand only if
    the log says why. If ERRORs remain after one round of fixes, delete the draft and log
-   "long read held: <reason>"; the standing updates still go out.
-6. **Link it.** Set `"dive": "<slug>"` on the running story in `src/digest/stories.json` (only if
+   "long read held: <reason>" (and add "- Held" to today's picks-log entry); the standing updates
+   still go out.
+8. **Link it.** Set `"dive": "<slug>"` on the running story in `src/digest/stories.json` (only if
    the piece is about that story). If the queue line was used, delete it from
    `ops/longread-queue.txt`.
 
@@ -81,7 +106,7 @@ ERROR by correcting or removing the entry. Never keep a figure the checker rejec
 
 1. `python3 build.py` must finish without error. It fails on a thread with no Standing Story or a
    long read whose `standing` is unknown; fix the tag, never delete the item.
-2. Commit `src/`, `docs/`, `ops/checks/` and `ops/longread-queue.txt` as
+2. Commit `src/`, `docs/`, `ops/checks/`, `ops/longread-queue.txt` and `ops/picks-log.md` as
    "Desk <today>: standing updates" plus ", long read: <title>" when there is one. Do not commit
    `ops/work/`. Push to main.
 3. If the build or a push fails, push nothing and log why.
