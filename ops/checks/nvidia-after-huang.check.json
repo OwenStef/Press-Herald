@@ -1,0 +1,26 @@
+{
+ "checked": 62,
+ "fixed": [
+  "8-K signing date wording",
+  "Nov 24/25/20 closes and % moves replaced with Yahoo Finance price history (-5.86%, -3.91%, -14.01%)",
+  "Trump 'supported return' corrected to 'would certainly not mind'",
+  "Jones statement placed at earnings call; unanimous acceptance per AP; invented 'as quickly as possible' line cut",
+  "release wording 'senior levels of the United States government'",
+  "CEOeconomy replaced by Yahoo history and Fortune",
+  "TechCrunch 19%/$855B reframed as 'since Friday'",
+  "S&P and Moody's attributed to The Information / 24-7 Wall St / investingLive; Moody's action after Nov 18 close",
+  "Nov 25 S&P date labelled inferred"
+ ],
+ "cut": [
+  "75% growth guide",
+  "Treasury 10-day demand",
+  "S&P customer-financing claim",
+  "Heidrick",
+  "digest conflict paragraph",
+  "Kress interim-quote"
+ ],
+ "sources_removed": [
+  "CEOeconomy (replaced)"
+ ],
+ "unresolved": []
+}

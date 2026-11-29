@@ -1,0 +1,693 @@
+{
+ "key": "geopolitics",
+ "title": "Geopolitics of AI and Chips",
+ "dek": "Tracks US chip export controls, China's countermeasures and model releases, Taiwan and TSMC, and allied and international action on AI.",
+ "as_of": "2026-11-29",
+ "summary": [
+  {
+   "text": "The US Commerce Department issued an interim rule on Nov 16 requiring licences for remote access to advanced chips by firms headquartered in China, Macau or other D:5 countries.",
+   "sources": [
+    {
+     "publisher": "Bureau of Industry and Security",
+     "title": "BIS Issues Rule Addressing Remote Access to American Super Intelligence Technology",
+     "url": "https://bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology",
+     "date": "2026-11-16",
+     "kind": "primary",
+     "read": "full"
+    },
+    {
+     "publisher": "Federal Register (public inspection)",
+     "title": "Addressing Remote Access to Advanced Semiconductors, Doc. 2026-23529",
+     "url": "https://public-inspection.federalregister.gov/2026-23529.pdf",
+     "date": "2026-11-19",
+     "kind": "primary",
+     "read": "full"
+    }
+   ]
+  },
+  {
+   "text": "The same rule requires licences for advanced chip exports to Indonesia, Malaysia, Singapore, Thailand and Brazil, and rescinds the AI Diffusion Rule.",
+   "sources": [
+    {
+     "publisher": "Federal Register (public inspection)",
+     "title": "Addressing Remote Access to Advanced Semiconductors, Doc. 2026-23529",
+     "url": "https://public-inspection.federalregister.gov/2026-23529.pdf",
+     "date": "2026-11-19",
+     "kind": "primary",
+     "read": "full"
+    },
+    {
+     "publisher": "Morgan Lewis",
+     "title": "Commerce Targets Remote Access to Advanced Semiconductors in New Interim Final Rule",
+     "url": "https://www.morganlewis.com/pubs/2026/11/commerce-targets-remote-access-to-advanced-semiconductors-in-new-interim-final-rule",
+     "date": "2026-11-18",
+     "kind": "reporting",
+     "read": "full"
+    }
+   ]
+  },
+  {
+   "text": "China's foreign and commerce ministries criticised the rule on Nov 17, and the commerce ministry said China would take countermeasures if the US persists.",
+   "sources": [
+    {
+     "publisher": "People's Daily Online",
+     "title": "U.S. chip export restrictions 'typical economic coercion': Chinese foreign ministry",
+     "url": "https://en.people.cn/n3/2026/1117/c90000-20520115.html",
+     "date": "2026-11-17",
+     "kind": "reporting",
+     "read": "full"
+    },
+    {
+     "publisher": "Global Times",
+     "title": "Report on China's Ministry of Commerce remarks on the US rule",
+     "url": "https://www.globaltimes.cn/page/202611/1374476.shtml",
+     "date": "2026-11-17",
+     "kind": "reporting",
+     "read": "full"
+    }
+   ]
+  },
+  {
+   "text": "China extended its suspension of some rare earth export controls to Jan 10, 2027, while controls on seven other rare earths from April 2025 stay in force.",
+   "sources": [
+    {
+     "publisher": "S&P Global",
+     "title": "China extends rare earth export suspension to January 2027",
+     "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027",
+     "date": "2026-11-09",
+     "kind": "reporting",
+     "read": "full"
+    }
+   ]
+  },
+  {
+   "text": "TSMC reported record October revenue of NT$586.89 billion, up 59.7% from a year earlier.",
+   "sources": [
+    {
+     "publisher": "TSMC",
+     "title": "TSMC October 2026 Revenue Report",
+     "url": "https://pr.tsmc.com/english/news/3349",
+     "date": "2026-11-10",
+     "kind": "primary",
+     "read": "full"
+    }
+   ]
+  }
+ ],
+ "indicators": [
+  {
+   "id": "us-chip-rule-china",
+   "group": "US export controls",
+   "name": "Current US rule on remote access to advanced chips",
+   "measures": "The newest BIS rule on advanced-chip exports and cloud access tied to China; it sets who needs a licence.",
+   "unit": "text",
+   "availability": "free, updated daily",
+   "current": {
+    "value": "BIS interim final rule issued Nov 16, 2026; scheduled for Federal Register publication Nov 19, 2026 and effective on publication. Publication itself not confirmed in this run.",
+    "date": "2026-11-19",
+    "source": {
+     "publisher": "Federal Register (public inspection)",
+     "title": "Addressing Remote Access to Advanced Semiconductors, Doc. 2026-23529",
+     "url": "https://public-inspection.federalregister.gov/2026-23529.pdf",
+     "date": "2026-11-19",
+     "kind": "primary",
+     "read": "full"
+    }
+   },
+   "history": [
+    {
+     "date": "2026-05-31",
+     "value": "BIS guidance: licence rules for advanced AI chips apply to firms headquartered in China, including those operating outside China",
+     "source": {
+      "publisher": "Al Jazeera",
+      "title": "US says ban on AI chip shipments applies to Chinese firms outside China",
+      "url": "https://www.aljazeera.com/economy/2026/6/1/us-says-ban-on-ai-chip-shipments-applies-to-chinese-firms-outside-china",
+      "date": "2026-06-01",
+      "kind": "reporting",
+      "read": "full"
+     }
+    },
+    {
+     "date": "2026-11-16",
+     "value": "Interim final rule on remote access announced; rescinds the AI Diffusion Rule",
+     "source": {
+      "publisher": "Bureau of Industry and Security",
+      "title": "BIS Issues Rule Addressing Remote Access to American Super Intelligence Technology",
+      "url": "https://bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology",
+      "date": "2026-11-16",
+      "kind": "primary",
+      "read": "full"
+     }
+    },
+    {
+     "date": "2026-11-19",
+     "value": "Scheduled Federal Register publication; effective on publication",
+     "note": "Scheduled date from the public-inspection document",
+     "source": {
+      "publisher": "Federal Register (public inspection)",
+      "title": "Addressing Remote Access to Advanced Semiconductors, Doc. 2026-23529",
+      "url": "https://public-inspection.federalregister.gov/2026-23529.pdf",
+      "date": "2026-11-19",
+      "kind": "primary",
+      "read": "full"
+     }
+    }
+   ],
+   "next": {
+    "date": "2027-01-18",
+    "event": "Comments due 60 days after publication. Date calculated from a Nov 19 publication; the rule text gives no calendar date.",
+    "source": {
+     "publisher": "Morgan Lewis",
+     "title": "Commerce Targets Remote Access to Advanced Semiconductors in New Interim Final Rule",
+     "url": "https://www.morganlewis.com/pubs/2026/11/commerce-targets-remote-access-to-advanced-semiconductors-in-new-interim-final-rule",
+     "date": "2026-11-18",
+     "kind": "reporting",
+     "read": "full"
+    }
+   }
+  },
+  {
+   "id": "us-rule-countries",
+   "group": "US export controls",
+   "name": "Countries and buyers covered by the latest rule",
+   "measures": "Destinations needing a licence for advanced chips, and buyer headquarters that trigger a licence for remote data-centre access.",
+   "unit": "text",
+   "availability": "free, updated daily",
+   "current": {
+    "value": "Licence needed for advanced chips to Indonesia, Malaysia, Singapore, Thailand and Brazil. Remote-access licence needed for data centres supplying over 12,000,000 aggregate TPP to firms headquartered in Macau or Country Group D:5.",
+    "date": "2026-11-19",
+    "source": {
+     "publisher": "Federal Register (public inspection)",
+     "title": "Addressing Remote Access to Advanced Semiconductors, Doc. 2026-23529",
+     "url": "https://public-inspection.federalregister.gov/2026-23529.pdf",
+     "date": "2026-11-19",
+     "kind": "primary",
+     "read": "full"
+    }
+   },
+   "history": [
+    {
+     "date": "2026-11-16",
+     "value": "Five countries named; US-headquartered consignees can be excluded with monthly reports to BIS",
+     "source": {
+      "publisher": "Morgan Lewis",
+      "title": "Commerce Targets Remote Access to Advanced Semiconductors in New Interim Final Rule",
+      "url": "https://www.morganlewis.com/pubs/2026/11/commerce-targets-remote-access-to-advanced-semiconductors-in-new-interim-final-rule",
+      "date": "2026-11-18",
+      "kind": "reporting",
+      "read": "full"
+     }
+    }
+   ],
+   "next": {
+    "date": "2027-02-17",
+    "event": "90-day deadline for existing data centres serving covered customers to obtain a licence. Date calculated by the law firm from a Nov 19 effective date.",
+    "source": {
+     "publisher": "Morgan Lewis",
+     "title": "Commerce Targets Remote Access to Advanced Semiconductors in New Interim Final Rule",
+     "url": "https://www.morganlewis.com/pubs/2026/11/commerce-targets-remote-access-to-advanced-semiconductors-in-new-interim-final-rule",
+     "date": "2026-11-18",
+     "kind": "reporting",
+     "read": "full"
+    }
+   }
+  },
+  {
+   "id": "us-chip-approvals-china",
+   "group": "US export controls",
+   "name": "US licences approved for chip shipments to Chinese firms",
+   "measures": "Number of AI chips Commerce approved for Chinese firms, as released by the House Foreign Affairs Committee.",
+   "unit": "count",
+   "availability": "reported only",
+   "current": {
+    "value": "879,000 approved of 3.4 million requested, Dec 2025 to May 2026 (Nvidia H200 and AMD MI325X)",
+    "date": "2026-11-20",
+    "source": {
+     "publisher": "The Standard (Hong Kong)",
+     "title": "US signed off on sales of nearly 900,000 AI chips to China in six months, committee says",
+     "url": "https://www.thestandard.com.hk/world/article/349075/US-signed-off-on-sales-of-nearly-900000-AI-chips-to-China-in-six-months-committee-says",
+     "date": "2026-11-20",
+     "kind": "reporting",
+     "read": "full"
+    }
+   },
+   "history": [
+    {
+     "date": "2026-11-20",
+     "value": "Approved by firm: Tencent 150,000; Alibaba 75,000; Baidu 43,000; BYD 4,000. Unclear how many were shipped.",
+     "source": {
+      "publisher": "The Standard (Hong Kong)",
+      "title": "US signed off on sales of nearly 900,000 AI chips to China in six months, committee says",
+      "url": "https://www.thestandard.com.hk/world/article/349075/US-signed-off-on-sales-of-nearly-900000-AI-chips-to-China-in-six-months-committee-says",
+      "date": "2026-11-20",
+      "kind": "reporting",
+      "read": "full"
+     }
+    }
+   ],
+   "next": null
+  },
+  {
+   "id": "nvidia-china-exposure",
+   "group": "Companies",
+   "name": "Nvidia Data Center Hopper shipments to China",
+   "measures": "Nvidia's disclosed China Data Center shipments and whether its outlook assumes China revenue. A China revenue share was not found in the releases read.",
+   "unit": "$B",
+   "availability": "free, updated monthly",
+   "current": {
+    "value": "$2.4 billion in the quarter ended Oct 25, 2026; Q4 outlook of $130.0 billion, plus or minus 3%, assumes no Data Center compute revenue from China",
+    "date": "2026-11-17",
+    "source": {
+     "publisher": "NVIDIA",
+     "title": "CFO Commentary on Third Quarter Fiscal 2027 Results",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm",
+     "date": "2026-11-17",
+     "kind": "primary",
+     "read": "full"
+    }
+   },
+   "history": [
+    {
+     "date": "2026-11-17",
+     "value": "Total Q3 FY2027 revenue $115.8 billion; Data Center $107.6 billion",
+     "source": {
+      "publisher": "NVIDIA",
+      "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
+      "date": "2026-11-17",
+      "kind": "primary",
+      "read": "full"
+     }
+    }
+   ],
+   "next": null
+  },
+  {
+   "id": "china-rare-earth",
+   "group": "China's responses",
+   "name": "China's rare earth export restrictions in force",
+   "measures": "Which Chinese rare earth export controls apply or are suspended; they affect chip and defence supply chains.",
+   "unit": "text",
+   "availability": "free, updated daily",
+   "current": {
+    "value": "April 2025 controls on samarium, gadolinium, terbium, dysprosium, lutetium, scandium and yttrium remain in force. Controls on holmium, erbium, thulium, europium and ytterbium, plus related technology, are suspended to Jan 10, 2027.",
+    "date": "2026-11-09",
+    "source": {
+     "publisher": "S&P Global",
+     "title": "China extends rare earth export suspension to January 2027",
+     "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027",
+     "date": "2026-11-09",
+     "kind": "reporting",
+     "read": "full"
+    }
+   },
+   "history": [
+    {
+     "date": "2026-11-09",
+     "value": "Suspension end date moved from Nov 10, 2026 to Jan 10, 2027",
+     "source": {
+      "publisher": "S&P Global",
+      "title": "China extends rare earth export suspension to January 2027",
+      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027",
+      "date": "2026-11-09",
+      "kind": "reporting",
+      "read": "full"
+     }
+    }
+   ],
+   "next": {
+    "date": "2027-01-10",
+    "event": "Suspension of the expanded rare earth controls ends unless extended",
+    "source": {
+     "publisher": "S&P Global",
+     "title": "China extends rare earth export suspension to January 2027",
+     "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027",
+     "date": "2026-11-09",
+     "kind": "reporting",
+     "read": "full"
+    }
+   }
+  },
+  {
+   "id": "top-china-model-aa",
+   "group": "Models",
+   "name": "Top Chinese model on the Artificial Analysis Intelligence Index",
+   "measures": "Standing of the best Chinese model against US models on one public leaderboard.",
+   "unit": "text",
+   "availability": "free, updated daily",
+   "current": {
+    "value": "Kimi K3.1 Pro scores 47; the top model, Claude Fable 5.2 Max, scores 65. Qwen4 Max is next among Chinese models at 43. The page shows no update date, so the date is the read date.",
+    "date": "2026-11-29",
+    "source": {
+     "publisher": "Artificial Analysis",
+     "title": "Intelligence Index model leaderboard",
+     "url": "https://artificialanalysis.ai/leaderboards/models",
+     "date": null,
+     "kind": "primary",
+     "read": "full"
+    }
+   },
+   "history": [
+    {
+     "date": "2026-08-03",
+     "value": "Artificial Analysis placed Alibaba's Qwen 3.8-Max roughly on par with Claude Sonnet 5, as reported",
+     "note": "Earlier index; not directly comparable",
+     "source": {
+      "publisher": "The Register",
+      "title": "China turns up the heat with open model blitz as US model makers panic",
+      "url": "https://www.theregister.com/a/5282526",
+      "date": "2026-08-03",
+      "kind": "reporting",
+      "read": "full"
+     }
+    }
+   ],
+   "next": null
+  },
+  {
+   "id": "tsmc-monthly-revenue",
+   "group": "Taiwan and TSMC",
+   "name": "TSMC monthly revenue",
+   "measures": "Monthly revenue of the main maker of advanced AI chips; a gauge of demand.",
+   "unit": "text",
+   "availability": "free, updated monthly",
+   "current": {
+    "value": "NT$586.89 billion for October 2026, up 14.7% from September and 59.7% from October 2025",
+    "date": "2026-11-10",
+    "source": {
+     "publisher": "TSMC",
+     "title": "TSMC October 2026 Revenue Report",
+     "url": "https://pr.tsmc.com/english/news/3349",
+     "date": "2026-11-10",
+     "kind": "primary",
+     "read": "full"
+    }
+   },
+   "history": [
+    {
+     "date": "2026-10-08",
+     "value": "NT$511.86 billion for September 2026, up 54.6% from September 2025",
+     "source": {
+      "publisher": "TSMC (SEC Form 6-K)",
+      "title": "Monthly revenue report for September 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000680/tsm-revenue20261008.htm",
+      "date": "2026-10-08",
+      "kind": "primary",
+      "read": "full"
+     }
+    },
+    {
+     "date": "2026-11-10",
+     "value": "NT$586.89 billion for October 2026; Jan-Oct total NT$4,485.62 billion, up 43.3%",
+     "note": "Prior monthly high was NT$514.81 billion in August, per Focus Taiwan",
+     "source": {
+      "publisher": "TSMC",
+      "title": "TSMC October 2026 Revenue Report",
+      "url": "https://pr.tsmc.com/english/news/3349",
+      "date": "2026-11-10",
+      "kind": "primary",
+      "read": "full"
+     }
+    }
+   ],
+   "next": null
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-11-27",
+   "text": "Singapore's deputy prime minister said Singapore is in talks with the US to keep chip access and is reviewing safeguards against illicit chip trade.",
+   "sources": [
+    {
+     "publisher": "The Information",
+     "title": "Singapore talks with US to keep AI chip access",
+     "url": "https://www.theinformation.com/briefings/singapore-talks-u-s-keep-ai-chip-access",
+     "date": "2026-11-27",
+     "kind": "reporting",
+     "read": "search result only"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "text": "Nvidia's board reinstated Jensen Huang as CEO and formed a National Security and Export Control Committee of independent directors. The board said it consulted senior US government levels.",
+   "sources": [
+    {
+     "publisher": "NVIDIA",
+     "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+     "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+     "date": "2026-11-23",
+     "kind": "primary",
+     "read": "full"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-20",
+   "text": "The House Foreign Affairs Committee released data showing Commerce approved 879,000 AI chip shipments to Chinese firms from December 2025 to May 2026. Nvidia said it has since stopped shipping H200s to China.",
+   "sources": [
+    {
+     "publisher": "The Standard (Hong Kong)",
+     "title": "US signed off on sales of nearly 900,000 AI chips to China in six months, committee says",
+     "url": "https://www.thestandard.com.hk/world/article/349075/US-signed-off-on-sales-of-nearly-900000-AI-chips-to-China-in-six-months-committee-says",
+     "date": "2026-11-20",
+     "kind": "reporting",
+     "read": "full"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-17",
+   "text": "China's commerce ministry said it would take countermeasures if the US insists on its course. The foreign ministry called the rule 'typical economic coercion and long-arm jurisdiction'.",
+   "sources": [
+    {
+     "publisher": "Global Times",
+     "title": "Report on China's Ministry of Commerce remarks on the US rule",
+     "url": "https://www.globaltimes.cn/page/202611/1374476.shtml",
+     "date": "2026-11-17",
+     "kind": "reporting",
+     "read": "full"
+    },
+    {
+     "publisher": "People's Daily Online",
+     "title": "U.S. chip export restrictions 'typical economic coercion': Chinese foreign ministry",
+     "url": "https://en.people.cn/n3/2026/1117/c90000-20520115.html",
+     "date": "2026-11-17",
+     "kind": "reporting",
+     "read": "full"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-17",
+   "text": "Nvidia reported Q3 revenue of $115.8 billion and said its outlook assumes no Data Center compute revenue from China.",
+   "sources": [
+    {
+     "publisher": "NVIDIA",
+     "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
+     "date": "2026-11-17",
+     "kind": "primary",
+     "read": "full"
+    },
+    {
+     "publisher": "NVIDIA",
+     "title": "CFO Commentary on Third Quarter Fiscal 2027 Results",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm",
+     "date": "2026-11-17",
+     "kind": "primary",
+     "read": "full"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-16",
+   "text": "BIS announced an interim final rule on remote access to advanced chips. The Semiconductor Industry Association welcomed the end of the AI Diffusion Rule and called the approach more targeted.",
+   "sources": [
+    {
+     "publisher": "Bureau of Industry and Security",
+     "title": "BIS Issues Rule Addressing Remote Access to American Super Intelligence Technology",
+     "url": "https://bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology",
+     "date": "2026-11-16",
+     "kind": "primary",
+     "read": "full"
+    },
+    {
+     "publisher": "Semiconductor Industry Association",
+     "title": "SIA Statement on New Export Control Rule to Address Remote Access to Advanced Semiconductors",
+     "url": "https://www.semiconductors.org/?p=32008",
+     "date": "2026-11-16",
+     "kind": "primary",
+     "read": "full"
+    },
+    {
+     "publisher": "Federal Register (public inspection)",
+     "title": "Addressing Remote Access to Advanced Semiconductors, Doc. 2026-23529",
+     "url": "https://public-inspection.federalregister.gov/2026-23529.pdf",
+     "date": "2026-11-19",
+     "kind": "primary",
+     "read": "full"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-10",
+   "text": "TSMC reported record October revenue of NT$586.89 billion. Focus Taiwan reports analysts credit AI demand and 2-nanometer shipments.",
+   "sources": [
+    {
+     "publisher": "TSMC",
+     "title": "TSMC October 2026 Revenue Report",
+     "url": "https://pr.tsmc.com/english/news/3349",
+     "date": "2026-11-10",
+     "kind": "primary",
+     "read": "full"
+    },
+    {
+     "publisher": "Focus Taiwan",
+     "title": "TSMC October sales (Focus Taiwan business report)",
+     "url": "https://focustaiwan.tw/business/202611100014",
+     "date": "2026-11-10",
+     "kind": "reporting",
+     "read": "full"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-09",
+   "text": "China's commerce ministry extended its suspension of some rare earth export controls to Jan 10, 2027, alongside an extended US-China trade arrangement.",
+   "sources": [
+    {
+     "publisher": "S&P Global",
+     "title": "China extends rare earth export suspension to January 2027",
+     "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027",
+     "date": "2026-11-09",
+     "kind": "reporting",
+     "read": "full"
+    },
+    {
+     "publisher": "The National",
+     "title": "China extends pause on rare earth export curbs for two months",
+     "url": "https://www.thenationalnews.com/news/us/2026/11/09/china-extends-pause-on-rare-earth-export-curbs-for-two-months/",
+     "date": "2026-11-09",
+     "kind": "reporting",
+     "read": "full"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-03",
+   "text": "An NDRC official said China plans broad AI safety standards and ethical guidelines covering the whole AI life cycle.",
+   "sources": [
+    {
+     "publisher": "The Information",
+     "title": "China signals plans for broad AI safety guardrails",
+     "url": "https://www.theinformation.com/briefings/china-signals-plans-broad-ai-safety-guardrails",
+     "date": "2026-11-03",
+     "kind": "reporting",
+     "read": "search result only"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-19",
+   "text": "CyberScoop reported that DHS bars civilian agencies from buying DeepSeek products. The exclusion was ordered June 26, 2026; exception requests need 60 days' notice.",
+   "sources": [
+    {
+     "publisher": "CyberScoop",
+     "title": "DHS bans DeepSeek from federal civilian agencies",
+     "url": "https://cyberscoop.com/dhs-bans-deepseek-federal-agencies/",
+     "date": "2026-10-19",
+     "kind": "reporting",
+     "read": "full"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-15",
+   "text": "TSMC reported Q3 revenue of NT$1,494.24 billion with a 66.4% gross margin. It guided Q4 revenue to US$52.3 billion to US$54.3 billion.",
+   "sources": [
+    {
+     "publisher": "TSMC (SEC Form 6-K)",
+     "title": "Third quarter 2026 results with Q4 guidance",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000726/a3q26e_withguidancexfinal.htm",
+     "date": "2026-10-15",
+     "kind": "primary",
+     "read": "full"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-06",
+   "text": "Mistral announced Mistral Large 4, an open-weight model of about 1 trillion parameters, trained on 3,800 Nvidia Grace Blackwell GPUs in its European data centres.",
+   "sources": [
+    {
+     "publisher": "Mistral AI",
+     "title": "Mistral Large 4",
+     "url": "https://mistral.ai/news/mistral-large-4/",
+     "date": "2026-10-06",
+     "kind": "primary",
+     "read": "full"
+    }
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "date": "2026-11-19",
+   "event": "Scheduled Federal Register publication and effective date of the remote-access rule (confirm publication)",
+   "source": {
+    "publisher": "Federal Register (public inspection)",
+    "title": "Addressing Remote Access to Advanced Semiconductors, Doc. 2026-23529",
+    "url": "https://public-inspection.federalregister.gov/2026-23529.pdf",
+    "date": "2026-11-19",
+    "kind": "primary",
+    "read": "full"
+   }
+  },
+  {
+   "date": "2027-01-10",
+   "event": "China's suspension of expanded rare earth controls ends unless extended",
+   "source": {
+    "publisher": "S&P Global",
+    "title": "China extends rare earth export suspension to January 2027",
+    "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027",
+    "date": "2026-11-09",
+    "kind": "reporting",
+    "read": "full"
+   }
+  },
+  {
+   "date": "2027-01-18",
+   "event": "Approximate comment deadline for the BIS rule, 60 days after a Nov 19 publication (calculated)",
+   "source": {
+    "publisher": "Morgan Lewis",
+    "title": "Commerce Targets Remote Access to Advanced Semiconductors in New Interim Final Rule",
+    "url": "https://www.morganlewis.com/pubs/2026/11/commerce-targets-remote-access-to-advanced-semiconductors-in-new-interim-final-rule",
+    "date": "2026-11-18",
+    "kind": "reporting",
+    "read": "full"
+   }
+  },
+  {
+   "date": "2027-02-17",
+   "event": "Approximate 90-day licence deadline for existing data centres serving covered customers (calculated)",
+   "source": {
+    "publisher": "Morgan Lewis",
+    "title": "Commerce Targets Remote Access to Advanced Semiconductors in New Interim Final Rule",
+    "url": "https://www.morganlewis.com/pubs/2026/11/commerce-targets-remote-access-to-advanced-semiconductors-in-new-interim-final-rule",
+    "date": "2026-11-18",
+    "kind": "reporting",
+    "read": "full"
+   }
+  }
+ ],
+ "gaps": [
+  "Federal Register publication of Doc. 2026-23529 on Nov 19 was not confirmed; federalregister.gov would not load. The effective date is the scheduled one.",
+  "Nvidia's China share of total revenue was not found in the releases read; only Hopper shipments ($2.4 billion) and the zero-China outlook assumption are sourced.",
+  "The Artificial Analysis page shows no update date; LMArena's cached page was from Nov 2025 and was not used.",
+  "The Singapore and NDRC items rest on paywalled summaries; their dates come from the digest and the weekday given on the page.",
+  "Not covered: Netherlands, Japan and Korea controls, China's draft export controls on AI models, new chip smuggling cases, Taiwan policy, international AI summits and AI in defence. A search limit ended before these were researched.",
+  "The DeepSeek $16 billion round (The Information) had no visible date or details. The digest described Mistral's chips as European; Mistral's own page says Nvidia GPUs.",
+  "TSMC's next monthly report date was not found on a source read."
+ ]
+}

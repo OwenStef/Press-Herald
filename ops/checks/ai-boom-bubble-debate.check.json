@@ -1,0 +1,31 @@
+{
+ "checked": 95,
+ "fixed": [
+  "Summary: Oracle CDS cite [2,3] not [4]; CoreWeave 'above 1,000'",
+  "Sep 25 Axios date: text has no calendar date, says Thursday; stated plainly",
+  "Brooks quote and Reuters 'blown out' phrase corrected to Reuters' wording (S&P and LSEG data)",
+  "Motley Fool CDS/bond/loan figures labelled single-source unconfirmed",
+  "Blackstone: Gray's 'no massive impact' applies to financing costs on new projects, not valuations; Blostein name and exact quote; tenants 'highly rated' not 'investment-grade'",
+  "Oracle total debt labelled as sum of two balance-sheet lines; Mizuho quote corrected",
+  "CoreWeave $9B prepayments now cited to company release, Fool kept for share move and DDTL shift",
+  "Nebius figures re-sourced to SEC 6-K exhibit (revenue $980.8M, guidance ~ $3.0B, capex ~$27B)",
+  "Meta capex $34.91B noted as including finance-lease principal",
+  "Warsh quote corrected to ABC wording; Sep inflation 3.7% reworded per ABC",
+  "Huang resignation cited to AP only; Ellerbroek quote corrected, data-center line marked unattributed",
+  "Nov 5 date explained by calendar arithmetic (Thursday after Nov 3 midterms)",
+  "Standard fifth vs AP sixth straight loss noted; Dec 8-9 FOMC meeting sourced to Fed calendar",
+  "Syndicated AP/Reuters copies relabelled and flagged in Gaps; JournalArta figures labelled unconfirmed"
+ ],
+ "cut": [
+  "StockAnalysis claims and source",
+  "Nebius newsroom page source (only date readable)",
+  "References to the digest and the 'Nov 21 correction' paragraph",
+  "Unsourced '$170 billion aggregator' Microsoft sentence",
+  "Motley Fool attribution of $9B prepayments"
+ ],
+ "sources_removed": [
+  "StockAnalysis (Nebius)",
+  "Nebius newsroom page (replaced by SEC 6-K)"
+ ],
+ "unresolved": []
+}

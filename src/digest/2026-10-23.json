@@ -91,7 +91,7 @@
       "items": [
         {
           "headline": "Nasdaq has its worst day since June on AI-cost worries",
-          "url": null,
+          "url": "https://www.staradvertiser.com/2026/10/22/breaking-news/nasdaq-plunges-2-6-as-ai-spending-fears-spark-tech-selloff/",
           "source": "NYT DealBook",
           "read": "full",
           "summary": "Financing strain is showing: CoreWeave debt yields jumped, and inference startups such as Together AI, Baseten and Modal are scrambling for compute. Anthropic is expected to file its IPO prospectus within days.",
@@ -104,7 +104,7 @@
   "also": [
     {
       "text": "Meta created a new Class C share class (Money Stuff, Oct 22, headline only).",
-      "url": null
+      "url": "https://www.bloomberg.com/news/articles/2026-10-21/meta-plans-to-issue-new-non-voting-stock-for-capital-raising-semafor-reports"
     },
     {
       "text": "OpenAI's fundraising round is set to close soon, with UAE investors and Coatue leading (The Information, headline only).",

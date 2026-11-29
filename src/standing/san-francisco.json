@@ -1,0 +1,771 @@
+{
+  "key": "san-francisco",
+  "title": "San Francisco",
+  "dek": "Tracks rents, office space and AI leasing, jobs, city finances, politics and downtown recovery in San Francisco.",
+  "as_of": "2026-11-29",
+  "summary": [
+    {
+      "text": "Office vacancy in San Francisco was 24.2% in Q3 2026, down 30 basis points from Q2 but 90 basis points above a year earlier, per CBRE.",
+      "sources": [
+        {
+          "publisher": "CBRE",
+          "title": "San Francisco Peninsula Office Figures Q3 2026",
+          "url": "https://www.cbre.com/insights/figures/san-francisco-peninsula-office-figures-q3-2026",
+          "date": "2026-10-12",
+          "kind": "primary",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "text": "AI firms made up about 39% of office demand, and OpenAI and Jony Ive's hardware venture were reported to lease 115,000 square feet at 475 Sansome Street.",
+      "sources": [
+        {
+          "publisher": "CBRE",
+          "title": "San Francisco Peninsula Office Figures Q3 2026",
+          "url": "https://www.cbre.com/insights/figures/san-francisco-peninsula-office-figures-q3-2026",
+          "date": "2026-10-12",
+          "kind": "primary",
+          "read": "full"
+        },
+        {
+          "publisher": "SFist",
+          "title": "OpenAI and Jony Ive expand AI hardware venture with huge new FiDi office",
+          "url": "https://sfist.com/2026/11/17/openai-and-jony-ive-expand-ai-hardware-venture-with-huge-new-fidi-office",
+          "date": "2026-11-17",
+          "kind": "reporting",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "text": "Zumper's October report put the median one-bedroom rent at $4,430, up 26.2% from a year earlier.",
+      "sources": [
+        {
+          "publisher": "Zumper",
+          "title": "Zumper National Rent Report (October 2026)",
+          "url": "https://www.zumper.com/rent-research/national-rent-report",
+          "date": "2026-10-27",
+          "kind": "primary",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "text": "Voters passed the Muni parcel tax and a regional transit sales tax on Nov. 3; results are preliminary until certification on Dec. 3.",
+      "sources": [
+        {
+          "publisher": "The San Francisco Standard",
+          "title": "San Francisco election results, November 2026",
+          "url": "https://sfstandard.com/2026/11/03/san-francisco-election-results-november-2026/",
+          "date": "2026-11-04",
+          "kind": "reporting",
+          "read": "full"
+        },
+        {
+          "publisher": "SFMTA",
+          "title": "The Bay Area Chooses Transit as Funding Measures Pass",
+          "url": "https://www.sfmta.com/index%2ephp/blog/bay-area-chooses-transit-funding-measures-pass",
+          "date": "2026-11-04",
+          "kind": "primary",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "text": "The city closed a $643 million deficit for FY26-27, but the Controller projects a structural deficit above $1 billion by FY2029-30.",
+      "sources": [
+        {
+          "publisher": "The San Francisco Standard",
+          "title": "San Francisco balanced its budget. Does the fiscal crisis remain?",
+          "url": "https://sfstandard.com/2026/08/06/san-francisco-balanced-its-budget-does-fiscal-crisis-remain/",
+          "date": "2026-08-06",
+          "kind": "reporting",
+          "read": "full"
+        }
+      ]
+    }
+  ],
+  "indicators": [
+    {
+      "id": "median-1br-rent",
+      "group": "Housing",
+      "name": "Median one-bedroom rent (Zumper)",
+      "measures": "Typical asking rent for a one-bedroom in San Francisco; a gauge of housing pressure from AI-sector hiring.",
+      "unit": "$",
+      "availability": "free, updated monthly",
+      "current": {
+        "value": "$4,430 (up 26.2% year over year)",
+        "date": "2026-10-27",
+        "source": {
+          "publisher": "Zumper",
+          "title": "Zumper National Rent Report (October 2026)",
+          "url": "https://www.zumper.com/rent-research/national-rent-report",
+          "date": "2026-10-27",
+          "kind": "primary",
+          "read": "full"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-07-02",
+          "value": "above $4,000",
+          "note": "Zumper figure for June 2026, reported by the SF Standard; exact value not stated in the text read",
+          "source": {
+            "publisher": "The San Francisco Standard",
+            "title": "Rental records San Francisco",
+            "url": "https://sfstandard.com/2026/07/02/rental-records-san-francisco/",
+            "date": "2026-07-02",
+            "kind": "reporting",
+            "read": "full"
+          }
+        },
+        {
+          "date": "2026-10-27",
+          "value": "$4,430",
+          "note": "October 2026 report",
+          "source": {
+            "publisher": "Zumper",
+            "title": "Zumper National Rent Report (October 2026)",
+            "url": "https://www.zumper.com/rent-research/national-rent-report",
+            "date": "2026-10-27",
+            "kind": "primary",
+            "read": "full"
+          }
+        }
+      ],
+      "next": null
+    },
+    {
+      "id": "office-vacancy",
+      "group": "Office",
+      "name": "Office vacancy rate (CBRE)",
+      "measures": "Share of San Francisco office space that is vacant; shows downtown office recovery.",
+      "unit": "%",
+      "availability": "free, updated monthly",
+      "current": {
+        "value": "24.2%",
+        "date": "2026-10-12",
+        "source": {
+          "publisher": "CBRE",
+          "title": "San Francisco Peninsula Office Figures Q3 2026",
+          "url": "https://www.cbre.com/insights/figures/san-francisco-peninsula-office-figures-q3-2026",
+          "date": "2026-10-12",
+          "kind": "primary",
+          "read": "full"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-10-12",
+          "value": "24.2%",
+          "note": "Q3 2026; down 30 bps from Q2 and up 90 bps from a year earlier",
+          "source": {
+            "publisher": "CBRE",
+            "title": "San Francisco Peninsula Office Figures Q3 2026",
+            "url": "https://www.cbre.com/insights/figures/san-francisco-peninsula-office-figures-q3-2026",
+            "date": "2026-10-12",
+            "kind": "primary",
+            "read": "full"
+          }
+        }
+      ],
+      "next": null
+    },
+    {
+      "id": "office-availability",
+      "group": "Office",
+      "name": "Office availability rate (CBRE)",
+      "measures": "Share of space on the market, including sublease; a broader gauge than vacancy.",
+      "unit": "%",
+      "availability": "free, updated monthly",
+      "current": {
+        "value": "26.4%",
+        "date": "2026-10-12",
+        "source": {
+          "publisher": "CBRE",
+          "title": "San Francisco Peninsula Office Figures Q3 2026",
+          "url": "https://www.cbre.com/insights/figures/san-francisco-peninsula-office-figures-q3-2026",
+          "date": "2026-10-12",
+          "kind": "primary",
+          "read": "full"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-10-12",
+          "value": "26.4%",
+          "note": "Q3 2026; essentially unchanged from Q2",
+          "source": {
+            "publisher": "CBRE",
+            "title": "San Francisco Peninsula Office Figures Q3 2026",
+            "url": "https://www.cbre.com/insights/figures/san-francisco-peninsula-office-figures-q3-2026",
+            "date": "2026-10-12",
+            "kind": "primary",
+            "read": "full"
+          }
+        }
+      ],
+      "next": null
+    },
+    {
+      "id": "office-absorption",
+      "group": "Office",
+      "name": "Net office absorption (CBRE)",
+      "measures": "Change in occupied space; positive means more space was taken than given up.",
+      "unit": "text",
+      "availability": "free, updated monthly",
+      "current": {
+        "value": "138,000 sq ft positive in Q3 2026, versus negative 160,000 sq ft in Q2",
+        "date": "2026-10-12",
+        "source": {
+          "publisher": "CBRE",
+          "title": "San Francisco Peninsula Office Figures Q3 2026",
+          "url": "https://www.cbre.com/insights/figures/san-francisco-peninsula-office-figures-q3-2026",
+          "date": "2026-10-12",
+          "kind": "primary",
+          "read": "full"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-10-12",
+          "value": "138,000 sq ft",
+          "note": "Strongest quarter since Q3 2024, per CBRE",
+          "source": {
+            "publisher": "CBRE",
+            "title": "San Francisco Peninsula Office Figures Q3 2026",
+            "url": "https://www.cbre.com/insights/figures/san-francisco-peninsula-office-figures-q3-2026",
+            "date": "2026-10-12",
+            "kind": "primary",
+            "read": "full"
+          }
+        }
+      ],
+      "next": null
+    },
+    {
+      "id": "office-leasing-volume",
+      "group": "Office",
+      "name": "Office leasing volume (Savills)",
+      "measures": "Square feet leased in the quarter; AI and tech firms are cited as key drivers.",
+      "unit": "text",
+      "availability": "free, updated monthly",
+      "current": {
+        "value": "3.9 million sq ft in Q3 2026; 12.1 million sq ft year to date",
+        "date": "2026-10-01",
+        "source": {
+          "publisher": "Savills",
+          "title": "San Francisco office research, Q3 2026",
+          "url": "https://www.savills.com/research_articles/255800/394944-0",
+          "date": "2026-10-01",
+          "kind": "primary",
+          "read": "full"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-10-01",
+          "value": "3.9 million sq ft",
+          "note": "Q3; Q2 was 4.4 million sq ft; year-ago quarter 2.2 million sq ft",
+          "source": {
+            "publisher": "Savills",
+            "title": "San Francisco office research, Q3 2026",
+            "url": "https://www.savills.com/research_articles/255800/394944-0",
+            "date": "2026-10-01",
+            "kind": "primary",
+            "read": "full"
+          }
+        }
+      ],
+      "next": null
+    },
+    {
+      "id": "ai-office-leases",
+      "group": "AI boom",
+      "name": "AI company office leases reported in 2026",
+      "measures": "Large leases by AI firms; they drive downtown demand.",
+      "unit": "text",
+      "availability": "reported only",
+      "current": {
+        "value": "OpenAI and Jony Ive's venture: 115,000 sq ft at 475 Sansome St",
+        "date": "2026-11-17",
+        "source": {
+          "publisher": "SFist",
+          "title": "OpenAI and Jony Ive expand AI hardware venture with huge new FiDi office",
+          "url": "https://sfist.com/2026/11/17/openai-and-jony-ive-expand-ai-hardware-venture-with-huge-new-fidi-office",
+          "date": "2026-11-17",
+          "kind": "reporting",
+          "read": "full"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-03-13",
+          "value": "OpenAI sublease at former Dropbox space, Mission Bay",
+          "note": "Headline says footprint passed 1 million sq ft; article body not fully read",
+          "source": {
+            "publisher": "CoStar",
+            "title": "OpenAI's latest deal pushes San Francisco footprint past 1 million square feet",
+            "url": "https://www.costar.com/article/715481488/openais-latest-deal-pushes-san-francisco-footprint-past-1-million-square-feet",
+            "date": "2026-03-13",
+            "kind": "reporting",
+            "read": "search result only"
+          }
+        },
+        {
+          "date": "2026-04-06",
+          "value": "Anthropic: about 240,000 sq ft at 500 Howard St",
+          "source": {
+            "publisher": "Bisnow",
+            "title": "Anthropic Cements 240K SF Lease On Howard Street",
+            "url": "https://www.bisnow.com/news/san-francisco/office/anthropic-cements-240k-sf-lease-howard-street-133989",
+            "date": "2026-04-06",
+            "kind": "reporting",
+            "read": "full"
+          }
+        },
+        {
+          "date": "2026-11-17",
+          "value": "115,000 sq ft at 475 Sansome St",
+          "source": {
+            "publisher": "SFist",
+            "title": "OpenAI and Jony Ive expand AI hardware venture with huge new FiDi office",
+            "url": "https://sfist.com/2026/11/17/openai-and-jony-ive-expand-ai-hardware-venture-with-huge-new-fidi-office",
+            "date": "2026-11-17",
+            "kind": "reporting",
+            "read": "full"
+          }
+        }
+      ],
+      "next": null
+    },
+    {
+      "id": "sf-unemployment",
+      "group": "Jobs",
+      "name": "San Francisco County unemployment rate (EDD)",
+      "measures": "Unemployment in the city and county, not seasonally adjusted; shows local labor strain.",
+      "unit": "%",
+      "availability": "free, updated monthly",
+      "current": {
+        "value": "4.0%",
+        "date": "2026-10-16",
+        "source": {
+          "publisher": "California EDD",
+          "title": "Unemployment, September 2026",
+          "url": "https://edd.ca.gov/en/about_edd/news_releases_and_announcements/unemployment-september-2026/",
+          "date": "2026-10-16",
+          "kind": "primary",
+          "read": "full"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-09-18",
+          "value": "4.2%",
+          "note": "August 2026, preliminary",
+          "source": {
+            "publisher": "California EDD",
+            "title": "Unemployment, August 2026",
+            "url": "https://edd.ca.gov/en/about_edd/news_releases_and_announcements/unemployment-august-2026/",
+            "date": "2026-09-18",
+            "kind": "primary",
+            "read": "full"
+          }
+        },
+        {
+          "date": "2026-10-16",
+          "value": "4.0%",
+          "note": "September 2026",
+          "source": {
+            "publisher": "California EDD",
+            "title": "Unemployment, September 2026",
+            "url": "https://edd.ca.gov/en/about_edd/news_releases_and_announcements/unemployment-september-2026/",
+            "date": "2026-10-16",
+            "kind": "primary",
+            "read": "full"
+          }
+        }
+      ],
+      "next": {
+        "date": "2026-11-20",
+        "event": "EDD scheduled the October 2026 data for this date; the result was not read in this run",
+        "source": {
+          "publisher": "California EDD",
+          "title": "Unemployment, September 2026",
+          "url": "https://edd.ca.gov/en/about_edd/news_releases_and_announcements/unemployment-september-2026/",
+          "date": "2026-10-16",
+          "kind": "primary",
+          "read": "full"
+        }
+      }
+    },
+    {
+      "id": "bart-ridership",
+      "group": "Downtown recovery",
+      "name": "BART average weekday ridership",
+      "measures": "Weekday trips on BART; a proxy for commuting and downtown activity.",
+      "unit": "count",
+      "availability": "free, updated monthly",
+      "current": {
+        "value": "223,280 (up 14.3% year over year; preliminary)",
+        "date": "2026-10-01",
+        "source": {
+          "publisher": "BART",
+          "title": "September 2026 Monthly Ridership Snapshot",
+          "url": "https://www.bart.gov/sites/default/files/2026-10/202609%20Monthly%20Ridership%20Snapshot.pdf",
+          "date": "2026-10-01",
+          "kind": "primary",
+          "read": "full"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-09-16",
+          "value": "205,000",
+          "note": "Average weekday for April-June 2026 quarter",
+          "source": {
+            "publisher": "BART",
+            "title": "BART achieves record 95% on-time performance as rider satisfaction hits new high",
+            "url": "https://www.bart.gov/node/45676",
+            "date": "2026-09-16",
+            "kind": "primary",
+            "read": "full"
+          }
+        },
+        {
+          "date": "2026-10-01",
+          "value": "223,280",
+          "note": "September 2026; Sept. 15 was the peak day at 242,090 trips",
+          "source": {
+            "publisher": "BART",
+            "title": "September 2026 Monthly Ridership Snapshot",
+            "url": "https://www.bart.gov/sites/default/files/2026-10/202609%20Monthly%20Ridership%20Snapshot.pdf",
+            "date": "2026-10-01",
+            "kind": "primary",
+            "read": "full"
+          }
+        }
+      ],
+      "next": null
+    },
+    {
+      "id": "city-budget-gap",
+      "group": "City finances",
+      "name": "City budget deficit and structural outlook",
+      "measures": "Deficit closed in the adopted budget and the Controller's projected future gaps.",
+      "unit": "$",
+      "availability": "reported only",
+      "current": {
+        "value": "$643 million deficit closed for FY26-27; about $450 million projected for the next cycle; above $1 billion by FY2029-30",
+        "date": "2026-08-06",
+        "source": {
+          "publisher": "The San Francisco Standard",
+          "title": "San Francisco balanced its budget. Does the fiscal crisis remain?",
+          "url": "https://sfstandard.com/2026/08/06/san-francisco-balanced-its-budget-does-fiscal-crisis-remain/",
+          "date": "2026-08-06",
+          "kind": "reporting",
+          "read": "full"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-08-06",
+          "value": "$643 million",
+          "note": "Budget relies on about $696 million of one-time funding over two years",
+          "source": {
+            "publisher": "The San Francisco Standard",
+            "title": "San Francisco balanced its budget. Does the fiscal crisis remain?",
+            "url": "https://sfstandard.com/2026/08/06/san-francisco-balanced-its-budget-does-fiscal-crisis-remain/",
+            "date": "2026-08-06",
+            "kind": "reporting",
+            "read": "full"
+          }
+        }
+      ],
+      "next": null
+    },
+    {
+      "id": "sfpd-crime",
+      "group": "Public safety",
+      "name": "SFPD year-to-date crime (2026 vs 2025)",
+      "measures": "Homicides and property crime to date, compared with the same point last year.",
+      "unit": "count",
+      "availability": "free, updated daily",
+      "current": {
+        "value": "Homicides 21 (22 in 2025); property crime 15,662 (19,358 in 2025, down 19%)",
+        "date": "2026-10-14",
+        "source": {
+          "publisher": "San Francisco Police Commission (SFPD)",
+          "title": "Commission Crime Trends Notes 10.14.26",
+          "url": "https://media.api.sf.gov/documents/Commission_Crime_Trends_Notes_10.14.26.pdf",
+          "date": "2026-10-14",
+          "kind": "primary",
+          "read": "full"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-10-14",
+          "value": "Vehicle theft 1,939 vs 2,495 (down 22%)",
+          "note": "Through the week of Oct. 5-11",
+          "source": {
+            "publisher": "San Francisco Police Commission (SFPD)",
+            "title": "Commission Crime Trends Notes 10.14.26",
+            "url": "https://media.api.sf.gov/documents/Commission_Crime_Trends_Notes_10.14.26.pdf",
+            "date": "2026-10-14",
+            "kind": "primary",
+            "read": "full"
+          }
+        }
+      ],
+      "next": null
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-11-17",
+      "text": "OpenAI and Jony Ive's hardware venture were reported to be leasing 115,000 square feet at 475 Sansome Street. SFist cited the San Francisco Chronicle.",
+      "sources": [
+        {
+          "publisher": "SFist",
+          "title": "OpenAI and Jony Ive expand AI hardware venture with huge new FiDi office",
+          "url": "https://sfist.com/2026/11/17/openai-and-jony-ive-expand-ai-hardware-venture-with-huge-new-fidi-office",
+          "date": "2026-11-17",
+          "kind": "reporting",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-05",
+      "text": "The Controller's Q3 economic report says apartment asking rents fell 1.0% in October, the largest monthly drop since 2023. Downtown BART exits reached post-pandemic highs.",
+      "sources": [
+        {
+          "publisher": "San Francisco Controller",
+          "title": "Status of the San Francisco Economy 2026 Q3",
+          "url": "https://media.api.sf.gov/documents/Status_of_the_San_Francisco_Economy_2026Q3.pdf",
+          "date": "2026-11-05",
+          "kind": "primary",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-04",
+      "text": "Updated returns show Prop B (public bank) passing with 52.7%. Election-night reports had it trailing. Results are preliminary until certification on Dec. 3.",
+      "sources": [
+        {
+          "publisher": "The San Francisco Standard",
+          "title": "San Francisco election results, November 2026",
+          "url": "https://sfstandard.com/2026/11/03/san-francisco-election-results-november-2026/",
+          "date": "2026-11-04",
+          "kind": "reporting",
+          "read": "full"
+        },
+        {
+          "publisher": "The San Francisco Standard",
+          "title": "Daniel Lurie election victory",
+          "url": "https://sfstandard.com/2026/11/03/san-francisco-daniel-lurie-election-victory/",
+          "date": "2026-11-03",
+          "kind": "reporting",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-04",
+      "text": "Prop H (Muni parcel tax) passed with 74.4% and regional measure RTM with 63.2%. SFMTA says the money helps avoid service cuts.",
+      "sources": [
+        {
+          "publisher": "The San Francisco Standard",
+          "title": "San Francisco election results, November 2026",
+          "url": "https://sfstandard.com/2026/11/03/san-francisco-election-results-november-2026/",
+          "date": "2026-11-04",
+          "kind": "reporting",
+          "read": "full"
+        },
+        {
+          "publisher": "SFMTA",
+          "title": "The Bay Area Chooses Transit as Funding Measures Pass",
+          "url": "https://www.sfmta.com/index%2ephp/blog/bay-area-chooses-transit-funding-measures-pass",
+          "date": "2026-11-04",
+          "kind": "primary",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-04",
+      "text": "Charter measures D, E and F, backed by Mayor Lurie, passed. Prop I, which he opposed, failed with 48.4% yes.",
+      "sources": [
+        {
+          "publisher": "The San Francisco Standard",
+          "title": "San Francisco election results, November 2026",
+          "url": "https://sfstandard.com/2026/11/03/san-francisco-election-results-november-2026/",
+          "date": "2026-11-04",
+          "kind": "reporting",
+          "read": "full"
+        },
+        {
+          "publisher": "KQED",
+          "title": "Lurie-backed propositions appear headed to victory in San Francisco",
+          "url": "https://www.kqed.org/news/12107984/lurie-backed-propositions-appear-headed-to-victory-in-san-francisco",
+          "date": "2026-11-04",
+          "kind": "reporting",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-03",
+      "text": "Lurie-endorsed Theo Ellington won District 10. Progressive Gary McCoy won District 8 after Lurie's endorsed candidate withdrew.",
+      "sources": [
+        {
+          "publisher": "The San Francisco Standard",
+          "title": "Daniel Lurie election victory",
+          "url": "https://sfstandard.com/2026/11/03/san-francisco-daniel-lurie-election-victory/",
+          "date": "2026-11-03",
+          "kind": "reporting",
+          "read": "full"
+        },
+        {
+          "publisher": "The San Francisco Standard",
+          "title": "San Francisco election results, November 2026",
+          "url": "https://sfstandard.com/2026/11/03/san-francisco-election-results-november-2026/",
+          "date": "2026-11-04",
+          "kind": "reporting",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-27",
+      "text": "Zumper's October report put San Francisco's median one-bedroom rent at $4,430, up 26.2% from a year earlier.",
+      "sources": [
+        {
+          "publisher": "Zumper",
+          "title": "Zumper National Rent Report (October 2026)",
+          "url": "https://www.zumper.com/rent-research/national-rent-report",
+          "date": "2026-10-27",
+          "kind": "primary",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-16",
+      "text": "EDD reported San Francisco County unemployment at 4.0% for September, down from 4.2% in August.",
+      "sources": [
+        {
+          "publisher": "California EDD",
+          "title": "Unemployment, September 2026",
+          "url": "https://edd.ca.gov/en/about_edd/news_releases_and_announcements/unemployment-september-2026/",
+          "date": "2026-10-16",
+          "kind": "primary",
+          "read": "full"
+        },
+        {
+          "publisher": "California EDD",
+          "title": "Unemployment, August 2026",
+          "url": "https://edd.ca.gov/en/about_edd/news_releases_and_announcements/unemployment-august-2026/",
+          "date": "2026-09-18",
+          "kind": "primary",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-14",
+      "text": "SFPD year-to-date data show 21 homicides versus 22 a year earlier, and property crime down 19%.",
+      "sources": [
+        {
+          "publisher": "San Francisco Police Commission (SFPD)",
+          "title": "Commission Crime Trends Notes 10.14.26",
+          "url": "https://media.api.sf.gov/documents/Commission_Crime_Trends_Notes_10.14.26.pdf",
+          "date": "2026-10-14",
+          "kind": "primary",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-12",
+      "text": "CBRE reported Q3 vacancy of 24.2%, with 138,000 square feet of positive absorption. AI firms made up about 39% of demand.",
+      "sources": [
+        {
+          "publisher": "CBRE",
+          "title": "San Francisco Peninsula Office Figures Q3 2026",
+          "url": "https://www.cbre.com/insights/figures/san-francisco-peninsula-office-figures-q3-2026",
+          "date": "2026-10-12",
+          "kind": "primary",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-06",
+      "text": "Bisnow reported 12.1 million square feet leased through Q3, up 49% from a year earlier, citing Avison Young. Some experts call headline vacancy misleading.",
+      "sources": [
+        {
+          "publisher": "Bisnow",
+          "title": "AI surge driving SF office market leasing to strongest totals in decades",
+          "url": "https://bisnow.com/news/san-francisco/office/ai-surge-driving-sf-office-market-leasing-to-strong-totals-in-decades",
+          "date": "2026-10-06",
+          "kind": "reporting",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-16",
+      "text": "BART reported 95% on-time performance for April-June, and a post-pandemic peak day of 242,090 trips on Sept. 15.",
+      "sources": [
+        {
+          "publisher": "BART",
+          "title": "BART achieves record 95% on-time performance as rider satisfaction hits new high",
+          "url": "https://www.bart.gov/node/45676",
+          "date": "2026-09-16",
+          "kind": "primary",
+          "read": "full"
+        }
+      ]
+    }
+  ],
+  "watch": [
+    {
+      "date": "2026-12-03",
+      "event": "San Francisco Department of Elections certifies the Nov. 3 results, including Prop B.",
+      "source": {
+        "publisher": "The San Francisco Standard",
+        "title": "San Francisco election results, November 2026",
+        "url": "https://sfstandard.com/2026/11/03/san-francisco-election-results-november-2026/",
+        "date": "2026-11-04",
+        "kind": "reporting",
+        "read": "full"
+      }
+    },
+    {
+      "date": "2026-11-20",
+      "event": "EDD October jobs data was scheduled for this date; check the San Francisco County figure.",
+      "source": {
+        "publisher": "California EDD",
+        "title": "Unemployment, September 2026",
+        "url": "https://edd.ca.gov/en/about_edd/news_releases_and_announcements/unemployment-september-2026/",
+        "date": "2026-10-16",
+        "kind": "primary",
+        "read": "full"
+      }
+    }
+  ],
+  "gaps": [
+    "Search budget ran out; no source read for venture funding concentration in SF, robotaxi traffic effects, or the Board of Supervisors' current make-up.",
+    "EDD's October 2026 data (scheduled Nov. 20) and BART's October snapshot were not read.",
+    "Only the Waymo headline about a California safety order suspending freeway rides was seen; the article body gave no details, so it is not used.",
+    "Zumper's San Francisco page showed $4,295 for November 2026 under a differing label; not used because the measure is unclear.",
+    "The SF Chronicle layoff tracker blocked automated reading; the 14,000 Bay Area cuts figure is unconfirmed.",
+    "Only one dated quarterly vacancy value (Q3) was read; Q2 and earlier values come only as changes. CBRE reports a Peninsula-wide page; the San Francisco figure is as quoted.",
+    "Next-release dates after Nov. 29 for EDD, BART and CBRE were not found.",
+    "Anthropic's February 484,000 sq ft lease was a search result only and is not used."
+  ]
+}

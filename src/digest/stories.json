@@ -48,14 +48,16 @@
     "dek": "Nvidia's board investigated CEO Jensen Huang, he left the company, and items follow stock moves, interim CEO Colette Kress's guidance, an SEC probe and an S&P CreditWatch.",
     "conflicts": [
       "Huang's status: 'won't be reinstated' versus a mention of 'resignation and reinstatement'."
-    ]
+    ],
+    "dive": "nvidia-after-huang"
   },
   "china-chip-controls": {
     "title": "US chip limits on China",
     "dek": "Items track efforts to tighten China's access to US AI chips, including Nvidia's guidance to customers, a Commerce rule on remote chip access, new licences and a California probe.",
     "conflicts": [
       "Reach of the controls: extend to seven more countries versus new licences naming five (Singapore, Malaysia, Thailand, Indonesia, Brazil)."
-    ]
+    ],
+    "dive": "us-chip-limits-china"
   },
   "data-center-backlash": {
     "title": "Data-center backlash at the polls",
@@ -79,14 +81,16 @@
   },
   "white-house-ai": {
     "title": "White House AI policy",
-    "dek": "Items follow the AI task force led by Jay Clayton, its recommendations, a voluntary testing framework and Trump's opposition to global AI regulation at APEC."
+    "dek": "Items follow the AI task force led by Jay Clayton, its recommendations, a voluntary testing framework and Trump's opposition to global AI regulation at APEC.",
+    "dive": "federal-vs-state-ai-rules"
   },
   "ai-bubble-selloff": {
     "title": "AI bubble worries in markets",
     "dek": "Items track doubts about AI spending, tech selloffs, a Nasdaq decline and the S&P 500 entering correction, with analysts split on whether it is a bubble bursting or a valuation reset.",
     "conflicts": [
       "Market figures: an item notes figures differ across sources for the S&P 500 correction."
-    ]
+    ],
+    "dive": "ai-boom-bubble-debate"
   },
   "neocloud-strain": {
     "title": "Neocloud financing strain",

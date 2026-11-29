@@ -1,0 +1,906 @@
+{
+  "key": "markets-economy",
+  "title": "Markets and the economy",
+  "dek": "Tracks Fed policy, inflation and jobs data, Treasury yields, stock indexes and whether AI-heavy stocks are holding up against the market.",
+  "as_of": "2026-11-29",
+  "summary": [
+    {
+      "text": "The Fed's target range is 3-3/4 to 4 percent after a September rise and an October hold with two dissents for a hike.",
+      "sources": [
+        {
+          "publisher": "Federal Reserve",
+          "title": "FOMC statement, September 16, 2026",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+          "date": "2026-09-16",
+          "kind": "primary",
+          "read": "full"
+        },
+        {
+          "publisher": "Federal Reserve",
+          "title": "FOMC statement, October 28, 2026",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+          "date": "2026-10-28",
+          "kind": "primary",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "text": "Saxo says a December 8-9 hike is all but priced in, after October CPI rose 0.4% on the month.",
+      "sources": [
+        {
+          "publisher": "Saxo Bank",
+          "title": "Market Quick Take, 27 November 2026",
+          "url": "https://www.home.saxo/en-ch/content/articles/macro/market-quick-take---brent-tops-usd-97-and-asian-stocks-extend-rebound---27-november-2026-27112026",
+          "date": "2026-11-27",
+          "kind": "reporting",
+          "read": "full"
+        },
+        {
+          "publisher": "Bureau of Labor Statistics",
+          "title": "Consumer Price Index news release, October 2026",
+          "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+          "date": "2026-11-10",
+          "kind": "primary",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "text": "The 10-year Treasury yield was 4.94% on Nov 27, below the 5.31% October peak but above September's early levels near 4.8%.",
+      "sources": [
+        {
+          "publisher": "U.S. Treasury",
+          "title": "Daily Treasury Par Yield Curve Rates, November 2026",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView",
+          "date": null,
+          "kind": "primary",
+          "read": "full"
+        },
+        {
+          "publisher": "U.S. Treasury",
+          "title": "Daily Treasury Par Yield Curve Rates, October 2026",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView",
+          "date": null,
+          "kind": "primary",
+          "read": "full"
+        },
+        {
+          "publisher": "U.S. Treasury",
+          "title": "Daily Treasury Par Yield Curve Rates, September 2026",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView",
+          "date": null,
+          "kind": "primary",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "text": "The AI trade bounced on Nov 27 but sentiment is described as fragile; chip stocks were far below their June peak as of Oct 22.",
+      "sources": [
+        {
+          "publisher": "Saxo Bank",
+          "title": "Market Quick Take, 27 November 2026",
+          "url": "https://www.home.saxo/en-ch/content/articles/macro/market-quick-take---brent-tops-usd-97-and-asian-stocks-extend-rebound---27-november-2026-27112026",
+          "date": "2026-11-27",
+          "kind": "reporting",
+          "read": "full"
+        },
+        {
+          "publisher": "Star Advertiser",
+          "title": "Nasdaq plunges 2.6% as AI spending fears spark tech selloff",
+          "url": "https://www.staradvertiser.com/2026/10/22/breaking-news/nasdaq-plunges-2-6-as-ai-spending-fears-spark-tech-selloff/",
+          "date": "2026-10-22",
+          "kind": "reporting",
+          "read": "full"
+        }
+      ]
+    }
+  ],
+  "indicators": [
+    {
+      "id": "fed-funds-target",
+      "group": "Federal Reserve",
+      "name": "Federal funds target range",
+      "measures": "The Fed's policy rate range; it sets short-term borrowing costs across the economy.",
+      "unit": "%",
+      "availability": "free, updated daily",
+      "current": {
+        "value": "3-3/4 to 4 percent",
+        "date": "2026-10-28",
+        "source": {
+          "publisher": "Federal Reserve",
+          "title": "FOMC statement, October 28, 2026",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+          "date": "2026-10-28",
+          "kind": "primary",
+          "read": "full"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-09-16",
+          "value": "3-3/4 to 4 percent",
+          "source": {
+            "publisher": "Federal Reserve",
+            "title": "FOMC statement, September 16, 2026",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+            "date": "2026-09-16",
+            "kind": "primary",
+            "read": "full"
+          },
+          "note": "Raised by 1/4 percentage point; vote 12-0"
+        },
+        {
+          "date": "2026-10-28",
+          "value": "3-3/4 to 4 percent",
+          "source": {
+            "publisher": "Federal Reserve",
+            "title": "FOMC statement, October 28, 2026",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+            "date": "2026-10-28",
+            "kind": "primary",
+            "read": "full"
+          },
+          "note": "Unchanged; vote 10-2, Cook and Hammack dissented in favor of a 1/4 point rise"
+        }
+      ],
+      "next": {
+        "date": "2026-12-09",
+        "event": "FOMC meeting, December 8-9 (with Summary of Economic Projections)",
+        "source": {
+          "publisher": "Federal Reserve",
+          "title": "FOMC meeting calendar, 2026",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+          "date": null,
+          "kind": "primary",
+          "read": "full"
+        }
+      }
+    },
+    {
+      "id": "cpi-monthly",
+      "group": "Inflation and jobs",
+      "name": "Consumer price index, monthly change",
+      "measures": "Month-on-month change in consumer prices, seasonally adjusted; the main inflation gauge the Fed watches.",
+      "unit": "%",
+      "availability": "free, updated monthly",
+      "current": {
+        "value": "+0.4% (all items, seasonally adjusted, October)",
+        "date": "2026-11-10",
+        "source": {
+          "publisher": "Bureau of Labor Statistics",
+          "title": "Consumer Price Index news release, October 2026",
+          "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+          "date": "2026-11-10",
+          "kind": "primary",
+          "read": "full"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-10-31",
+          "value": "+0.4% all items; core +0.3% vs 0.2% expected",
+          "source": {
+            "publisher": "TheStreet",
+            "title": "Stock market today, Nov. 10, 2026",
+            "url": "https://thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-nov-10-2026",
+            "date": "2026-11-10",
+            "kind": "reporting",
+            "read": "full"
+          },
+          "note": "reported by TheStreet; core figure not checked against BLS table"
+        }
+      ],
+      "next": {
+        "date": "2026-12-10",
+        "event": "BLS CPI release for November 2026",
+        "source": {
+          "publisher": "Bureau of Labor Statistics",
+          "title": "Consumer Price Index news release, October 2026",
+          "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+          "date": "2026-11-10",
+          "kind": "primary",
+          "read": "full"
+        }
+      }
+    },
+    {
+      "id": "inflation-yoy",
+      "group": "Inflation and jobs",
+      "name": "Consumer inflation, year over year",
+      "measures": "Annual rate of consumer price change; the Fed's target is 2 percent.",
+      "unit": "%",
+      "availability": "reported only",
+      "current": null,
+      "history": [
+        {
+          "date": "2026-09-30",
+          "value": "3.7% for September",
+          "source": {
+            "publisher": "ABC News",
+            "title": "Fed Chair Kevin Warsh warns of AI shock to the economy",
+            "url": "https://abcnews.com/Business/fed-chair-kevin-warsh-warns-ai-shock-economy/story?id=137315708",
+            "date": "2026-10-16",
+            "kind": "reporting",
+            "read": "full"
+          },
+          "note": "As reported by ABC News; the article does not name the measure. BLS did not publish a 12-month all-items figure for October because October 2025 data were not collected"
+        }
+      ],
+      "next": {
+        "date": "2026-12-10",
+        "event": "BLS CPI release for November 2026",
+        "source": {
+          "publisher": "Bureau of Labor Statistics",
+          "title": "Consumer Price Index news release, October 2026",
+          "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+          "date": "2026-11-10",
+          "kind": "primary",
+          "read": "full"
+        }
+      }
+    },
+    {
+      "id": "unemployment-rate",
+      "group": "Inflation and jobs",
+      "name": "Unemployment rate",
+      "measures": "Share of the labor force without a job; one half of the Fed's dual mandate.",
+      "unit": "%",
+      "availability": "free, updated monthly",
+      "current": {
+        "value": "4.1 percent (October)",
+        "date": "2026-11-06",
+        "source": {
+          "publisher": "Bureau of Labor Statistics",
+          "title": "Employment Situation news release, October 2026",
+          "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+          "date": "2026-11-06",
+          "kind": "primary",
+          "read": "full"
+        }
+      },
+      "history": [],
+      "next": {
+        "date": "2026-12-04",
+        "event": "BLS Employment Situation for November 2026",
+        "source": {
+          "publisher": "Bureau of Labor Statistics",
+          "title": "Employment Situation release schedule",
+          "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+          "date": null,
+          "kind": "primary",
+          "read": "full"
+        }
+      }
+    },
+    {
+      "id": "payrolls",
+      "group": "Inflation and jobs",
+      "name": "Nonfarm payroll change",
+      "measures": "Monthly change in jobs; shows how fast hiring is slowing or recovering.",
+      "unit": "count",
+      "availability": "free, updated monthly",
+      "current": {
+        "value": "+165,000 (October)",
+        "date": "2026-11-06",
+        "source": {
+          "publisher": "Bureau of Labor Statistics",
+          "title": "Employment Situation news release, October 2026",
+          "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+          "date": "2026-11-06",
+          "kind": "primary",
+          "read": "full"
+        }
+      },
+      "history": [],
+      "next": {
+        "date": "2026-12-04",
+        "event": "BLS Employment Situation for November 2026",
+        "source": {
+          "publisher": "Bureau of Labor Statistics",
+          "title": "Employment Situation release schedule",
+          "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+          "date": null,
+          "kind": "primary",
+          "read": "full"
+        }
+      }
+    },
+    {
+      "id": "ust-10y",
+      "group": "Treasury yields",
+      "name": "10-year Treasury yield (par)",
+      "measures": "Benchmark long-term borrowing cost; higher yields pressure stock valuations and mortgages.",
+      "unit": "%",
+      "availability": "free, updated daily",
+      "current": {
+        "value": "4.94",
+        "date": "2026-11-27",
+        "source": {
+          "publisher": "U.S. Treasury",
+          "title": "Daily Treasury Par Yield Curve Rates, November 2026",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView",
+          "date": null,
+          "kind": "primary",
+          "read": "full"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-09-30",
+          "value": "5.29",
+          "source": {
+            "publisher": "U.S. Treasury",
+            "title": "Daily Treasury Par Yield Curve Rates, September 2026",
+            "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView",
+            "date": null,
+            "kind": "primary",
+            "read": "full"
+          }
+        },
+        {
+          "date": "2026-10-05",
+          "value": "5.31",
+          "source": {
+            "publisher": "U.S. Treasury",
+            "title": "Daily Treasury Par Yield Curve Rates, October 2026",
+            "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView",
+            "date": null,
+            "kind": "primary",
+            "read": "full"
+          },
+          "note": "Highest daily value in the September-November tables"
+        },
+        {
+          "date": "2026-10-22",
+          "value": "4.96",
+          "source": {
+            "publisher": "U.S. Treasury",
+            "title": "Daily Treasury Par Yield Curve Rates, October 2026",
+            "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView",
+            "date": null,
+            "kind": "primary",
+            "read": "full"
+          },
+          "note": "Down from 5.13 the day before"
+        },
+        {
+          "date": "2026-10-30",
+          "value": "4.94",
+          "source": {
+            "publisher": "U.S. Treasury",
+            "title": "Daily Treasury Par Yield Curve Rates, October 2026",
+            "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView",
+            "date": null,
+            "kind": "primary",
+            "read": "full"
+          }
+        },
+        {
+          "date": "2026-11-10",
+          "value": "4.98",
+          "source": {
+            "publisher": "U.S. Treasury",
+            "title": "Daily Treasury Par Yield Curve Rates, November 2026",
+            "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView",
+            "date": null,
+            "kind": "primary",
+            "read": "full"
+          }
+        },
+        {
+          "date": "2026-11-13",
+          "value": "5.15",
+          "source": {
+            "publisher": "U.S. Treasury",
+            "title": "Daily Treasury Par Yield Curve Rates, November 2026",
+            "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView",
+            "date": null,
+            "kind": "primary",
+            "read": "full"
+          },
+          "note": "Highest value in the November table"
+        },
+        {
+          "date": "2026-11-25",
+          "value": "4.85",
+          "source": {
+            "publisher": "U.S. Treasury",
+            "title": "Daily Treasury Par Yield Curve Rates, November 2026",
+            "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView",
+            "date": null,
+            "kind": "primary",
+            "read": "full"
+          }
+        },
+        {
+          "date": "2026-11-27",
+          "value": "4.94",
+          "source": {
+            "publisher": "U.S. Treasury",
+            "title": "Daily Treasury Par Yield Curve Rates, November 2026",
+            "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView",
+            "date": null,
+            "kind": "primary",
+            "read": "full"
+          }
+        }
+      ],
+      "next": null
+    },
+    {
+      "id": "ust-2y",
+      "group": "Treasury yields",
+      "name": "2-year Treasury yield (par)",
+      "measures": "Reflects expected Fed policy over the next two years.",
+      "unit": "%",
+      "availability": "free, updated daily",
+      "current": {
+        "value": "4.69",
+        "date": "2026-11-27",
+        "source": {
+          "publisher": "U.S. Treasury",
+          "title": "Daily Treasury Par Yield Curve Rates, November 2026",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView",
+          "date": null,
+          "kind": "primary",
+          "read": "full"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-09-30",
+          "value": "4.88",
+          "source": {
+            "publisher": "U.S. Treasury",
+            "title": "Daily Treasury Par Yield Curve Rates, September 2026",
+            "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView",
+            "date": null,
+            "kind": "primary",
+            "read": "full"
+          }
+        },
+        {
+          "date": "2026-10-05",
+          "value": "4.84",
+          "source": {
+            "publisher": "U.S. Treasury",
+            "title": "Daily Treasury Par Yield Curve Rates, October 2026",
+            "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView",
+            "date": null,
+            "kind": "primary",
+            "read": "full"
+          }
+        },
+        {
+          "date": "2026-10-30",
+          "value": "4.56",
+          "source": {
+            "publisher": "U.S. Treasury",
+            "title": "Daily Treasury Par Yield Curve Rates, October 2026",
+            "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView",
+            "date": null,
+            "kind": "primary",
+            "read": "full"
+          }
+        },
+        {
+          "date": "2026-11-05",
+          "value": "4.46",
+          "source": {
+            "publisher": "U.S. Treasury",
+            "title": "Daily Treasury Par Yield Curve Rates, November 2026",
+            "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView",
+            "date": null,
+            "kind": "primary",
+            "read": "full"
+          },
+          "note": "Lowest value in the November table"
+        },
+        {
+          "date": "2026-11-13",
+          "value": "4.88",
+          "source": {
+            "publisher": "U.S. Treasury",
+            "title": "Daily Treasury Par Yield Curve Rates, November 2026",
+            "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView",
+            "date": null,
+            "kind": "primary",
+            "read": "full"
+          }
+        },
+        {
+          "date": "2026-11-27",
+          "value": "4.69",
+          "source": {
+            "publisher": "U.S. Treasury",
+            "title": "Daily Treasury Par Yield Curve Rates, November 2026",
+            "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView",
+            "date": null,
+            "kind": "primary",
+            "read": "full"
+          }
+        }
+      ],
+      "next": null
+    },
+    {
+      "id": "sp500",
+      "group": "Stock indexes",
+      "name": "S&P 500 close",
+      "measures": "Broad U.S. large-company index; a read on the whole market, which is heavily weighted to AI-linked firms.",
+      "unit": "text",
+      "availability": "reported only",
+      "current": {
+        "value": "7,520.93 (-0.38%)",
+        "date": "2026-11-10",
+        "source": {
+          "publisher": "TheStreet",
+          "title": "Stock market today, Nov. 10, 2026",
+          "url": "https://thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-nov-10-2026",
+          "date": "2026-11-10",
+          "kind": "reporting",
+          "read": "full"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-10-22",
+          "value": "7,663.43 (-1.21%)",
+          "source": {
+            "publisher": "Star Advertiser",
+            "title": "Nasdaq plunges 2.6% as AI spending fears spark tech selloff",
+            "url": "https://www.staradvertiser.com/2026/10/22/breaking-news/nasdaq-plunges-2-6-as-ai-spending-fears-spark-tech-selloff/",
+            "date": "2026-10-22",
+            "kind": "reporting",
+            "read": "full"
+          }
+        },
+        {
+          "date": "2026-10-30",
+          "value": "-1.8% on the day",
+          "source": {
+            "publisher": "Saxo Bank",
+            "title": "Market Quick Take, 2 November 2026",
+            "url": "https://www.home.saxo/content/articles/macro/market-quick-take---markets-find-calm-after-friday-turmoil----2-november-2026-02112026",
+            "date": "2026-11-02",
+            "kind": "reporting",
+            "read": "full"
+          },
+          "note": "Closing level not given"
+        },
+        {
+          "date": "2026-11-10",
+          "value": "7,520.93 (-0.38%)",
+          "source": {
+            "publisher": "TheStreet",
+            "title": "Stock market today, Nov. 10, 2026",
+            "url": "https://thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-nov-10-2026",
+            "date": "2026-11-10",
+            "kind": "reporting",
+            "read": "full"
+          }
+        }
+      ],
+      "next": null
+    },
+    {
+      "id": "nasdaq",
+      "group": "Stock indexes",
+      "name": "Nasdaq Composite close",
+      "measures": "Tech-heavy index; the clearest public read on whether the AI trade is holding.",
+      "unit": "text",
+      "availability": "reported only",
+      "current": {
+        "value": "25,065.88 (-0.74%)",
+        "date": "2026-11-10",
+        "source": {
+          "publisher": "TheStreet",
+          "title": "Stock market today, Nov. 10, 2026",
+          "url": "https://thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-nov-10-2026",
+          "date": "2026-11-10",
+          "kind": "reporting",
+          "read": "full"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-10-22",
+          "value": "26,008.86 (-2.60%)",
+          "source": {
+            "publisher": "Star Advertiser",
+            "title": "Nasdaq plunges 2.6% as AI spending fears spark tech selloff",
+            "url": "https://www.staradvertiser.com/2026/10/22/breaking-news/nasdaq-plunges-2-6-as-ai-spending-fears-spark-tech-selloff/",
+            "date": "2026-10-22",
+            "kind": "reporting",
+            "read": "full"
+          },
+          "note": "Worst day since early June, per the source"
+        },
+        {
+          "date": "2026-11-10",
+          "value": "25,065.88 (-0.74%)",
+          "source": {
+            "publisher": "TheStreet",
+            "title": "Stock market today, Nov. 10, 2026",
+            "url": "https://thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-nov-10-2026",
+            "date": "2026-11-10",
+            "kind": "reporting",
+            "read": "full"
+          }
+        }
+      ],
+      "next": null
+    },
+    {
+      "id": "sox",
+      "group": "AI trade gauge",
+      "name": "Philadelphia Semiconductor Index (SOX)",
+      "measures": "Chipmaker index; a proxy for AI-hardware sentiment against the wider market.",
+      "unit": "text",
+      "availability": "reported only",
+      "current": {
+        "value": "More than 26% below its June 22 record close; up 51.5% year to date (after a 6.7% one-day drop)",
+        "date": "2026-10-22",
+        "source": {
+          "publisher": "Star Advertiser",
+          "title": "Nasdaq plunges 2.6% as AI spending fears spark tech selloff",
+          "url": "https://www.staradvertiser.com/2026/10/22/breaking-news/nasdaq-plunges-2-6-as-ai-spending-fears-spark-tech-selloff/",
+          "date": "2026-10-22",
+          "kind": "reporting",
+          "read": "full"
+        }
+      },
+      "history": [],
+      "next": null
+    },
+    {
+      "id": "vix",
+      "group": "AI trade gauge",
+      "name": "VIX volatility index",
+      "measures": "Market-implied stock volatility; a quick read on stress.",
+      "unit": "text",
+      "availability": "reported only",
+      "current": {
+        "value": "19.42",
+        "date": "2026-10-30",
+        "source": {
+          "publisher": "Saxo Bank",
+          "title": "Market Quick Take, 2 November 2026",
+          "url": "https://www.home.saxo/content/articles/macro/market-quick-take---markets-find-calm-after-friday-turmoil----2-november-2026-02112026",
+          "date": "2026-11-02",
+          "kind": "reporting",
+          "read": "full"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-10-30",
+          "value": "19.42",
+          "source": {
+            "publisher": "Saxo Bank",
+            "title": "Market Quick Take, 2 November 2026",
+            "url": "https://www.home.saxo/content/articles/macro/market-quick-take---markets-find-calm-after-friday-turmoil----2-november-2026-02112026",
+            "date": "2026-11-02",
+            "kind": "reporting",
+            "read": "full"
+          },
+          "note": "Up almost 13% that day, per Saxo"
+        }
+      ],
+      "next": null
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-11-27",
+      "text": "Saxo said a December Fed hike is 'all but priced in' and that the AI trade rebounded. The 2-year yield was about 4.69% and the 10-year about 4.92% at publication.",
+      "sources": [
+        {
+          "publisher": "Saxo Bank",
+          "title": "Market Quick Take, 27 November 2026",
+          "url": "https://www.home.saxo/en-ch/content/articles/macro/market-quick-take---brent-tops-usd-97-and-asian-stocks-extend-rebound---27-november-2026-27112026",
+          "date": "2026-11-27",
+          "kind": "reporting",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "text": "The 10-year Treasury par yield reached 5.15%, the highest in the November table. It fell to 4.92% by Nov 20 and 4.85% by Nov 25.",
+      "sources": [
+        {
+          "publisher": "U.S. Treasury",
+          "title": "Daily Treasury Par Yield Curve Rates, November 2026",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView",
+          "date": null,
+          "kind": "primary",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "text": "October consumer prices rose 0.4% seasonally adjusted. BLS could not publish a 12-month all-items change because October 2025 data were not collected.",
+      "sources": [
+        {
+          "publisher": "Bureau of Labor Statistics",
+          "title": "Consumer Price Index news release, October 2026",
+          "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+          "date": "2026-11-10",
+          "kind": "primary",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "text": "Per TheStreet, core CPI rose 0.3% against 0.2% expected. Governor Waller said before the release he would back a quarter-point hike in December.",
+      "sources": [
+        {
+          "publisher": "TheStreet",
+          "title": "Stock market today, Nov. 10, 2026",
+          "url": "https://thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-nov-10-2026",
+          "date": "2026-11-10",
+          "kind": "reporting",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "text": "Payrolls rose 165,000 in October and unemployment was 4.1%, BLS reported.",
+      "sources": [
+        {
+          "publisher": "Bureau of Labor Statistics",
+          "title": "Employment Situation news release, October 2026",
+          "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+          "date": "2026-11-06",
+          "kind": "primary",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-30",
+      "text": "Per Saxo, the Nasdaq 100 fell 3.5% and the S&P 500 1.8%, on AI spending and valuation worries. Intel fell 28.6%.",
+      "sources": [
+        {
+          "publisher": "Saxo Bank",
+          "title": "Market Quick Take, 2 November 2026",
+          "url": "https://www.home.saxo/content/articles/macro/market-quick-take---markets-find-calm-after-friday-turmoil----2-november-2026-02112026",
+          "date": "2026-11-02",
+          "kind": "reporting",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-28",
+      "text": "The Fed held its target range at 3-3/4 to 4 percent. Cook and Hammack dissented, preferring a quarter-point rise.",
+      "sources": [
+        {
+          "publisher": "Federal Reserve",
+          "title": "FOMC statement, October 28, 2026",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+          "date": "2026-10-28",
+          "kind": "primary",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-22",
+      "text": "The Nasdaq fell 2.6% and the S&P 500 1.21%. The semiconductor index fell 6.7%, with AI spending worries cited. The 10-year yield fell from 5.13% to 4.96%.",
+      "sources": [
+        {
+          "publisher": "Star Advertiser",
+          "title": "Nasdaq plunges 2.6% as AI spending fears spark tech selloff",
+          "url": "https://www.staradvertiser.com/2026/10/22/breaking-news/nasdaq-plunges-2-6-as-ai-spending-fears-spark-tech-selloff/",
+          "date": "2026-10-22",
+          "kind": "reporting",
+          "read": "full"
+        },
+        {
+          "publisher": "U.S. Treasury",
+          "title": "Daily Treasury Par Yield Curve Rates, October 2026",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView",
+          "date": null,
+          "kind": "primary",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-16",
+      "text": "Fed Chair Warsh, in Bangkok, called a surge in AI spending a possible shock to the economy. He pledged to keep inflation under control.",
+      "sources": [
+        {
+          "publisher": "ABC News",
+          "title": "Fed Chair Kevin Warsh warns of AI shock to the economy",
+          "url": "https://abcnews.com/Business/fed-chair-kevin-warsh-warns-ai-shock-economy/story?id=137315708",
+          "date": "2026-10-16",
+          "kind": "reporting",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-05",
+      "text": "The 10-year Treasury par yield was 5.31%, the highest daily value in the September-November tables.",
+      "sources": [
+        {
+          "publisher": "U.S. Treasury",
+          "title": "Daily Treasury Par Yield Curve Rates, October 2026",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView",
+          "date": null,
+          "kind": "primary",
+          "read": "full"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-16",
+      "text": "The Fed raised its target range by a quarter point to 3-3/4 to 4 percent, 12-0.",
+      "sources": [
+        {
+          "publisher": "Federal Reserve",
+          "title": "FOMC statement, September 16, 2026",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+          "date": "2026-09-16",
+          "kind": "primary",
+          "read": "full"
+        }
+      ]
+    }
+  ],
+  "watch": [
+    {
+      "date": "2026-12-04",
+      "event": "BLS Employment Situation for November 2026",
+      "source": {
+        "publisher": "Bureau of Labor Statistics",
+        "title": "Employment Situation release schedule",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "date": null,
+        "kind": "primary",
+        "read": "full"
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "event": "FOMC decision (meeting Dec 8-9), with new projections",
+      "source": {
+        "publisher": "Federal Reserve",
+        "title": "FOMC meeting calendar, 2026",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "date": null,
+        "kind": "primary",
+        "read": "full"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "event": "BLS CPI for November 2026",
+      "source": {
+        "publisher": "Bureau of Labor Statistics",
+        "title": "Consumer Price Index news release, October 2026",
+        "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+        "date": "2026-11-10",
+        "kind": "primary",
+        "read": "full"
+      }
+    }
+  ],
+  "gaps": [
+    "No S&P 500 or Nasdaq record-high level or distance from record was found in sources opened; searches ran out of budget.",
+    "Stock index closes come from news outlets, not an exchange or index provider; the Nov 27 figures come from a single small outlet and need checking.",
+    "Year-over-year CPI for October is not published by BLS; only a September 3.7% figure from ABC News, with the measure unnamed.",
+    "CNBC, NBC News, CNN and Axios pages (Nov 21-26 correction reports, Warsh Nov 16 remarks, Oct 30 monthly Nasdaq loss) could not be opened, so the correction claims are unconfirmed.",
+    "No current semiconductor index close or share-of-S&P-in-tech figure found; SOX is only as of Oct 22.",
+    "September payroll and unemployment figures were not found on an opened BLS page.",
+    "Treasury and Saxo 10-year yields differ slightly (4.94% vs about 4.92% on Nov 27); Treasury par values are used as the record."
+  ]
+}

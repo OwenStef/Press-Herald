@@ -1,0 +1,150 @@
+{
+  "background": [
+    "On Sept 16, the Federal Open Market Committee raised the target range for the federal funds rate by 1/4 percentage point to 3-3/4 to 4 percent, in a 12-0 vote [1]. ABC News called it the first increase since 2023 and reported that consumer prices rose 3.7% in September, linking the rise partly to the oil supply shock from the Iran war [8].",
+    "The 10-year Treasury par yield reached 5.31% on Oct 5, its highest daily value in October, and the 30-year yield was 5.66% that day [6]. The September jobs report, released Oct 2, showed payrolls up 29,000 and unemployment at 4.2%, with July and August revised down by 60,000 combined [3].",
+    "At its Oct 28 meeting the FOMC held the range at 3-3/4 to 4 percent in a 10-2 vote [2]. Lisa Cook and Beth Hammack dissented, preferring a quarter-point increase [2]. The statement said \"Inflation remains elevated\" [2]. On Oct 16 at an IMF conference in Bangkok, Warsh said \"you've got to recognize this as a shock\" about AI spending and that the path to AI-driven gains is likely to be \"a very bumpy one\" [8]."
+  ],
+  "where_it_stands": "As of Nov 27, the 10-year Treasury par yield was 4.94% and the 30-year 5.33% [7]. October CPI, released Nov 10, rose 0.4% seasonally adjusted, with core up 0.3%, after a 0.6% rise in September and 0.4% in August [5]. October payrolls rose 165,000 and unemployment was 4.1% [4]. Governor Christopher Waller said on Nov 10, at an event in London, that he would back a half-point December hike if core CPI rose 0.3% or more, and otherwise lean toward a quarter-point rise [9]. The FOMC meets Dec 8-9 [10].",
+  "key_dates": [
+    {
+      "date": "2026-09-16",
+      "event": "FOMC raises federal funds target range to 3-3/4 to 4 percent, 12-0.",
+      "src": 1
+    },
+    {
+      "date": "2026-10-02",
+      "event": "BLS reports September payrolls up 29,000, unemployment 4.2%.",
+      "src": 3
+    },
+    {
+      "date": "2026-10-05",
+      "event": "10-year Treasury par yield reaches 5.31%, the October high.",
+      "src": 6
+    },
+    {
+      "date": "2026-10-16",
+      "event": "Warsh calls AI spending a shock to the economy, in Bangkok.",
+      "src": 8
+    },
+    {
+      "date": "2026-10-28",
+      "event": "FOMC holds range 10-2; Cook and Hammack dissent in favour of a hike.",
+      "src": 2
+    },
+    {
+      "date": "2026-11-06",
+      "event": "BLS reports October payrolls up 165,000, unemployment 4.1%.",
+      "src": 4
+    },
+    {
+      "date": "2026-11-10",
+      "event": "BLS reports October CPI up 0.4%; Waller discusses December hike.",
+      "src": 5
+    },
+    {
+      "date": "2026-12-08",
+      "event": "FOMC meeting scheduled for Dec 8-9.",
+      "src": 10
+    }
+  ],
+  "open_questions": [
+    "Will the FOMC raise rates on Dec 9, and by how much?",
+    "Will the next jobs and CPI reports show whether October's pace of price increases continues?",
+    "How will the Fed weigh the AI spending shock Warsh described?"
+  ],
+  "conflicts": [],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Federal Reserve press release, September 16, 2026",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "date": "2026-09-16",
+      "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+      "kind": "primary",
+      "read": "full"
+    },
+    {
+      "n": 2,
+      "title": "Federal Reserve press release, October 28, 2026",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "date": "2026-10-28",
+      "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+      "kind": "primary",
+      "read": "full"
+    },
+    {
+      "n": 3,
+      "title": "The Employment Situation: September 2026",
+      "publisher": "US Bureau of Labor Statistics",
+      "date": "2026-10-02",
+      "url": "https://www.bls.gov/news.release/archives/empsit_10022026.htm",
+      "kind": "primary",
+      "read": "full"
+    },
+    {
+      "n": 4,
+      "title": "The Employment Situation: October 2026",
+      "publisher": "US Bureau of Labor Statistics (via Department of Labor)",
+      "date": "2026-11-06",
+      "url": "https://www.dol.gov/newsroom/economicdata/empsit_11062026.pdf",
+      "kind": "primary",
+      "read": "full"
+    },
+    {
+      "n": 5,
+      "title": "Consumer Price Index: October 2026",
+      "publisher": "US Bureau of Labor Statistics",
+      "date": "2026-11-10",
+      "url": "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
+      "kind": "primary",
+      "read": "full"
+    },
+    {
+      "n": 6,
+      "title": "Daily Treasury Par Yield Curve Rates, October 2026",
+      "publisher": "US Department of the Treasury",
+      "date": null,
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610",
+      "kind": "primary",
+      "read": "full"
+    },
+    {
+      "n": 7,
+      "title": "Daily Treasury Par Yield Curve Rates, November 2026",
+      "publisher": "US Department of the Treasury",
+      "date": null,
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611",
+      "kind": "primary",
+      "read": "full"
+    },
+    {
+      "n": 8,
+      "title": "Fed Chair Kevin Warsh warns of AI shock to economy",
+      "publisher": "ABC News",
+      "date": "2026-10-17",
+      "url": "https://abcnews.com/Business/fed-chair-kevin-warsh-warns-ai-shock-economy/story?id=137315708",
+      "kind": "reporting",
+      "read": "full"
+    },
+    {
+      "n": 9,
+      "title": "Fed's Waller puts half-point rate hike into the mix for December",
+      "publisher": "MarketWatch (via Morningstar)",
+      "date": "2026-11-10",
+      "url": "https://www.morningstar.com/news/marketwatch/2026111022/feds-waller-puts-half-point-rate-hike-into-the-mix-for-december",
+      "kind": "reporting",
+      "read": "full"
+    },
+    {
+      "n": 10,
+      "title": "FOMC meeting calendars, 2026",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "date": null,
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "kind": "primary",
+      "read": "full"
+    }
+  ],
+  "note": "A CNN Business report (carried by KRDO) that the 10-year yield hit its highest level since 2002 could not be opened and was removed. Treasury page figures are the par yield curve; Oct 5 5.31% is the October high in the table.",
+  "as_of": "2026-11-29"
+}

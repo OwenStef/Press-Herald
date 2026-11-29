@@ -1,0 +1,67 @@
+{
+  "ai-industry": {
+    "stories": [
+      "anthropic-ipo",
+      "anthropic-financials",
+      "openai-funding",
+      "anthropic-acquisitions",
+      "neocloud-strain",
+      "nvidia-huang-ouster",
+      "anthropic-governance",
+      "arda-legora-rounds",
+      "instacart-doordash"
+    ],
+    "lanes": [
+      "startups"
+    ]
+  },
+  "ai-safety": {
+    "stories": [
+      "openai-agent-incidents",
+      "ai-risk-disclosures"
+    ],
+    "lanes": [
+      "alignment"
+    ]
+  },
+  "politics": {
+    "stories": [
+      "white-house-ai",
+      "state-ai-laws",
+      "congress-ai-bills",
+      "midterms-ai-regulation",
+      "data-center-backlash"
+    ],
+    "lanes": []
+  },
+  "geopolitics": {
+    "stories": [
+      "china-chip-controls"
+    ],
+    "lanes": []
+  },
+  "jobs-and-ai": {
+    "stories": [
+      "bay-area-layoffs"
+    ],
+    "lanes": []
+  },
+  "san-francisco": {
+    "stories": [
+      "bay-area-layoffs"
+    ],
+    "lanes": [
+      "events"
+    ]
+  },
+  "markets-economy": {
+    "stories": [
+      "ai-bubble-selloff",
+      "rates-and-fed",
+      "neocloud-strain"
+    ],
+    "lanes": [
+      "markets"
+    ]
+  }
+}

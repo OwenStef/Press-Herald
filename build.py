@@ -250,7 +250,7 @@ def front_page(dives: list[dict], href, links: "Links | None" = None, issues: li
         band = digest_band(issues or [], links)
         if band:
             band += running_stories(stories or {}, uses or {}, links, limit=5)
-        extra_nav = (f'<a href="{links.digest()}">Digest</a>' if issues else "") + f'<a href="{links.standards()}">Standards</a>'
+        extra_nav = (f'<a href="{links.digest()}">Digest</a>' if issues else "") + f'<a href="{links.standing()}">Standing</a>'
         band = f'<div class="digest-row">{band}</div>' if band else ""
 
     months: dict[str, list[dict]] = {}
@@ -364,6 +364,9 @@ class Links:
     def standards(self) -> str:
         return self._p("standards/", "standards")
 
+    def standing(self, key: str = "") -> str:
+        return self._p(f"standing/{key}/" if key else "standing/", f"standing-{key}" if key else "standing")
+
 
 def load_digest() -> tuple[list[dict], dict, dict]:
     """Issues newest first, the stories file, and each story's appearances oldest first."""
@@ -371,6 +374,7 @@ def load_digest() -> tuple[list[dict], dict, dict]:
     stories: dict = {}
     if (folder / "stories.json").exists():
         stories = json.loads((folder / "stories.json").read_text())
+    load_story_context(folder / "context", stories)
     issues = []
     for path in sorted(folder.glob("*.json")) if folder.exists() else []:
         if path.name == "stories.json":
@@ -405,6 +409,74 @@ def load_digest() -> tuple[list[dict], dict, dict]:
     for k in uses:
         uses[k].sort(key=lambda p: (p[0]["date"], p[0]["edition"] != ""))
     return issues, stories, uses
+
+
+BAD_LINK = re.compile(r"mail\.google\.com|google\.com/url|[?&](utm_|mc_|fbclid|gclid)", re.I)
+
+
+def load_story_context(folder: Path, stories: dict) -> None:
+    """Background for a running story: src/digest/context/<key>.json. Every [n] must name a listed source."""
+    for path in sorted(folder.glob("*.json")) if folder.exists() else []:
+        key = path.stem
+        if key not in stories:
+            sys.exit(f"context/{path.name}: '{key}' is not in src/digest/stories.json")
+        c = json.loads(path.read_text())
+        srcs = {s["n"]: s for s in c.get("sources", [])}
+        for s in srcs.values():
+            if not str(s.get("url", "")).startswith("https://") or BAD_LINK.search(s["url"]):
+                sys.exit(f"context/{path.name}: source {s['n']} needs a clean https link")
+        text = " ".join(c.get("background", []) + [c.get("where_it_stands", "")] + c.get("conflicts", []) + c.get("open_questions", []))
+        for grp in re.findall(r"\[([\d,\s]+)\]", text):
+            for n in re.findall(r"\d+", grp):
+                if int(n) not in srcs:
+                    sys.exit(f"context/{path.name}: cites [{n}] but has no source {n}")
+        for d in c.get("key_dates", []):
+            if d.get("src") not in srcs:
+                sys.exit(f"context/{path.name}: key date {d.get('date')} cites a missing source")
+        if not c.get("as_of"):
+            sys.exit(f"context/{path.name}: needs 'as_of'")
+        stories[key]["context"] = c
+
+
+def cited(text: str, key: str) -> str:
+    """Escape, then turn [1] or [1, 3] into links to the story's numbered sources."""
+    def one(m):
+        ns = re.findall(r"\d+", m.group(1))
+        return '<sup class="cite">' + ",".join(f'<a href="#{key}-s{n}">{n}</a>' for n in ns) + "</sup>"
+    return re.sub(r"\[([\d,\s]+)\]", one, esc(text))
+
+
+def story_context_html(key: str, c: dict) -> tuple[str, str]:
+    bg = "".join(f"<p>{cited(p, key)}</p>" for p in c.get("background", []))
+    stands = ""
+    if c.get("where_it_stands"):
+        stands = (f'<aside class="callout"><span class="label accent">Where it stands</span>'
+                  f'<p>{cited(c["where_it_stands"], key)}</p></aside>')
+    dates = ""
+    if c.get("key_dates"):
+        dates = '<section class="key-dates"><h2 class="label">Key dates</h2><ol>' + "".join(
+            f'<li><span class="when">{esc(short_date(dt.date.fromisoformat(d["date"])))}</span>'
+            f'<span>{esc(d["event"])}<sup class="cite"><a href="#{key}-s{d["src"]}">{d["src"]}</a></sup></span></li>'
+            for d in c["key_dates"]) + "</ol></section>"
+    qs = ""
+    if c.get("open_questions"):
+        qs = '<section class="open-q"><h2 class="label">Still open</h2><ul>' + "".join(
+            f"<li>{esc(q)}</li>" for q in c["open_questions"]) + "</ul></section>"
+    conf = ""
+    if c.get("conflicts"):
+        conf = ('<aside class="callout"><span class="label accent">Sources disagree</span><ul>'
+                + "".join(f"<li>{cited(x, key)}</li>" for x in c["conflicts"]) + "</ul></aside>")
+    srcs = '<section class="sources"><h2 class="label">Sources for the background</h2><ol>' + "".join(
+        f'<li id="{key}-s{s["n"]}">{esc(s.get("publisher", ""))}, '
+        f'{ext(s["url"], esc(s.get("title") or host(s["url"])))}'
+        + (f', {esc(long_date(dt.date.fromisoformat(s["date"])))}' if s.get("date") else "")
+        + (" (primary document)" if s.get("kind") == "primary" else "")
+        + (" (seen as a search result only)" if s.get("read") == "snippet only" else "") + "</li>"
+        for s in c.get("sources", [])) + "</ol></section>"
+    note = (f'<p class="meta">Background researched and checked against its sources on '
+            f'{esc(long_date(dt.date.fromisoformat(c["as_of"])))}. The digest items below may be newer.</p>')
+    return (f'<section class="story-bg"><h2 class="label">Background</h2>{bg}{note}</section>'
+            f"{stands}{dates}{conf}{qs}"), srcs
 
 
 def ext(url: str | None, text: str, cls: str = "", gmail: bool = False) -> str:
@@ -468,6 +540,7 @@ def item_html(it: dict, stories: dict, dives_by_slug: dict, links: Links) -> str
         meta.append("headline only")
     if not it.get("url"):
         meta.append("no public link")
+    why = f'<p class="why"><span class="why-label">Why it matters</span> {esc(it["context"])}</p>' if it.get("context") else ""
     deeper = ""
     if it.get("deeper") and it["deeper"].get("url"):
         deeper = f'<p class="deeper">Go deeper: {ext(it["deeper"]["url"], esc(it["deeper"].get("label") or host(it["deeper"]["url"])), gmail=bool(it["deeper"].get("gmail")))}</p>'
@@ -482,7 +555,7 @@ def item_html(it: dict, stories: dict, dives_by_slug: dict, links: Links) -> str
       <article class="item" id="{it["anchor"]}">
         <h3>{ext(it.get("url"), esc(it["headline"]), gmail=bool(it.get("gmail")))}</h3>
         <p class="meta">{" · ".join(meta)}</p>
-        <p>{esc(it["summary"])}</p>{deeper}{story}
+        <p>{esc(it["summary"])}</p>{why}{deeper}{story}
       </article>"""
 
 
@@ -533,7 +606,7 @@ def issue_page(i: dict, issues: list[dict], stories: dict, dives: list[dict], li
   <div class="issue-body">
     <section class="top" aria-labelledby="top"><h2 id="top" class="label">Top of the day</h2><ul class="top-list">{top}</ul></section>
     {body}{also}{learn}
-    <p class="about">{about} <a href="{links.standards()}">How this digest is made</a>.</p>
+    <p class="about">{about}</p>
     {nav}
   </div>
 </article>
@@ -563,7 +636,7 @@ def digest_index(issues: list[dict], stories: dict, uses: dict, links: Links) ->
   <div class="digest-index">
     <section class="archive" aria-labelledby="iss-h"><h2 id="iss-h" class="label">Every issue</h2>{archive}</section>
     <aside class="digest-side">{running_stories(stories, uses, links)}
-      <p class="meta"><a href="{links.standards()}">How this digest is made</a></p></aside>
+</aside>
   </div>
 </div>
 <footer class="colophon wrap"><a href="{links.home()}">{SITE_NAME}</a><span>{len(issues)} issues</span></footer>"""
@@ -582,6 +655,7 @@ def story_page(key: str, stories: dict, uses: dict, dives: list[dict], links: Li
         d = by_slug[s["dive"]]
         dive = (f'<aside class="callout"><span class="label accent">The deep dive</span>'
                 f'<h3><a href="{links.dive(d)}">{esc(d["title"])}</a></h3><p>{esc(d["dek"])}</p></aside>')
+    ctx, ctx_srcs = story_context_html(key, s["context"]) if s.get("context") else ("", "")
     if s.get("conflicts"):
         lis = "".join(f"<li>{esc(c)}</li>" for c in s["conflicts"])
         dive += (f'<aside class="callout"><span class="label accent">Figures that changed or disagree</span>'
@@ -593,9 +667,168 @@ def story_page(key: str, stories: dict, uses: dict, dives: list[dict], links: Li
   <header class="dive-head"><span class="label accent"><a href="{links.digest()}">{DIGEST_NAME}</a> · Running story</span>
     <h1>{esc(s["title"])}</h1><p class="dek">{esc(s.get("dek", ""))}</p>
     <div class="byline"><span>{len(uses.get(key, []))} items in the digest</span></div></header>
-  <div class="issue-body">{dive}<ol class="story-line">{rows}</ol></div>
+  <div class="issue-body">{ctx}{dive}<h2 class="label story-line-h">Every item in the digest, oldest first</h2><ol class="story-line">{rows}</ol>{ctx_srcs}</div>
 </article>
 <footer class="colophon wrap"><a href="{links.home()}">{SITE_NAME}</a><a href="{links.digest()}">{DIGEST_NAME}</a></footer>"""
+
+
+STANDING_ORDER = ["ai-industry", "ai-safety", "politics", "geopolitics", "jobs-and-ai", "san-francisco", "markets-economy"]
+STANDING_NAME = "Standing Stories"
+STANDING_DEK = ("Seven big subjects kept current: where each stands, the figures worth tracking with their "
+                "dates and sources, and a dated log of what changed.")
+# src/standing/feeds.json: the running stories and digest lanes that feed each standing story's
+# "From the digest" list. The daily desk (ops/daily-desk.md) reads the same file.
+
+
+def _src_ok(src: dict, where: str) -> None:
+    if not isinstance(src, dict) or not str(src.get("url", "")).startswith("https://") or BAD_LINK.search(src["url"]):
+        sys.exit(f"standing/{where}: every source needs a clean https url")
+    if not src.get("publisher"):
+        sys.exit(f"standing/{where}: every source needs a publisher")
+
+
+def load_standing() -> list[dict]:
+    """src/standing/<key>.json, in STANDING_ORDER. Every figure and update carries a date and a source."""
+    folder = SRC / "standing"
+    out = []
+    for path in sorted(folder.glob("*.json")) if folder.exists() else []:
+        if path.name == "feeds.json":
+            continue
+        st = json.loads(path.read_text())
+        st["key"] = path.stem
+        for k in ("title", "dek", "as_of", "summary", "indicators", "updates"):
+            if k not in st:
+                sys.exit(f"standing/{path.name}: needs '{k}'")
+        dt.date.fromisoformat(st["as_of"])
+        for x in st["summary"] + st["updates"]:
+            for src in x.get("sources", []):
+                _src_ok(src, path.name)
+        for x in st["updates"]:
+            dt.date.fromisoformat(x["date"])
+        for ind in st["indicators"]:
+            for pt in ([ind["current"]] if ind.get("current") else []) + ind.get("history", []):
+                dt.date.fromisoformat(pt["date"])
+                _src_ok(pt.get("source"), f'{path.name} {ind.get("id")}')
+            if ind.get("next"):
+                _src_ok(ind["next"].get("source"), f'{path.name} {ind.get("id")} next')
+        for w in st.get("watch", []):
+            _src_ok(w.get("source"), f"{path.name} watch")
+        st["updates"].sort(key=lambda u: u["date"], reverse=True)
+        out.append(st)
+    rank = {k: n for n, k in enumerate(STANDING_ORDER)}
+    return sorted(out, key=lambda st: rank.get(st["key"], 99))
+
+
+def src_link(src: dict) -> str:
+    label = esc(src.get("publisher") or host(src["url"]))
+    extra = " (search result only)" if src.get("read") == "search result only" else ""
+    return f'{ext(src["url"], label, "src")}{extra}'
+
+
+def src_links(srcs: list[dict]) -> str:
+    return (' <span class="srcs">(' + "; ".join(src_link(x) for x in srcs) + ")</span>") if srcs else ""
+
+
+def iso(d: str) -> str:
+    return short_date(dt.date.fromisoformat(d))
+
+
+def standing_feed(st: dict, issues: list[dict], links: Links, limit: int = 8) -> str:
+    path = SRC / "standing" / "feeds.json"
+    feed = (json.loads(path.read_text()) if path.exists() else {}).get(st["key"], {})
+    keys, lanes = set(feed.get("stories", [])), set(feed.get("lanes", []))
+    rows = []
+    for i in issues:
+        for sec in i.get("sections", []):
+            for it in sec["items"]:
+                if it.get("story") in keys or (not it.get("story") and sec["lane"] in lanes):
+                    rows.append((i, it))
+    if not rows:
+        return ""
+    lis = "".join(
+        f'<li><a class="when" href="{links.issue(i, it["anchor"])}">{short_date(i["date"])}</a>'
+        f'<div>{ext(it.get("url"), esc(it["headline"]))}<span class="meta"> {esc(it["source"])}</span></div></li>'
+        for i, it in rows[:limit])
+    return f'<section class="feed"><h2 class="label">From the digest</h2><ol class="story-line">{lis}</ol></section>'
+
+
+def indicator_html(ind: dict) -> str:
+    cur = ind.get("current")
+    if cur:
+        val = (f'<span class="ind-val">{esc(str(cur["value"]))}</span>'
+               f'<span class="meta">{esc(iso(cur["date"]))} · {src_link(cur["source"])}</span>')
+    else:
+        val = '<span class="ind-val none">No sourced figure yet</span>'
+    hist = ""
+    if len(ind.get("history", [])) > (1 if cur else 0):
+        rows = "".join(
+            f'<tr><td>{esc(iso(h["date"]))}</td><td>{esc(str(h["value"]))}'
+            + (f'<span class="meta"> {esc(h["note"])}</span>' if h.get("note") else "")
+            + f'</td><td>{src_link(h["source"])}</td></tr>' for h in ind["history"])
+        hist = f'<details><summary>History</summary><table class="hist"><tbody>{rows}</tbody></table></details>'
+    nxt = ""
+    if ind.get("next"):
+        nxt = f'<p class="meta">Next: {esc(iso(ind["next"]["date"]))}, {esc(ind["next"]["event"])} ({src_link(ind["next"]["source"])})</p>'
+    return (f'<article class="indicator" id="ind-{esc(ind["id"])}"><h3>{esc(ind["name"])}</h3>'
+            f'<p class="measures">{esc(ind.get("measures", ""))}</p><p class="ind-now">{val}</p>'
+            f'<p class="avail">{esc(ind.get("availability", ""))}</p>{nxt}{hist}</article>')
+
+
+def standing_page(st: dict, all_st: list[dict], issues: list[dict], links: Links) -> str:
+    summ = "".join(f'<li>{esc(x["text"])}{src_links(x.get("sources", []))}</li>' for x in st["summary"])
+    groups: dict[str, list[dict]] = {}
+    for ind in st["indicators"]:
+        groups.setdefault(ind.get("group") or "Indicators", []).append(ind)
+    inds = "".join(
+        f'<section class="ind-group"><h2 class="label">{esc(g)}</h2><div class="ind-grid">'
+        + "".join(indicator_html(x) for x in xs) + "</div></section>" for g, xs in groups.items())
+    ups = "".join(
+        f'<li><span class="when">{esc(iso(u["date"]))}</span><div>{esc(u["text"])}{src_links(u.get("sources", []))}</div></li>'
+        for u in st["updates"])
+    watch = ""
+    if st.get("watch"):
+        watch = ('<section class="watch"><h2 class="label">What to watch</h2><ul>' + "".join(
+            f'<li><strong>{esc(iso(w["date"]))}:</strong> {esc(w["event"])}{src_links([w["source"]])}</li>'
+            for w in sorted(st["watch"], key=lambda w: w["date"])) + "</ul></section>")
+    gaps = ""
+    if st.get("gaps"):
+        gaps = ('<section class="gaps"><h2 class="label">What we could not source</h2><ul>'
+                + "".join(f"<li>{esc(g)}</li>" for g in st["gaps"]) + "</ul></section>")
+    others = "".join(f'<a href="{links.standing(o["key"])}">{esc(o["title"])}</a>' for o in all_st if o is not st)
+    return f"""
+{topbar(links)}
+<article class="issue standing">
+  <header class="dive-head"><span class="label accent"><a href="{links.standing()}">{STANDING_NAME}</a></span>
+    <h1>{esc(st["title"])}</h1><p class="dek">{esc(st["dek"])}</p>
+    <div class="byline"><span>Updated {esc(long_date(dt.date.fromisoformat(st["as_of"])))}</span>
+    <span>{len(st["indicators"])} indicators</span></div></header>
+  <div class="issue-body">
+    <section class="top"><h2 class="label">Where things stand</h2><ul class="top-list">{summ}</ul></section>
+    {inds}
+    <section class="updates"><h2 class="label">What changed, newest first</h2><ol class="key-dates up-list">{ups}</ol></section>
+    {watch}{standing_feed(st, issues, links)}{gaps}
+    <p class="about">Every figure carries its own date and source. Where a figure has no free public source, the
+      page says so rather than estimate it.</p>
+    <nav class="standing-nav" aria-label="Standing stories">{others}</nav>
+  </div>
+</article>
+<footer class="colophon wrap"><a href="{links.home()}">{SITE_NAME}</a><a href="{links.standing()}">{STANDING_NAME}</a></footer>"""
+
+
+def standing_index(all_st: list[dict], links: Links) -> str:
+    cards = "".join(
+        f'<article class="standing-card"><span class="label accent">Updated {esc(iso(st["as_of"]))}</span>'
+        f'<h2><a href="{links.standing(st["key"])}">{esc(st["title"])}</a></h2><p>{esc(st["dek"])}</p>'
+        f'<p class="meta">{esc(st["summary"][0]["text"]) if st["summary"] else ""}</p></article>'
+        for st in all_st)
+    return f"""
+{topbar(links)}
+<div class="wrap">
+  <header class="dive-head"><span class="label accent">{SITE_NAME}</span>
+    <h1>{STANDING_NAME}</h1><p class="dek">{esc(STANDING_DEK)}</p></header>
+  <div class="standing-cards">{cards}</div>
+</div>
+<footer class="colophon wrap"><a href="{links.home()}">{SITE_NAME}</a><span>{len(all_st)} standing stories</span></footer>"""
 
 
 def standards_page(links: Links) -> tuple[str, str] | None:
@@ -607,12 +840,11 @@ def standards_page(links: Links) -> tuple[str, str] | None:
     toc = "".join(f'<li><a href="#{esc(a)}">{esc(t)}</a></li>' for a, t in toc_of(frag))
     page = f"""
 {topbar(links)}
-<article class="dive">
-  <header class="dive-head"><span class="label accent">{esc(meta["section"])}</span>
+<article class="dive standards-page">
+  <header class="dive-head"><span class="label">{esc(meta["section"])}</span>
     <h1>{esc(meta["title"])}</h1><p class="dek">{esc(meta["dek"])}</p>
     <div class="byline"><span>Updated {esc(long_date(meta["date"]))}</span></div></header>
   <div class="reading">
-    <aside class="toc toc-rail" aria-label="Contents"><span class="label">On this page</span><ol>{toc}</ol></aside>
     <div class="prose standards">{frag}</div>
   </div>
 </article>
@@ -622,8 +854,8 @@ def standards_page(links: Links) -> tuple[str, str] | None:
 
 def topbar(links: Links) -> str:
     return (f'<div class="topbar wrap"><a class="mini-plate" href="{links.home()}">{SITE_NAME}</a>'
-            f'<nav><a href="{links.digest()}">Digest</a><a href="{links.archive()}">Archive</a>'
-            f'<a href="{links.standards()}">Standards</a></nav></div>')
+            f'<nav><a href="{links.digest()}">Digest</a><a href="{links.standing()}">Standing</a><a href="{links.archive()}">Archive</a>'
+            f'</nav></div>')
 
 
 def story_candidates(stories: dict, uses: dict, today: dt.date) -> list[str]:
@@ -651,6 +883,8 @@ def full_document(title: str, desc: str, body: str, rel: str) -> str:
 </head>
 <body>
 {body}
+<p class="fine-print wrap">Researched and drafted with AI under the editor's direction; every item links its
+  source, and errors are corrected with a dated note. <a href="{rel}standards/">Standards and corrections</a>.</p>
 <script src="{rel}assets/site.js"></script>
 </body>
 </html>
@@ -664,7 +898,7 @@ def write_page(rel_dir: str, title: str, desc: str, body: str) -> None:
     (out / "index.html").write_text(full_document(title, desc, body, rel))
 
 
-def build_docs(dives: list[dict], issues: list[dict], stories: dict, uses: dict) -> None:
+def build_docs(dives: list[dict], issues: list[dict], stories: dict, uses: dict, standing: list[dict] | None = None) -> None:
     if DOCS.exists():
         shutil.rmtree(DOCS)
     (DOCS / "assets").mkdir(parents=True)
@@ -696,6 +930,12 @@ def build_docs(dives: list[dict], issues: list[dict], stories: dict, uses: dict)
             if uses.get(k):
                 write_page(f"digest/stories/{k}", f'{stories[k]["title"]} | {DIGEST_NAME}',
                            stories[k].get("dek", ""), story_page(k, stories, uses, dives, deeper))
+    if standing:
+        write_page("standing", f"{STANDING_NAME} | {SITE_NAME}", STANDING_DEK, standing_index(standing, sub))
+        deep2 = Links("../../")
+        for st in standing:
+            write_page(f'standing/{st["key"]}', f'{st["title"]} | {STANDING_NAME}', st["dek"],
+                       standing_page(st, standing, issues, deep2))
 
 
 def build_preview(dives: list[dict], issues: list[dict], stories: dict, uses: dict) -> None:
@@ -747,7 +987,8 @@ def main() -> None:
         sys.exit("pandoc is not installed")
     dives = load_dives()
     issues, stories, uses = load_digest()
-    build_docs(dives, issues, stories, uses)
+    standing = load_standing()
+    build_docs(dives, issues, stories, uses, standing)
     build_preview(dives, issues, stories, uses)
     (ROOT / "docs" / "dives.json").write_text(json.dumps([
         {k: (v.isoformat() if isinstance(v, dt.date) else v) for k, v in d.items() if k not in ("html", "toc")}
@@ -760,6 +1001,9 @@ def main() -> None:
         today = issues[0]["date"]
         for line in story_candidates(stories, uses, today):
             print(f"deep-dive candidate: {line}")
+    for st in standing:
+        n = sum(1 for x in st["indicators"] if x.get("current"))
+        print(f'standing: {st["key"]:<16} as of {st["as_of"]}  {n}/{len(st["indicators"])} indicators sourced, {len(st["updates"])} updates')
 
 
 if __name__ == "__main__":
