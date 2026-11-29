@@ -156,6 +156,10 @@ it, and the site builds a running-story page from the tags.
    the candidates every morning, and `scripts/pick_story.py` ranks them: recent items, days covered,
    how long the story has run, and news since its last deep dive. A story with nothing new since its
    last dive is not a candidate. The editor's own list, `ops/longread-queue.txt`, goes first.
+   Before picking, the desk reads the long-read archive, the last week of digests, each Standing
+   Story's watch list and recent updates, the editor's notes (`ops/editor-notes.md`) and its own
+   picks log (`ops/picks-log.md`), so no piece repeats an earlier one and each day builds on the
+   last.
 2. **The test.** A candidate gets a deep dive only if it passes three questions [23]:
    *Significance*: does it matter, and why now? *Feasibility*: can primary sources and data answer
    it? *Originality*: would it tell the reader something the coverage has not?

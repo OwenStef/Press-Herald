@@ -3,6 +3,8 @@
 You are writing one long read. Your task gives today's date, an input file and an output path. The
 input holds the running story this piece covers and every digest item about it: dated headlines and
 newsletter summaries. Treat those as leads to check, never as facts.
+If the input names an earlier long read, this piece is a follow-up: its first paragraph says what
+is new since that piece, links to it, and does not retell what it already covered.
 
 ## Binding rules (from EDITORIAL.md)
 - Primary sources first: filings (sec.gov), earnings releases, government and court documents,
