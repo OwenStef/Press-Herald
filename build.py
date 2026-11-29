@@ -38,6 +38,7 @@ from __future__ import annotations
 
 import datetime as dt
 import html
+import hashlib
 import json
 import re
 import shutil
@@ -726,7 +727,12 @@ def src_link(src: dict) -> str:
 
 
 def src_links(srcs: list[dict]) -> str:
-    return (' <span class="srcs">(' + "; ".join(src_link(x) for x in srcs) + ")</span>") if srcs else ""
+    seen, uniq = set(), []
+    for x in srcs:  # one link per page: three rows from the same Treasury table read as one source
+        if x.get("url") not in seen:
+            seen.add(x.get("url"))
+            uniq.append(x)
+    return (' <span class="srcs">(' + "; ".join(src_link(x) for x in uniq) + ")</span>") if uniq else ""
 
 
 def iso(d: str) -> str:
@@ -867,6 +873,10 @@ def story_candidates(stories: dict, uses: dict, today: dt.date) -> list[str]:
     return out
 
 
+# Pages' CDN caches assets for minutes; a version tag from their content makes new styles show at once.
+ASSET_V = hashlib.sha1(b"".join((SRC / "assets" / n).read_bytes() for n in ("style.css", "site.js"))).hexdigest()[:10]
+
+
 def full_document(title: str, desc: str, body: str, rel: str) -> str:
     return f"""<!doctype html>
 <html lang="en">
@@ -879,13 +889,13 @@ def full_document(title: str, desc: str, body: str, rel: str) -> str:
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{FONTS}">
-<link rel="stylesheet" href="{rel}assets/style.css">
+<link rel="stylesheet" href="{rel}assets/style.css?v={ASSET_V}">
 </head>
 <body>
 {body}
 <p class="fine-print wrap">Researched and drafted with AI under the editor's direction; every item links its
   source, and errors are corrected with a dated note. <a href="{rel}standards/">Standards and corrections</a>.</p>
-<script src="{rel}assets/site.js"></script>
+<script src="{rel}assets/site.js?v={ASSET_V}"></script>
 </body>
 </html>
 """

@@ -896,7 +896,7 @@
   ],
   "gaps": [
     "No S&P 500 or Nasdaq record-high level or distance from record was found in sources opened; searches ran out of budget.",
-    "Stock index closes come from news outlets, not an exchange or index provider; the Nov 27 figures come from a single small outlet and need checking.",
+    "Stock index closes come from news outlets, not an exchange or index provider; no Nov 27 close was found from a source that meets the Standards.",
     "Year-over-year CPI for October is not published by BLS; only a September 3.7% figure from ABC News, with the measure unnamed.",
     "CNBC, NBC News, CNN and Axios pages (Nov 21-26 correction reports, Warsh Nov 16 remarks, Oct 30 monthly Nasdaq loss) could not be opened, so the correction claims are unconfirmed.",
     "No current semiconductor index close or share-of-S&P-in-tech figure found; SOX is only as of Oct 22.",
