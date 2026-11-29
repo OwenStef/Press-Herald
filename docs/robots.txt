@@ -1,0 +1,4 @@
+# Crawlers only read robots.txt at a domain's root, so this file is a backstop.
+# Every page also carries <meta name="robots" content="noindex">, which is what keeps it out of search.
+User-agent: *
+Disallow: /

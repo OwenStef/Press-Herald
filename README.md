@@ -1,1 +1,61 @@
-# Press-Herald
+# The Deep Dive
+
+A dated, newspaper-style archive of long reads. Each deep dive is one Markdown file; a small
+build script turns them into a static site in `docs/`, which GitHub Pages serves.
+
+The site is unlisted: every page carries `<meta name="robots" content="noindex">`, and nothing
+links to it from anywhere else. The repository itself is public, so keep anything personal out
+of `src/`.
+
+## Read it
+
+- Online, once Pages is on: `https://owenstef.github.io/Press-Herald/`
+- Locally: open `docs/index.html` in a browser.
+
+## Turn on GitHub Pages (one time)
+
+Settings → Pages → Build and deployment → Source: **Deploy from a branch** → Branch: **main**,
+folder **/docs** → Save. The site appears at the address above a minute or two later.
+
+## Add a deep dive
+
+1. Write `src/dives/<slug>.md`. Start it with front matter:
+
+   ```
+   ---
+   title: "Headline under 70 characters"
+   dek: "One-sentence standfirst."
+   date: 2026-12-06
+   section: "History"
+   lead: true
+   ---
+   ```
+
+   `lead: true` makes it the front-page lead for its date. `figure: <chart-name>` shows one of
+   its charts beside the lead.
+2. If it has charts, add them to `charts.py` and run `python3 charts.py`. Place a chart in the
+   text with a line that reads `<!-- figure: chart-name -->`.
+3. Run `python3 build.py` (needs Python 3.9+ and pandoc). The front page, the archive index and
+   the "more from the archive" lists update themselves.
+4. Commit `src/` and `docs/` together.
+
+## Writing conventions
+
+- `## Heading {#id data-years="1877–1920"}` puts a small dates label above a section heading.
+- `::: glance`, `::: timeline` and `::: callout` are styled blocks (pandoc fenced divs).
+- Cite with `[3]` or `[3, 7]`; numbers point into the final `## Sources` numbered list and
+  become links.
+
+## Layout
+
+```
+build.py            builds docs/ (and preview/, a one-page version, ignored by git)
+charts.py           draws the charts as theme-aware SVG into src/charts/
+src/dives/          one Markdown file per deep dive
+src/charts/         generated figure snippets
+src/assets/         style.css and site.js
+docs/               the built site (do not edit by hand)
+```
+
+`robots.txt` in `docs/` is a backstop only: crawlers read robots.txt at a domain's root, so on a
+project site the noindex tag is what keeps pages out of search results.

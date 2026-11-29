@@ -1,0 +1,47 @@
+[
+  {
+    "title": "A Weak, Slow Market for New Grads, and AI's Part in It",
+    "dek": "Hiring is low and careful rather than collapsing, and the clearest AI effect is fewer junior hires in the most exposed jobs.",
+    "date": "2026-11-29",
+    "section": "Labor",
+    "lead": false,
+    "order": 50,
+    "slug": "new-grad-labor-market-ai",
+    "words": 534,
+    "minutes": 2
+  },
+  {
+    "title": "Jobs, San Francisco and AI: Forecasts to 2031",
+    "dek": "One variable, whether AI revenue keeps compounding, drives the entry-level job market, San Francisco rents and AI safety funding alike.",
+    "date": "2026-11-29",
+    "section": "Forecasts",
+    "lead": false,
+    "order": 50,
+    "slug": "forecasts-2027",
+    "words": 3298,
+    "minutes": 14
+  },
+  {
+    "title": "Who Owns America? Four Centuries of Wealth",
+    "dek": "From colonial farms to AI fortunes, the top 1% has risen, fallen and risen again. Here is what drove each swing, and what it suggests about what comes next.",
+    "date": "2026-11-29",
+    "section": "History",
+    "lead": true,
+    "figure": "top1-wealth-share",
+    "order": 50,
+    "slug": "wealth-in-america",
+    "words": 8869,
+    "minutes": 39
+  },
+  {
+    "title": "Wildland Fire Contracting: Big Money, Thin Margins",
+    "dek": "Federal wildfire funding is large but shifting, and crew contracting is a cash-hungry, low-margin business.",
+    "date": "2026-11-29",
+    "section": "Industry",
+    "lead": false,
+    "order": 50,
+    "slug": "wildland-fire-contracting",
+    "words": 540,
+    "minutes": 2
+  }
+]
