@@ -86,11 +86,11 @@ img, svg { max-width: 100%; }
 .navbar { position: relative; border-top: 3px double var(--ink); border-bottom: 1px solid var(--ink); }
 .sitenav { overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
 .sitenav::-webkit-scrollbar { display: none; }
-.sitenav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 0 4px; }
-.sitenav li.sep { margin-left: 10px; padding-left: 14px; border-left: 1px solid var(--rule); }
+.sitenav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 0 2px; }
+.sitenav li.sep { margin-left: 8px; padding-left: 10px; border-left: 1px solid var(--rule); }
 .sitenav li:first-child { margin-left: 0; }
 .sitenav a {
-  display: block; padding: 10px 9px 8px; border-bottom: 2px solid transparent;
+  display: block; padding: 10px 7px 8px; border-bottom: 2px solid transparent;
   font-family: var(--font-label); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;
   text-decoration: none; color: var(--ink-2); white-space: nowrap;
 }
@@ -319,6 +319,15 @@ figure.chart details table { margin-top: 8px; font-size: 0.8rem; }
 
 .more { max-width: 1120px; margin: 56px auto 0; padding-top: 20px; border-top: 3px double var(--ink); }
 .more .edition-grid { margin-bottom: 30px; }
+
+@media (max-width: 1140px) {
+  /* Below the width where every item fits: one line that scrolls inside itself, with a fade on the right. */
+  .sitenav ul { flex-wrap: nowrap; justify-content: flex-start; width: max-content; padding-right: 28px; }
+  .navbar::after {
+    content: ""; position: absolute; top: 0; right: 0; bottom: 0; width: 28px; pointer-events: none;
+    background: linear-gradient(to right, transparent, var(--paper));
+  }
+}
 
 @media (max-width: 760px) {
   body { font-size: 17px; }
@@ -582,10 +591,9 @@ table.hist td { padding: 3px 8px 3px 0; border-bottom: 1px solid var(--rule); ve
 }
 .odds-head .dek { font-size: clamp(1.15rem, 2.2vw, 1.35rem); color: var(--ink-2); margin: 0 0 12px; line-height: 1.45; max-width: 54ch; }
 .odds-head .meta { font-family: var(--font-label); font-size: 0.8rem; color: var(--ink-3); margin: 0 0 22px; }
-.ot-toc ul { list-style: none; margin: 0; padding: 10px 0; display: flex; flex-wrap: wrap; gap: 4px 0;
+.ot-toc ul { list-style: none; margin: 0; padding: 10px 0; display: flex; flex-wrap: wrap; gap: 6px 22px;
   border-top: 1px solid var(--ink); border-bottom: 1px solid var(--rule); }
 .ot-toc li { font-family: var(--font-label); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.04em; }
-.ot-toc li + li::before { content: "·"; color: var(--ink-3); padding: 0 10px; font-weight: 400; }
 .ot-toc a { text-decoration: none; }
 .ot-toc a:hover { text-decoration: underline; }
 
@@ -621,7 +629,8 @@ table.hist td { padding: 3px 8px 3px 0; border-bottom: 1px solid var(--rule); ve
 .o-pc { font-size: 0.42em; vertical-align: top; position: relative; top: 0.32em; margin-left: 2px; color: var(--ink-2); }
 .o-bar { display: block; height: 2px; background: var(--rule); margin: 10px 0 7px; }
 .o-bar i { display: block; height: 100%; background: var(--ink); }
-.o-delta { display: block; font-family: var(--font-label); font-size: 0.66rem; font-weight: 600; text-transform: uppercase;
+.o-vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.o-delta { display: block; white-space: nowrap; font-family: var(--font-label); font-size: 0.66rem; font-weight: 600; text-transform: uppercase;
   letter-spacing: 0.07em; color: var(--ink-3); line-height: 1.3; }
 .oq-spark { display: block; width: 96px; height: 28px; margin: 8px 0 0 auto; overflow: visible; }
 .oq-spark polyline { fill: none; stroke: var(--ink-2); stroke-width: 1.4; stroke-linejoin: round; stroke-linecap: round; }
