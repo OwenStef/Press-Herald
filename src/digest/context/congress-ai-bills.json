@@ -3,7 +3,7 @@
   "body": [
     "The push began before the election. On Oct 14 Insurance Journal reported that Sens. Josh Hawley and Chris Murphy planned a bill amending the Computer Fraud and Abuse Act to make AI developers civilly and criminally liable for failing to impose reasonable safeguards on a model's hacking capabilities. Rep. Lori Trahan released a draft that would hold developers responsible for harm even with reasonable care. [3]",
     "On Oct 28 Reps. Frank Pallone, Zoe Lofgren and Jamie Raskin wrote to Anthropic, Google, Meta, OpenAI and SpaceXSI. They asked for an account of past incidents by Nov 11 and notice within 48 hours of new ones, or 24 hours if critical infrastructure appears involved, saying voluntary disclosure \"relies too heavily on the consistent goodwill of all AI companies.\" [1]",
-    "After the Nov 3 election, Reuters reported on Nov 6 that Democrats intend to introduce bills in January on independent testing, liability and data-center electricity costs. [2] It said any legislation would face \"steep odds\" while Trump is president, while Ed Mills of Raymond James said the probability of legislation is \"much higher than people anticipate.\" [2] Tech Times reported the same day that Democrats hold about 54 Senate seats, six short of the 60 needed to end debate on most bills. [4]"
+    "After the Nov 3 election, Reuters reported Democrats intend January bills on testing, liability and data-center electricity costs. [2] It said any legislation would face \"steep odds\" while Trump is president, while Ed Mills of Raymond James said the probability of legislation is \"much higher than people anticipate.\" [2] Tech Times put Democrats at about 54 Senate seats, six short of 60. [4] On Nov 24 Reps. Josh Gottheimer and Nathaniel Moran introduced H.R. 11157, the RSI Safety Act of 2026, a program to disclose automation of frontier AI research, sent to House Science. [5]"
   ],
   "open_questions": [
     "Whether the Hawley and Murphy bill and Trahan's draft are introduced; the Oct 14 report gave no date. [3]",
@@ -30,6 +30,11 @@
       "date": "2026-11-11",
       "event": "Deadline the House Democrats set for labs' accounting of past incidents",
       "src": 1
+    },
+    {
+      "date": "2026-11-24",
+      "event": "H.R. 11157, RSI Safety Act of 2026, introduced in the House",
+      "src": 5
     }
   ],
   "conflicts": [],
@@ -69,10 +74,19 @@
       "date": "2026-11-06",
       "kind": "reporting",
       "read": "full"
+    },
+    {
+      "n": 5,
+      "publisher": "U.S. Government Publishing Office",
+      "title": "H.R. 11157 (Introduced in House), RSI Safety Act of 2026",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11157ih",
+      "date": "2026-11-24",
+      "kind": "primary",
+      "read": "full"
     }
   ],
-  "note": "The digest dated the House letter Oct 29; the committee page gives Oct 28. The Reuters report was read through Investing.com, not Reuters' own site. Neither the Hawley and Murphy bill nor Trahan's draft has been confirmed as introduced. Futurism's Nov 7 piece was read and adds nothing beyond Reuters.",
-  "as_of": "2026-11-29",
+  "note": "The digest dated the House letter Oct 29; the committee page gives Oct 28. The Reuters report was read through Investing.com, not Reuters' own site. Neither the Hawley and Murphy bill nor Trahan's draft has been confirmed as introduced. Futurism's Nov 7 piece was read and adds nothing beyond Reuters. The bill's requirements (the $100M threshold, quarterly reports) were not confirmed: the govinfo page gave only the title and summary, and congress.gov refused access.",
+  "as_of": "2026-11-30",
   "revised": "2026-11-29",
   "revisions": [
     {

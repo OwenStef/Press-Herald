@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-30",
+  "edition": "",
+  "headline": "Huang faces Congress this week over chip exports to China",
+  "top": [
+    "Nvidia's Jensen Huang sits for closed-door House interviews on Tuesday, Dec 1, over how advanced chips reached China; a Senate committee has asked him to appear Thursday.",
+    "SpaceX and Anthropic sold almost $180 billion of stock in their IPOs, and no venture fund sold a share.",
+    "Alike, a San Francisco and London startup, raised a $5.5 million seed round for a tool that coordinates AI coding agents."
+  ],
+  "sections": [
+    {
+      "lane": "startups",
+      "items": [
+        {
+          "headline": "Alike raises $5.5M so AI coding agents stop duplicating work",
+          "url": "https://dealroom.co/news/177079-alike-raises-5-5m-to-keep-ai-coding-agents-from-duplicating-work",
+          "source": "Dealroom",
+          "read": "full",
+          "summary": "Alike, based in San Francisco and London, raised a $5.5 million seed round backed by a16z Speedrun and Heartcore Capital. Its system links to coding agents such as Claude Code, Codex and Cursor and keeps a shared record of each agent's decisions, so others avoid duplicate or conflicting work.",
+          "context": "Teams running several coding agents at once are running into coordination problems, and startups are building tools aimed at that layer."
+        }
+      ]
+    },
+    {
+      "lane": "events",
+      "items": [
+        {
+          "headline": "Silicon Valley Physical AI Builders holds a December meetup",
+          "url": "https://allai.events/event/silicon-valley-physical-ai-builders-dec-meetup",
+          "source": "allai.events",
+          "read": "headline",
+          "summary": "The listing gives Dec 17, 4 to 7 p.m., in person, and says it is free. The topic is drones and robotics. The location is listed only as Silicon Valley."
+        }
+      ]
+    },
+    {
+      "lane": "overlooked",
+      "items": [
+        {
+          "headline": "Congress nears vote on permitting bill with data-center power costs",
+          "url": null,
+          "source": "The Morning (New York Times newsletter)",
+          "read": "headline",
+          "summary": "A roughly 500-page permitting bill would make data centers pay more for grid power, speed long-distance power lines and narrow environmental reviews. It passed the Senate on Nov 19. The House must act before Jan 3.",
+          "context": "Who pays for grid upgrades has become a political issue around data centers, and a permitting bill is one vehicle for settling it.",
+          "story": "data-center-backlash"
+        },
+        {
+          "headline": "Papa John's makes first UK cardless payment by an AI agent",
+          "url": "https://tech.eu/2026/11/27/papa-johns-pizza-order-first-uk-cardless-payment-by-ai-agent/",
+          "source": "tech.eu",
+          "read": "full",
+          "summary": "With open banking provider TrueLayer, Papa John's had an AI agent order pizza and pay directly from a bank account, with no card. The pilot ran in the Financial Conduct Authority's AI sandbox, used Lloyds payment APIs, and capped spending at limits set with the bank.",
+          "context": "Agent payments are being tested under regulator supervision first, with spending limits as the main safeguard."
+        }
+      ]
+    },
+    {
+      "lane": "policy",
+      "items": [
+        {
+          "headline": "Huang faces House and Senate questions on Nvidia chips in China",
+          "url": null,
+          "source": "DealBook and The Information (newsletters)",
+          "read": "headline",
+          "summary": "Nvidia chief executive Jensen Huang is due for closed-door interviews with three House committees on Tuesday, Dec 1, and the Senate Banking Committee has asked him to appear on Thursday, Dec 3. Lawmakers are asking how advanced Nvidia chips reached China. DealBook reported a White House adviser saying controls may tighten.",
+          "context": "The hearings put the question of enforcement, not only the rules, in front of Congress.",
+          "story": "china-chip-controls"
+        },
+        {
+          "headline": "Bipartisan bill would make AI labs disclose how much research AI does",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11157ih",
+          "source": "GovInfo",
+          "read": "headline",
+          "summary": "Reps. Josh Gottheimer and Nathaniel Moran introduced H.R. 11157, the RSI Safety Act of 2026, on Nov 24, and it went to the House Science Committee. It would set up a program for disclosing how far frontier AI research is automated. Early reports say it covers labs spending $100 million or more a year on training and requires quarterly reports.",
+          "context": "A reporting rule gives lawmakers data before they decide whether any limit is needed.",
+          "story": "congress-ai-bills"
+        }
+      ]
+    },
+    {
+      "lane": "markets",
+      "items": [
+        {
+          "headline": "SpaceX and Anthropic sold almost $180B of stock; no venture fund sold",
+          "url": "https://insights4vc.substack.com/p/where-venture-capital-went-in-2026",
+          "source": "Insights4VC",
+          "read": "full",
+          "summary": "The two IPOs sold almost $180 billion of stock, with nearly $178 billion going to the companies before fees. Anthropic's November offering and private placement raised about $117.6 billion gross. The article says no venture fund sold shares in either offering.",
+          "context": "Venture funds that backed the companies were not sellers, so returns on those stakes stay on paper for now.",
+          "story": "anthropic-ipo"
+        }
+      ]
+    }
+  ],
+  "also": [
+    {
+      "text": "Nasdaq is 13% below its October high, and the Fed is expected to raise rates next week, per DealBook."
+    },
+    {
+      "text": "SAP is weighing at least 10,000 job cuts, about 9% of its workforce, as it reorganizes around AI, per a Bloomberg report cited by CTech; SAP did not confirm.",
+      "url": "https://www.calcalistech.com/ctechnews/article/al8iwkfjx"
+    },
+    {
+      "text": "Monzo co-founder Tom Blomfield has left Anthropic after under six months; Anthropic declined to comment, per tech.eu.",
+      "url": "https://tech.eu/2026/11/25/tom-blomfield-leaves-anthropic-after-less-than-six-months/"
+    }
+  ],
+  "learn": {
+    "title": "Recursive self-improvement",
+    "paragraphs": [
+      "Recursive self-improvement describes an AI system that helps build a better AI system, which in turn helps build a better one. The idea has long been discussed as a route to very fast progress.",
+      "It is now being treated as something to measure: how much of a lab's own research is carried out by its models. That share gives outsiders a way to track the trend.",
+      "H.R. 11157 builds on that idea. It would require large labs to report the share each quarter, without limiting it."
+    ]
+  },
+  "sources_read": [
+    "DealBook",
+    "The Information Briefing",
+    "Inside VC",
+    "The Morning"
+  ]
+}

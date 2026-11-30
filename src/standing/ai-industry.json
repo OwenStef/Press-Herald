@@ -429,7 +429,7 @@
       }
     ]
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "summary": [
     {
       "text": "Nvidia reported fiscal Q3 revenue of $115.8B on Nov 17 and guided $130.0B for Q4.",
@@ -1115,6 +1115,20 @@
   ],
   "updates": [
     {
+      "date": "2026-11-30",
+      "text": "Insights4VC wrote that SpaceX and Anthropic sold almost $180 billion of stock in their 2026 IPOs and that no venture fund sold shares in either offering; the roughly $2 billion of secondary sales in Anthropic's offering went to its seven founder sellers.",
+      "sources": [
+        {
+          "publisher": "Insights4VC",
+          "title": "Where venture capital went in 2026",
+          "url": "https://insights4vc.substack.com/p/where-venture-capital-went-in-2026",
+          "date": "2026-11-26",
+          "kind": "reporting",
+          "read": "full"
+        }
+      ]
+    },
+    {
       "date": "2026-11-23",
       "text": "Nvidia's board reinstated Jensen Huang as CEO, effective immediately. Colette Kress, interim CEO, remains CFO. The filing says a committee is still investigating reports of a foreign intelligence effort aimed at him.",
       "sources": [
@@ -1249,7 +1263,32 @@
       ]
     }
   ],
-  "watch": [],
+  "watch": [
+    {
+      "date": "2026-12-01",
+      "event": "Jensen Huang due for closed House interviews (Foreign Affairs, Intelligence and China committees) on Nvidia's chip sales to China; Nvidia's general counsel Dec 2",
+      "source": {
+        "publisher": "Axios",
+        "title": "Jensen Huang agrees to face Congress over Nvidia scandal",
+        "url": "https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates",
+        "date": null,
+        "kind": "reporting",
+        "read": "full"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "event": "Senate Banking Committee has asked Huang and Commerce Secretary Lutnick to appear at a public hearing; whether they will is not confirmed in the source",
+      "source": {
+        "publisher": "Al Jazeera",
+        "title": "US Senate summons Nvidia's Huang, Lutnick to testify",
+        "url": "https://aljazeera.com/news/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate",
+        "date": "2026-11-13",
+        "kind": "reporting",
+        "read": "full"
+      }
+    }
+  ],
   "gaps": [
     "CDS spreads for CoreWeave, Oracle and Nvidia have no free public feed; figures seen came from relays or republished copies, so none is shown.",
     "CoreWeave bond prices and yields rest on FINRA TRACE data seen only through relays; the original pages could not be opened.",

@@ -2,11 +2,12 @@
   "anthropic-ipo": {
     "title": "Anthropic's IPO",
     "dek": "Anthropic's S-1 became public in late October, the listing was targeted for the week of Nov 16, and items track the pricing range, the first trading days and the stock's slide toward its IPO price.",
-    "so_far": "Anthropic priced its IPO at $83 and opened at $111.50 on Nov 19; the stock closed below the offer on Nov 24 and 25, then at $91.88 on Nov 27.",
+    "so_far": "Anthropic priced at $83 and opened at $111.50 on Nov 19, dipped below the offer on Nov 24 and 25, and closed at $91.88 on Nov 27; no venture fund sold in its IPO.",
     "conflicts": [
       "Target valuation and raise: investors wanted about $1.5-1.6T rather than $2T; the roadshow was expected to raise over $80B at $1.5T; then up to $1.4T raising about $64.4B public plus $26B private; later about $107B total.",
       "Per-share price: a $70 to $78 range, then reported priced at $83.",
-      "Demand: at least six times the shares available versus near 7x oversubscribed."
+      "Demand: at least six times the shares available versus near 7x oversubscribed.",
+      "Raise: about $107B total in earlier items versus about $117.6B gross for Anthropic's IPO and private placement, and almost $180B for SpaceX and Anthropic combined, per Insights4VC (Nov 30)."
     ],
     "dive": "anthropic-ipo-filings"
   },
@@ -63,7 +64,7 @@
   "china-chip-controls": {
     "title": "US chip limits on China",
     "dek": "Items track efforts to tighten China's access to US AI chips, including Nvidia's guidance to customers, a Commerce rule on remote chip access, new licences and a California probe.",
-    "so_far": "A Nov 16 Commerce rule extends chip controls to remote access and to chips bound for five countries; China threatened countermeasures, and Nvidia's outlook assumes no China data center compute revenue.",
+    "so_far": "Commerce extended chip controls to remote access on Nov 16 and Nvidia's outlook assumes no China data-center revenue; Huang, back as CEO, faces closed House interviews Dec 1 on how chips reached China.",
     "conflicts": [
       "Reach of the controls: extend to seven more countries versus new licences naming five (Singapore, Malaysia, Thailand, Indonesia, Brazil)."
     ],
@@ -86,7 +87,7 @@
   "congress-ai-bills": {
     "title": "Congressional AI bills",
     "dek": "Items cover a Hawley and Murphy bill on AI developers' liability for hacking capabilities, a House Democrats' letter on 48-hour incident reports, and planned January Democratic bills on testing, liability and data centers.",
-    "so_far": "Democrats plan bills in January on AI testing, developer liability and data-center power costs, with steep odds under Trump; three House Democrats asked five labs for 48-hour incident reports."
+    "so_far": "Democrats plan January bills on AI testing, liability and data-center costs; a bipartisan H.R. 11157, introduced Nov 24, would set up a program to disclose automation of frontier AI research."
   },
   "state-ai-laws": {
     "title": "State AI safety rules",

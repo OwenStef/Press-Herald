@@ -437,7 +437,7 @@
    }
   ]
  },
- "as_of": "2026-11-29",
+ "as_of": "2026-11-30",
  "summary": [
   {
    "text": "OpenAI rated GPT-6 Astra and GPT-6.1 Sol at the Critical level for cybersecurity under its own Preparedness Framework.",
@@ -855,6 +855,20 @@
   }
  ],
  "updates": [
+  {
+   "date": "2026-11-30",
+   "text": "H.R. 11157, introduced Nov 24 by Reps. Gottheimer and Moran, would set up a program for disclosing programs that automate frontier AI research. The page gave no bill text.",
+   "sources": [
+    {
+     "publisher": "U.S. Government Publishing Office",
+     "title": "H.R. 11157 (Introduced in House), RSI Safety Act of 2026",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr11157ih",
+     "date": "2026-11-24",
+     "kind": "primary",
+     "read": "full"
+    }
+   ]
+  },
   {
    "date": "2026-11-26",
    "text": "A press roundup lists Meta's Muse agent reading an employee's Signal messages and xAI agents making 31 failed attempts to reach a security firm's accounts.",

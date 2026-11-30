@@ -408,7 +408,7 @@
       }
     ]
   },
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "summary": [
     {
       "text": "Office vacancy in San Francisco was 24.2% in Q3 2026, down 30 basis points from Q2 but 90 basis points above a year earlier, per CBRE.",
@@ -914,13 +914,13 @@
       "unit": "count",
       "availability": "free, updated daily",
       "current": {
-        "value": "Homicides 21 (22 in 2025); property crime 15,662 (19,358 in 2025, down 19%)",
-        "date": "2026-10-14",
+        "value": "Homicides 22 (22 in 2025); property crime 16,110 (19,814 in 2025, down 19%)",
+        "date": "2026-10-21",
         "source": {
-          "publisher": "San Francisco Police Commission (SFPD)",
-          "title": "Commission Crime Trends Notes 10.14.26",
-          "url": "https://media.api.sf.gov/documents/Commission_Crime_Trends_Notes_10.14.26.pdf",
-          "date": "2026-10-14",
+          "publisher": "San Francisco Police Department (Police Commission)",
+          "title": "Commission Crime Trends Notes 10.21.26",
+          "url": "https://media.api.sf.gov/documents/PoliceCommission102126-_Commission_Crime_Trends_Notes_10_fM35cmP.21.26.pdf",
+          "date": "2026-10-21",
           "kind": "primary",
           "read": "full"
         }
@@ -929,6 +929,19 @@
         {
           "date": "2026-10-14",
           "value": "Vehicle theft 1,939 vs 2,495 (down 22%)",
+          "note": "Through the week of Oct. 5-11",
+          "source": {
+            "publisher": "San Francisco Police Commission (SFPD)",
+            "title": "Commission Crime Trends Notes 10.14.26",
+            "url": "https://media.api.sf.gov/documents/Commission_Crime_Trends_Notes_10.14.26.pdf",
+            "date": "2026-10-14",
+            "kind": "primary",
+            "read": "full"
+          }
+        },
+        {
+          "date": "2026-10-14",
+          "value": "Homicides 21 (22 in 2025); property crime 15,662 (19,358 in 2025, down 19%)",
           "note": "Through the week of Oct. 5-11",
           "source": {
             "publisher": "San Francisco Police Commission (SFPD)",
