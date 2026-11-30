@@ -2,63 +2,84 @@
   "key": "politics",
   "title": "Politics",
   "dek": "US politics as it bears on tech and AI: White House actions, federal and state AI law, the midterm result, industry political money and data-center votes.",
-  "state": "Democrats won Congress on Nov 3, but federal AI rules remain unwritten; the White House backs voluntary reporting and states keep legislating.",
+  "state": "We expect states and courts, not Congress, to keep writing US AI rules through 2027; federal preemption is very likely to fail.",
   "story": {
     "revised": "2026-11-29",
-    "lead": "As of Nov 29 Washington has not written America's AI rules, and the Nov 3 midterms did not settle who will. Democrats won the Senate and House, but the White House task force backs voluntary reporting, states keep legislating, and data-center opponents won nearly all local ballot measures. [1, 2, 3, 4]",
+    "lead": "We expect the standoff to hold through 2027: states and the courts, not Congress, will write the binding AI rules, and no federal law will override the states. We think that very likely. The Senate voted 99-1 in 2025 to strip a pause on state AI laws, [1] and Democrats' roughly 54 seats cannot reach 60 or override a veto. [2]",
+    "assumes": "that the 99-1 Senate vote reflects lasting opposition to overriding states, that Trump keeps his veto, and that the 60-vote rule for ending debate stays. [1]",
+    "confidence": "moderate",
     "body": [
-      "Washington tried first to override the states, and Congress would not. The Senate voted 99-1 to strip a pause on state AI laws from a budget bill, and leaders dropped a similar provision from the defense bill in December 2025. [5] On Dec 11, 2025 Trump signed an order directing the Attorney General to establish an AI Litigation Task Force. [6] In March 2026 the White House asked Congress for a \"minimally burdensome national standard\" in place of \"fifty discordant ones.\" [7]",
-      "The states did not wait. xAI sued over Colorado's AI Act in April, and the Justice Department moved to intervene; [8] on May 14 Gov. Polis signed S.B. 189, which repealed the Act and replaced it with a narrower transparency law. [9] New York opened its frontier-AI portal on Nov 10, with a Jan 1, 2027 filing deadline. [10] On Nov 18 California's governor released panel recommendations, including an emergency shutdown power, licensed auditors and 48-hour incident reporting. [11]",
-      "Since September the White House has looked elsewhere. Executive Order 14434, signed Sept 29, tells agencies to use \"Super Intelligence\" in place of \"Artificial Intelligence\" and gave the science adviser 60 days to propose legislative language defining it. [12] Tech Times reported on Nov 27 that no delivery had been publicly reported and that the package need not be published. [13] On Nov 12 the AI task force said agencies should limit regulatory liability for good-faith voluntary reporting for at least 12 months, [3] and Euronews reported that Trump told APEC the US opposes \"any form of globalist regulation\" of AI. [14]",
-      "Tech Times reported that Democrats won control of the Senate on Nov 3 and hold about 54 seats, short of the 60 needed to end debate on most bills, and that overriding a veto takes two-thirds of both chambers. Sen. Cantwell, in line to lead the Senate panel with the most AI jurisdiction, has opposed overriding state AI laws. [1] Al Jazeera reported the House result was called for the Democrats. [2] Hawley and Murphy planned an AI hacking-liability bill in October, [15] and on Oct 28 three House Democratic ranking members asked five labs to report incidents. [16]",
-      "Industry spending produced no clear pattern. Fortune, citing Tech Influence Watch, reported about $79 million in AI super PAC spending across 68 House and Senate seats, with most backed Republicans losing and backed Democrats mostly winning. [17] TechCrunch said the results were mixed and that it was difficult to separate the effect of AI spending from the broader Democratic wave. [18] The FEC shows the Leading the Future committee took in $75,981,640 from Aug 15, 2025 to Oct 14, 2026. [19]",
-      "Data centers gave voters a direct say. On Nov 3 about 40 local measures in 10 states were decided, and Route Fifty reported, citing preliminary results, that opponents won virtually all of them; Harwood, North Dakota was the exception. [4] Counts differ: Fox Business said voters backed restrictions or rejected pro-development measures in all but one of 41, and Fox 17, citing Redbud Consulting, said restrictions were approved in 44 of the 45 elections where counting was finished. [20, 21] Democrats Hinojosa, Acton and Bottoms won governorships after campaigning to pause or rein in data centers. [22]"
+      "Preemption has been tried and has lost, including among Republicans. The Senate voted 99-1 to strip a pause on state AI laws from a budget bill, and leaders dropped a similar provision from the defense bill in December 2025. [1] The White House asked Congress again in March 2026 for a \"minimally burdensome national standard.\" [3] We think that record, not the midterms, is the best evidence, because the votes were missing while Republicans held both chambers.",
+      "The Nov 3 result lowers the odds further. Democrats won the Senate with about 54 seats, short of the 60 needed to end debate on most bills, and Trump keeps the veto. Sen. Cantwell, in line to chair Commerce, has opposed overriding state laws. [2] Even a popular bill stalled: BakerHostetler reported the House passed the Ratepayer Protection Act 417-3 on Sept 16, and a Senate cloture vote to advance it failed 57-43 on Sept 30. [4]",
+      "A Democratic Congress will not write its own rules into law either. Reuters reported on Nov 6 that Democrats plan testing, liability and data-center cost bills, and called the odds steep with Trump in office. [5] The White House's own tool is voluntary: on Nov 12 its task force urged at least 12 months of limited liability for good-faith reporting. [6] We expect hearings and House messaging bills in 2027, and little else to become law.",
+      "That leaves states and courts as the rule-makers, with federal pressure working on states one at a time. Colorado repealed its AI Act on May 14 after xAI sued and the Justice Department moved to intervene, [7, 8] and Skadden reported the change followed industry and administration opposition. [8] New York opened its portal on Nov 10 with a Jan 1, 2027 deadline, [9] and California's governor released recommendations on Nov 18. [10] We think the Justice Department's next court move matters more than any bill.",
+      "Commentators land in the same place. Foley wrote on Nov 4 that preemption is far less likely, [11] and R Street's Adam Thierer wrote that a Democratic Congress is \"not likely to deliver comprehensive federal AI legislation.\" [12] We reach this from our own evidence, the vote and the Senate arithmetic, not from theirs. Where Congress does find votes, we think it will be on power costs: opponents won nearly all of about 40 local data-center measures on Nov 3. [13]"
     ],
-    "open_questions": [
-      "Whether any federal bill can reach 60 Senate votes and whether it would preempt state law, which Cantwell opposes. [1]",
-      "Whether the Executive Order 14434 definition was delivered by its Nov 28 deadline and whether it will be made public. [13]",
-      "Whether California lawmakers, back on Dec 7, turn the governor's panel recommendations into bills. [11]",
-      "Whether new governors enact the data-center pauses they campaigned on; Route Fifty reported more votes expected the following month in Arkansas and North Dakota. [4, 22]"
+    "against": "The strongest case against us is that the standoff is a deal waiting for a vehicle. The White House and industry groups want one national standard, and Raymond James' Ed Mills said the chance of legislation was \"much higher than people anticipate,\" with must-pass bills as one path. [5] Holders of this view would add that Colorado's retreat shows states fold under pressure, and that the 99-1 vote was on a bare pause, not on preemption paired with federal safety rules. [1] We think Cantwell's opposition and the 60-vote rule still make such a package a long shot, but it is why we hold 93% and not higher. [2]",
+    "signposts": [
+      "If preemption language appears in a must-pass bill's final text with Cantwell's backing, we would cut the no-preemption odds below 80%.",
+      "If the Justice Department challenges New York's RAISE Act or a California AI law, we would expect more states to soften, as Colorado did.",
+      "If the Senate holds a 60-vote cloture vote on an AI testing or liability bill, we would raise the odds of a federal safety law in 2027."
+    ],
+    "forecasts": [
+      {
+        "id": "politics-1",
+        "claim": "The Justice Department files or joins no new court challenge to a state AI law between Nov 30, 2026 and Jan 13, 2027.",
+        "made": "2026-11-29",
+        "by": "2027-01-13",
+        "p": 0.85,
+        "resolves": "Justice Department press releases and federal court dockets for Nov 30, 2026 to Jan 13, 2027; any new suit, intervention or statement of interest against a state AI law makes this no.",
+        "base": "One known Justice Department action against a state AI law since the Dec 11, 2025 order, in April 2026, about one in 11 months; others unconfirmed. [7]",
+        "why": "The base rate implies roughly a 12% chance of an action in 45 days. New York's Jan 1 filing deadline and the task force's mandate raise it slightly. We found no market price or published consensus. [7]",
+        "status": "open",
+        "history": [
+          {
+            "date": "2026-11-29",
+            "p": 0.85,
+            "note": "Opening odds."
+          }
+        ]
+      },
+      {
+        "id": "politics-2",
+        "claim": "The House passes a bill requiring frontier AI developers to submit to testing or report incidents, or making them liable for model harms, by recorded vote by Sep 30, 2027.",
+        "made": "2026-11-29",
+        "by": "2027-09-30",
+        "p": 0.2,
+        "resolves": "Congress.gov roll-call records through Sep 30, 2027 showing House passage of a bill with such a testing, reporting or liability requirement.",
+        "base": "No clean base rate: no such bill has passed either chamber in the sources opened, and a new majority's first nine months have no close comparison.",
+        "why": "Democratic leaders plan testing and liability bills for January, and a House majority needs no 60 votes. [5] Against that, no such bill has passed either chamber, and we expect a new majority's early floor time to go to spending, power costs and oversight. [4] We put it at 20%. No market price found.",
+        "status": "open",
+        "history": [
+          {
+            "date": "2026-11-29",
+            "p": 0.2,
+            "note": "Opening odds."
+          }
+        ]
+      },
+      {
+        "id": "politics-3",
+        "claim": "No federal statute that expressly preempts state AI safety or frontier-model laws is signed into law between Nov 30, 2026 and Nov 29, 2027.",
+        "made": "2026-11-29",
+        "by": "2027-11-29",
+        "p": 0.93,
+        "resolves": "Congress.gov public-law listings through Nov 29, 2027; any enacted law with express preemption of state AI safety or frontier-model laws makes this no.",
+        "base": "Preemption failed in Congress twice in 2025, in the budget bill (99-1) and the defense bill, and has not passed since: zero for two. [1]",
+        "why": "Both failures came under Republican control. The desk's Nov 29 long read put this near 20% without weighing the new Senate; Democrats' about 54 seats, six short of 60, with Cantwell opposed, bring it to 7%. Foley calls preemption far less likely. [2, 11]",
+        "status": "open",
+        "history": [
+          {
+            "date": "2026-11-29",
+            "p": 0.93,
+            "note": "Opening odds."
+          }
+        ]
+      }
     ],
     "sources": [
       {
         "n": 1,
-        "publisher": "Tech Times",
-        "title": "Democrats Win Senate but Lack 60 Votes for AI Regulation: Cantwell Pushes Federal Model Testing",
-        "url": "https://www.techtimes.com/articles/330158/20261106/democrats-win-senate-lack-60-votes-ai-regulation-cantwell-pushes-federal-model-testing.htm",
-        "date": "2026-11-06",
-        "kind": "reporting",
-        "read": "full"
-      },
-      {
-        "n": 2,
-        "publisher": "Al Jazeera",
-        "title": "Democratic Party gains US House majority in 2026 midterm elections",
-        "url": "https://www.aljazeera.com/news/2026/11/4/democratic-party-gains-us-house-majority-in-2026-midterm-elections",
-        "date": "2026-11-04",
-        "kind": "reporting",
-        "read": "full"
-      },
-      {
-        "n": 3,
-        "publisher": "Cybersecurity Dive",
-        "title": "White House AI task force on cybersecurity and regulation",
-        "url": "https://cybersecuritydive.com/news/ai-white-house-task-force-cybersecurity-regulation/874679",
-        "date": "2026-11-13",
-        "kind": "reporting",
-        "read": "full"
-      },
-      {
-        "n": 4,
-        "publisher": "Route Fifty",
-        "title": "Voters reject data centers in local ballot initiatives",
-        "url": "https://www.route-fifty.com/artificial-intelligence/2026/11/voters-reject-data-centers-local-ballot-initiatives/417033/",
-        "date": "2026-11-04",
-        "kind": "reporting",
-        "read": "full"
-      },
-      {
-        "n": 5,
         "publisher": "Fisher Phillips",
         "title": "Congress Again Drops Bid to Block State AI Laws",
         "url": "https://www.fisherphillips.com/en/news-insights/congress-again-drops-bid-to-block-state-ai-laws.html",
@@ -67,16 +88,16 @@
         "read": "full"
       },
       {
-        "n": 6,
-        "publisher": "The White House",
-        "title": "Fact Sheet: President Donald J. Trump Ensures a National Policy Framework for Artificial Intelligence",
-        "url": "https://whitehouse.gov/fact-sheets/2025/12/fact-sheet-president-donald-j-trump-ensures-a-national-policy-framework-for-artificial-intelligence",
-        "date": "2025-12-11",
-        "kind": "primary",
+        "n": 2,
+        "publisher": "Tech Times",
+        "title": "Democrats Win Senate but Lack 60 Votes for AI Regulation: Cantwell Pushes Federal Model Testing",
+        "url": "https://www.techtimes.com/articles/330158/20261106/democrats-win-senate-lack-60-votes-ai-regulation-cantwell-pushes-federal-model-testing.htm",
+        "date": "2026-11-06",
+        "kind": "reporting",
         "read": "full"
       },
       {
-        "n": 7,
+        "n": 3,
         "publisher": "The White House",
         "title": "National Policy Framework for Artificial Intelligence: Legislative Recommendations",
         "url": "https://www.whitehouse.gov/wp-content/uploads/2026/03/03.20.26-National-Policy-Framework-for-Artificial-Intelligence-Legislative-Recommendations.pdf",
@@ -85,7 +106,34 @@
         "read": "full"
       },
       {
-        "n": 8,
+        "n": 4,
+        "publisher": "BakerHostetler",
+        "title": "Federal AI Policy in 2027: What Companies Should Expect from the Next Congress",
+        "url": "https://www.bakerlaw.com/insights/federal-ai-policy-in-2027-what-companies-should-expect-from-the-next-congress/",
+        "date": "2026-11-17",
+        "kind": "analysis",
+        "read": "summary only"
+      },
+      {
+        "n": 5,
+        "publisher": "Reuters via Investing.com",
+        "title": "Democrats planning flood of AI bills when they take control of Congress",
+        "url": "https://investing.com/news/stock-market-news/democrats-planning-flood-of-ai-bills-when-they-take-control-of-congress-5007213",
+        "date": "2026-11-06",
+        "kind": "reporting",
+        "read": "full"
+      },
+      {
+        "n": 6,
+        "publisher": "Cybersecurity Dive",
+        "title": "White House AI task force on cybersecurity and regulation",
+        "url": "https://cybersecuritydive.com/news/ai-white-house-task-force-cybersecurity-regulation/874679",
+        "date": "2026-11-13",
+        "kind": "reporting",
+        "read": "full"
+      },
+      {
+        "n": 7,
         "publisher": "Jenner & Block",
         "title": "DOJ Joins xAI in Lawsuit Challenging Colorado AI Act",
         "url": "https://www.jenner.com/en/news-insights/client-alerts/doj-joins-xai-in-lawsuit-challenging-colorado-ai-act",
@@ -94,7 +142,7 @@
         "read": "full"
       },
       {
-        "n": 9,
+        "n": 8,
         "publisher": "Skadden",
         "title": "Colorado Repeals and Replaces Its AI Act",
         "url": "https://www.skadden.com/insights/publications/2026/06/colorado-repeals-and-replaces-its-ai-act",
@@ -103,7 +151,7 @@
         "read": "full"
       },
       {
-        "n": 10,
+        "n": 9,
         "publisher": "TechCrunch",
         "title": "OpenAI, Anthropic face new oversight as New York's AI safety law takes effect",
         "url": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/",
@@ -112,7 +160,7 @@
         "read": "full"
       },
       {
-        "n": 11,
+        "n": 10,
         "publisher": "CalMatters",
         "title": "Newsom touts AI kill switch",
         "url": "https://calmatters.org/economy/technology/2026/11/newsom-touts-ai-kill-switch/",
@@ -121,106 +169,38 @@
         "read": "full"
       },
       {
+        "n": 11,
+        "publisher": "Foley & Lardner",
+        "title": "Blue Wave, New AI Rules? What Democratic Control of Congress Means for AI Regulation",
+        "url": "https://foley.com/insights/publications/2026/11/blue-wave-new-ai-rules-what-democratic-control-of-congress-means-for-ai-regulation",
+        "date": "2026-11-04",
+        "kind": "analysis",
+        "read": "summary only"
+      },
+      {
         "n": 12,
-        "publisher": "The White House",
-        "title": "Inaugurating The Era Of Super Intelligence (Executive Order 14434)",
-        "url": "https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/",
-        "date": "2026-09-29",
-        "kind": "primary",
-        "read": "full"
+        "publisher": "R Street Institute",
+        "title": "What the Midterms Mean for Technology and AI",
+        "url": "https://www.rstreet.org/?p=103320",
+        "date": "2026-11-04",
+        "kind": "analysis",
+        "read": "summary only"
       },
       {
         "n": 13,
-        "publisher": "Tech Times",
-        "title": "Super Intelligence Definition Due Saturday: TSA Face Matching Could Lose Federal AI Safeguards",
-        "url": "https://www.techtimes.com/articles/331652/20261127/super-intelligence-definition-due-saturday-tsa-face-matching-could-lose-federal-ai-safeguards.htm",
-        "date": "2026-11-27",
-        "kind": "reporting",
-        "read": "full"
-      },
-      {
-        "n": 14,
-        "publisher": "Euronews",
-        "title": "US President Trump rejects global AI regulation as China's Xi calls for cooperation",
-        "url": "https://euronews.com/2026/11/19/us-president-trump-rejects-global-ai-regulation-as-chinas-xi-calls-for-cooperation-on-safe",
-        "date": "2026-11-19",
-        "kind": "reporting",
-        "read": "full"
-      },
-      {
-        "n": 15,
-        "publisher": "Insurance Journal",
-        "title": "Hawley, Murphy plan AI hacking liability bill",
-        "url": "https://insurancejournal.com/news/national/2026/10/14/888927.htm",
-        "date": "2026-10-14",
-        "kind": "reporting",
-        "read": "full"
-      },
-      {
-        "n": 16,
-        "publisher": "House Science Committee Democrats",
-        "title": "House Democratic Committee Leaders Request Frontier AI Companies Report Misalignment and Safety Incidents to Congress Within 48 Hours",
-        "url": "https://democrats-science.house.gov/news/press-releases/house-democratic-committee-leaders-request-frontier-ai-companies-report-misalignment-and-safety-incidents-to-congress-within-48-hours",
-        "date": "2026-10-28",
-        "kind": "primary",
-        "read": "full"
-      },
-      {
-        "n": 17,
-        "publisher": "Fortune",
-        "title": "Candidates backed by AI super PACs: results",
-        "url": "https://fortune.com/2026/11/04/candidates-backed-by-ai-super-pacs-result/",
-        "date": "2026-11-04",
-        "kind": "reporting",
-        "read": "full"
-      },
-      {
-        "n": 18,
-        "publisher": "TechCrunch",
-        "title": "AI PACs spent millions trying to shape Congress. Here's how they fared",
-        "url": "https://techcrunch.com/2026/11/04/ai-pacs-spent-millions-trying-to-shape-congress-heres-how-they-fared/",
-        "date": "2026-11-04",
-        "kind": "reporting",
-        "read": "full"
-      },
-      {
-        "n": 19,
-        "publisher": "Federal Election Commission",
-        "title": "Leading the Future (committee C00916114), 2026 cycle",
-        "url": "https://www.fec.gov/data/committee/C00916114/",
-        "date": "2026-10-14",
-        "kind": "primary",
-        "read": "full"
-      },
-      {
-        "n": 20,
-        "publisher": "Fox Business",
-        "title": "Data centers were on the ballot, and voters sent unmistakable message",
-        "url": "https://www.foxbusiness.com/politics/data-centers-ballot-voters-sent-unmistakable-message",
-        "date": "2026-11-05",
-        "kind": "reporting",
-        "read": "full"
-      },
-      {
-        "n": 21,
-        "publisher": "Fox 17",
-        "title": "AI industry faces new political reality after Democratic gains in midterms",
-        "url": "https://fox17.com/news/connect-to-congress/ai-industry-faces-new-political-reality-after-democratic-gains-in-midterms-data-centers-moratorium-regulations",
-        "date": "2026-11-06",
-        "kind": "reporting",
-        "read": "full"
-      },
-      {
-        "n": 22,
-        "publisher": "Scripps News (via Denver7)",
-        "title": "Voters elected governors to curb data centers",
-        "url": "https://www.denver7.com/politics/america-votes/voters-elected-governors-to-curb-data-centers-lowering-bills-for-gas-and-groceries-is-harder",
+        "publisher": "Route Fifty",
+        "title": "Voters reject data centers in local ballot initiatives",
+        "url": "https://www.route-fifty.com/artificial-intelligence/2026/11/voters-reject-data-centers-local-ballot-initiatives/417033/",
         "date": "2026-11-04",
         "kind": "reporting",
         "read": "full"
       }
     ],
     "revisions": [
+      {
+        "date": "2026-11-29",
+        "note": "Rewritten to take a view: the desk's call, the case against it and dated forecasts."
+      },
       {
         "date": "2026-11-29",
         "note": "First written as a narrative."

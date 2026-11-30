@@ -33,51 +33,61 @@ For each file in `src/standing/` (see `src/standing/README.md` for the shape):
    source (primary first, as in the digest rules) and add one `updates` entry at the top: today's
    date, one or two plain sentences, its sources. At most three new entries per page per day. A day
    with nothing new adds nothing.
-4. **Revise the story.** The `story` at the top of each page is a running narrative (EDITORIAL.md,
-   "Narratives"). For each page that logged an update today, read its story whole, then decide what
-   the news does to it:
-   - *It changes where the story is going* (a reversal, a decision, a first, a number that breaks a
-     trend): rewrite the lead so it says where the story stands now and why that matters.
-   - *It moves the story along:* fold the fact into the body paragraph it belongs to and rewrite that
-     paragraph so it still makes one point, in order: what happened, then what followed. Put it where
-     it belongs in the arc, never as a new paragraph tacked on at the end.
-   - *It answers an open question:* move the answer into the body and drop the question. *It raises
-     one:* add it (four at most), saying who will settle it and when, if a source says.
-   - *It makes a sentence untrue:* rewrite that sentence in the past tense with its dates ("Huang
-     resigned on Nov 11; eleven days later the board reinstated him"). If the old sentence was an
-     error rather than overtaken by events, also follow the corrections rule.
-   - *It adds a fact but does not change the story:* leave the narrative alone; the log has it.
-   Link facts by cause only when a source says so; otherwise by time or contrast. Attribute every
-   view. Cite each new fact with the source you opened in step 3, added at the end of `sources`. When
-   the story passes its length limit, cut older detail that no longer explains the present (it stays
-   in the log and key dates), never today's turn. Then run
-   `python3 scripts/check_story.py src/standing/<key>.json --fix-numbers --today <today>`, which
-   renumbers the sources in order and drops any nothing cites. Set `revised` to today and put a
-   note at the top of `revisions`: one sentence on how the story changed, not a list of what was
-   added ("The question is no longer whether Anthropic lists but whether its stock holds the $83
-   IPO price"). Keep 12 notes; drop the oldest. A page whose story did not change keeps its
-   `revised` date.
+4. **Revise the call.** The `story` at the top of each page is the desk's call (EDITORIAL.md, "The
+   desk's view"; the method is `ops/making-the-call.md`). Do this for every page, every day, even one
+   with no update, because a forecast can fall due on a quiet day.
+   - *Settle what is due.* For each open forecast whose event has happened or whose `by` date is
+     today or earlier, open the source named in `resolves` and set `status` to `yes` (it happened),
+     `no` (it did not) or `void` (the question broke, for example a meeting was cancelled), with
+     `resolved` (today) and `outcome` (one sourced sentence). Never change a settled forecast's odds,
+     and never delete a forecast. Then say in the revision note what the desk said, what happened
+     and, for a miss, what it got wrong.
+   - *Move the odds when the evidence moves.* For each open forecast, ask whether today's news bears
+     on it. If it does, change `p` in a small step (rarely more than 15 points in a day unless the
+     question is all but settled), append `{"date", "p", "note"}` to its `history` with the reason,
+     and update `why`. If nothing bears on it, leave it alone; do not drift the odds.
+   - *Test the call.* Ask whether the evidence still points where the lead says. If a signpost was
+     hit, or the strongest rival thesis now fits the evidence better, change the call: rewrite the
+     lead, `assumes`, the body paragraph the turn belongs to and the case against, and say plainly in
+     the revision note that the view changed and why ("We had expected a December hike; the jobs
+     report changed that"). If the call holds, fold any new fact into the body paragraph it serves,
+     or leave the body alone when the fact changes nothing (the log has it).
+   - *Keep two to four open.* When a forecast settles, add a new one within a week (Sunday at the
+     latest) that tests the call, with a base rate, whole-percent odds, what settles it, `made` today
+     and a `history` that starts with its opening odds. Keep at least one settling within about six
+     weeks and one in three to twelve months.
+   - *Check.* Cite each new fact with the source opened in step 3, added at the end of `sources`.
+     Then run `python3 scripts/check_story.py src/standing/<key>.json --fix-numbers --today <today>`.
+     Set `revised` to today and put a one-sentence note at the top of `revisions` when the call, the
+     odds or a settled forecast changed; a page where nothing changed keeps its `revised` date. Keep
+     12 notes; drop the oldest.
 5. **At a glance and the front-page line.** Rewrite a `summary` line only when one of its facts
    changed; keep three to five lines, each sourced. Then make `state` (one sentence, 25 words at
-   most, the front page's line for this section) say what the story's lead says; it adds no fact.
+   most, the front page's line for this section) say the desk's call in short; it adds no fact.
    Keep `"headline": true` on the two indicators that best show the story, each with a current value.
 6. **Key dates.** Leave `explainer.how` alone on most days. When a development is a turning point a
    reader would need a year from now, add it (dated, one sentence, sourced, oldest first, 10 at most;
    merge or drop the least important).
 7. **Threads.** Each thread's story is `src/digest/context/<key>.json`, the same shape as a page's
    `story` with `key_dates`, `conflicts` and `note` beside it. For each thread with an item today,
-   open the item's source (primary first) and revise the thread's story exactly as in step 4 (lead
-   at most 50 words, two to four paragraphs). A new thread gets its story file the day it opens: a
+   open the item's source (primary first) and revise the thread's story by EDITORIAL.md,
+   "Narratives": change the lead when the story's direction changes, fold a fact into the paragraph
+   it belongs to, answer or add open questions, rewrite what became untrue in the past tense (lead
+   at most 50 words, two to four paragraphs). Threads report; the call is made on the section page. A new thread gets its story file the day it opens: a
    lead, two paragraphs, one open question, its sources, and the revision note "First written."
    Then rewrite the thread's `so_far` in `src/digest/stories.json` to say what its lead says, in one
    sentence of at most 35 words.
-8. **Sundays: rewrite whole.** Once a week, reread each page's and each active thread's story from
-   the top as a new reader would, and rewrite it so it reads as one piece rather than a pile of
-   patches: one lead, an arc in order, no repeats, within its limit. Add the revision note "Weekly
-   rewrite" plus anything that changed in substance.
+8. **Sundays: argue it again.** Once a week, for each page, reread the call as a skeptic would.
+   Write the strongest rival thesis fresh, check it against the week's evidence, and reread the
+   base rates. Then either keep the call, tightening the argument so it reads as one piece, or
+   change it and say why. Check the forecasts agree with each other and with the call, add any
+   needed to keep two to four open, and read the scorecard: if calls in a band of odds came true
+   much more or less often than the odds said, note it and adjust. Add the revision note "Weekly
+   review" plus anything that changed in substance. Reread each active thread's story the same day
+   and rewrite it so it reads as one piece.
 9. **Watch.** Remove events dated before today; add scheduled events found today, each sourced.
 10. Set `as_of` to today on every page you looked at, changed or not.
-11. Budget: about 25 page opens across all seven pages. Spend them on indicators due today first.
+11. Budget: about 25 page opens across all seven pages. Spend them on forecasts and indicators due today first.
 
 Then run `python3 scripts/check_standing.py src/standing/*.json --today <today>` and
 `python3 scripts/check_story.py src/standing/*.json src/digest/context/*.json --today <today>`, and fix
@@ -121,7 +131,9 @@ every ERROR by correcting or removing the entry. Never keep a figure or a senten
    belongs to (its home section in `feeds.json`, given as `standing`), its digest items
    (date, headline, summary, link), the matching Standing Story updates, and the thread's
    narrative from `src/digest/context/<key>.json` (its lead, body and open questions) as the frame
-   the piece should deepen. For a follow-up, add the earlier piece's slug and the
+   the piece should deepen, and the section's call (its lead, `assumes` and open forecasts) as the
+   view the piece may test: a long read reports, and where its evidence bears on the call it says so
+   plainly, either way. For a follow-up, add the earlier piece's slug and the
    dated developments since it. The slug is 2 to 5 kebab words.
 5. **Draft.** Hand `ops/longread-brief.md` to a subagent with the input path and the output path
    `src/dives/<slug>.md`. One subagent, one draft.
