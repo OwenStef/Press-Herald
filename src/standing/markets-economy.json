@@ -1416,5 +1416,575 @@
     "No current semiconductor index close or share-of-S&P-in-tech figure found; SOX is only as of Oct 22.",
     "September payroll and unemployment figures were not found on an opened BLS page.",
     "Treasury and Saxo 10-year yields differ slightly (4.94% vs about 4.92% on Nov 27); Treasury par values are used as the record."
-  ]
+  ],
+  "odds": {
+    "revised": "2026-11-30",
+    "questions": [
+      {
+        "id": "markets-economy-q1",
+        "question": "Will US real GDP fall in two straight quarters, starting between Q4 2026 and Q2 2027?",
+        "made": "2026-11-30",
+        "by": "2027-12-31",
+        "p": 0.07,
+        "resolves": "BEA's latest published estimates, as of Dec 31, 2027, show negative annualized real GDP growth in two consecutive quarters, the first being Q4 2026, Q1 2027 or Q2 2027.",
+        "why": "We put this at 7% because the data show no break yet and the test is strict. Real GDP grew 2.5%, 2.2% and 4.3% in the first three quarters of 2026. [1]\n- The Atlanta Fed's GDPNow tracked Q4 at 2.9% on Nov 25. [2]\n- The Sahm indicator read 0.00 for September and October. [3]\n- Unemployment was 4.1% in October. [4]\nOxford Economics calls the cycle late and warns of AI debt, but gives no recession date. [5] A downturn needs a shock that ends hiring. Markets on a 2027 recession stood far higher, at 41% on Kalshi in May, on thin trading. [6] Their test is broader than this one, so we weight them lightly.",
+        "others": "Kalshi priced a 2026 recession at 3% on Nov 30, on $4.7 million of volume. [7] The New York Fed's yield-spread model put a recession before October 2027 at 12.4%, per Fortune on Nov 18. [5] Kalshi's 2027 recession market stood at 41% in May and we found no current price. [6]",
+        "moves": "Up: payrolls turning negative, the Sahm indicator rising, or a spread blowout that shuts AI lenders. Down: Q4 GDP above 2% on its late January release, and unemployment holding near 4.1%.",
+        "base": "No clean base rate found for two straight negative quarters starting within a given 12 months.",
+        "status": "open",
+        "history": [
+          {
+            "date": "2026-11-30",
+            "p": 0.07,
+            "note": "Opening odds."
+          }
+        ],
+        "subs": [
+          {
+            "id": "markets-economy-q1a",
+            "question": "Will the Sahm rule real time indicator reach 0.50 or higher for any month through November 2027?",
+            "made": "2026-11-30",
+            "by": "2027-12-31",
+            "p": 0.14,
+            "resolves": "FRED's Sahm Rule Recession Indicator (SAHMREALTIME) shows 0.50 percentage points or more for any month from November 2026 through November 2027, as published by Dec 31, 2027.",
+            "why": "The indicator was 0.00 in September and October, after small negative readings in July and August. [3] Unemployment has sat between 4.1% and 4.2% since June. [4] A reading of 0.50 needs a rise to about 4.6%. We think that takes a real shock, so 14%.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.14,
+                "note": "Opening odds."
+              }
+            ]
+          },
+          {
+            "id": "markets-economy-q1b",
+            "question": "Will BEA report negative real GDP growth in any quarter of 2027, in its latest estimate by Dec 31, 2027?",
+            "made": "2026-11-30",
+            "by": "2027-12-31",
+            "p": 0.13,
+            "resolves": "BEA's latest published estimate of real GDP growth, as of Dec 31, 2027, is below zero for at least one of Q1, Q2 or Q3 2027.",
+            "why": "This is a necessary step for the big question, so it must sit above it. GDPNow ran at 2.9% for Q4, and the Fed's September median had 2.4% growth for 2027. [2, 8] The Fed is hiking against sticky prices, and stocks have fallen. One weak quarter is plausible from oil or an AI spending pullback. [9]",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.13,
+                "note": "Opening odds."
+              }
+            ]
+          },
+          {
+            "id": "markets-economy-q1c",
+            "question": "Will any BLS jobs report released from Dec 4, 2026 through Jun 30, 2027 show a first-reported fall in payrolls?",
+            "made": "2026-11-30",
+            "by": "2027-06-30",
+            "p": 0.27,
+            "resolves": "BLS's Employment Situation reports released from Dec 4, 2026 through Jun 30, 2027 show a negative first-reported change in total nonfarm payrolls for at least one month.",
+            "why": "Hiring is thin and uneven. Oxford Economics says small firms are supplying a falling share of job gains. [5] Unemployment has stayed at 4.1% to 4.2% since June, so layoffs are not yet broad. [4] Six reports leave room for one negative first print, but it need not mean recession. We say 27%.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.27,
+                "note": "Opening odds."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "markets-economy-q2",
+        "question": "Will the Fed's target range top be 4.50% or higher on Dec 31, 2027?",
+        "made": "2026-11-30",
+        "by": "2027-12-31",
+        "p": 0.36,
+        "resolves": "The upper limit of the FOMC's federal funds target range, as set at the last 2027 meeting and shown on federalreserve.gov, is 4.50% or higher on Dec 31, 2027.",
+        "why": "We put this at 36% because a December hike would leave the top at 4.25% and one more step is needed. The September projections had a 2027 median midpoint of 4.1, with 8 of 18 officials at 4.375 and 4 below. [8]\n- Kalshi gave a half point or more on Dec 9 only 3%. [10]\n- Otherwise the path turns on whether core CPI keeps running near 0.3% a month. [11]\nA half point in December would lift the top to 4.50% at once. Cuts in 2027 would pull the number down.",
+        "others": "Kalshi priced a 25 basis point hike on Dec 9 at 93% on Nov 30, with $31.5 million traded. [10] Saxo said the market had not priced 2027 and the question was what the Fed signals. [12] We found no usable market on the end 2027 rate. The September median showed no 2027 move. [8]",
+        "moves": "Up: core CPI at 0.3% or more for several months, Brent staying near $97, a half point hike on Dec 9. Down: jobs turning negative, a deep stock fall, or core inflation at 0.2%.",
+        "base": "No clean base rate found for how often the Fed raises again within a year of a hike after a long gap.",
+        "status": "open",
+        "history": [
+          {
+            "date": "2026-11-30",
+            "p": 0.36,
+            "note": "Opening odds."
+          }
+        ],
+        "subs": [
+          {
+            "id": "markets-economy-q2a",
+            "question": "Will the Fed's Dec 9, 2026 projections show a median end 2027 rate midpoint of 4.375% or higher?",
+            "made": "2026-11-30",
+            "by": "2026-12-31",
+            "p": 0.3,
+            "resolves": "The Summary of Economic Projections released with the Dec 9, 2026 FOMC decision, on federalreserve.gov, shows a median end 2027 federal funds midpoint of 4.375% or higher.",
+            "why": "In September, 8 of 18 officials sat at 4.375 for 2027, 6 at 4.125 and 4 lower. The median was 4.1. [8] After hot October data, hawks may grow, but the median needs a ninth voter to move. We say 30%.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.3,
+                "note": "Opening odds."
+              }
+            ]
+          },
+          {
+            "id": "markets-economy-q2b",
+            "question": "Will the FOMC raise rates at any meeting from July 27 through Nov 17, 2027?",
+            "made": "2026-11-30",
+            "by": "2027-11-30",
+            "p": 0.17,
+            "resolves": "The FOMC statements for the meetings of Jul 27-28, Sep 14-15, Oct 26-27 and Nov 16-17, 2027, on federalreserve.gov, announce a rise in the target range at any of them.",
+            "why": "This covers the second half of 2027, after our existing bet on January to June. The 2027 calendar has four meetings in the window. [13] A late hike needs inflation to stay high through mid year. The September median showed core PCE at 2.5% for 2027, which argues against it. [8]",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.17,
+                "note": "Opening odds."
+              }
+            ]
+          },
+          {
+            "id": "markets-economy-q2c",
+            "question": "Will the FOMC cut rates at any meeting from January 26 through June 9, 2027?",
+            "made": "2026-11-30",
+            "by": "2027-06-30",
+            "p": 0.12,
+            "resolves": "The FOMC statements for the Jan 26-27, Mar 16-17, Apr 27-28 and Jun 8-9, 2027 meetings, on federalreserve.gov, announce a cut in the target range at any of them.",
+            "why": "Citi expects cuts from June 2027, the early end of forecasts, so this tests the dovish case. [13] Four of 18 officials already had 2027 rates below today's. [8] Our existing bet puts any cut through November at 32%. We think most of that comes after June, so 12%.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.12,
+                "note": "Opening odds."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "markets-economy-q3",
+        "question": "Will core PCE inflation for October 2027 be 3.0% or higher over twelve months?",
+        "made": "2026-11-30",
+        "by": "2027-12-31",
+        "p": 0.4,
+        "resolves": "BEA's personal income and outlays report for October 2027, published by Dec 31, 2027, shows PCE excluding food and energy up 3.0% or more from October 2026.",
+        "why": "We put this at 40% because core prices are running hot and the Fed expects a sharp slowing. Core PCE was up 3.3% on the year in October, by our arithmetic from the index. [14]\n- Monthly gains were 0.33% in September and 0.29% in October. [14]\n- Core CPI rose 0.30% in October by the index. [11]\n- The September Fed median had core PCE at 2.5% for 2027. [8]\nDear oil and AI building argue for stickiness; rate hikes argue against.",
+        "others": "The Fed's September median put 2027 core PCE at 2.5% and 2026 at 3.4%. [8] The 10 year breakeven inflation rate was 2.15% on Nov 27, which suggests the bond market does not expect a lasting surge. [15] We found no market on 2027 inflation.",
+        "moves": "Up: core CPI at 0.3% or more through spring, Brent above $100. Down: Brent below $85, three months of core PCE at 0.2% or less, or a jobs slump.",
+        "base": "No clean base rate found for how fast core inflation falls after an oil shock.",
+        "status": "open",
+        "history": [
+          {
+            "date": "2026-11-30",
+            "p": 0.4,
+            "note": "Opening odds."
+          }
+        ],
+        "subs": [
+          {
+            "id": "markets-economy-q3a",
+            "question": "Will core CPI for November 2026 rise 0.3% or more on the month?",
+            "made": "2026-11-30",
+            "by": "2026-12-31",
+            "p": 0.5,
+            "resolves": "BLS's Consumer Price Index for November 2026, due Dec 10, shows core CPI up 0.3% or more, seasonally adjusted, as published in the release.",
+            "why": "Core index changes ran 0.33% in September and 0.30% in October. [11] Brent rebounded to $97 by Nov 27 after dipping under $90. [12] A 0.3% print would keep Waller's half point trigger alive. It is a coin flip, so 50%.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.5,
+                "note": "Opening odds."
+              }
+            ]
+          },
+          {
+            "id": "markets-economy-q3b",
+            "question": "Will Brent crude settle above $110 a barrel on any day through June 30, 2027?",
+            "made": "2026-11-30",
+            "by": "2027-06-30",
+            "p": 0.25,
+            "resolves": "The US Energy Information Administration's daily Brent spot price series shows a value above $110 per barrel on any day from Dec 1, 2026 through Jun 30, 2027.",
+            "why": "Brent traded near $97 on Nov 27, after a sub $90 low that week. [12] Saxo cited attacks on Middle East energy sites and tankers. [12] A $110 print needs a 13% rise. With war risk and thin buffers, we put the chance at 25%.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.25,
+                "note": "Opening odds."
+              }
+            ]
+          },
+          {
+            "id": "markets-economy-q3c",
+            "question": "Will CPI inflation for December 2026 be 4.0% or higher over twelve months?",
+            "made": "2026-11-30",
+            "by": "2027-01-31",
+            "p": 0.52,
+            "resolves": "BLS's Consumer Price Index for December 2026, due in January 2027, shows all items up 4.0% or more over twelve months, not seasonally adjusted.",
+            "why": "The index was 3.7% above a year earlier in September. [16] It rose from 336.3 to 337.5 in October. [16] Reaching 4.0% in December needs about 0.24% a month in November and December. [16] That is near the recent pace. We say 52%.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.52,
+                "note": "Opening odds."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "markets-economy-q4",
+        "question": "Will the S&P 500 close 20% or more below its record close on any day by Dec 31, 2027?",
+        "made": "2026-11-30",
+        "by": "2027-12-31",
+        "p": 0.25,
+        "resolves": "The S&P 500's daily close, per S&P Dow Jones Indices data on FRED, is 20% or more below its record close on any day from Dec 1, 2026 through Dec 31, 2027. Record close now 7,818.93.",
+        "why": "We put this at 25% because the index has already fallen into a correction. The record close was 7,818.93, and a bear market means a close at or below 6,255. [17]\n- The S&P 500 closed at 6,910 on Nov 20, 11.6% below its record. [18]\n- It closed at 7,183 on Nov 25, 8.1% below. [18]\n- Fox Business tied the slide to AI worries. [9]\nA further fall of about 13% from Nov 25 is needed.",
+        "others": "We found no market price on a bear market. Saxo described AI sentiment as fragile on Nov 27, with no forecast. [12] No named analyst forecast for the index end 2027 was found in sources we opened.",
+        "moves": "Up: a Dec 9 half point hike, a 10 year yield above 5.3%, weak AI capex guidance. Down: calmer oil, falling yields, and a recovery above 7,500.",
+        "base": "No clean base rate found for corrections that deepen into bear markets.",
+        "status": "open",
+        "history": [
+          {
+            "date": "2026-11-30",
+            "p": 0.25,
+            "note": "Opening odds."
+          }
+        ],
+        "subs": [
+          {
+            "id": "markets-economy-q4a",
+            "question": "Will the Nasdaq Composite close 20% or more below its record close on any day by Dec 31, 2027?",
+            "made": "2026-11-30",
+            "by": "2027-12-31",
+            "p": 0.4,
+            "resolves": "The Nasdaq Composite's daily close on FRED is 20% or more below its record close on any day from Dec 1, 2026 through Dec 31, 2027. The record so far is 27,599.79.",
+            "why": "The Nasdaq closed at 22,618 on Nov 20, 18.1% below the 27,599.79 record, and at 23,586 on Nov 25. [17, 19] A close at or below 22,080 would qualify, only 6% under the Nov 25 close. This is a necessary step for the S&P test.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.4,
+                "note": "Opening odds."
+              }
+            ]
+          },
+          {
+            "id": "markets-economy-q4b",
+            "question": "Will the S&P 500 close below 6,910.39 on any day from Dec 1, 2026 through March 31, 2027?",
+            "made": "2026-11-30",
+            "by": "2027-03-31",
+            "p": 0.45,
+            "resolves": "The S&P 500's daily close on FRED is below 6,910.39, the Nov 20, 2026 close, on any day from Dec 1, 2026 through Mar 31, 2027.",
+            "why": "The index closed at 7,183 on Nov 25, 3.9% above that level. [18] It fell 3.7% in a day on Nov 20 and rebounded 4.7% to Nov 23. [9, 18] With a Fed decision, jobs data and CPI in December, a retest is close to even.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.45,
+                "note": "Opening odds."
+              }
+            ]
+          },
+          {
+            "id": "markets-economy-q4c",
+            "question": "Will the S&P 500 close above its record of 7,818.93 on any day by December 31, 2027?",
+            "made": "2026-11-30",
+            "by": "2027-12-31",
+            "p": 0.42,
+            "resolves": "The S&P 500's daily close on FRED is above 7,818.93 on any day from Dec 1, 2026 through Dec 31, 2027.",
+            "why": "The Nov 25 close of 7,183 sat 8.1% below the Oct 6 record. [17, 18] Recovery needs a gain of 8.8%, and a Fed that is hiking makes it harder. We say 42%.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.42,
+                "note": "Opening odds."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "markets-economy-q5",
+        "question": "Will the high yield credit spread close at 5.00% or higher on any day by Dec 31, 2027?",
+        "made": "2026-11-30",
+        "by": "2027-12-31",
+        "p": 0.25,
+        "resolves": "The ICE BofA US High Yield Index Option-Adjusted Spread (BAMLH0A0HYM2) on FRED is 5.00% or higher on any day from Dec 1, 2026 through Dec 31, 2027.",
+        "why": "We put this at 25% because spreads are widening from a very low base. The spread was 3.77% on Nov 26, its 2026 high, up from 2.60% on Aug 28. [20]\n- It jumped 24 basis points on Nov 20. [20]\n- The 10 year yield was 4.85% on Nov 25, down from 5.04% on Nov 19. [21]\n- The 30 year was 5.24%. [22]\nOxford Economics counts $500 billion of AI debt issued in 2026. [5] Reaching 5% needs a recession scare or an AI lender failing.",
+        "others": "We found no market price or published forecast for the spread. Oxford Economics warned that AI debt is a weak point if returns come late, per Fortune on Nov 18. [5]",
+        "moves": "Up: a Dec 9 half point hike, weak AI cloud earnings, or a rise in the jobless rate to 4.4%. Down: lower yields, a rebound in stocks, and customer prepayments reaching AI builders.",
+        "base": "No clean base rate found; the 2026 range so far is 2.60% to 3.77%. [20]",
+        "status": "open",
+        "history": [
+          {
+            "date": "2026-11-30",
+            "p": 0.25,
+            "note": "Opening odds."
+          }
+        ],
+        "subs": [
+          {
+            "id": "markets-economy-q5a",
+            "question": "Will the high yield spread close at 4.50% or higher on any day through June 30, 2027?",
+            "made": "2026-11-30",
+            "by": "2027-06-30",
+            "p": 0.33,
+            "resolves": "The ICE BofA US High Yield Option-Adjusted Spread on FRED is 4.50% or higher on any day from Dec 1, 2026 through Jun 30, 2027.",
+            "why": "The spread rose from 3.12% at end September to 3.44% at end October and 3.77% on Nov 26. [20] It needs another 73 basis points. At the recent pace that takes two months, but spreads often stall. We say 33%.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.33,
+                "note": "Opening odds."
+              }
+            ]
+          },
+          {
+            "id": "markets-economy-q5b",
+            "question": "Will the 10 year Treasury yield close at 5.50% or higher on any day by December 31, 2027?",
+            "made": "2026-11-30",
+            "by": "2027-12-31",
+            "p": 0.15,
+            "resolves": "The Federal Reserve's H.15 daily 10 year Treasury constant maturity yield, on FRED (DGS10), is 5.50% or higher on any day from Dec 1, 2026 through Dec 31, 2027.",
+            "why": "The 10 year was 4.85% on Nov 25 and 4.92% on Nov 27. [12, 21]  A move to 5.50% means 60 basis points more with the Fed hiking. We say 15%.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.15,
+                "note": "Opening odds."
+              }
+            ]
+          },
+          {
+            "id": "markets-economy-q5c",
+            "question": "Will the 10 year Treasury yield close below 4.00% on any day by December 31, 2027?",
+            "made": "2026-11-30",
+            "by": "2027-12-31",
+            "p": 0.18,
+            "resolves": "The Federal Reserve's H.15 daily 10 year Treasury constant maturity yield, on FRED (DGS10), is below 4.00% on any day from Dec 1, 2026 through Dec 31, 2027.",
+            "why": "This is the safe haven side of the test. The yield was 4.85% on Nov 25. [21] Falling below 4.00% needs 85 basis points, as in a recession scare or a Fed pivot. Core inflation near 3.3% makes that hard. [14] We say 18%.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.18,
+                "note": "Opening odds."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "publisher": "Federal Reserve Bank of St. Louis (FRED), from BEA",
+        "title": "Real GDP growth, quarterly annualized (A191RL1Q225SBEA)",
+        "url": "https://fred.stlouisfed.org/series/A191RL1Q225SBEA",
+        "date": "2026-11-25",
+        "kind": "data",
+        "read": "full"
+      },
+      {
+        "n": 2,
+        "publisher": "Federal Reserve Bank of Atlanta",
+        "title": "GDPNow",
+        "url": "https://www.atlantafed.org/cqer/research/gdpnow",
+        "date": "2026-11-25",
+        "kind": "data",
+        "read": "full"
+      },
+      {
+        "n": 3,
+        "publisher": "Federal Reserve Bank of St. Louis (FRED)",
+        "title": "Sahm Rule Recession Indicator, real time (SAHMREALTIME)",
+        "url": "https://fred.stlouisfed.org/series/SAHMREALTIME",
+        "date": "2026-11-06",
+        "kind": "data",
+        "read": "full"
+      },
+      {
+        "n": 4,
+        "publisher": "Federal Reserve Bank of St. Louis (FRED), from BLS",
+        "title": "Unemployment rate (UNRATE)",
+        "url": "https://fred.stlouisfed.org/series/UNRATE",
+        "date": "2026-11-06",
+        "kind": "data",
+        "read": "full"
+      },
+      {
+        "n": 5,
+        "publisher": "Fortune",
+        "title": "Oxford Economics on recession vulnerabilities, AI debt and hiring",
+        "url": "https://fortune.com/2026/11/18/recession-vulnerabilities-oxford-economics-ai-debt-hiring/",
+        "date": "2026-11-18",
+        "kind": "reporting",
+        "read": "full"
+      },
+      {
+        "n": 6,
+        "publisher": "247WallSt",
+        "title": "Wall Street sees recession risk fading in 2026, but 2027 flashing warning signs",
+        "url": "https://247wallst.com/investing/2026/05/11/wall-street-sees-recession-risk-fading-in-2026-but-2027-flashing-warning-signs/",
+        "date": "2026-05-11",
+        "kind": "reporting",
+        "read": "full"
+      },
+      {
+        "n": 7,
+        "publisher": "Kalshi",
+        "title": "Recession this year market",
+        "url": "https://kalshi.com/markets/kxrecssnber/recession",
+        "date": "2026-11-30",
+        "kind": "data",
+        "read": "full"
+      },
+      {
+        "n": 8,
+        "publisher": "Board of Governors of the Federal Reserve System",
+        "title": "Summary of Economic Projections, September 16, 2026",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
+        "date": "2026-09-16",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 9,
+        "publisher": "Fox Business",
+        "title": "Stock market slide wipes out Nasdaq gains for the year on AI rout; correction on",
+        "url": "https://www.foxbusiness.com/markets/wall-street-suffers-historic-losses-dow-sp-500-plunge-correction-territory",
+        "date": "2026-11-20",
+        "kind": "reporting",
+        "read": "full"
+      },
+      {
+        "n": 10,
+        "publisher": "Kalshi",
+        "title": "Fed decision in December 2026 market",
+        "url": "https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec",
+        "date": "2026-11-30",
+        "kind": "data",
+        "read": "full"
+      },
+      {
+        "n": 11,
+        "publisher": "Federal Reserve Bank of St. Louis (FRED), from BLS",
+        "title": "Core CPI (CPILFESL)",
+        "url": "https://fred.stlouisfed.org/series/CPILFESL",
+        "date": "2026-11-10",
+        "kind": "data",
+        "read": "full"
+      },
+      {
+        "n": 12,
+        "publisher": "Saxo Bank",
+        "title": "Market Quick Take, 27 November 2026",
+        "url": "https://www.home.saxo/en-ch/content/articles/macro/market-quick-take---brent-tops-usd-97-and-asian-stocks-extend-rebound---27-november-2026-27112026",
+        "date": "2026-11-27",
+        "kind": "analysis",
+        "read": "full"
+      },
+      {
+        "n": 13,
+        "publisher": "Board of Governors of the Federal Reserve System",
+        "title": "FOMC meeting calendars",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "date": null,
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 14,
+        "publisher": "Federal Reserve Bank of St. Louis (FRED), from BEA",
+        "title": "Core PCE price index, monthly data (PCEPILFE)",
+        "url": "https://fred.stlouisfed.org/data/PCEPILFE.txt",
+        "date": "2026-11-25",
+        "kind": "data",
+        "read": "full"
+      },
+      {
+        "n": 15,
+        "publisher": "Federal Reserve Bank of St. Louis (FRED)",
+        "title": "10 year breakeven inflation rate (T10YIE)",
+        "url": "https://fred.stlouisfed.org/series/T10YIE",
+        "date": "2026-11-27",
+        "kind": "data",
+        "read": "full"
+      },
+      {
+        "n": 16,
+        "publisher": "Federal Reserve Bank of St. Louis (FRED), from BLS",
+        "title": "Consumer Price Index for all urban consumers, monthly data (CPIAUCSL)",
+        "url": "https://fred.stlouisfed.org/data/CPIAUCSL.txt",
+        "date": "2026-11-10",
+        "kind": "data",
+        "read": "full"
+      },
+      {
+        "n": 17,
+        "publisher": "La Nacion (Associated Press)",
+        "title": "How major US stock indexes fared Tuesday, 10/6/2026",
+        "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-1062026-nid06102026/",
+        "date": "2026-10-06",
+        "kind": "reporting",
+        "read": "full"
+      },
+      {
+        "n": 18,
+        "publisher": "Federal Reserve Bank of St. Louis (FRED), from S&P Dow Jones Indices",
+        "title": "S&P 500 (SP500)",
+        "url": "https://fred.stlouisfed.org/series/SP500",
+        "date": "2026-11-27",
+        "kind": "data",
+        "read": "full"
+      },
+      {
+        "n": 19,
+        "publisher": "Federal Reserve Bank of St. Louis (FRED), from Nasdaq",
+        "title": "NASDAQ Composite Index (NASDAQCOM)",
+        "url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+        "date": "2026-11-27",
+        "kind": "data",
+        "read": "full"
+      },
+      {
+        "n": 20,
+        "publisher": "Federal Reserve Bank of St. Louis (FRED), from ICE Data Indices",
+        "title": "ICE BofA US High Yield Index Option-Adjusted Spread (BAMLH0A0HYM2)",
+        "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2.txt",
+        "date": "2026-11-26",
+        "kind": "data",
+        "read": "full"
+      },
+      {
+        "n": 21,
+        "publisher": "Federal Reserve Bank of St. Louis (FRED), from the Federal Reserve Board",
+        "title": "10 year Treasury constant maturity yield (DGS10)",
+        "url": "https://fred.stlouisfed.org/series/DGS10",
+        "date": "2026-11-27",
+        "kind": "data",
+        "read": "full"
+      },
+      {
+        "n": 22,
+        "publisher": "Federal Reserve Bank of St. Louis (FRED), from the Federal Reserve Board",
+        "title": "30 year Treasury constant maturity yield (DGS30)",
+        "url": "https://fred.stlouisfed.org/series/DGS30",
+        "date": "2026-11-27",
+        "kind": "data",
+        "read": "full"
+      }
+    ]
+  }
 }

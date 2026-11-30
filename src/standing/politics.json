@@ -1128,5 +1128,450 @@
     "NPR and Semafor pages were blocked, so the Clayton task-force 120-day deadline and the cyber director comments were not confirmed from a source opened.",
     "Whether the Pentagon rule inventory was published, and whether the Colorado xAI lawsuit continues, were not confirmed.",
     "Congress.gov bill status for named federal bills was not checked; web search budget ran out."
-  ]
+  ],
+  "odds": {
+    "revised": "2026-11-30",
+    "questions": [
+      {
+        "id": "politics-q1",
+        "question": "Will a federal law setting testing or reporting rules for frontier AI models be signed by Dec 31, 2027?",
+        "made": "2026-11-30",
+        "by": "2027-12-31",
+        "p": 0.08,
+        "resolves": "Congress.gov shows a public law, signed by Dec 31, 2027, whose main subject is safety testing, evaluation or incident reporting for the most advanced AI models.",
+        "why": "We put this at 8% because the talks stalled and the votes are thin. Cruz and Klobuchar said in late September that talks were at a standstill. [1] Cantwell wants mandatory federal vetting and calls the Thune draft mostly voluntary. [2] Democrats hold about 54 seats, six short of 60. [3]\n- The 119th Congress had enacted 121 laws by Oct 14, among the fewest in 40 years. [4]\n- Cantwell is in line to chair Commerce in 2027. [3]",
+        "others": "Polymarket priced a federal AI safety bill becoming law before the end of 2027 at about 13%, with roughly $99,000 traded, so it is a thin market. [5] Kalshi priced a US AI kill switch at 19% by Jul 1, 2027 and 30% by Jan 1, 2028, with thin volume. [6]",
+        "moves": "Up: a Cruz, Cantwell and Klobuchar text that clears Commerce with Trump's support. Down: Trump posts against guardrails, Cantwell and Cruz split on testing, or no markup by mid 2027.",
+        "base": "The 119th Congress is the second least productive in 40 years by laws enacted. [4] Frontier AI safety has no enacted federal law at all so far.",
+        "status": "open",
+        "history": [
+          {
+            "date": "2026-11-30",
+            "p": 0.08,
+            "note": "Opening odds."
+          }
+        ],
+        "subs": [
+          {
+            "id": "politics-q1a",
+            "question": "Will the Senate Commerce Committee vote to advance a frontier AI safety or testing bill by Jun 30, 2027?",
+            "made": "2026-11-30",
+            "by": "2027-06-30",
+            "p": 0.25,
+            "resolves": "Senate Commerce Committee records show a recorded vote to report a bill whose main subject is safety testing or incident reporting for frontier AI, by Jun 30, 2027.",
+            "why": "Cruz wanted a markup in September, but talks stalled and any markup moved to the lame duck. [1] Cantwell, likely the 2027 chair, has released her own six-point framework. [7] A chair who wants a bill can schedule a vote. We think she will try, but not fast.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.25,
+                "note": "Opening odds."
+              }
+            ]
+          },
+          {
+            "id": "politics-q1b",
+            "question": "Will the Senate pass a bill setting testing or reporting rules for frontier AI by Dec 31, 2027?",
+            "made": "2026-11-30",
+            "by": "2027-12-31",
+            "p": 0.1,
+            "resolves": "Senate roll-call records on Senate.gov show passage by Dec 31, 2027 of a bill whose main subject is safety testing or incident reporting for frontier AI.",
+            "why": "Passage needs 60 votes to end debate, and Democrats hold about 54 seats. [3] A bipartisan text could draw Republicans, but the Thune draft has preemption language Cantwell opposes. [8] This step is necessary for a law, so the law cannot be likelier than this.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.1,
+                "note": "Opening odds."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "politics-q2",
+        "question": "Will a federal court block enforcement of any state AI law on constitutional grounds by Dec 31, 2027?",
+        "made": "2026-11-30",
+        "by": "2027-12-31",
+        "p": 0.15,
+        "resolves": "Federal court orders on PACER or reported by a court show a preliminary or permanent injunction, in force at any time by Dec 31, 2027, against a state law on frontier AI, training data or automated decisions, on constitutional grounds.",
+        "why": "We put this at 15% because the only live test so far went against the challenger. A district judge denied xAI's bid to block California's AB 2013 on Mar 4. [9] The judge said xAI had a distinct possibility of winning but not a likelihood. [9] Lawfare's authors call transparency laws not doomed, but the law is unsettled. [10]\n- The case is on appeal at the Ninth Circuit. [10]\n- Colorado's law was never enjoined; the state paused enforcement and then repealed it. [11]",
+        "others": "No market or published forecast found.",
+        "moves": "Up: a Ninth Circuit ruling for xAI, or a suit against New York's RAISE Act or California's SB 53 that reaches a judge. Down: an affirmance in the Ninth Circuit that treats disclosure laws as commercial speech.",
+        "base": "No clean base rate found. One state AI law challenge has reached a ruling on an injunction, and it was denied. [9]",
+        "status": "open",
+        "history": [
+          {
+            "date": "2026-11-30",
+            "p": 0.15,
+            "note": "Opening odds."
+          }
+        ],
+        "subs": [
+          {
+            "id": "politics-q2a",
+            "question": "Will the Ninth Circuit rule on xAI's appeal over California's AB 2013 by Jun 30, 2027?",
+            "made": "2026-11-30",
+            "by": "2027-06-30",
+            "p": 0.6,
+            "resolves": "A published or unpublished Ninth Circuit decision or order in X.AI LLC v. Bonta, No. 26-1591, dated by Jun 30, 2027, resolving the appeal.",
+            "why": "The appeal of the denied injunction is pending, and amicus briefs were filed Jul 22. [12] Preliminary injunction appeals often move faster than full appeals. No argument date was found, so we shade the number down. This ruling is the next clear test of how courts treat AI disclosure laws.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.6,
+                "note": "Opening odds."
+              }
+            ]
+          },
+          {
+            "id": "politics-q2b",
+            "question": "Will any court order an injunction against California's AB 2013 by Dec 31, 2027?",
+            "made": "2026-11-30",
+            "by": "2027-12-31",
+            "p": 0.12,
+            "resolves": "A federal district court or the Ninth Circuit order, dated by Dec 31, 2027, enjoining enforcement of California Business and Professions Code AB 2013 in whole or in part.",
+            "why": "The district judge found only a distinct possibility of success on the First Amendment claim and rejected the takings claim at this stage. [9] Amici argue the law faces the more lenient Zauderer test. [12] A fuller record could change the analysis, which keeps this above 10%. [9]",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.12,
+                "note": "Opening odds."
+              }
+            ]
+          },
+          {
+            "id": "politics-q2c",
+            "question": "Will a federal court enjoin New York's RAISE Act or California's SB 53 by Dec 31, 2027?",
+            "made": "2026-11-30",
+            "by": "2027-12-31",
+            "p": 0.05,
+            "resolves": "A federal court order dated by Dec 31, 2027 enjoining enforcement of New York's RAISE Act or California's SB 53 in whole or in part.",
+            "why": "No suit against either law appeared in the sources we opened. [10] New York's registration deadline is Jan 1, 2027, which could prompt a challenge. [13] Both laws are transparency rules aligned with each other, which makes a First Amendment claim harder than for AB 2013.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.05,
+                "note": "Opening odds."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "politics-q3",
+        "question": "Will another state beyond California, New York and Illinois enact a frontier AI safety law by Dec 31, 2027?",
+        "made": "2026-11-30",
+        "by": "2027-12-31",
+        "p": 0.55,
+        "resolves": "State session law records show a bill signed by Dec 31, 2027, in a state other than California, New York or Illinois, that imposes safety framework, incident reporting or audit duties on frontier AI developers.",
+        "why": "We put this at 55% because states move even without Washington. California, New York and Illinois have each enacted frontier rules since September 2025. [13, 14] Democrats flipped chambers in at least eight states in 2026 and hold new trifectas, including Michigan and Pennsylvania. [14]\n- New York's state AI law deadline for large developers is Jan 1, 2027. [13]\n- Connecticut already protects frontier developer whistleblowers. [15]\nFederal pressure has limits, as no preemption law exists. [16]",
+        "others": "No market or published forecast found.",
+        "moves": "Up: Massachusetts or a new Democratic trifecta state passes a frontier bill, or Washington signals it will not override. Down: more states retreat as Colorado did, or industry wins a federal deal.",
+        "base": "Three states enacted frontier safety laws in about 14 months, one every 4 to 5 months. [14, 15]",
+        "status": "open",
+        "history": [
+          {
+            "date": "2026-11-30",
+            "p": 0.55,
+            "note": "Opening odds."
+          }
+        ],
+        "subs": [
+          {
+            "id": "politics-q3a",
+            "question": "Will a bill adding 48-hour AI incident reporting be introduced in California's Legislature by Jan 31, 2027?",
+            "made": "2026-11-30",
+            "by": "2027-01-31",
+            "p": 0.85,
+            "resolves": "California's Legislative Information site lists a bill introduced by Jan 31, 2027 that requires frontier AI developers to report critical safety incidents within 48 hours.",
+            "why": "Legislators can propose bills when they return on Dec 7. [17] The governor-elect pledged speed, and the panel recommended 48-hour reporting in place of today's 15 days. [17] This step is cheap and likely, but a bill may come late or use a different time limit.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.85,
+                "note": "Opening odds."
+              }
+            ]
+          },
+          {
+            "id": "politics-q3b",
+            "question": "Will at least 35 states enact an AI law in 2027, per NCSL's tracker?",
+            "made": "2026-11-30",
+            "by": "2027-12-31",
+            "p": 0.8,
+            "resolves": "NCSL's 2027 artificial intelligence legislation tracker or a year-end count by Tech Policy Press shows at least 35 states with an enacted AI law in the 2027 sessions, as of Dec 31, 2027.",
+            "why": "46 states enacted AI laws in 2025, and 29 had by July 1, 2026, with 10 of the other 21 still in session. [15] Counts for 2026 were slightly below 2025's pace. Breadth is high, but a federal deal or new session timing could trim 2027.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.8,
+                "note": "Opening odds."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "politics-q4",
+        "question": "Will the federal government withhold or deny funds to any state because of its AI law by Dec 31, 2027?",
+        "made": "2026-11-30",
+        "by": "2027-12-31",
+        "p": 0.1,
+        "resolves": "A published federal agency decision, grant notice or court filing dated by Dec 31, 2027 shows federal funds withheld or denied to a named state for its AI law, under the December 2025 executive order or similar authority.",
+        "why": "We put this at 10% because the order's funding lever has not been used in anything we found. The December 2025 order tied broadband non-deployment funds to state AI laws. [18] Lawfare judged the legal hurdles steep, mostly on statutory grounds. [18] The Justice Department's one known move, joining xAI against Colorado, came in April, and Colorado then repealed its law. [11]\n- EO 14434 sets no funding condition. [19]",
+        "others": "No market or published forecast found.",
+        "moves": "Up: Commerce lists a state's AI law as onerous and cuts a grant, or a state sues. Down: the task force favors voluntary rules and the administration leaves states alone, as in recent months.",
+        "base": "One federal action against a state AI law since December 2025, in about 11 months. [11]",
+        "status": "open",
+        "history": [
+          {
+            "date": "2026-11-30",
+            "p": 0.1,
+            "note": "Opening odds."
+          }
+        ],
+        "subs": [
+          {
+            "id": "politics-q4a",
+            "question": "Will the Justice Department file or join a new suit against a state AI law other than Colorado's by Dec 31, 2027?",
+            "made": "2026-11-30",
+            "by": "2027-12-31",
+            "p": 0.35,
+            "resolves": "Justice Department press releases or federal court dockets dated by Dec 31, 2027 show a new suit, intervention or statement of interest against a state AI law other than Colorado's.",
+            "why": "The December 2025 order created the task force, and one action followed in April, joining xAI's Colorado suit. [11] New York's registration deadline and California's next bills are plausible targets. [13, 17] Our near-term bet puts a new action by Jan 13 at 15%, so this longer window carries the rest.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.35,
+                "note": "Opening odds."
+              }
+            ]
+          },
+          {
+            "id": "politics-q4b",
+            "question": "Will the White House AI task force publish its report to the President by Feb 28, 2027?",
+            "made": "2026-11-30",
+            "by": "2027-02-28",
+            "p": 0.4,
+            "resolves": "The White House website or a news report dated by Feb 28, 2027 shows the AI task force led by Jay Clayton has delivered or published its report to the President.",
+            "why": "A 120-day report deadline from the early October announcement falls near the end of January. [20] The task force's reports have no stated dates, and this White House does not always publish them. We expect delivery without publication to be common. The report would signal whether the White House presses states or relies on voluntary rules. [20]",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.4,
+                "note": "Opening odds."
+              }
+            ]
+          },
+          {
+            "id": "politics-q4c",
+            "question": "Will any court rule on the legality of the December 2025 executive order's state AI funding conditions by Dec 31, 2027?",
+            "made": "2026-11-30",
+            "by": "2027-12-31",
+            "p": 0.12,
+            "resolves": "A federal court opinion or order dated by Dec 31, 2027 decides, on any ground, whether funding conditions tied to state AI laws under the December 2025 executive order are lawful.",
+            "why": "In January, state attorneys general were reported to be preparing a challenge, and no court had ruled. [18] We found no suit filed since. Courts rule only once a state is denied funds or sues over a condition, which makes a ruling unlikely before a first denial. [18]",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.12,
+                "note": "Opening odds."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "publisher": "Semafor",
+        "title": "Bipartisan AI safety talks stall out in Senate",
+        "url": "https://www.semafor.com/article/09/29/2026/bipartisan-ai-safety-talks-stall-out-in-senate",
+        "date": "2026-09-29",
+        "kind": "reporting",
+        "read": "summary only"
+      },
+      {
+        "n": 2,
+        "publisher": "Nextgov",
+        "title": "Lawmakers clash on safety testing language for in-development AI legislation",
+        "url": "https://www.nextgov.com/artificial-intelligence/2026/09/lawmakers-clash-safety-testing-language-development-ai-legislation-people-familiar-say/415948/",
+        "date": "2026-09-11",
+        "kind": "reporting",
+        "read": "summary only"
+      },
+      {
+        "n": 3,
+        "publisher": "Tech Times",
+        "title": "Democrats Win Senate but Lack 60 Votes for AI Regulation: Cantwell Pushes Federal Model Testing",
+        "url": "https://www.techtimes.com/articles/330158/20261106/democrats-win-senate-lack-60-votes-ai-regulation-cantwell-pushes-federal-model-testing.htm",
+        "date": "2026-11-06",
+        "kind": "reporting",
+        "read": "summary only"
+      },
+      {
+        "n": 4,
+        "publisher": "Pew Research Center",
+        "title": "So far the 119th Congress is among the least productive of the past 40 years",
+        "url": "https://pewresearch.org/short-reads/2026/10/15/so-far-the-119th-congress-is-among-the-least-productive-of-the-past-40-years",
+        "date": "2026-10-15",
+        "kind": "data",
+        "read": "summary only"
+      },
+      {
+        "n": 5,
+        "publisher": "Crypto Briefing",
+        "title": "Polymarket assigns 13% chance for US AI safety bill by 2027",
+        "url": "https://cryptobriefing.com/polymarket-us-ai-safety-bill-2027/",
+        "date": null,
+        "kind": "reporting",
+        "read": "summary only"
+      },
+      {
+        "n": 6,
+        "publisher": "Kalshi",
+        "title": "When will the U.S. authorize a government AI kill switch?",
+        "url": "https://kalshi.com/markets/kxgovaikillswitch/government-ai-kill-switch-powers/kxgovaikillswitch-26sep",
+        "date": "2026-11-30",
+        "kind": "data",
+        "read": "summary only"
+      },
+      {
+        "n": 7,
+        "publisher": "Roll Call",
+        "title": "Sen. Maria Cantwell looks to federal testing role in AI safety framework",
+        "url": "https://rollcall.com/2026/10/07/sen-maria-cantwell-looks-to-federal-testing-role-in-ai-safety-framework/",
+        "date": "2026-10-07",
+        "kind": "reporting",
+        "read": "summary only"
+      },
+      {
+        "n": 8,
+        "publisher": "The Next Web",
+        "title": "A Senate bill would let Washington block AI models, Reuters reports",
+        "url": "https://thenextweb.com/news/senate-ai-bill-duty-of-care-block-model-releases-state-preemption",
+        "date": "2026-09-14",
+        "kind": "reporting",
+        "read": "summary only"
+      },
+      {
+        "n": 9,
+        "publisher": "PPC Land",
+        "title": "Court denies xAI's bid to block California AI training data law",
+        "url": "https://ppc.land/court-denies-xais-bid-to-block-california-ai-training-data-law/",
+        "date": "2026-03-05",
+        "kind": "reporting",
+        "read": "summary only"
+      },
+      {
+        "n": 10,
+        "publisher": "Lawfare",
+        "title": "First Amendment questions for AI transparency laws",
+        "url": "https://www.lawfaremedia.org/article/first-amendment-questions-for-ai-transparency-laws",
+        "date": "2026-06-22",
+        "kind": "analysis",
+        "read": "summary only"
+      },
+      {
+        "n": 11,
+        "publisher": "Skadden",
+        "title": "Colorado Repeals and Replaces Its AI Act",
+        "url": "https://www.skadden.com/insights/publications/2026/06/colorado-repeals-and-replaces-its-ai-act",
+        "date": null,
+        "kind": "analysis",
+        "read": "summary only"
+      },
+      {
+        "n": 12,
+        "publisher": "Legal Advocates for Safe Science and Technology",
+        "title": "Amicus brief in X.AI LLC v. Bonta, No. 26-1591 (9th Cir.)",
+        "url": "https://mms.businesswire.com/media/20260723303191/en/2858014/1/XAI_LLC_v_Bonta_26-1591_No_26_9th_Cir_Jul_22_2026.pdf",
+        "date": "2026-07-22",
+        "kind": "primary",
+        "read": "summary only"
+      },
+      {
+        "n": 13,
+        "publisher": "TechCrunch",
+        "title": "OpenAI, Anthropic face new oversight as New York's AI safety law takes effect",
+        "url": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/",
+        "date": "2026-11-10",
+        "kind": "reporting",
+        "read": "summary only"
+      },
+      {
+        "n": 14,
+        "publisher": "Jenner & Block",
+        "title": "Blue Wave Will Reshape State Tech and AI Regulation in 2027",
+        "url": "https://www.jenner.com/en/news-insights/client-alerts/blue-wave-will-reshape-state-tech-and-ai-regulation-in-2027",
+        "date": "2026-11-06",
+        "kind": "analysis",
+        "read": "summary only"
+      },
+      {
+        "n": 15,
+        "publisher": "Tech Policy Press",
+        "title": "Where state AI legislation stands halfway into 2026",
+        "url": "https://techpolicy.press/where-state-ai-legislation-stands-half-way-into-2026",
+        "date": "2026-07-06",
+        "kind": "analysis",
+        "read": "summary only"
+      },
+      {
+        "n": 16,
+        "publisher": "Fisher Phillips",
+        "title": "Congress Again Drops Bid to Block State AI Laws",
+        "url": "https://www.fisherphillips.com/en/news-insights/congress-again-drops-bid-to-block-state-ai-laws.html",
+        "date": "2025-12-05",
+        "kind": "analysis",
+        "read": "summary only"
+      },
+      {
+        "n": 17,
+        "publisher": "CalMatters",
+        "title": "Newsom touts an AI kill switch",
+        "url": "https://calmatters.org/economy/technology/2026/11/newsom-touts-ai-kill-switch/",
+        "date": "2026-11-18",
+        "kind": "reporting",
+        "read": "summary only"
+      },
+      {
+        "n": 18,
+        "publisher": "Lawfare",
+        "title": "The AI preemption executive order's BEAD strategy faces steep legal hurdles",
+        "url": "https://www.lawfaremedia.org/article/the-ai-preemption-executive-order-s-bead-strategy-faces-steep-legal-hurdles",
+        "date": "2026-01-21",
+        "kind": "analysis",
+        "read": "summary only"
+      },
+      {
+        "n": 19,
+        "publisher": "The White House",
+        "title": "Inaugurating the Era of Super Intelligence (Executive Order 14434)",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/",
+        "date": "2026-09-29",
+        "kind": "primary",
+        "read": "summary only"
+      },
+      {
+        "n": 20,
+        "publisher": "Cybersecurity Dive",
+        "title": "White House AI task force on cybersecurity and regulation",
+        "url": "https://cybersecuritydive.com/news/ai-white-house-task-force-cybersecurity-regulation/874679",
+        "date": "2026-11-13",
+        "kind": "reporting",
+        "read": "summary only"
+      }
+    ]
+  }
 }

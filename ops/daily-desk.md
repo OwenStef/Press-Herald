@@ -43,10 +43,10 @@ For each file in `src/standing/` (see `src/standing/README.md` for the shape):
      `resolved` (today) and `outcome` (one sourced sentence). Never change a settled forecast's odds,
      and never delete a forecast. Then say in the revision note what the desk said, what happened
      and, for a miss, what it got wrong.
-   - *Move the odds when the evidence moves.* For each open forecast, ask whether today's news bears
-     on it. If it does, change `p` in a small step (rarely more than 15 points in a day unless the
-     question is all but settled), append `{"date", "p", "note"}` to its `history` with the reason,
-     and update `why`. If nothing bears on it, leave it alone; do not drift the odds.
+   - *Odds move on Sundays.* Every number, the bets here and the big questions in `odds`, is revised
+     once a week, on Sunday (step 9). On other days change no odds: only settle what is due, as
+     above. When today's news bears on a number, say so in the day's update so Sunday's revision
+     weighs it.
    - *Test the answer.* Ask one question of today's news: does it change the answer, or the
      strength of one thread? If something in `against` happened, or the strongest rival answer now
      fits the evidence better, change the answer: rewrite the lead, the thread the turn belongs to,
@@ -90,12 +90,29 @@ For each file in `src/standing/` (see `src/standing/README.md` for the shape):
    much more or less often than the odds said, note it and adjust. Add the revision note "Weekly
    review" plus anything that changed in substance. Reread each active thread's story the same day
    and rewrite it so it reads as one piece.
-9. **Watch.** Remove events dated before today; add scheduled events found today, each sourced.
-10. Set `as_of` to today on every page you looked at, changed or not.
-11. Budget: about 25 page opens across all seven pages. Spend them on forecasts and indicators due today first.
+9. **Sundays: revise the odds.** For each section, revise every open number: the bets in
+   `story.forecasts` and the big questions and sub-questions in `odds` (EDITORIAL.md, "Forecasts";
+   schema in `src/standing/README.md`). For each one:
+   - Reread the week's evidence on it: the section's updates and digest items since last Sunday,
+     and the market or forecaster pages it cites, opened again today.
+   - Set this week's number. Append a history entry dated today with the number and a note of one
+     or two sentences on why it moved or why it held ("No change: the week's jobs report fit our
+     view"). Set `p` to it. Update `why` and `others` when their facts changed, with sources.
+   - Move in steps the evidence supports (rarely more than 15 points in a week unless the question
+     is all but settled), and do not drift a number that nothing bears on.
+   - Settle a question whose record has come out: status yes, no or void, `resolved` and a sourced
+     `outcome`. Replace a settled big question with the next biggest one, opening at today's date.
+   - Set the odds' `revised` to today.
+   Check with `python3 scripts/check_odds.py src/standing/*.json --today <today>`.
+10. **Watch.** Remove events dated before today; add scheduled events found today, each sourced.
+11. Set `as_of` to today on every page you looked at, changed or not.
+12. Budget: about 25 page opens across all seven pages on weekdays, spent on forecasts and indicators
+    due today first. On Sundays allow about 60 more for the odds: the markets and records each
+    number cites.
 
 Then run `python3 scripts/check_standing.py src/standing/*.json --today <today>` and
-`python3 scripts/check_story.py src/standing/*.json src/digest/context/*.json --today <today>`, and fix
+`python3 scripts/check_story.py src/standing/*.json src/digest/context/*.json --today <today>` and
+`python3 scripts/check_odds.py src/standing/*.json --today <today>`, and fix
 every ERROR by correcting or removing the entry. Never keep a figure or a sentence the checkers reject.
 
 ## 2. The weekly long read (Sundays)

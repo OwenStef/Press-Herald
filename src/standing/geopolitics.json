@@ -1125,5 +1125,494 @@
   "Not covered: Netherlands, Japan and Korea controls, China's draft export controls on AI models, new chip smuggling cases, Taiwan policy, international AI summits and AI in defence. A search limit ended before these were researched.",
   "The DeepSeek $16 billion round (The Information) had no visible date or details. The digest described Mistral's chips as European; Mistral's own page says Nvidia GPUs.",
   "TSMC's next monthly report date was not found on a source read."
- ]
+ ],
+ "odds": {
+  "revised": "2026-11-30",
+  "questions": [
+   {
+    "id": "geopolitics-q1",
+    "question": "Will China let its suspension of expanded rare earth export controls lapse or end by Dec 31, 2027?",
+    "made": "2026-11-30",
+    "by": "2027-12-31",
+    "p": 0.35,
+    "resolves": "A China commerce ministry announcement, or a report by S&P Global or Reuters, that the suspension ended or lapsed with the suspended controls back in force, dated on or before Dec 31, 2027.",
+    "why": "We put this at 35% because the truce rests on short renewals, and each renewal is a new chance to fail. Our near-term bet is 75% that the Jan 10 deadline is extended, so about 25% fails at once. [1]\n- The suspension was extended on Nov 9, a day before it lapsed. [1]\n- Washington added a 20% Section 301 duty and threatens 40% if talks break down. [2]\n- Natixis says rare earths remain Beijing's sharpest tool. [2]\nSeveral more deadlines fall before the end of 2027.",
+    "others": "No market or published forecast found.",
+    "moves": "Up: a missed Jan 10 deadline, a US duty above 20%, or a new chip rule that Beijing calls coercion. Down: a Trump and Xi deal at the G20 that sets a year long extension.",
+    "base": "No clean base rate. The suspension has been extended once at its one earlier deadline. [1]",
+    "status": "open",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "p": 0.35,
+      "note": "Opening odds."
+     }
+    ],
+    "subs": [
+     {
+      "id": "geopolitics-q1a",
+      "question": "Will Trump and Xi hold an in person meeting at the G20 summit in Miami by Dec 31, 2026?",
+      "made": "2026-11-30",
+      "by": "2026-12-31",
+      "p": 0.85,
+      "resolves": "A White House or Chinese foreign ministry statement, or a Reuters or AP report, that Trump and Xi met in person in Miami, dated on or before Dec 31, 2026.",
+      "why": "Al Jazeera reports both leaders are due to meet at the G20 in Miami in December. [2] A meeting is the likeliest place for a longer extension. Meetings have slipped before, and the new duty adds friction. We think it happens.",
+      "status": "open",
+      "history": [
+       {
+        "date": "2026-11-30",
+        "p": 0.85,
+        "note": "Opening odds."
+       }
+      ]
+     },
+     {
+      "id": "geopolitics-q1b",
+      "question": "Will the US raise its Section 301 duty on Chinese goods above 20% by Jun 30, 2027?",
+      "made": "2026-11-30",
+      "by": "2027-06-30",
+      "p": 0.2,
+      "resolves": "USTR or Federal Register notices, or a major outlet, showing a Section 301 duty on China above 20% in effect on or before Jun 30, 2027.",
+      "why": "Washington announced a 20% duty and threatens 40% if talks break down. [2] Analysts call the move a bargaining ploy, not a break. [2] We think a rise needs a failed extension first, so it sits below our lapse number.",
+      "status": "open",
+      "history": [
+       {
+        "date": "2026-11-30",
+        "p": 0.2,
+        "note": "Opening odds."
+       }
+      ]
+     },
+     {
+      "id": "geopolitics-q1c",
+      "question": "Will China lift its April 2025 controls on seven heavy rare earths by Dec 31, 2027?",
+      "made": "2026-11-30",
+      "by": "2027-12-31",
+      "p": 0.08,
+      "resolves": "A China commerce ministry announcement dated on or before Dec 31, 2027 that the April 2025 controls on samarium, gadolinium, terbium, dysprosium, lutetium, scandium and yttrium are lifted.",
+      "why": "Those seven controls stay in force even under the suspension. [1] China holds 91% of refining of major rare earths, per the IEA. [1] Beijing has little reason to give up its main lever. We put a full lift at 8%.",
+      "status": "open",
+      "history": [
+       {
+        "date": "2026-11-30",
+        "p": 0.08,
+        "note": "Opening odds."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "geopolitics-q2",
+    "question": "Will Congress enact a law that tightens AI chip export rules for China by Dec 31, 2027?",
+    "made": "2026-11-30",
+    "by": "2027-12-31",
+    "p": 0.52,
+    "resolves": "Public Law text, or Congress.gov, showing an enacted act that includes the AI Overwatch Act, Chip Security Act, Remote Access Security Act or MATCH Act, or a provision of one, dated on or before Dec 31, 2027.",
+    "why": "We put this at 52% because the Senate's defense bill already carries three of the bills and both parties back them. [3]\n- Republican leaders see the bill as a must pass vehicle before the new Congress. [4]\n- The White House has added text to one bill but has not endorsed any. [3]\nThe GAIN AI Act was left out of last year's defense bill after Nvidia lobbying. [5] That precedent, and the House conference, keep us near a coin flip.",
+    "others": "No market found. Senate Majority Leader Thune called passage a high probability, per AI Weekly on Nov 12. [4]",
+    "moves": "Up: chip bills named in a conference text, or a Trump endorsement. Down: a final defense bill with no chip language, or a White House push to drop them after a Xi deal.",
+    "base": "The GAIN AI Act, a similar chip bill, was left out of the FY2026 defense bill. [5] The annual defense bill itself passes almost every year.",
+    "status": "open",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "p": 0.52,
+      "note": "Opening odds."
+     }
+    ],
+    "subs": [
+     {
+      "id": "geopolitics-q2a",
+      "question": "Will the final FY2027 NDAA signed by Jan 31, 2027 include a provision from the four chip bills?",
+      "made": "2026-11-30",
+      "by": "2027-01-31",
+      "p": 0.45,
+      "resolves": "Congress.gov or the White House showing the FY2027 NDAA signed on or before Jan 31, 2027, with text from the AI Overwatch, Chip Security, Remote Access Security or MATCH Act.",
+      "why": "The Senate version includes three of the four bills, and Jeffries said he will work to keep them. [3] No final text exists and no votes are reported. [4] Timing is tight, since the new Congress arrives Jan 3. [3]",
+      "status": "open",
+      "history": [
+       {
+        "date": "2026-11-30",
+        "p": 0.45,
+        "note": "Opening odds."
+       }
+      ]
+     },
+     {
+      "id": "geopolitics-q2b",
+      "question": "Will Commerce add any country to the Nov 16 chip licence requirement by Jun 30, 2027?",
+      "made": "2026-11-30",
+      "by": "2027-06-30",
+      "p": 0.3,
+      "resolves": "A BIS rule or Federal Register notice, dated on or before Jun 30, 2027, that adds a country beyond Indonesia, Malaysia, Singapore, Thailand and Brazil to the advanced chip licence requirement.",
+      "why": "BIS said it may add countries. [6] The rule already names five and covers data centres serving Chinese firms. [7] Singapore is lobbying to keep access. We think evasion cases could trigger an addition, but rule making is slow.",
+      "status": "open",
+      "history": [
+       {
+        "date": "2026-11-30",
+        "p": 0.3,
+        "note": "Opening odds."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "geopolitics-q3",
+    "question": "Will a Chinese lab's model rank first on the Artificial Analysis Intelligence Index by Dec 31, 2027?",
+    "made": "2026-11-30",
+    "by": "2027-12-31",
+    "p": 0.04,
+    "resolves": "The Artificial Analysis Intelligence Index leaderboard, or its dated archive, showing a model from a China headquartered lab ranked first on Dec 31, 2027 or the last day before it.",
+    "why": "We put this at 4% because Chinese models trail and the gap looks wider than in July.\n- A leaderboard page read Nov 30, undated, shows the best Chinese model at 47, ranked 12th. [8]\n- The top model scores 65. [8]\n- In July, Kimi K3 scored 57 and ranked third. [9]\nIndex versions change, so scores are not strictly comparable. An independent estimate put the lag near five months in July. [10]",
+    "others": "No market or published forecast found. Scaling01 wrote in July that Chinese models are not projected to catch the US frontier. [10]",
+    "moves": "Up: a Chinese release that lands in the top three, or a new index version that favours open models. Down: the US labs' next releases widening the gap, or chip limits slowing Chinese training.",
+    "base": "No clean base rate. No Chinese model has ranked first on this index in the pages we read. [8, 9]",
+    "status": "open",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "p": 0.04,
+      "note": "Opening odds."
+     }
+    ],
+    "subs": [
+     {
+      "id": "geopolitics-q3a",
+      "question": "Will a Chinese model rank in the top five on the Artificial Analysis index by Jun 30, 2027?",
+      "made": "2026-11-30",
+      "by": "2027-06-30",
+      "p": 0.12,
+      "resolves": "The Artificial Analysis Intelligence Index leaderboard, or its dated archive, showing a model from a China headquartered lab ranked fifth or better on Jun 30, 2027 or the last day before it.",
+      "why": "The best Chinese model ranks 12th on a page read Nov 30. [8] In July Kimi K3 ranked third on an earlier index version. [9] The fifth place score is 59, against 47. [8] New releases arrive every few months, so a jump is possible.",
+      "status": "open",
+      "history": [
+       {
+        "date": "2026-11-30",
+        "p": 0.12,
+        "note": "Opening odds."
+       }
+      ]
+     },
+     {
+      "id": "geopolitics-q3b",
+      "question": "Will the best Chinese model score within 10 points of the top on the index by Jun 30, 2027?",
+      "made": "2026-11-30",
+      "by": "2027-06-30",
+      "p": 0.25,
+      "resolves": "The Artificial Analysis Intelligence Index leaderboard, or its dated archive, showing the top Chinese model within 10 points of the top model on Jun 30, 2027 or the last day before it.",
+      "why": "The gap on the page read Nov 30 is 18 points, 47 against 65. [8] In April Kimi K2.6 trailed the top by 3 points on an earlier scale. [11] Scale changes make this hard to read. We think the gap closes only partly.",
+      "status": "open",
+      "history": [
+       {
+        "date": "2026-11-30",
+        "p": 0.25,
+        "note": "Opening odds."
+       }
+      ]
+     },
+     {
+      "id": "geopolitics-q3c",
+      "question": "Will Moonshot, DeepSeek, Alibaba or Zhipu release a model ranked top three on the index by Mar 31, 2027?",
+      "made": "2026-11-30",
+      "by": "2027-03-31",
+      "p": 0.07,
+      "resolves": "The Artificial Analysis Intelligence Index leaderboard, or its dated archive, showing a model from one of those four labs ranked third or better on Mar 31, 2027 or the last day before it.",
+      "why": "This is the near test of the big question. Kimi K3 reached third in July. [9] A page read Nov 30 shows the best Chinese model 12th. [8] Reaching third in four months would need a large release. We put it at 7%.",
+      "status": "open",
+      "history": [
+       {
+        "date": "2026-11-30",
+        "p": 0.07,
+        "note": "Opening odds."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "geopolitics-q4",
+    "question": "Will Huawei ship its Ascend 960 AI chip to customers by Dec 31, 2027?",
+    "made": "2026-11-30",
+    "by": "2027-12-31",
+    "p": 0.3,
+    "resolves": "A Huawei announcement, or a Reuters, Bloomberg or Financial Times report, dated on or before Dec 31, 2027 that the Ascend 960 is shipping to customers.",
+    "why": "We put this at 30% because roadmaps slip and the 960 is due late in 2027.\n- Epoch AI lists the 960 for 2027, at 8 PFLOPS FP4. [12]\n- The CFR report, via TrendForce, says the 960 is slated for Q4 2027, with broad availability likely in 2028. [13]\n- Domestic HBM limits output, and Huawei trails Nvidia by three to four years. [12]\nA late 2027 launch may not mean shipments by year end.",
+    "others": "No market found. Epoch AI puts Huawei at under 4% of Nvidia's 2026 compute output. [12]",
+    "moves": "Up: a Huawei launch event in H1 2027, or reports of working domestic HBM at volume. Down: a delay notice, or reports that HBM or SMIC capacity is capping Ascend output.",
+    "base": "No clean base rate. Huawei's roadmap dates for 2026 are not yet proven. [12]",
+    "status": "open",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "p": 0.3,
+      "note": "Opening odds."
+     }
+    ],
+    "subs": [
+     {
+      "id": "geopolitics-q4a",
+      "question": "Will Huawei confirm first customer shipments of its Atlas 950 SuperPoD by Mar 31, 2027?",
+      "made": "2026-11-30",
+      "by": "2027-03-31",
+      "p": 0.55,
+      "resolves": "A Huawei announcement, or a Reuters, Bloomberg or Financial Times report, dated on or before Mar 31, 2027 that Atlas 950 SuperPoD systems with 8,192 chips have shipped to a customer.",
+      "why": "Epoch AI lists the 8,192 chip Atlas 950 for Q4 2026. [12] CFR doubts large multi rack systems will reach meaningful numbers. [13] Huawei often announces on time but ships late. We put first shipments by March at 55%.",
+      "status": "open",
+      "history": [
+       {
+        "date": "2026-11-30",
+        "p": 0.55,
+        "note": "Opening odds."
+       }
+      ]
+     },
+     {
+      "id": "geopolitics-q4b",
+      "question": "Will Huawei launch the Ascend 960 at a public event by Sep 30, 2027?",
+      "made": "2026-11-30",
+      "by": "2027-09-30",
+      "p": 0.2,
+      "resolves": "A Huawei press release or event, or a Reuters, Bloomberg or Financial Times report, dated on or before Sep 30, 2027 that the Ascend 960 has been formally launched.",
+      "why": "The CFR report says the 960 is slated for Q4 2027. [13] Epoch AI says only 2027. [12] Huawei's September events are a common venue. We think a launch before October is unlikely, so 20%.",
+      "status": "open",
+      "history": [
+       {
+        "date": "2026-11-30",
+        "p": 0.2,
+        "note": "Opening odds."
+       }
+      ]
+     },
+     {
+      "id": "geopolitics-q4c",
+      "question": "Will Huawei confirm customer shipments of the Ascend 950DT chip by Mar 31, 2027?",
+      "made": "2026-11-30",
+      "by": "2027-03-31",
+      "p": 0.6,
+      "resolves": "A Huawei announcement, or a Reuters, Bloomberg or Financial Times report, dated on or before Mar 31, 2027 that the Ascend 950DT is shipping to customers.",
+      "why": "Epoch AI lists the 950DT for Q4 2026, with 144 GB of memory. [12] It reaches about half an H100's FP8 performance. [12] Stockpiled foreign HBM is expected to run out in 2026, so supply is the risk. [12] We put on time shipping at 60%.",
+      "status": "open",
+      "history": [
+       {
+        "date": "2026-11-30",
+        "p": 0.6,
+        "note": "Opening odds."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "geopolitics-q5",
+    "question": "Will China launch a military invasion of Taiwan by Dec 31, 2027?",
+    "made": "2026-11-30",
+    "by": "2027-12-31",
+    "p": 0.03,
+    "resolves": "Reuters or AP reporting, dated on or before Dec 31, 2027, that Chinese military forces have landed on, or launched an offensive to seize, any part of Taiwan's territory.",
+    "why": "We put this at 3% because blockade rehearsals are rising but Beijing is in a truce with Washington.\n- Polymarket prices an invasion by Dec 31, 2027 at 9%, on $4.1 million volume. [14]\n- The PLA ran its Justice Mission drill in December 2025. [15]\n- Analysts treat 2027 as a readiness goal, not an attack date. [15]\nTSMC's October sales rose 59.7%, a sign of no disruption yet. [16]",
+    "others": "Polymarket, read Nov 30: 9% by Dec 31, 2027, on $4.1 million volume. [14] It prices 5% by Jun 30, 2027, on $0.6 million. [17]",
+    "moves": "Up: a named PLA drill ending in a blockade, a US Taiwan policy shift, or a collapse of the truce. Down: a Xi and Trump deal that mentions Taiwan, or further PLA purges.",
+    "base": "No clean base rate. China has staged named drills near Taiwan since 2022, and none has become a landing. [15]",
+    "status": "open",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "p": 0.03,
+      "note": "Opening odds."
+     }
+    ],
+    "subs": [
+     {
+      "id": "geopolitics-q5a",
+      "question": "Will the PLA announce a named large scale exercise around Taiwan by Jun 30, 2027?",
+      "made": "2026-11-30",
+      "by": "2027-06-30",
+      "p": 0.4,
+      "resolves": "A PLA Eastern Theater Command announcement, or a Reuters or AP report, dated on or before Jun 30, 2027 of a named joint exercise around Taiwan.",
+      "why": "Named drills ran in 2023, 2024 and in Dec 2025. [15] None is reported so far in 2026, and the May summit calmed things. [15] Fishing fleet gatherings recur monthly. We think a named drill comes, but not before the spring.",
+      "status": "open",
+      "history": [
+       {
+        "date": "2026-11-30",
+        "p": 0.4,
+        "note": "Opening odds."
+       }
+      ]
+     },
+     {
+      "id": "geopolitics-q5b",
+      "question": "Will the US notify Congress of a new arms sale to Taiwan above $1 billion by Jun 30, 2027?",
+      "made": "2026-11-30",
+      "by": "2027-06-30",
+      "p": 0.3,
+      "resolves": "A Defense Security Cooperation Agency notice, or a Reuters or AP report, dated on or before Jun 30, 2027 of a proposed Taiwan arms sale worth more than $1 billion.",
+      "why": "A record sale in December 2025 drew only sanctions on US firms. [15] Trump discussed arms sales with Xi in May, a break from past practice. [15] We think the White House holds big sales while the truce runs.",
+      "status": "open",
+      "history": [
+       {
+        "date": "2026-11-30",
+        "p": 0.3,
+        "note": "Opening odds."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "publisher": "S&P Global",
+    "title": "China extends rare earth export suspension to January 2027",
+    "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027",
+    "date": "2026-11-09",
+    "kind": "reporting",
+    "read": "full"
+   },
+   {
+    "n": 2,
+    "publisher": "Al Jazeera",
+    "title": "Trump embraced Xi, then slapped new tariffs on China: What's his game plan?",
+    "url": "https://www.aljazeera.com/features/2026/11/27/trump-embraced-xi-then-slapped-new-tariffs-on-china-whats-his-game-plan",
+    "date": "2026-11-27",
+    "kind": "reporting",
+    "read": "full"
+   },
+   {
+    "n": 3,
+    "publisher": "Korea Times",
+    "title": "US lawmakers push for tougher China export controls in defense bill amid Nvidia scrutiny",
+    "url": "https://www.koreatimes.co.kr/world/20261111/us-lawmakers-push-for-tougher-china-export-controls-in-defense-bill-amid-nvidia-scrutiny",
+    "date": "2026-11-11",
+    "kind": "reporting",
+    "read": "full"
+   },
+   {
+    "n": 4,
+    "publisher": "AI Weekly",
+    "title": "Congress backs AI chip bills aimed at China's overseas workaround",
+    "url": "https://aiweekly.co/alerts/congress-backs-ai-chip-bills-aimed-at-chinas-overseas-workaround",
+    "date": "2026-11-12",
+    "kind": "reporting",
+    "read": "full"
+   },
+   {
+    "n": 5,
+    "publisher": "Bloomberg Government",
+    "title": "Nvidia Scores Lobbying Win as Congress Rejects Chip Export Bill",
+    "url": "https://news.bloomberglaw.com/ip-law/nvidia-scores-lobbying-win-as-congress-rejects-chip-export-bill",
+    "date": "2025-12-03",
+    "kind": "reporting",
+    "read": "summary only"
+   },
+   {
+    "n": 6,
+    "publisher": "WilmerHale",
+    "title": "US Government Restricts Remote Access to Advanced AI Chips and Formally Rescinds the AI Diffusion Rule",
+    "url": "https://www.wilmerhale.com/en/insights/client-alerts/20261117-us-government-restricts-remote-access-to-advanced-ai-chips-and-formally-rescinds-the-ai-diffusion-rule",
+    "date": "2026-11-17",
+    "kind": "analysis",
+    "read": "full"
+   },
+   {
+    "n": 7,
+    "publisher": "Morgan Lewis",
+    "title": "Commerce Targets Remote Access to Advanced Semiconductors in New Interim Final Rule",
+    "url": "https://www.morganlewis.com/pubs/2026/11/commerce-targets-remote-access-to-advanced-semiconductors-in-new-interim-final-rule",
+    "date": "2026-11-18",
+    "kind": "analysis",
+    "read": "full"
+   },
+   {
+    "n": 8,
+    "publisher": "Artificial Analysis",
+    "title": "LLM Leaderboard",
+    "url": "https://artificialanalysis.ai/leaderboards/models",
+    "kind": "data",
+    "read": "full"
+   },
+   {
+    "n": 9,
+    "publisher": "NYU Shanghai RITS",
+    "title": "Kimi K3 Hits Third on Artificial Analysis; Open Weights Due July 27",
+    "url": "https://rits.shanghai.nyu.edu/ai/kimi-k3-hits-third-on-artificial-analysis-open-weights-due-july-27/",
+    "date": "2026-07-17",
+    "kind": "reporting",
+    "read": "full"
+   },
+   {
+    "n": 10,
+    "publisher": "Scaling01",
+    "title": "Have Chinese AI Models Caught Up to the US Frontier?",
+    "url": "https://scaling01.substack.com/p/have-chinese-ai-models-caught-up",
+    "date": "2026-07-19",
+    "kind": "analysis",
+    "read": "full"
+   },
+   {
+    "n": 11,
+    "publisher": "Artificial Analysis",
+    "title": "Kimi K2.6: the new leading open weights model",
+    "url": "https://artificialanalysis.ai/articles/kimi-k2-6-the-new-leading-open-weights-model",
+    "date": "2026-04-20",
+    "kind": "data",
+    "read": "full"
+   },
+   {
+    "n": 12,
+    "publisher": "Epoch AI",
+    "title": "Huawei's roadmap to 2031",
+    "url": "https://epoch.ai/publications/huaweis-roadmap-to-2031",
+    "kind": "analysis",
+    "read": "full"
+   },
+   {
+    "n": 13,
+    "publisher": "TrendForce",
+    "title": "US council: Nvidia Huawei AI chip gap could reach 17x by 2H27",
+    "url": "https://www.trendforce.com/news/2025/12/19/news-u-s-council-nvidia-huawei-ai-chip-gap-could-reach-17x-by-2h27-yet-h200-exports-risk-aiding-china/",
+    "date": "2025-12-19",
+    "kind": "reporting",
+    "read": "full"
+   },
+   {
+    "n": 14,
+    "publisher": "Polymarket",
+    "title": "Will China invade Taiwan by December 31, 2027?",
+    "url": "https://polymarket.com/zh-hant/event/will-china-invade-taiwan-by-december-31-2027",
+    "date": "2026-11-30",
+    "kind": "data",
+    "read": "full"
+   },
+   {
+    "n": 15,
+    "publisher": "US-China Economic and Security Review Commission",
+    "title": "US China Security and Foreign Affairs Year in Review (Chapter 2)",
+    "url": "https://www.uscc.gov/sites/default/files/2026-11/Chapter_2--U.S.-China_Security_and_Foreign_Affairs_Year_in_Review.pdf",
+    "date": "2026-11-01",
+    "kind": "primary",
+    "read": "full"
+   },
+   {
+    "n": 16,
+    "publisher": "TSMC",
+    "title": "TSMC October 2026 Revenue Report",
+    "url": "https://pr.tsmc.com/english/news/3349",
+    "date": "2026-11-10",
+    "kind": "primary",
+    "read": "full"
+   },
+   {
+    "n": 17,
+    "publisher": "Polymarket",
+    "title": "Will China invade Taiwan by June 30, 2027?",
+    "url": "https://polymarket.com/zh-hant/event/will-china-invade-taiwan-by-june-30-2027",
+    "date": "2026-11-30",
+    "kind": "data",
+    "read": "full"
+   }
+  ]
+ }
 }
