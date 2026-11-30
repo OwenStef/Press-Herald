@@ -1177,5 +1177,477 @@
     "No Challenger, Indeed or New York Fed next-release date was confirmed.",
     "Front's AI-related reasons and exact headcount were not confirmed; the KRON4 report could not be read.",
     "Indeed's software postings figures come from two articles with different data dates (Oct 23 and Nov 13)."
-  ]
+  ],
+  "odds": {
+    "revised": "2026-11-30",
+    "questions": [
+      {
+        "id": "jobs-and-ai-q1",
+        "question": "Will the US unemployment rate be 4.5% or higher in December 2027?",
+        "made": "2026-11-30",
+        "by": "2028-01-14",
+        "p": 0.25,
+        "resolves": "BLS's Employment Situation report for December 2027 shows a seasonally adjusted unemployment rate of 4.5% or higher, as first published.",
+        "why": "We put this at 25% because the rate has sat between 4.1% and 4.3% since March. [1]\n- The Fed's median projection is 4.1% for 2027, with a range of 4.0% to 4.5%. [2]\n- Goldman expects a low-hire, low-fire market for about one more year and no recession. [3]\n- Its view is that AI job losses mostly arrive in a downturn. [3]\nWe sit above the Fed because it is raising rates and a recession is not ruled out. [2]",
+        "others": "Polymarket priced a US recession by end of 2027 at 36% on Nov 30, on thin volume of about $42,000. [4] Kalshi priced a 2026 peak above 4.5% at 8% on Nov 30. [5] The Fed's September median is 4.1%. [2]",
+        "moves": "Up: a negative payroll print, claims above 250,000, or a Fed hike that tips growth. Down: payrolls staying above 100,000 and claims staying near 190,000 through spring 2027.",
+        "base": "No clean base rate found: no source opened gives how often the rate rises 0.4 points in a year from a stable base.",
+        "status": "open",
+        "history": [
+          {
+            "date": "2026-11-30",
+            "p": 0.25,
+            "note": "Opening odds."
+          }
+        ],
+        "subs": [
+          {
+            "id": "jobs-and-ai-q1a",
+            "question": "Will weekly initial jobless claims reach 260,000 or more in any week by June 30, 2027?",
+            "made": "2026-11-30",
+            "by": "2027-06-30",
+            "p": 0.15,
+            "resolves": "The Department of Labor's weekly Unemployment Insurance Claims release shows seasonally adjusted initial claims of 260,000 or more for any week ending by June 30, 2027, as first published.",
+            "why": "Claims were 189,000 in the latest week and layoffs were 1.0% of payrolls. [3, 6] Goldman says claims are at historic lows. [3] A move to 260,000 would need a real shock. We think a layoff wave is not under way.",
+            "others": "No market or published forecast found.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.15,
+                "note": "Opening odds."
+              }
+            ]
+          },
+          {
+            "id": "jobs-and-ai-q1b",
+            "question": "Will Challenger report 10,000 or more announced job cuts citing AI in any single month from January through June 2027?",
+            "made": "2026-11-30",
+            "by": "2027-07-31",
+            "p": 0.3,
+            "resolves": "Challenger, Gray & Christmas monthly reports published by July 31, 2027 show cuts citing artificial intelligence of 10,000 or more for any month from January to June 2027.",
+            "why": "Through October, Challenger counted 121,401 cuts citing AI, about 20% of all 2026 cuts. [6] October's 1,265 was the lowest month of the year. [6] One large announcement can lift a month past 10,000, but the trend is down.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.3,
+                "note": "Opening odds."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jobs-and-ai-q2",
+        "question": "Will New York Fed recent-graduate unemployment reach 6.0% or higher in any quarter published by December 2027?",
+        "made": "2026-11-30",
+        "by": "2027-12-31",
+        "p": 0.3,
+        "resolves": "The New York Fed's Labor Market for Recent College Graduates page shows a recent-graduate unemployment rate of 6.0% or higher for any quarter, first published by December 31, 2027.",
+        "why": "We put this at 30% because the rate has been flat near 5.6% to 5.7% for several quarters. [7, 8]\n- Stanford finds employment of 22 to 25 year olds in exposed jobs 19% below trend. [9]\n- Senior postings are up 19.2% while entry-level postings are down about 4%. [8]\nA 0.4 point rise needs the freeze to deepen, or a downturn. The Budget Lab sees no clear AI effect yet. [10]",
+        "others": "No market or published forecast found for this rate. The Budget Lab's point estimate for young workers is positive but statistically insignificant as of Q1 2026. [10]",
+        "moves": "Up: a rising overall rate, falling entry-level postings, or a softer spring hiring season. Down: entry-level postings recovering or the 2026:Q3 figure printing below 5.4%.",
+        "base": "No clean base rate found. The rate moved 1.3 points from 2023 to mid-2026, about 0.4 points a year. [8]",
+        "status": "open",
+        "history": [
+          {
+            "date": "2026-11-30",
+            "p": 0.3,
+            "note": "Opening odds."
+          }
+        ],
+        "subs": [
+          {
+            "id": "jobs-and-ai-q2a",
+            "question": "Will the New York Fed's 2026:Q3 recent-graduate unemployment rate be 5.6% or higher?",
+            "made": "2026-11-30",
+            "by": "2027-03-31",
+            "p": 0.5,
+            "resolves": "The New York Fed's Labor Market for Recent College Graduates page shows a 2026:Q3 recent-graduate unemployment rate of 5.6% or higher, first published by March 31, 2027. Void if not published.",
+            "why": "The page still showed 2026:Q2 at about 5.6% on Nov 30. [7] Indeed puts the figure at about 5.7% as of June 2026. [8] The rate sits on the threshold, so we start at even odds.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.5,
+                "note": "Opening odds."
+              }
+            ]
+          },
+          {
+            "id": "jobs-and-ai-q2b",
+            "question": "Will New York Fed recent-graduate underemployment be 42% or higher in its first 2027:Q1 figure?",
+            "made": "2026-11-30",
+            "by": "2027-06-30",
+            "p": 0.65,
+            "resolves": "The New York Fed's Labor Market for Recent College Graduates page shows recent-graduate underemployment of 42% or higher for 2027:Q1, first published by June 30, 2027. Void if not published.",
+            "why": "Underemployment was 42%, a slight increase, in 2026:Q2. [7] Indeed's own measure shows 50.4% of the class of 2025 underemployed a year on, against just under 40% for most of the decade. [8] Persistence is the base case.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.65,
+                "note": "Opening odds."
+              }
+            ]
+          },
+          {
+            "id": "jobs-and-ai-q2c",
+            "question": "Will Indeed entry-level postings be below 45.0% of all US postings in any month reported by June 2027?",
+            "made": "2026-11-30",
+            "by": "2027-06-30",
+            "p": 0.4,
+            "resolves": "Indeed Hiring Lab publishes a monthly entry-level share of US postings, reported by June 30, 2027, that falls below 45.0% in any month.",
+            "why": "Entry-level postings were about 45.3% of all postings in September 2026, nearly 4 points below September 2023. [8] The share is close to the line and trending down slowly, but overall postings are rising. [11]",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.4,
+                "note": "Opening odds."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jobs-and-ai-q3",
+        "question": "Will BLS show lower employment in computer systems design in December 2027 than December 2026?",
+        "made": "2026-11-30",
+        "by": "2028-01-14",
+        "p": 0.4,
+        "resolves": "BLS's Employment Situation report for December 2027, table B-1 or its data series for computer systems design and related services, shows seasonally adjusted employment below the December 2026 level.",
+        "why": "We put this at 40% because the industry's employment slowed after 2022, and Federal Reserve staff tie the coder slowdown to generative AI. [12]\n- Indeed software postings are up 23.8% on the year. [11]\n- Postings remain 19.2% below February 2020. [11]\n- BLS projects software developer jobs up 15.8% over 2024 to 2034. [13]\nSlower growth is clear. Outright decline is less likely.",
+        "others": "No market or published forecast found. BLS's 2024 to 2034 projection is software developers up 15.8% and customer service representatives down 5.5%. [13]",
+        "moves": "Up: Indeed postings turning down, more tech layoffs citing AI, or lower BLS industry prints. Down: the postings rebound feeding into hiring.",
+        "base": "The industry grew faster than total US employment in most years from 1991 to 2025, with exceptions in 2002 and 2003 and after 2022. [12]",
+        "status": "open",
+        "history": [
+          {
+            "date": "2026-11-30",
+            "p": 0.4,
+            "note": "Opening odds."
+          }
+        ],
+        "subs": [
+          {
+            "id": "jobs-and-ai-q3a",
+            "question": "Will Indeed report US software development postings at or above their February 2020 level in any update by December 2027?",
+            "made": "2026-11-30",
+            "by": "2027-12-31",
+            "p": 0.35,
+            "resolves": "An Indeed Hiring Lab tech labor market update or postings snapshot published by December 31, 2027 reports software development postings at or above the February 2020 baseline.",
+            "why": "Postings were 19.2% below February 2020 and up 23.8% on the year. [11] A repeat of that pace would close the gap in about a year. The rebound is described as unexpected, so we do not extend it fully.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.35,
+                "note": "Opening odds."
+              }
+            ]
+          },
+          {
+            "id": "jobs-and-ai-q3b",
+            "question": "Will BLS's May 2026 estimate of customer service representative employment be below its May 2025 estimate?",
+            "made": "2026-11-30",
+            "by": "2027-06-30",
+            "p": 0.6,
+            "resolves": "BLS Occupational Employment and Wage Statistics, May 2026 national estimates published by June 30, 2027, show employment for customer service representatives below the May 2025 figure.",
+            "why": "BLS projects customer service representative jobs to fall 5.5% over 2024 to 2034 and links the weaker demand to AI efficiency gains. [13] One year of data is noisy.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.6,
+                "note": "Opening odds."
+              }
+            ]
+          },
+          {
+            "id": "jobs-and-ai-q3c",
+            "question": "Will BLS's December 2026 Employment Situation report show information sector employment down over the year?",
+            "made": "2026-11-30",
+            "by": "2027-01-31",
+            "p": 0.55,
+            "resolves": "BLS's Employment Situation report for December 2026 shows seasonally adjusted information sector employment below its December 2025 level.",
+            "why": "The October report said information sector employment showed little change. [1] The sector has been soft, and AI is a risk for its content and support roles. We have not found a year on year figure, so we keep this near even.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.55,
+                "note": "Opening odds."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jobs-and-ai-q4",
+        "question": "Will BLS report nonfarm business productivity up 2.0% or more over the year to Q2 2027?",
+        "made": "2026-11-30",
+        "by": "2027-09-15",
+        "p": 0.5,
+        "resolves": "BLS's Productivity and Costs release for the second quarter of 2027, first estimate, shows nonfarm business labor productivity up 2.0% or more from the same quarter a year earlier.",
+        "why": "We put this at 50% because productivity rose 2.1% in the year to Q3 2026. [14]\n- Output grew 2.3% while hours grew 0.2%. [14]\n- The Q3 annualized gain was 3.6%. [14]\n- Fed staff project real GDP growth of 2.4% in 2027. [2]\nIf hours stay flat, growth near 2.4% supports 2.0% productivity. Whether AI is the cause is a separate question.",
+        "others": "The Fed's September median projects real GDP growth of 2.4% for 2027. [2] Goldman projects 2.4%, above consensus. [3] No market found for productivity.",
+        "moves": "Up: hours staying flat while output holds above 2%. Down: output slowing to 1.5% or hiring picking up without a matching output gain.",
+        "base": "Recent quarters were volatile, from 4.5% in Q3 2025 to 1.2% in Q4 2025 and 1.4% in Q1 2026, at annual rates. [14]",
+        "status": "open",
+        "history": [
+          {
+            "date": "2026-11-30",
+            "p": 0.5,
+            "note": "Opening odds."
+          }
+        ],
+        "subs": [
+          {
+            "id": "jobs-and-ai-q4a",
+            "question": "Will BLS's first estimate of Q4 2026 nonfarm business productivity growth be 2.0% or more at an annual rate?",
+            "made": "2026-11-30",
+            "by": "2027-03-15",
+            "p": 0.55,
+            "resolves": "BLS's Productivity and Costs release for the fourth quarter of 2026, first estimate, shows nonfarm business labor productivity growth of 2.0% or more at an annual rate.",
+            "why": "Q3 productivity grew 3.6% annualized after 2.1% in Q2. [14] Hours grew only 0.1% in Q3. [14] Growth should stay above 2% if output holds near 2.3%. Quarterly swings are large, so we keep this near even.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.55,
+                "note": "Opening odds."
+              }
+            ]
+          },
+          {
+            "id": "jobs-and-ai-q4b",
+            "question": "Will BLS's Q4 2026 first estimate put the nonfarm business labor share at 53.0% or lower?",
+            "made": "2026-11-30",
+            "by": "2027-03-15",
+            "p": 0.5,
+            "resolves": "BLS's Productivity and Costs release for the fourth quarter of 2026, first estimate, shows the nonfarm business labor share at 53.0% or lower.",
+            "why": "The labor share was 53.0% in Q3, the lowest in a series that began in 1947. [14] Unit labor costs fell 0.7% in Q3. [14] A further fall would suggest gains going to capital. Revisions can move the level, so we stay at even odds.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.5,
+                "note": "Opening odds."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jobs-and-ai-q5",
+        "question": "Will Congress enact a law mainly about AI's effects on workers by December 31, 2027?",
+        "made": "2026-11-30",
+        "by": "2027-12-31",
+        "p": 0.04,
+        "resolves": "Congress.gov shows a bill enacted by December 31, 2027 whose main purpose is AI job impact reporting, data collection, retraining or displaced-worker support.",
+        "why": "We put this at 4% because the bills are stalled. The Warner and Hawley layoff reporting bill was introduced in November 2025 with no reported action. [15]\n- The Workforce Transparency Act was introduced Apr 30, 2026, with industry backing. [16]\n- Wyden, Kelly and Casar bills add benefits or taxes. [17]\n- None has passed a chamber. [17]\nElection year politics and a divided Congress make passage unlikely.",
+        "others": "No market or published forecast found.",
+        "moves": "Up: a committee markup, a bipartisan vote or a rise in the jobless rate that creates pressure. Down: the session ending without a hearing.",
+        "base": "No clean base rate found. Most bills introduced in a Congress are never enacted; none of the four AI jobs bills has reported committee action. [15, 17]",
+        "status": "open",
+        "history": [
+          {
+            "date": "2026-11-30",
+            "p": 0.04,
+            "note": "Opening odds."
+          }
+        ],
+        "subs": [
+          {
+            "id": "jobs-and-ai-q5a",
+            "question": "Will either chamber of Congress pass any of the four named AI worker bills by December 31, 2027?",
+            "made": "2026-11-30",
+            "by": "2027-12-31",
+            "p": 0.07,
+            "resolves": "Congress.gov shows the Senate or House passing the AI-Related Job Impacts Clarity Act, Workforce Transparency Act, Stability and Opportunity for Workers Act or Make AI Work for Americans Act by December 31, 2027.",
+            "why": "Reporting through Oct 23, 2026 does not indicate that any of these bills has passed a chamber. [17] The Warner and Hawley bill is described as early in the legislative process. [15] Industry support for the Workforce Transparency Act helps it most. [16]",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.07,
+                "note": "Opening odds."
+              }
+            ]
+          },
+          {
+            "id": "jobs-and-ai-q5b",
+            "question": "Will a House or Senate committee mark up any AI worker bill by December 31, 2027?",
+            "made": "2026-11-30",
+            "by": "2027-12-31",
+            "p": 0.15,
+            "resolves": "Congress.gov or a committee site shows a markup of the AI-Related Job Impacts Clarity Act, Workforce Transparency Act, or either bill's companion, by December 31, 2027.",
+            "why": "Neither the Warner and Hawley bill nor the Workforce Transparency Act has reported committee action. [15, 16] A House version of the layoff bill was introduced in July 2026. [17] A markup is a modest step, so we put it well above passage.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.15,
+                "note": "Opening odds."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "publisher": "U.S. Bureau of Labor Statistics",
+        "title": "The Employment Situation - October 2026",
+        "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+        "date": "2026-11-06",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 2,
+        "publisher": "Federal Reserve",
+        "title": "Summary of Economic Projections, September 16, 2026",
+        "url": "https://federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
+        "date": "2026-09-16",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 3,
+        "publisher": "Fortune",
+        "title": "Goldman Sachs 2027 outlook on AI and layoffs",
+        "url": "https://fortune.com/2026/11/16/why-no-ai-layoff-wave-goldman-sachs-outlook-recession-jobs/",
+        "date": "2026-11-16",
+        "kind": "reporting",
+        "read": "summary only"
+      },
+      {
+        "n": 4,
+        "publisher": "Polymarket",
+        "title": "US unemployment and recession markets",
+        "url": "https://polymarket.com/predictions/unemployment",
+        "date": "2026-11-30",
+        "kind": "data",
+        "read": "summary only"
+      },
+      {
+        "n": 5,
+        "publisher": "Kalshi",
+        "title": "How high will unemployment get in 2026?",
+        "url": "https://kalshi.com/markets/kxu3max/e/kxu3max-27",
+        "date": "2026-11-30",
+        "kind": "data",
+        "read": "summary only"
+      },
+      {
+        "n": 6,
+        "publisher": "Challenger, Gray & Christmas",
+        "title": "Challenger Report October 2026",
+        "url": "https://www.challengergray.com/wp-content/uploads/2026/11/Challenger-Report-October-2026.pdf",
+        "date": "2026-11-05",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 7,
+        "publisher": "Federal Reserve Bank of New York",
+        "title": "The Labor Market for Recent College Graduates",
+        "url": "https://www.newyorkfed.org/research/college-labor-market",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 8,
+        "publisher": "Indeed Hiring Lab and Glassdoor Economic Research",
+        "title": "Experience Wanted. But Where Do You Get It?",
+        "url": "https://hiringlab.indeed.com/2026/11/18/experience-wanted-but-where-do-you-get-it/",
+        "date": "2026-11-18",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 9,
+        "publisher": "Stanford Digital Economy Lab",
+        "title": "Canaries in the Coal Mine update",
+        "url": "https://digitaleconomy.stanford.edu/news/canariesaug26/",
+        "date": "2026-08-12",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 10,
+        "publisher": "Yale Budget Lab",
+        "title": "What We Do and Don't Know About How AI is Affecting the Labor Market",
+        "url": "https://budgetlab.yale.edu/research/what-we-do-and-dont-know-about-how-ai-affecting-labor-market",
+        "kind": "analysis",
+        "read": "full"
+      },
+      {
+        "n": 11,
+        "publisher": "Indeed Hiring Lab",
+        "title": "2026 Q3 US Tech Labor Market Update",
+        "url": "https://hiringlab.indeed.com/2026/11/12/2026-q3-us-tech-labor-market-update/",
+        "date": "2026-11-12",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 12,
+        "publisher": "FRED Blog, Federal Reserve Bank of St. Louis",
+        "title": "Is AI reducing employment for software coders?",
+        "url": "https://fredblog.stlouisfed.org/2026/08/is-ai-reducing-employment-for-software-coders/",
+        "date": "2026-08-20",
+        "kind": "analysis",
+        "read": "full"
+      },
+      {
+        "n": 13,
+        "publisher": "U.S. Bureau of Labor Statistics",
+        "title": "Artificial intelligence, information technology and employment, 2024-34",
+        "url": "https://www.bls.gov/opub/ted/2026/artificial-intelligence-information-technology-and-employment-2024-34.htm",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 14,
+        "publisher": "U.S. Bureau of Labor Statistics",
+        "title": "Productivity and Costs, Third Quarter 2026, preliminary",
+        "url": "https://www.bls.gov/news.release/archives/prod2_11052026.htm",
+        "date": "2026-11-05",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 15,
+        "publisher": "HR Dive",
+        "title": "Bipartisan bill on AI related layoffs",
+        "url": "https://www.hrdive.com/news/bipartisan-bill-ai-related-layoffs-hawley-warner/805062/",
+        "date": "2025-11-05",
+        "kind": "reporting",
+        "read": "full"
+      },
+      {
+        "n": 16,
+        "publisher": "Office of Senator Mark Warner",
+        "title": "Workforce Transparency Act press release",
+        "url": "https://www.warner.senate.gov/?p=36094",
+        "date": "2026-04-30",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 17,
+        "publisher": "CBS News",
+        "title": "AI layoffs: bills in Congress",
+        "url": "https://www.cbsnews.com/news/ai-layoffs-congress-bills-unemployment-benefits-tax/",
+        "date": "2026-10-23",
+        "kind": "reporting",
+        "read": "full"
+      }
+    ]
+  }
 }

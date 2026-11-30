@@ -328,12 +328,15 @@ def site_header(links: "Links", current: str | None = None, strip: str | None = 
     With `strip` (the front page) the big nameplate is drawn; every other page gets the compact bar."""
     items = [("today", "Today", links.home())]
     items += [(k, NAV_NAMES.get(k, k), links.standing(k)) for k in STANDING_ORDER if k in CTX["standing"]]
+    has_odds = any((st.get("odds") or {}).get("questions") for st in CTX["standing"].values())
+    if has_odds:
+        items.append(("forecasts", FORECASTS_NAME, links.forecasts()))
     items.append(("long-reads", "Long Reads", links.long_reads()))
     if CTX["issues"]:
         items.append(("archive", "Archive", links.digest()))
     first_section = next((k for k, _, _ in items[1:] if k in CTX["standing"]), None)
     def li(k, name, href):
-        cls = ' class="sep"' if k in ("long-reads", first_section) else ""
+        cls = ' class="sep"' if k in ("forecasts" if has_odds else "long-reads", first_section) else ""
         cur = ' aria-current="page"' if k == current else ""
         return f'<li{cls}><a href="{href}"{cur}>{esc(name)}</a></li>'
     lis = "".join(li(*x) for x in items)
@@ -346,7 +349,10 @@ def site_header(links: "Links", current: str | None = None, strip: str | None = 
 
 
 def site_footer(links: "Links", note: str = "") -> str:
-    parts = [("Standing Stories", links.standing()), ("Long Reads", links.long_reads())]
+    parts = [("Standing Stories", links.standing())]
+    if any((st.get("odds") or {}).get("questions") for st in CTX["standing"].values()):
+        parts.append((FORECASTS_NAME, links.forecasts()))
+    parts.append(("Long Reads", links.long_reads()))
     if CTX["issues"]:
         parts.append(("Archive", links.digest()))
     if (ROOT / "EDITORIAL.md").exists():
@@ -564,6 +570,9 @@ class Links:
 
     def scorecard(self) -> str:
         return self._p("standing/scorecard/", "scorecard")
+
+    def forecasts(self) -> str:
+        return self._p("forecasts/", "forecasts")
 
     def standing(self, key: str = "") -> str:
         return self._p(f"standing/{key}/" if key else "standing/", f"standing-{key}" if key else "standing")
@@ -886,7 +895,199 @@ def question_html(key: str, s: dict, links: "Links") -> str:
 
 
 def all_forecasts() -> list[tuple[str, dict]]:
-    return [(k, f) for k, st in CTX["standing"].items() for f in (st.get("story") or {}).get("forecasts", [])]
+    """Every scored number: each section's near-term bets, its big questions and their sub-questions."""
+    out = [(k, f) for k, st in CTX["standing"].items() for f in (st.get("story") or {}).get("forecasts", [])]
+    for k, st in CTX["standing"].items():
+        for q in (st.get("odds") or {}).get("questions", []):
+            out += [(k, dict(x, claim=x["question"], odds=True)) for x in [q] + q.get("subs", [])]
+    return out
+
+
+FORECASTS_NAME = "Forecasts"
+FORECASTS_DEK = ("The desk's own odds on the biggest open questions in seven areas, and on the smaller "
+                 "questions each one turns on. Every number is revised on Sundays.")
+
+
+def odds_of(st: dict) -> dict:
+    return st.get("odds") or {}
+
+
+def next_sunday(d: dt.date) -> dt.date:
+    return d + dt.timedelta(days=(6 - d.weekday()) or 7)
+
+
+def odds_delta(q: dict) -> tuple[str, int | None]:
+    """The week's change as words, and the change in points (None when the number is new)."""
+    hist = q.get("history", [])
+    if q.get("status", "open") != "open":
+        return ({"yes": "Happened", "no": "Did not happen"}.get(q["status"], "Void"), None)
+    if len(hist) < 2:
+        return ("New this week", None)
+    d = round(hist[-1]["p"] * 100) - round(hist[-2]["p"] * 100)
+    if d == 0:
+        return ("No change this week", 0)
+    return (f'{"Up" if d > 0 else "Down"} {abs(d)} from {pct(hist[-2]["p"])}', d)
+
+
+def spark(hist: list[dict]) -> str:
+    """A quiet line of the weekly odds, drawn on a fixed 0 to 100 scale."""
+    if len(hist) < 2:
+        return ""
+    w, h, pad = 96, 28, 2
+    n = len(hist) - 1
+    pts = [(pad + (w - 2 * pad) * i / n, pad + (h - 2 * pad) * (1 - x["p"])) for i, x in enumerate(hist)]
+    line = " ".join(f"{x:.1f},{y:.1f}" for x, y in pts)
+    lx, ly = pts[-1]
+    first, last = hist[0], hist[-1]
+    label = (f'Odds since {short_date(dt.date.fromisoformat(first["date"]))}: from {pct(first["p"])} '
+             f'to {pct(last["p"])}')
+    return (f'<svg class="oq-spark" viewBox="0 0 {w} {h}" role="img" aria-label="{esc(label)}">'
+            f'<line x1="{pad}" y1="{h / 2}" x2="{w - pad}" y2="{h / 2}" class="mid"/>'
+            f'<polyline points="{line}"/><circle cx="{lx:.1f}" cy="{ly:.1f}" r="2.2"/></svg>')
+
+
+def odds_figure(q: dict, small: bool = False) -> str:
+    p = round(q["p"] * 100)
+    words, d = odds_delta(q)
+    mark = "" if d in (None, 0) else ("▲ " if d > 0 else "▼ ")
+    cls = "os-odds" if small else "oq-odds"
+    sp = "" if small else spark(q.get("history", []))
+    return (f'<span class="{cls}"><span class="o-p">{p}<span class="o-pc">%</span></span>'
+            f'<span class="o-bar" aria-hidden="true"><i style="width:{p}%"></i></span>'
+            f'<span class="o-delta">{mark}{esc(words)}</span>{sp}</span>')
+
+
+def odds_history(q: dict, key: str) -> str:
+    hist = q.get("history", [])
+    rows = "".join(
+        f'<li><span class="when">{esc(short_date(dt.date.fromisoformat(h["date"])))}</span>'
+        f'<span class="o-h-p">{pct(h["p"])}</span><span>{cited(h["note"], key)}</span></li>' for h in reversed(hist))
+    n = len(hist)
+    title = "How this number has moved" if n > 1 else "Where this number started"
+    return f'<details class="o-hist"><summary>{title}</summary><ol>{rows}</ol></details>'
+
+
+def odds_by(q: dict) -> str:
+    d = dt.date.fromisoformat(q["by"])
+    return f'Settles by {d.strftime("%B")} {d.day}, {d.year}'
+
+
+def sub_li(sq: dict, key: str) -> str:
+    facts = f'<p>{cited(sq["why"], key)}</p>'
+    if sq.get("others"):
+        facts += f'<p><b>Markets and forecasters.</b> {cited(sq["others"], key)}</p>'
+    facts += f'<p class="os-settle"><b>How it settles.</b> {esc(sq["resolves"])}</p>'
+    if sq.get("outcome"):
+        facts += f'<p><b>Outcome.</b> {cited(sq["outcome"], key)}</p>'
+    if len(sq.get("history", [])) > 1:
+        facts += odds_history(sq, key)
+    return (f'<li class="os" id="{esc(sq["id"])}"><details><summary><span class="os-text">'
+            f'<span class="os-q">{esc(sq["question"])}</span><span class="os-by">{odds_by(sq)}</span></span>'
+            f'{odds_figure(sq, small=True)}</summary><div class="os-body">{facts}</div></details></li>')
+
+
+def big_question(q: dict, key: str) -> str:
+    facts = [("Markets and forecasters", cited(q["others"], key)),
+             ("What would move us", cited(q["moves"], key)),
+             ("Base rate", cited(q["base"], key)),
+             ("How it settles", esc(q["resolves"]))]
+    if q.get("outcome"):
+        facts.insert(0, ("Outcome", cited(q["outcome"], key)))
+    dl = "".join(f"<div><dt>{esc(t)}</dt><dd>{v}</dd></div>" for t, v in facts)
+    subs = q.get("subs", [])
+    subs_html = (f'<div class="oq-subs"><h4 class="label">What it turns on</h4><ol>'
+                 + "".join(sub_li(sq, key) for sq in subs) + "</ol></div>") if subs else ""
+    return (f'<article class="oq oq-{esc(q.get("status", "open"))}" id="{esc(q["id"])}">'
+            f'<header class="oq-head"><div class="oq-text"><h3 class="oq-q">{esc(q["question"])}</h3>'
+            f'<p class="oq-by">{odds_by(q)}</p></div>{odds_figure(q)}</header>'
+            f'<div class="oq-why">{thread_html(q["why"], key)}</div>'
+            f'<dl class="oq-facts">{dl}</dl>{subs_html}{odds_history(q, key)}</article>')
+
+
+def odds_moves(all_st: list[dict]) -> list[tuple[str, dict, int]]:
+    out = []
+    for st in all_st:
+        for q in odds_of(st).get("questions", []):
+            for x in [q] + q.get("subs", []):
+                _, d = odds_delta(x)
+                if d:
+                    out.append((st["key"], x, d))
+    return sorted(out, key=lambda t: -abs(t[2]))
+
+
+def forecasts_page(all_st: list[dict], links: "Links") -> str:
+    topics = [st for st in all_st if odds_of(st).get("questions")]
+    revised = max((dt.date.fromisoformat(odds_of(st)["revised"]) for st in topics), default=None)
+    n_big = sum(len(odds_of(st)["questions"]) for st in topics)
+    n_sub = sum(len(q.get("subs", [])) for st in topics for q in odds_of(st)["questions"])
+    meta = ""
+    if revised:
+        meta = (f'<p class="meta">Revised {esc(long_date(revised))} · {n_big} big questions, {n_sub} questions they '
+                f'turn on · Next revision {esc(long_date(next_sunday(revised)))}</p>')
+    moves = odds_moves(topics)
+    if moves:
+        rows = "".join(
+            f'<li><a href="#{esc(x["id"])}">{esc(x["question"])}</a>'
+            f'<span class="om-p">{pct(x["history"][-2]["p"])} <span aria-hidden="true">→</span> '
+            f'<b>{pct(x["p"])}</b></span><span class="om-why">{cited(x["history"][-1]["note"], "odds-" + k)}</span></li>'
+            for k, x, _ in moves[:6])
+        week = f'<section class="o-week"><h2 class="label big">What moved this week</h2><ol>{rows}</ol></section>'
+    else:
+        week = ('<section class="o-week"><h2 class="label big">This week</h2><p>The first edition: every number '
+                'here is new. From next Sunday, this space shows the numbers that moved and why.</p></section>')
+    toc = "".join(f'<li><a href="#odds-{st["key"]}">{esc(NAV_NAMES.get(st["key"], st["title"]))}</a></li>' for st in topics)
+    blocks = []
+    for st in topics:
+        k, o = st["key"], odds_of(st)
+        key = f"odds-{k}"
+        story = st.get("story") or {}
+        q = story.get("question")
+        qa = (f'<p class="ot-q"><span class="label">The section asks</span> <a href="{links.standing(k)}">{esc(q)}</a></p>'
+              if q else "")
+        open_q = [x for x in o["questions"] if x.get("status", "open") == "open"]
+        done_q = [x for x in o["questions"] if x.get("status", "open") != "open"]
+        settled = ""
+        if done_q:
+            settled = (f'<details class="o-settled"><summary>{len(done_q)} settled</summary>'
+                       + "".join(big_question(x, key) for x in done_q) + "</details>")
+        srcs = o.get("sources", [])
+        src_html = (f'<details class="o-src"><summary>Sources for these odds ({len(srcs)})</summary>'
+                    f'{numbered_sources(key, srcs, "Sources")}</details>') if srcs else ""
+        blocks.append(
+            f'<section class="ot" id="odds-{k}" aria-labelledby="odds-{k}-h"><header class="ot-head">'
+            f'<h2 class="ot-name" id="odds-{k}-h">{esc(NAV_NAMES.get(k, st["title"]))}</h2>{qa}</header>'
+            + "".join(big_question(x, key) for x in open_q) + settled + src_html + "</section>")
+    method = ('<section class="o-method"><h2 class="label big">How we set these numbers</h2>'
+              '<p>Each number starts from a base rate: how often things like this have happened before. We adjust it '
+              'for the evidence on the record, then compare it with prediction markets and published forecasts. '
+              'The number is ours; where it differs from a market, the reasoning says why.</p>'
+              '<p>Every Sunday the desk rereads the week\'s evidence and revises each number, with a dated note. '
+              'A question is settled by the public record it names, and every settled number is graded on '
+              f'<a href="{links.scorecard()}">the scorecard</a>.</p></section>')
+    return f"""
+{site_header(links, "forecasts")}
+<div class="wrap odds-page">
+  <header class="odds-head"><span class="label accent">{FORECASTS_NAME}</span>
+    <h1>The odds</h1><p class="dek">{esc(FORECASTS_DEK)}</p>{meta}
+    <nav class="ot-toc" aria-label="Topics"><ul>{toc}</ul></nav></header>
+  {week}
+  {"".join(blocks)}
+  {method}
+</div>
+{site_footer(links)}"""
+
+
+def odds_box(st: dict, links: "Links") -> str:
+    """The section page's short list of its big questions, linked to the Forecasts page."""
+    qs = [q for q in odds_of(st).get("questions", []) if q.get("status", "open") == "open"]
+    if not qs:
+        return ""
+    rows = "".join(
+        f'<li><a href="{links.forecasts()}#{esc(q["id"])}">{esc(q["question"])}</a>'
+        f'<span class="ob-p">{pct(q["p"])}</span></li>' for q in qs)
+    return (f'<section class="odds-box"><h3 class="label">Our odds on the big questions</h3><ol>{rows}</ol>'
+            f'<p class="fc-note"><a href="{links.forecasts()}#odds-{st["key"]}">All the odds, and what each one '
+            f'turns on</a>. Revised every Sunday.</p></section>')
 
 
 def scorecard_page(all_st: list[dict], links: "Links") -> str:
@@ -911,7 +1112,7 @@ def scorecard_page(all_st: list[dict], links: "Links") -> str:
         if not items:
             return '<p class="meta">None yet.</p>'
         trs = "".join(
-            f'<tr><td><a href="{links.standing(k)}#{esc(f["id"])}">{esc(sec_name(k))}</a></td><td>{esc(f["claim"])}</td>'
+            f'<tr><td><a href="{links.forecasts() if f.get("odds") else links.standing(k)}#{esc(f["id"])}">{esc(sec_name(k))}</a></td><td>{esc(f["claim"])}</td>'
             f'<td>{esc(iso(f["by"]))}</td><td>{pct(f["p"])}</td>'
             f'<td>{"Open" if f.get("status", "open") == "open" else "Happened" if f["status"] == "yes" else "Did not happen" if f["status"] == "no" else "Void"}</td></tr>'
             for k, f in sorted(items, key=lambda kf: kf[1]["by"]))
@@ -1423,7 +1624,7 @@ def standing_page(st: dict, all_st: list[dict], issues: list[dict], links: Links
         {feed}
         <section class="updates"><h2 class="label">The record: what changed, newest first</h2><ol class="key-dates up-list">{ups}</ol></section>
       </div>
-      <aside class="standing-rail">{thread_html}{lr_html}{watch}{key_dates}</aside>
+      <aside class="standing-rail">{odds_box(st, links)}{thread_html}{lr_html}{watch}{key_dates}</aside>
     </div>
     {gaps}
     <p class="about">Every figure carries its own date and source. Where a figure has no free public source, the
@@ -1590,6 +1791,8 @@ def build_docs(dives: list[dict], issues: list[dict], stories: dict, uses: dict,
     if standing:
         write_page("standing", f"{STANDING_NAME} | {SITE_NAME}", STANDING_DEK, standing_index(standing, sub))
         deep2 = Links("../../")
+        if any(odds_of(st).get("questions") for st in standing):
+            write_page("forecasts", f"{FORECASTS_NAME} | {SITE_NAME}", FORECASTS_DEK, forecasts_page(standing, Links("../")))
         write_page("standing/scorecard", f"The scorecard | {STANDING_NAME}",
                    "Every forecast the desk has made, the odds it gave, and how it turned out.", scorecard_page(standing, deep2))
         for st in standing:
@@ -1616,6 +1819,8 @@ def build_preview(dives: list[dict], issues: list[dict], stories: dict, uses: di
     if standing:
         views.append(("standing", standing_index(standing, links)))
         views.append(("scorecard", scorecard_page(standing, links)))
+        if any(odds_of(st).get("questions") for st in standing):
+            views.append(("forecasts", forecasts_page(standing, links)))
         views += [(f'standing-{st["key"]}', standing_page(st, standing, issues, links)) for st in standing]
     names = {n for n, _ in views}
     sections = []

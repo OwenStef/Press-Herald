@@ -1202,5 +1202,500 @@
     "Only one dated quarterly vacancy value (Q3) was read; Q2 and earlier values come only as changes. CBRE reports a Peninsula-wide page; the San Francisco figure is as quoted.",
     "Next-release dates after Nov. 29 for EDD, BART and CBRE were not found.",
     "Anthropic's February 484,000 sq ft lease was a search result only and is not used."
-  ]
+  ],
+  "odds": {
+    "revised": "2026-11-30",
+    "questions": [
+      {
+        "id": "san-francisco-q1",
+        "question": "Will San Francisco area payroll jobs be up 1.0% or more year over year in June 2027?",
+        "made": "2026-11-30",
+        "by": "2027-07-31",
+        "p": 0.2,
+        "resolves": "California EDD's June 2027 labor market release shows total nonfarm jobs in the San Francisco-San Mateo-Redwood City metro division at least 1.0% above June 2026.",
+        "why": "We put this at 20% because leasing has run far ahead of hiring. The Controller said job growth was largely flat over the past year. [1]\n- California as a whole added jobs 1.04% faster than a year earlier in October. [2]\n- The city's chief economist, Ted Egan, said AI may be eliminating other tech jobs, leaving growth muted. [3]\nThis is the direct test of our answer that offices recover faster than jobs. A 1.0% gain would mean hiring has caught up.",
+        "others": "No market or published forecast found. Savills, JLL and Cushman expect AI leasing to continue, but none forecasts local payroll growth. [4, 5]",
+        "moves": "Up: AI firms report large local hiring, or the Controller's Q4 report shows a payroll gain. Down: AI funding stalls, or WARN notices rise at large Bay Area employers.",
+        "base": "No clean base rate found. The Controller's own reading is that the past year was flat. [1]",
+        "status": "open",
+        "history": [
+          {
+            "date": "2026-11-30",
+            "p": 0.2,
+            "note": "Opening odds."
+          }
+        ],
+        "subs": [
+          {
+            "id": "san-francisco-q1a",
+            "question": "Will San Francisco County's unemployment rate be 4.0% or higher in EDD's February 2027 release?",
+            "made": "2026-11-30",
+            "by": "2027-03-31",
+            "p": 0.3,
+            "resolves": "California EDD's county labor force data for February 2027 shows a San Francisco County unemployment rate of 4.0% or higher, not seasonally adjusted.",
+            "why": "EDD put the county rate at 3.7% in October. [2] The Controller cited 4.0% and said the rate had ticked up since summer. [1] Rising unemployment would show leasing not turning into jobs for residents. February is a seasonally soft month.",
+            "others": "No market or published forecast found.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.3,
+                "note": "Opening odds."
+              }
+            ]
+          },
+          {
+            "id": "san-francisco-q1b",
+            "question": "Will EDD show San Francisco metro division nonfarm jobs up year over year in March 2027?",
+            "made": "2026-11-30",
+            "by": "2027-04-30",
+            "p": 0.55,
+            "resolves": "California EDD's March 2027 release shows total nonfarm jobs in the San Francisco-San Mateo-Redwood City metro division above March 2026, on its published year over year change.",
+            "why": "The Controller called job growth largely flat, led by healthcare and tourism. [1] Flat means a small positive or negative year is nearly a coin flip. Statewide growth of 1.04% and AI hiring tilt it slightly positive. [2]",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.55,
+                "note": "Opening odds."
+              }
+            ]
+          },
+          {
+            "id": "san-francisco-q1c",
+            "question": "Will BART's average weekday ridership for September 2027 be 240,000 or higher?",
+            "made": "2026-11-30",
+            "by": "2027-11-15",
+            "p": 0.55,
+            "resolves": "BART's Monthly Ridership Snapshot for September 2027 shows average weekday ridership of at least 240,000.",
+            "why": "September 2026 averaged 223,280 weekday riders, up 14.3% on the year. [6] A 240,000 average needs 7.5% more growth. Spring quarter ridership grew 13.9%. [7] Faster growth than that is possible, but the World Cup boost of 2026 will not repeat.",
+            "others": "No market or published forecast found.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.55,
+                "note": "Opening odds."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "san-francisco-q2",
+        "question": "Will Cushman and Wakefield report San Francisco office vacancy below 25.0% for Q4 2027?",
+        "made": "2026-11-30",
+        "by": "2028-02-29",
+        "p": 0.45,
+        "resolves": "Cushman and Wakefield's San Francisco Office MarketBeat for Q4 2027 shows an overall vacancy rate below 25.0%.",
+        "why": "We put this at 45% because the trend is strong but the target is far. Vacancy was 29.3% in Q3 2026, down 410 basis points on the year. [4]\n- Absorption was about 2.9 million square feet through three quarters. [4]\n- AI firms leased just over 4.4 million square feet in that time. [4]\n- No new office space was under construction in Q3. [8]\nThe gap is 430 basis points in five quarters. That needs the 2026 pace to hold, and AI stocks entered a correction in November.",
+        "others": "JLL expected vacancy to fall more in 2026 and sees San Francisco as a top investment market late in the decade (March 2026). [5] Polymarket put an OpenAI IPO by June 30, 2027 at 38% on Nov 30, 2026, on $3 million volume. [9]",
+        "moves": "Up: more 100,000 square foot AI leases and a steady stock market. Down: a sustained AI selloff, sublease listings by AI firms, or a quarter of negative absorption.",
+        "base": "Cushman's vacancy fell 410 basis points in the last year, with six straight quarters of positive absorption. A second year at that pace is not guaranteed. [4]",
+        "status": "open",
+        "history": [
+          {
+            "date": "2026-11-30",
+            "p": 0.45,
+            "note": "Opening odds."
+          }
+        ],
+        "subs": [
+          {
+            "id": "san-francisco-q2a",
+            "question": "Will Cushman and Wakefield's Q4 2026 San Francisco report say AI companies leased 5.5 million square feet or more in 2026?",
+            "made": "2026-11-30",
+            "by": "2027-02-28",
+            "p": 0.7,
+            "resolves": "Cushman and Wakefield's Q4 2026 San Francisco Office MarketBeat states that AI companies leased at least 5.5 million square feet during 2026.",
+            "why": "AI firms leased just over 4.4 million square feet through Q3. [4] Hitting 5.5 million needs 1.1 million in Q4, below the roughly 1.5 million a quarter pace. The risk is that the report stops stating the figure.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.7,
+                "note": "Opening odds."
+              }
+            ]
+          },
+          {
+            "id": "san-francisco-q2b",
+            "question": "Will Cushman and Wakefield report San Francisco sublease space below 2.5 million square feet for Q2 2027?",
+            "made": "2026-11-30",
+            "by": "2027-08-31",
+            "p": 0.6,
+            "resolves": "Cushman and Wakefield's Q2 2027 San Francisco Office MarketBeat shows available sublease space under 2.5 million square feet.",
+            "why": "Sublease space was 3.0 million square feet in Q3, the lowest since early 2020. [4] JLL projected 2.4 million by the end of 2026. [5] Kidder Mathews put sublet vacancy at 2.2%. [8] Different brokers count differently.",
+            "others": "JLL projected 2.4 million square feet of sublease space by year end 2026, as of March 2026. [5]",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.6,
+                "note": "Opening odds."
+              }
+            ]
+          },
+          {
+            "id": "san-francisco-q2c",
+            "question": "Will Cushman and Wakefield report negative net absorption for San Francisco in any of Q1, Q2 or Q3 2027?",
+            "made": "2026-11-30",
+            "by": "2027-11-15",
+            "p": 0.12,
+            "resolves": "Any one of Cushman and Wakefield's San Francisco Office MarketBeat reports for Q1, Q2 or Q3 2027 shows negative net absorption for the quarter.",
+            "why": "Cushman counted six straight quarters of positive absorption, about 405,000 square feet in Q3. [4] A quarter of negative absorption would be the first sign AI tenants are handing space back. The November AI selloff makes it possible, not likely.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.12,
+                "note": "Opening odds."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "san-francisco-q3",
+        "question": "Will Apartment List's San Francisco median rent for November 2027 be below $3,842?",
+        "made": "2026-11-30",
+        "by": "2027-12-31",
+        "p": 0.33,
+        "resolves": "Apartment List's San Francisco Rent Report for November 2027 shows a median rent below $3,842, the November 2026 figure, read on Dec 31, 2027. If unposted, it resolves no.",
+        "why": "We put this at 33% because rents are high but demand is fading at the margin. Apartment List's November median was $3,842. [10]\n- That was down 1.0% on the month and up 24.3% on the year. [10]\n- The Controller said October's drop was the largest monthly fall since 2023. [1]\nRents rose 22.3% in ten months. Flat jobs cannot support that for long. But only about 300 market rate units are under construction, so a full reversal is less likely. [1]",
+        "others": "Newmark's Eve Myers Loecher said in June that Bay Area rents could rise 20% as demand grows. [1] No market forecast found.",
+        "moves": "Up in our number: two or three monthly drops in early 2027, or flat jobs. Down: AI hiring that revives rent growth, or another 20% rise as Newmark argued.",
+        "base": "No clean base rate found. Apartment List's own history shows rents gained 11.8% in the first ten months of 2025. [10]",
+        "status": "open",
+        "history": [
+          {
+            "date": "2026-11-30",
+            "p": 0.33,
+            "note": "Opening odds."
+          }
+        ],
+        "subs": [
+          {
+            "id": "san-francisco-q3a",
+            "question": "Will Apartment List's San Francisco median rent for March 2027 be below $3,842?",
+            "made": "2026-11-30",
+            "by": "2027-04-30",
+            "p": 0.45,
+            "resolves": "Apartment List's San Francisco Rent Report for March 2027 shows a median rent below $3,842, read on Apr 30, 2027. If unposted, it resolves no.",
+            "why": "Rent fell 1.0% in November. [10] Winter is the usual soft season for rents. The March reading needs a further decline of about 0.5% a month to get under $3,842. We think that is near even.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.45,
+                "note": "Opening odds."
+              }
+            ]
+          },
+          {
+            "id": "san-francisco-q3b",
+            "question": "Will Zumper's October 2027 report put San Francisco's one bedroom median below $4,430?",
+            "made": "2026-11-30",
+            "by": "2027-11-15",
+            "p": 0.35,
+            "resolves": "Zumper's National Rent Report for October 2027 shows a San Francisco one bedroom median below $4,430.",
+            "why": "Zumper's October 2026 median was $4,430, up 26.2% on the year and up 0.7% on the month. [11] Zumper's series was still rising when Apartment List's was falling. That gap is why we put it below even.",
+            "others": "No market or published forecast found.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.35,
+                "note": "Opening odds."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "san-francisco-q4",
+        "question": "Will S&P Global Ratings cut San Francisco's general obligation rating below AA+ by Dec 31, 2027?",
+        "made": "2026-11-30",
+        "by": "2027-12-31",
+        "p": 0.12,
+        "resolves": "S&P Global Ratings' published rating action or the City's credit ratings page shows San Francisco's general obligation rating below AA+ at any time on or before Dec 31, 2027.",
+        "why": "We put this at 12% because S&P gives a downgrade about one chance in three over its two year outlook, which runs to late 2028. [12]\n- The city closed a $643 million two year deficit. [3]\n- S&P counts reserves of about $2.62 billion, 39.5% of general fund revenue. [12]\n- The Controller still projects a structural deficit above $1 billion by FY2029-30. [3]\nWe halve the odds for the shorter window and a recovering office market.",
+        "others": "S&P said on Oct 6, 2026 that it sees roughly a one in three chance of a downgrade within its two year outlook. [12] Moody's rates Aa1 and Fitch AAA, both stable per the city. [13]",
+        "moves": "Up: weaker business tax receipts after an AI selloff, or a failure to adopt structural cuts. Down: the outlook revised to stable, or a smaller deficit in the Controller's updates.",
+        "base": "No clean base rate found for large cities with a negative S&P outlook. S&P's own estimate is about 33% over two years. [12]",
+        "status": "open",
+        "history": [
+          {
+            "date": "2026-11-30",
+            "p": 0.12,
+            "note": "Opening odds."
+          }
+        ],
+        "subs": [
+          {
+            "id": "san-francisco-q4a",
+            "question": "Will S&P Global Ratings revise San Francisco's outlook from negative to stable or positive by Dec 31, 2027?",
+            "made": "2026-11-30",
+            "by": "2027-12-31",
+            "p": 0.2,
+            "resolves": "S&P Global Ratings' published rating action or the City's credit ratings page shows San Francisco's outlook as stable or positive on or before Dec 31, 2027.",
+            "why": "S&P's upside trigger is progress toward structural balance without heavy reliance on reserves, or a faster recovery that lifts main revenues. [12] The budget relies on about $696 million of one time funds. [3] That makes a quick upgrade of the outlook hard.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.2,
+                "note": "Opening odds."
+              }
+            ]
+          },
+          {
+            "id": "san-francisco-q4b",
+            "question": "Will the March 2027 city budget update project a FY2029-30 General Fund shortfall under $1.0 billion?",
+            "made": "2026-11-30",
+            "by": "2027-04-30",
+            "p": 0.4,
+            "resolves": "The City's March 2027 Five Year Financial Plan update, from the Mayor's Budget Director, Board Budget and Legislative Analyst and Controller, shows a FY2029-30 base case shortfall below $1.0 billion.",
+            "why": "The March 2026 update projected $1.09 billion for FY2029-30. [14] The adopted budget cut the structural deficit by about $300 million, and the Controller has not yet updated the long run figure. [3] Property tax growth is capped at 2% a year. [14]",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.4,
+                "note": "Opening odds."
+              }
+            ]
+          },
+          {
+            "id": "san-francisco-q4c",
+            "question": "Will Moody's lower San Francisco's general obligation rating below Aa1 by Dec 31, 2027?",
+            "made": "2026-11-30",
+            "by": "2027-12-31",
+            "p": 0.05,
+            "resolves": "Moody's published rating action or the City's credit ratings page shows San Francisco's general obligation rating below Aa1 on or before Dec 31, 2027.",
+            "why": "Moody's rates the city Aa1 with a stable outlook. [13] A stable outlook means no action is expected soon. S&P carries the negative outlook, so Moody's would need to move first on its own.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.05,
+                "note": "Opening odds."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "san-francisco-q5",
+        "question": "Will San Francisco's 2027 Housing Inventory show 3,500 or more net new housing units for 2027?",
+        "made": "2026-11-30",
+        "by": "2028-06-30",
+        "p": 0.18,
+        "resolves": "San Francisco Planning's 2027 Housing Inventory, published in 2028, reports net new housing units added in 2027 of at least 3,500.",
+        "why": "We put this at 18% because permits and approvals are low. Net new units were 2,669 in 2025, up from 1,603. [15]\n- The 10 year average is 3,622 units. [15]\n- Permits authorized were 1,900, 35% below the 10 year average. [15]\n- Units fully entitled fell 35% to 3,723. [15]\nThe Family Zoning Plan is in effect, but it will take years to reach completions. Controller data show no upward momentum in authorizations. [1]",
+        "others": "No market or published forecast found. Newmark counted about 300 market rate units under construction in June 2026. [1]",
+        "moves": "Up: permits near 2,900 in 2026 and rising entitlements. Down: lawsuits that stall the zoning plan, or lenders pulling back after an AI selloff.",
+        "base": "San Francisco's 10 year average is 3,622 net new units a year, and 2025 was 26% below it. [15]",
+        "status": "open",
+        "history": [
+          {
+            "date": "2026-11-30",
+            "p": 0.18,
+            "note": "Opening odds."
+          }
+        ],
+        "subs": [
+          {
+            "id": "san-francisco-q5a",
+            "question": "Will San Francisco's 2026 Housing Inventory show 3,000 or more net new units for 2026?",
+            "made": "2026-11-30",
+            "by": "2027-06-30",
+            "p": 0.25,
+            "resolves": "San Francisco Planning's 2026 Housing Inventory reports net new housing units added in 2026 of at least 3,000.",
+            "why": "Completions follow permits by about two years. 2024 permits were only 1,031 and 2025 permits 1,900. [15] 2025 net new units reached 2,669. [15] Getting past 3,000 needs another jump. We think that is unlikely.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.25,
+                "note": "Opening odds."
+              }
+            ]
+          },
+          {
+            "id": "san-francisco-q5b",
+            "question": "Will San Francisco's 2026 Housing Inventory show 2,500 or more net units authorized by building permits?",
+            "made": "2026-11-30",
+            "by": "2027-06-30",
+            "p": 0.35,
+            "resolves": "San Francisco Planning's 2026 Housing Inventory reports net units authorized for construction by the Department of Building Inspection in 2026 of at least 2,500.",
+            "why": "Permits rose 84% to 1,900 in 2025. [15] The Controller says authorizations show no upward momentum in 2026. [1] Rising rents help projects pencil, but only about 300 market rate units are under construction. Reaching 2,500 is a stretch.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.35,
+                "note": "Opening odds."
+              }
+            ]
+          },
+          {
+            "id": "san-francisco-q5c",
+            "question": "Will a court invalidate or halt San Francisco's Family Zoning Plan before 2028?",
+            "made": "2026-11-30",
+            "by": "2027-12-31",
+            "p": 0.07,
+            "resolves": "A published court order in either pending suit, over CEQA or state housing law, sets aside or suspends the Family Zoning Plan on or before Dec 31, 2027.",
+            "why": "Two suits are pending: a CEQA challenge from neighborhood groups and a state law suit from YIMBY Law. [16] The zoning changes remain in effect while the CEQA case continues. [16] We found no hearing dates, and courts rarely halt a plan entirely.",
+            "status": "open",
+            "history": [
+              {
+                "date": "2026-11-30",
+                "p": 0.07,
+                "note": "Opening odds."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "publisher": "San Francisco Controller",
+        "title": "Status of the San Francisco Economy 2026 Q3",
+        "url": "https://media.api.sf.gov/documents/Status_of_the_San_Francisco_Economy_2026Q3.pdf",
+        "date": "2026-11-05",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 2,
+        "publisher": "California EDD",
+        "title": "California adds 47,100 jobs in October",
+        "url": "https://edd.ca.gov/en/about_edd/news_releases_and_announcements/unemployment-october-2026",
+        "date": "2026-11-20",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 3,
+        "publisher": "The San Francisco Standard",
+        "title": "San Francisco balanced its budget. Does the fiscal crisis remain?",
+        "url": "https://sfstandard.com/2026/08/06/san-francisco-balanced-its-budget-does-fiscal-crisis-remain/",
+        "date": "2026-08-06",
+        "kind": "reporting",
+        "read": "full"
+      },
+      {
+        "n": 4,
+        "publisher": "Cushman & Wakefield",
+        "title": "San Francisco Office MarketBeat, Q3 2026",
+        "url": "https://www.cushmanwakefield.com/en/united-states/insights/us-marketbeats/san-francisco-marketbeats/office",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 5,
+        "publisher": "JLL",
+        "title": "Why smart money is betting big on San Francisco's office market turnaround",
+        "url": "https://www.jll.com/en-us/newsroom/betting-big-on-san-francisco-office-market-turnaround-by-jll",
+        "kind": "analysis",
+        "read": "full"
+      },
+      {
+        "n": 6,
+        "publisher": "BART",
+        "title": "Monthly Ridership Snapshot, September 2026",
+        "url": "https://www.bart.gov/sites/default/files/2026-10/202609%20Monthly%20Ridership%20Snapshot.pdf",
+        "kind": "data",
+        "read": "full"
+      },
+      {
+        "n": 7,
+        "publisher": "BART",
+        "title": "BART achieves record 95% Customer On-Time Performance as rider satisfaction hits new high",
+        "url": "https://www.bart.gov/node/45676",
+        "date": "2026-09-16",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 8,
+        "publisher": "Kidder Mathews",
+        "title": "San Francisco Office Market Research, 3Q 2026",
+        "url": "https://kidder.com/wp-content/uploads/market_report/office-market-research-san-francisco-2026-3q.pdf",
+        "kind": "analysis",
+        "read": "full"
+      },
+      {
+        "n": 9,
+        "publisher": "Polymarket",
+        "title": "OpenAI IPO markets",
+        "url": "https://polymarket.com/predictions/openai-ipo",
+        "date": "2026-11-30",
+        "kind": "data",
+        "read": "full"
+      },
+      {
+        "n": 10,
+        "publisher": "Apartment List",
+        "title": "San Francisco Rent Report: November 2026",
+        "url": "https://www.apartmentlist.com/rent-report/ca/san-francisco",
+        "kind": "data",
+        "read": "full"
+      },
+      {
+        "n": 11,
+        "publisher": "Zumper",
+        "title": "Zumper National Rent Report (October 2026)",
+        "url": "https://www.zumper.com/rent-research/national-rent-report",
+        "date": "2026-10-27",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 12,
+        "publisher": "S&P Global Ratings",
+        "title": "San Francisco City and County rating report, Oct 6 2026",
+        "url": "https://media.api.sf.gov/documents/SP_Final_San_Francisco_City_and_County_Oct_6_2026.pdf",
+        "date": "2026-10-06",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 13,
+        "publisher": "City and County of San Francisco",
+        "title": "City credit ratings",
+        "url": "https://www.sf.gov/reports--city-credit-ratings",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 14,
+        "publisher": "City and County of San Francisco",
+        "title": "March Update FY 26-27 through FY 29-30",
+        "url": "https://media.api.sf.gov/documents/March_Update_FY_26-27_through_FY_29-30_FINAL.pdf",
+        "date": "2026-03-31",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 15,
+        "publisher": "San Francisco Planning",
+        "title": "2025 Housing Inventory",
+        "url": "https://sfplanning.org/sites/default/files/resources/2026-04/2025_Housing_Inventory.pdf",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 16,
+        "publisher": "HousingWire",
+        "title": "San Francisco Family Zoning lawsuits",
+        "url": "https://www.housingwire.com/articles/sf-family-zoning-lawsuits/",
+        "kind": "reporting",
+        "read": "full"
+      }
+    ]
+  }
 }

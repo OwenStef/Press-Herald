@@ -570,3 +570,129 @@ table.hist td { padding: 3px 8px 3px 0; border-bottom: 1px solid var(--rule); ve
 .qa .against .thread { margin: 0; }
 @media (max-width: 640px) { .qa h2.view-q { font-size: 1.6rem; } }
 .sf-q { margin: 0 0 4px; font-family: var(--font-display); font-size: 1.15rem; font-style: italic; line-height: 1.3; color: var(--ink); }
+
+/* Forecasts: the desk's odds on each section's big questions, and the questions they turn on.
+   One measure-wide column. Topic, then big question with its number at the right, then the
+   sub-questions as quiet rows that open to their reasoning. */
+.odds-page { max-width: 860px; }
+.odds-head { padding-block: 44px 8px; }
+.odds-head h1 {
+  font-family: var(--font-display); font-weight: 600;
+  font-size: clamp(2.2rem, 5.4vw, 3.9rem); line-height: 1.04; letter-spacing: -0.02em; margin: 12px 0 16px;
+}
+.odds-head .dek { font-size: clamp(1.15rem, 2.2vw, 1.35rem); color: var(--ink-2); margin: 0 0 12px; line-height: 1.45; max-width: 54ch; }
+.odds-head .meta { font-family: var(--font-label); font-size: 0.8rem; color: var(--ink-3); margin: 0 0 22px; }
+.ot-toc ul { list-style: none; margin: 0; padding: 10px 0; display: flex; flex-wrap: wrap; gap: 4px 0;
+  border-top: 1px solid var(--ink); border-bottom: 1px solid var(--rule); }
+.ot-toc li { font-family: var(--font-label); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.04em; }
+.ot-toc li + li::before { content: "·"; color: var(--ink-3); padding: 0 10px; font-weight: 400; }
+.ot-toc a { text-decoration: none; }
+.ot-toc a:hover { text-decoration: underline; }
+
+.o-week { margin: 30px 0 0; }
+.o-week h2.label { display: block; margin: 0 0 6px; }
+.o-week > p { margin: 0; color: var(--ink-2); font-size: 1rem; max-width: 62ch; }
+.o-week ol { list-style: none; margin: 0; padding: 0; }
+.o-week li { display: grid; grid-template-columns: 1fr auto; gap: 2px 18px; padding: 10px 0; border-bottom: 1px solid var(--rule); }
+.o-week li a { font-size: 1rem; line-height: 1.35; text-decoration: none; }
+.o-week li a:hover { text-decoration: underline; }
+.om-p { font-family: var(--font-label); font-size: 0.85rem; color: var(--ink-3); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.om-p b { color: var(--ink); font-weight: 600; }
+.om-why { grid-column: 1 / -1; font-size: 0.88rem; color: var(--ink-2); line-height: 1.45; }
+
+.ot { margin-top: 60px; }
+.ot-head { border-top: 2px solid var(--ink); padding-top: 10px; margin-bottom: 4px; }
+.ot-name { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.7rem, 3.4vw, 2.2rem);
+  line-height: 1.1; letter-spacing: -0.01em; margin: 0; }
+.ot-q { margin: 6px 0 0; font-family: var(--font-display); font-style: italic; font-size: 1.05rem; color: var(--ink-2); }
+.ot-q .label { font-style: normal; margin-right: 6px; color: var(--ink-3); }
+.ot-q a { text-decoration: none; }
+.ot-q a:hover { text-decoration: underline; }
+
+.oq { padding: 30px 0 26px; border-bottom: 1px solid var(--rule); scroll-margin-top: 24px; }
+.oq-head { display: grid; grid-template-columns: minmax(0, 1fr) 7rem; gap: 0 32px; align-items: start; }
+.oq-q { font-family: var(--font-display); font-weight: 600; font-size: 1.5rem; line-height: 1.22;
+  letter-spacing: -0.005em; margin: 0; text-wrap: balance; }
+.oq-by, .os-by { font-family: var(--font-label); font-size: 0.74rem; color: var(--ink-3); margin: 8px 0 0; letter-spacing: 0.02em; }
+.oq-odds, .os-odds { display: block; text-align: right; font-variant-numeric: lining-nums tabular-nums; }
+.os-text { display: block; }
+.o-p { display: block; font-family: var(--font-display); font-weight: 400; line-height: 0.95; color: var(--ink); }
+.oq-odds .o-p { font-size: 3.1rem; letter-spacing: -0.02em; }
+.o-pc { font-size: 0.42em; vertical-align: top; position: relative; top: 0.32em; margin-left: 2px; color: var(--ink-2); }
+.o-bar { display: block; height: 2px; background: var(--rule); margin: 10px 0 7px; }
+.o-bar i { display: block; height: 100%; background: var(--ink); }
+.o-delta { display: block; font-family: var(--font-label); font-size: 0.66rem; font-weight: 600; text-transform: uppercase;
+  letter-spacing: 0.07em; color: var(--ink-3); line-height: 1.3; }
+.oq-spark { display: block; width: 96px; height: 28px; margin: 8px 0 0 auto; overflow: visible; }
+.oq-spark polyline { fill: none; stroke: var(--ink-2); stroke-width: 1.4; stroke-linejoin: round; stroke-linecap: round; }
+.oq-spark circle { fill: var(--ink); }
+.oq-spark .mid { stroke: var(--rule); stroke-width: 1; stroke-dasharray: 2 3; }
+
+.oq-why { margin-top: 14px; max-width: 64ch; }
+.oq-why .thread p { margin: 0 0 10px; font-size: 1.02rem; line-height: 1.6; }
+.oq-why .thread-facts { margin: 0 0 10px; padding-left: 1.1em; }
+.oq-why .thread-facts li { margin: 2px 0; font-size: 0.98rem; }
+.oq-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 32px; margin: 16px 0 4px; }
+.oq-facts dt { font-family: var(--font-label); font-size: 0.66rem; font-weight: 600; text-transform: uppercase;
+  letter-spacing: 0.08em; color: var(--ink-3); }
+.oq-facts dd { margin: 3px 0 0; font-size: 0.92rem; line-height: 1.5; color: var(--ink-2); }
+
+.oq-subs { margin-top: 22px; }
+.oq-subs h4.label { display: block; margin: 0; padding-bottom: 6px; border-bottom: 1px solid var(--ink); }
+.oq-subs ol { list-style: none; margin: 0; padding: 0; }
+.os { border-bottom: 1px solid var(--rule); scroll-margin-top: 24px; }
+.os summary { display: grid; grid-template-columns: minmax(0, 1fr) 4.8rem; gap: 0 24px; align-items: start;
+  padding: 13px 0 12px; cursor: pointer; list-style: none; }
+.os summary::-webkit-details-marker { display: none; }
+.os-q { display: block; font-size: 1.02rem; line-height: 1.4; color: var(--ink); }
+.os-by { display: block; margin-top: 4px; }
+.os-by::after { content: " · Why"; color: var(--ink-2); text-decoration: underline; text-decoration-color: var(--rule);
+  text-underline-offset: 3px; }
+.os details[open] .os-by::after { content: " · Close"; }
+.os summary:hover .os-q { color: var(--accent); }
+.os-odds .o-p { font-size: 1.5rem; }
+.os-odds .o-bar { margin: 7px 0 5px; }
+.os-odds .o-delta { font-size: 0.6rem; }
+.os-body { padding: 0 0 14px; max-width: 64ch; }
+.os-body p { margin: 0 0 8px; font-size: 0.93rem; line-height: 1.55; color: var(--ink-2); }
+.os-body b { color: var(--ink); font-weight: 600; }
+
+.o-hist, .o-src, .o-settled { margin-top: 16px; }
+.o-hist summary, .o-src summary, .o-settled summary { font-family: var(--font-label); font-size: 0.7rem; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.07em; color: var(--ink-3); cursor: pointer; width: fit-content; }
+.o-hist summary:hover, .o-src summary:hover, .o-settled summary:hover { color: var(--ink); }
+.o-hist ol { list-style: none; margin: 8px 0 0; padding: 0; }
+.o-hist li { display: grid; grid-template-columns: 4.5rem 3rem minmax(0, 1fr); gap: 0 12px; padding: 6px 0;
+  border-top: 1px solid var(--rule); font-size: 0.88rem; line-height: 1.45; color: var(--ink-2); }
+.o-hist .when { font-family: var(--font-label); font-size: 0.76rem; color: var(--ink-3); padding-top: 1px; }
+.o-h-p { font-variant-numeric: tabular-nums; color: var(--ink); }
+.o-src .sources { margin-top: 8px; }
+.o-src .sources h2 { display: none; }
+.o-src .sources ol { font-size: 0.85rem; line-height: 1.5; color: var(--ink-2); padding-left: 1.6em; }
+.o-method { margin-top: 64px; padding-top: 10px; border-top: 2px solid var(--ink); max-width: 64ch; }
+.o-method h2.label { display: block; margin: 0 0 8px; }
+.o-method p { font-size: 0.95rem; color: var(--ink-2); line-height: 1.6; margin: 0 0 10px; }
+
+.odds-box h3.label { display: block; padding-bottom: 6px; border-bottom: 2px solid var(--ink); margin: 0 0 4px; }
+.odds-box { margin-bottom: 26px; }
+.odds-box ol { list-style: none; margin: 0; padding: 0; }
+.odds-box li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 14px; padding: 9px 0;
+  border-bottom: 1px solid var(--rule); font-size: 0.95rem; line-height: 1.38; }
+.odds-box li a { text-decoration: none; }
+.odds-box li a:hover { text-decoration: underline; }
+.ob-p { font-family: var(--font-display); font-size: 1.2rem; line-height: 1.1; font-variant-numeric: lining-nums tabular-nums; }
+.odds-box .fc-note { margin-top: 8px; }
+
+@media (max-width: 640px) {
+  .odds-head { padding-top: 28px; }
+  .ot { margin-top: 44px; }
+  .oq { padding: 24px 0 22px; }
+  .oq-head { grid-template-columns: minmax(0, 1fr) 4.6rem; gap: 0 16px; }
+  .oq-q { font-size: 1.22rem; }
+  .oq-odds .o-p { font-size: 2.2rem; }
+  .oq-spark { width: 72px; height: 22px; }
+  .oq-facts { grid-template-columns: 1fr; gap: 12px; }
+  .os summary { grid-template-columns: minmax(0, 1fr) 3.6rem; gap: 0 14px; }
+  .os-odds .o-p { font-size: 1.3rem; }
+  .o-hist li { grid-template-columns: 4rem 2.6rem minmax(0, 1fr); gap: 0 8px; }
+}

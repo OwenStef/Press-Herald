@@ -27,11 +27,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..700&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=UnifrakturMaguntia&display=swap">
-<link rel="stylesheet" href="../assets/style.css?v=525da2491c">
+<link rel="stylesheet" href="../assets/style.css?v=5090b6703a">
 </head>
 <body>
 
-<header class="site-head wrap"><div class="topbar"><a class="mini-plate" href="../">The Deep Dive</a><span class="topbar-tag">Long reads, researched and kept</span></div><div class="navbar"><nav class="sitenav" aria-label="Sections"><ul><li><a href="../">Today</a></li><li class="sep"><a href="../standing/ai-industry/">AI Industry</a></li><li><a href="../standing/ai-safety/">AI Safety</a></li><li><a href="../standing/politics/">Politics</a></li><li><a href="../standing/geopolitics/">Geopolitics</a></li><li><a href="../standing/jobs-and-ai/">Jobs &amp; AI</a></li><li><a href="../standing/san-francisco/">San Francisco</a></li><li><a href="../standing/markets-economy/">Markets</a></li><li class="sep"><a href="../long-reads/">Long Reads</a></li><li><a href="../digest/">Archive</a></li></ul></nav></div></header>
+<header class="site-head wrap"><div class="topbar"><a class="mini-plate" href="../">The Deep Dive</a><span class="topbar-tag">Long reads, researched and kept</span></div><div class="navbar"><nav class="sitenav" aria-label="Sections"><ul><li><a href="../">Today</a></li><li class="sep"><a href="../standing/ai-industry/">AI Industry</a></li><li><a href="../standing/ai-safety/">AI Safety</a></li><li><a href="../standing/politics/">Politics</a></li><li><a href="../standing/geopolitics/">Geopolitics</a></li><li><a href="../standing/jobs-and-ai/">Jobs &amp; AI</a></li><li><a href="../standing/san-francisco/">San Francisco</a></li><li><a href="../standing/markets-economy/">Markets</a></li><li class="sep"><a href="../forecasts/">Forecasts</a></li><li><a href="../long-reads/">Long Reads</a></li><li><a href="../digest/">Archive</a></li></ul></nav></div></header>
 <article class="dive standards-page">
   <header class="dive-head"><span class="label">Standards</span>
     <h1>How The Deep Dive Works</h1><p class="dek">The rules this site runs on: where facts come from, how sources are linked, how mistakes are fixed, and when a story earns a deep dive.</p>
@@ -44,6 +44,7 @@
 <li><strong>Deep dives.</strong> Long, researched pieces with numbered sources, charts and timelines.</li>
 <li><strong>Briefs.</strong> Shorter researched pieces on one question.</li>
 <li><strong>Standing Stories.</strong> The site’s seven sections, kept current every morning: AI industry, AI safety, politics, geopolitics, jobs and AI, San Francisco, and markets and the economy. Each opens with one big question about where its subject is going (“Will AI pay for itself?”) and the desk’s answer, labelled as analysis: a real stance, then the threads of sourced evidence that led to it, where it goes next, what would change our mind, and two to four dated bets with odds that are scored when they settle (see “The desk’s view”). Below the call is the record: an at-a-glance summary, tracked indicators with dated values, key dates and a dated log. A scorecard page lists every forecast and how it turned out.</li>
+<li><strong>Forecasts.</strong> Its own section: the desk’s odds on the biggest open questions in each of the seven areas, and on the smaller questions each one turns on, with the reasoning, what markets and forecasters say, and a history of how each number moved. Every number is revised on Sundays and graded on the scorecard when it settles (see “Forecasts”).</li>
 <li><strong>Threads.</strong> Pages on one developing story: a short sourced narrative, revised as items arrive, over the record of every digest item on it, in order. Every thread belongs to one Standing Story, and every digest item and long read shows the section and thread it belongs to, so a day’s news sits inside its story.</li>
 <li><strong>The weekly long read.</strong> Every Sunday, one 1,500 to 2,500 word story told in depth, in the manner of prize-winning explanatory reporting: one specific story, followed through the record, researched across the week. A week with no story that passes the test below has none.</li>
 </ul>
@@ -181,6 +182,17 @@
 <li><strong>Scored in public.</strong> The scorecard lists every forecast and its result, with a running Brier score and how often calls in each band of odds came true.</li>
 <li><strong>Checked before it is posted.</strong> <code>scripts/check_story.py</code> enforces the parts, the limits and the forecast fields: a question, an answer in the desk’s voice, a confidence, threads that each open with their name and cite sources, where this goes, what would change our mind, two to four open forecasts with whole-percent odds, a base rate, a sourced reason and a history that starts at the odds they were made at, and no open forecast past its date.</li>
 </ol>
+<h2 id="forecasts">Forecasts</h2>
+<p>The Forecasts section puts a number on where each area is going. The editor asked for it to be exhaustive, by topic, with the biggest questions and the questions under them, and for every number to be revised weekly. These rules sit on top of “The desk’s view”, whose rules on odds, base rates, labels and scoring apply here too.</p>
+<ol type="1">
+<li><strong>The biggest questions first.</strong> Each section carries three to five open big questions: the uncertainties that serious analysts, markets and forecasters treat as the ones that matter, and the ones a reader would most want odds on. At least one tests the section’s own answer.</li>
+<li><strong>What each one turns on.</strong> Each big question has two to four sub-questions: its drivers, its steps, or the tests that will settle it first. A sub-question that is a necessary step caps the big question: the big question cannot be more likely than it.</li>
+<li><strong>Settleable.</strong> Every question is yes or no, with a date 30 to 1,200 days out and a named public record and threshold that settles it. Questions that need judgment to settle are out.</li>
+<li><strong>Our number, argued.</strong> Start from a base rate, adjust for the evidence, then compare with prediction markets and published forecasts, which are inputs and never the answer. Where ours differs from a liquid market by more than 15 points, the reasoning says why. Each big question says what would move the number up or down. Dense figures go in short sentences or bullets.</li>
+<li><strong>Revised every Sunday.</strong> Once a week, every open number is reread against the week’s evidence and set again, with a dated note even when it holds. Between Sundays a number changes only when its question settles. A settled question is marked happened, did not happen or void, with a sourced outcome, stays on the page, and is replaced by the next biggest question.</li>
+<li><strong>Shown with its history.</strong> The page shows the number, its change since last Sunday, a line of every week’s odds, and the dated notes. The opening odds stay visible.</li>
+<li><strong>Checked before it is posted.</strong> <code>scripts/check_odds.py</code> enforces the counts, the fields, the dates, the weekly history and the sources.</li>
+</ol>
 <h2 id="corrections">Dates, updates and corrections</h2>
 <ol type="1">
 <li>Every issue, deep dive and chart carries a date. Charts also give their source, any transformation (per person, inflation-adjusted, combined series) and the as-of date [14, 15].</li>
@@ -282,7 +294,7 @@
 </div>
   </div>
 </article>
-<footer class="colophon wrap"><nav class="foot-links" aria-label="Site links"><a href="../standing/">Standing Stories</a><a href="../long-reads/">Long Reads</a><a href="../digest/">Archive</a><a href="../standards/">Standards</a></nav><span>Updated Sunday, November 29, 2026</span></footer><p class="fine-print wrap">Researched and drafted with AI under the editor's direction; every item links its source, and errors are corrected with a dated note. <a href="../standards/">Standards and corrections</a>.</p>
-<script src="../assets/site.js?v=525da2491c"></script>
+<footer class="colophon wrap"><nav class="foot-links" aria-label="Site links"><a href="../standing/">Standing Stories</a><a href="../forecasts/">Forecasts</a><a href="../long-reads/">Long Reads</a><a href="../digest/">Archive</a><a href="../standards/">Standards</a></nav><span>Updated Sunday, November 29, 2026</span></footer><p class="fine-print wrap">Researched and drafted with AI under the editor's direction; every item links its source, and errors are corrected with a dated note. <a href="../standards/">Standards and corrections</a>.</p>
+<script src="../assets/site.js?v=5090b6703a"></script>
 </body>
 </html>

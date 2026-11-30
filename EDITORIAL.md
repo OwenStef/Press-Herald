@@ -27,6 +27,10 @@ well-regarded digests work; the sources are listed at the end.
   are scored when they settle (see "The desk's view").
   Below the call is the record: an at-a-glance summary, tracked indicators with dated values, key
   dates and a dated log. A scorecard page lists every forecast and how it turned out.
+- **Forecasts.** Its own section: the desk's odds on the biggest open questions in each of the
+  seven areas, and on the smaller questions each one turns on, with the reasoning, what markets
+  and forecasters say, and a history of how each number moved. Every number is revised on Sundays
+  and graded on the scorecard when it settles (see "Forecasts").
 - **Threads.** Pages on one developing story: a short sourced narrative, revised as items arrive,
   over the record of every digest item on it, in order. Every thread belongs to one Standing Story, and every digest item and
   long read shows the section and thread it belongs to, so a day's news sits inside its story.
@@ -245,6 +249,34 @@ frequent updates [32].
     open with their name and cite sources, where this goes, what would change our mind, two to four
     open forecasts with whole-percent odds, a base rate, a sourced reason and a history that starts
     at the odds they were made at, and no open forecast past its date.
+
+## Forecasts {#forecasts}
+
+The Forecasts section puts a number on where each area is going. The editor asked for it to be
+exhaustive, by topic, with the biggest questions and the questions under them, and for every
+number to be revised weekly. These rules sit on top of "The desk's view", whose rules on odds,
+base rates, labels and scoring apply here too.
+
+1. **The biggest questions first.** Each section carries three to five open big questions: the
+   uncertainties that serious analysts, markets and forecasters treat as the ones that matter,
+   and the ones a reader would most want odds on. At least one tests the section's own answer.
+2. **What each one turns on.** Each big question has two to four sub-questions: its drivers, its
+   steps, or the tests that will settle it first. A sub-question that is a necessary step caps the
+   big question: the big question cannot be more likely than it.
+3. **Settleable.** Every question is yes or no, with a date 30 to 1,200 days out and a named
+   public record and threshold that settles it. Questions that need judgment to settle are out.
+4. **Our number, argued.** Start from a base rate, adjust for the evidence, then compare with
+   prediction markets and published forecasts, which are inputs and never the answer. Where ours
+   differs from a liquid market by more than 15 points, the reasoning says why. Each big question
+   says what would move the number up or down. Dense figures go in short sentences or bullets.
+5. **Revised every Sunday.** Once a week, every open number is reread against the week's evidence
+   and set again, with a dated note even when it holds. Between Sundays a number changes only when
+   its question settles. A settled question is marked happened, did not happen or void, with a
+   sourced outcome, stays on the page, and is replaced by the next biggest question.
+6. **Shown with its history.** The page shows the number, its change since last Sunday, a line
+   of every week's odds, and the dated notes. The opening odds stay visible.
+7. **Checked before it is posted.** `scripts/check_odds.py` enforces the counts, the fields, the
+   dates, the weekly history and the sources.
 
 ## Dates, updates and corrections {#corrections}
 
