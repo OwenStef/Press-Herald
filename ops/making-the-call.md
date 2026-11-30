@@ -4,6 +4,13 @@
 
 This memo is for the editors who will rewrite each standing section. A 600-word section should read as an argument with a position, a weighed body and a few forecasts that can be scored later. Where a rule below is our own inference rather than something a source says, it is marked "desk judgment". Several outlet standards we wanted to cite (the Economist, Reuters, AP, SPJ, the New York Times) could not be opened, so nothing here is attributed to them.
 
+**Update, Nov 30, 2026: the big question.** The sections now start from one big question, such
+as "Will AI pay for itself?", and the thesis below is the desk's answer to it. Desk judgment: the
+answer goes first and takes a side; the body is four to six threads, each one strand of evidence
+told in order and ending on what it means; "Where this goes" states the outlook; the case against
+ends on what would change our mind; the scored bets come last. Dense figures go in short sentences
+or bullets. The method in the sections below still applies to each answer.
+
 ## 1. Building the argument
 
 **Principle.** Investigators begin with a claim that evidence can break. Hunter's *Story-Based Inquiry* says that "the moment that you frame a subject as a statement that can be verified, you are stating a hypothesis," and that investigation "is a matter of trying to prove or disprove" it [1]. The hypothesis can start from a tip or an observation but "cannot be mere speculation larded with opinion." It should fit in a few short sentences, and the manual frames it as a small story: the present problem, its past cause, and what must change [1]. When facts contradict it, the hypothesis changes, not the facts, and the reporter should "try to disprove" as well as prove [1].

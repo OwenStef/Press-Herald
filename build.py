@@ -380,13 +380,15 @@ def standing_block(st: dict, issues: list[dict], dives: list[dict], links: "Link
                     f'<a href="{links.issue(i, it["anchor"])}">{esc(it["headline"])}</a></div></li>')
     latest = (f'<span class="label">Latest</span><ul class="latest">{"".join(rows)}</ul>') if rows else ""
     top_f = next((f for f in (st.get("story") or {}).get("forecasts", []) if f.get("status", "open") == "open"), None)
+    q = (st.get("story") or {}).get("question")
+    q_html = f'<p class="sf-q">{esc(q)}</p>' if q else ""
     if top_f:
         fig_html = (f'<p class="sf-odds"><span class="label">Our odds</span> {esc(top_f["claim"])} '
                     f'<b>{pct(top_f["p"])}</b></p>') + fig_html
     return (f'<section class="sf-block" aria-labelledby="sf-{key}"><div class="sf-head">'
             f'<h2 id="sf-{key}"><a href="{links.standing(key)}">{esc(st["title"])}</a></h2>'
             f'<span class="meta">Updated {esc(iso(st["as_of"]))}</span></div>'
-            f'<p class="sf-state">{esc(state)}</p>{fig_html}{latest}'
+            f'{q_html}<p class="sf-state">{esc(state)}</p>{fig_html}{latest}'
             f'<a class="readmore" href="{links.standing(key)}">More on {esc(sec_name(key))} →</a></section>')
 
 
@@ -789,6 +791,98 @@ def view_html(key: str, s: dict, links: "Links") -> str:
             f'Facts carry numbered sources; the call, the odds and the reasoning are ours.</p>'
             f'<p class="narr-lead">{cited(s["lead"], key)}</p>{assumes}{odds}'
             f'<h3 class="label view-sub">Why we think so</h3>{body}{against}{signs}{changes}</section>')
+
+
+def thread_html(text: str, key: str) -> str:
+    """One thread of a Standing Story's argument: an optional bold lead-in ("**Label.** "),
+    paragraphs, and lines starting "- " as a list, for passages dense with figures."""
+    label = ""
+    m = re.match(r"\*\*(.+?)\*\*\s*", text)
+    if m:
+        label, text = m.group(1), text[m.end():]
+    out, para, items = [], [], []
+
+    def flush():
+        if para:
+            out.append(("p", " ".join(para)))
+            para.clear()
+        if items:
+            out.append(("ul", list(items)))
+            items.clear()
+    for line in text.split("\n"):
+        line = line.strip()
+        if line.startswith("- "):
+            if para:
+                out.append(("p", " ".join(para)))
+                para.clear()
+            items.append(line[2:])
+        elif line:
+            if items:
+                out.append(("ul", list(items)))
+                items.clear()
+            para.append(line)
+    flush()
+    html, first = [], True
+    for kind, val in out:
+        if kind == "p":
+            lead = f'<b class="thread-l">{esc(label)}</b> ' if first and label else ""
+            html.append(f"<p>{lead}{cited(val, key)}</p>")
+        else:
+            if first and label:
+                html.append(f'<p><b class="thread-l">{esc(label)}</b></p>')
+            html.append('<ul class="thread-facts">' + "".join(f"<li>{cited(i, key)}</li>" for i in val) + "</ul>")
+        first = False
+    return f'<div class="thread">{"".join(html)}</div>'
+
+
+def question_html(key: str, s: dict, links: "Links") -> str:
+    """A Standing Story built on one big question: the question, the desk's answer, the threads of
+    evidence that led to it, where it goes, what would change our mind, and the scored bets.
+    Rules: EDITORIAL.md, "The desk's view"."""
+    rev = s.get("revised")
+    conf = s.get("confidence", "")
+    meta = (f'<span class="meta">{esc(conf.capitalize())} confidence · Revised '
+            f'{esc(long_date(dt.date.fromisoformat(rev)))}</span>')
+    fcs = s.get("forecasts", [])
+    open_f = [f for f in fcs if f.get("status", "open") == "open"]
+    done_f = [f for f in fcs if f.get("status", "open") != "open"]
+    bets = (f'<section class="forecasts"><h3 class="label">What we\'re betting</h3><ol class="fc-list">'
+            + "".join(forecast_li(key, f) for f in open_f) + "</ol>"
+            + (f'<details class="fc-done"><summary>{len(done_f)} settled bet{"s" if len(done_f) != 1 else ""}</summary>'
+               f'<ol class="fc-list">{"".join(forecast_li(key, f) for f in done_f)}</ol></details>' if done_f else "")
+            + f'<p class="fc-note">Every bet is scored when it is settled. <a href="{links.scorecard()}">'
+              f'See the scorecard</a>.</p></section>')
+    body = "".join(thread_html(p, key) for p in s.get("body", []))
+    outlook = (f'<h3 class="label view-sub">Where this goes</h3>{thread_html(s["outlook"], key)}'
+               if s.get("outlook") else "")
+    against = (f'<section class="against"><h3 class="label">What would change our mind</h3>'
+               f'{thread_html(s["against"], key)}</section>') if s.get("against") else ""
+    signs = ""
+    if s.get("signposts"):
+        signs = ('<section class="narr-open"><h3 class="label">Signs to watch</h3><ul>'
+                 + "".join(f"<li>{cited(q, key)}</li>" for q in s["signposts"]) + "</ul></section>")
+    revs = s.get("revisions", [])
+
+    def rev_li(r: dict) -> str:
+        return (f'<li><span class="when">{esc(short_date(dt.date.fromisoformat(r["date"])))}</span>'
+                f'<span>{esc(r["note"])}</span></li>')
+    changes = ""
+    if revs:
+        more = ""
+        if len(revs) > 3:
+            more = (f'<details><summary>{len(revs) - 3} earlier change{"s" if len(revs) > 4 else ""}</summary>'
+                    f'<ol>{"".join(rev_li(r) for r in revs[3:])}</ol></details>')
+        changes = (f'<section class="narr-revs"><h3 class="label">How our answer has changed</h3>'
+                   f'<ol>{"".join(rev_li(r) for r in revs[:3])}</ol>{more}</section>')
+    assumes = (f'<p class="view-assumes"><b>The answer assumes</b> {cited(s["assumes"], key)}</p>'
+               if s.get("assumes") else "")
+    return (f'<section class="narrative view qa" aria-labelledby="{key}-view-h">'
+            f'<div class="narr-head"><span class="label big"><span class="accent">Analysis</span> · The big question</span>{meta}</div>'
+            f'<h2 class="view-q" id="{key}-view-h">{esc(s["question"])}</h2>'
+            f'<p class="narr-lead"><b class="answer-l">Our answer.</b> {cited(s["lead"], key)}</p>{assumes}'
+            f'<p class="view-label">The desk\'s own judgment, argued from the sourced record on this page. '
+            f'Facts carry numbered sources; the answer, the odds and the reasoning are ours.</p>'
+            f'<h3 class="label view-sub">How the evidence came together</h3>{body}{outlook}{against}{bets}{signs}{changes}</section>')
 
 
 def all_forecasts() -> list[tuple[str, dict]]:
@@ -1297,7 +1391,8 @@ def standing_page(st: dict, all_st: list[dict], issues: list[dict], links: Links
     feed = standing_feed(st, issues, links, stories)
     story = st.get("story")
     if story:
-        lead_block = view_html(key, story, links) if story.get("forecasts") else narrative_html(key, story)
+        lead_block = (question_html(key, story, links) if story.get("question")
+                      else view_html(key, story, links) if story.get("forecasts") else narrative_html(key, story))
         glance = f'<section class="top glance"><h2 class="label">At a glance</h2><ul class="top-list">{summ}</ul></section>'
         how = (st.get("explainer") or {}).get("how") or []
         key_dates = ""

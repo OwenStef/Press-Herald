@@ -26,6 +26,7 @@ READS = {"full", "snippet only", "search result only", "summary only"}
 
 LIMITS = {  # lead words, body paragraphs (min, max), paragraph words (min, max), total words, revisions
     "standing": {"lead": 60, "paras": (3, 5), "para_words": (40, 110), "total": 760},
+    "question": {"lead": 75, "paras": (4, 6), "para_words": (40, 140), "total": 1000},
     "thread": {"lead": 50, "paras": (2, 4), "para_words": (30, 100), "total": 380},
 }
 MAX_REVISIONS = 12
@@ -43,9 +44,32 @@ def refs(text: str) -> list[int]:
     return [int(n) for m in REF.findall(text or "") for n in re.findall(r"\d+", m)]
 
 
+FIGURE = re.compile(r"\$\d[\d,.]*(\s*(billion|million|trillion|[BMKT]\b))?|\d[\d,.]*\s*(%|percent\b|bps\b|basis points|billion|million|trillion)|\b\d{1,3}(,\d{3})+\b|\b\d+\.\d+\b")
+DATE = re.compile(r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)[a-z]*\.? \d{1,2}\b")
+SENT = re.compile(r"(?<=[.?!])\s+(?=[A-Z\"(*])")
+
+
+def dense(text: str) -> list[str]:
+    """Sentences that pack in too many figures. Rule (EDITORIAL.md, "Length and structure"):
+    dense stats and money get short sentences, or bullets."""
+    out = []
+    for line in (text or "").split("\n"):
+        line = DATE.sub("", REF.sub("", re.sub(r"^\s*-\s+|\*\*[^*]+\*\*\s*", "", line)))
+        for sent in SENT.split(line):
+            if len(FIGURE.findall(sent)) >= 3 and len(sent.split()) > 22:
+                out.append(sent.strip()[:70])
+    return out
+
+
+def nodash(text: str) -> str:
+    """Bullet markers at the start of a line are not dashes."""
+    return re.sub(r"(^|\n)\s*- ", r"\1", text or "")
+
+
 def story_of(path: Path, data: dict):
     if path.parent.name == "standing":
-        return data.get("story"), "standing"
+        st = data.get("story")
+        return st, ("question" if isinstance(st, dict) and st.get("question") else "standing")
     return data, "thread"
 
 
@@ -60,6 +84,8 @@ def cited_texts(s: dict):
         yield f"open question {i}", q
     for i, c in enumerate(s.get("conflicts", []), 1):
         yield f"conflict {i}", c
+    if s.get("outlook"):
+        yield "where this goes", s["outlook"]
     if s.get("against"):
         yield "case against", s["against"]
     for i, q in enumerate(s.get("signposts", []), 1):
@@ -76,8 +102,11 @@ def check_view(s: dict, today: dt.date, errs: list[str], warns: list[str]) -> in
     lead = s.get("lead") or ""
     if lead and not CALL.search(lead):
         errs.append("lead must state the desk's call in its own voice ('We expect ...', 'We think ...')")
+    qform = bool(s.get("question"))
     am = s.get("assumes")
-    if not isinstance(am, str) or not am.strip() or words(am) > 40:
+    if qform and am is None:
+        pass
+    elif not isinstance(am, str) or not am.strip() or words(am) > 40:
         errs.append("needs 'assumes': the one assumption the call rests on, at most 40 words")
     if s.get("confidence") not in CONFIDENCE:
         errs.append(f"confidence must be one of {sorted(CONFIDENCE)}")
@@ -88,18 +117,40 @@ def check_view(s: dict, today: dt.date, errs: list[str], warns: list[str]) -> in
     else:
         w = words(ag)
         extra += w
-        if not 50 <= w <= 120:
-            errs.append(f"against is {w} words; 50 to 120")
+        if not (40 if qform else 50) <= w <= (130 if qform else 120):
+            errs.append(f"against is {w} words; {'40 to 130' if qform else '50 to 120'}")
         if not refs(ag):
             errs.append("against needs at least one [n]")
     sp = s.get("signposts")
-    if not isinstance(sp, list) or not 1 <= len(sp) <= 4:
+    if qform and sp is None:
+        sp = []
+    elif not isinstance(sp, list) or not (0 if qform else 1) <= len(sp) <= 4:
         errs.append("signposts: 1 to 4 entries, each saying what would change the call")
         sp = sp if isinstance(sp, list) else []
     for i, q in enumerate(sp, 1):
         extra += words(q)
         if words(q) > 40:
             errs.append(f"signpost {i} is {words(q)} words; at most 40")
+    if qform:
+        q = s.get("question")
+        if not isinstance(q, str) or not q.strip().endswith("?") or len(q.split()) > 14:
+            errs.append("question: one big question, ending in '?', at most 14 words")
+        ol = s.get("outlook")
+        if not isinstance(ol, str) or not ol.strip():
+            errs.append("needs 'outlook': where this goes, in the desk's voice")
+        else:
+            w = words(ol)
+            extra += w
+            if not 40 <= w <= 140:
+                errs.append(f"outlook is {w} words; 40 to 140")
+            if not CALL.search(ol):
+                errs.append("outlook must say in the desk's voice where this goes ('We expect ...')")
+        for i, p in enumerate(s.get("body", []) or [], 1):
+            if not re.match(r"\*\*[^*]{2,70}\.\*\*\s", p):
+                errs.append(f"body {i} must open with its thread in bold, e.g. '**The customers are arriving.** '")
+            for line in p.split("\n"):
+                if line.strip().startswith("- ") and not refs(line):
+                    errs.append(f"body {i}: every bullet needs its [n]")
     fcs = s.get("forecasts")
     if not isinstance(fcs, list):
         errs.append("needs 'forecasts'")
@@ -119,6 +170,8 @@ def check_view(s: dict, today: dt.date, errs: list[str], warns: list[str]) -> in
         if refs(claim) or URL.search(claim) or DASH.search(claim):
             errs.append(f"forecast {fid}: the claim carries no [n], URL or dash; put evidence in 'why'")
         res = str(f.get("resolves", ""))
+        if refs(res):
+            errs.append(f"forecast {fid}: 'resolves' carries no [n]; it names the settling source in words")
         if not res or words(res) > 35:
             errs.append(f"forecast {fid}: 'resolves' must say in at most 35 words what settles it")
         why = str(f.get("why", ""))
@@ -191,7 +244,7 @@ def check(path: Path, today: dt.date) -> tuple[list[str], list[str]]:
         body = []
     if lead and words(lead) > lim["lead"]:
         errs.append(f"lead is {words(lead)} words; at most {lim['lead']}")
-    if lead and not refs(lead):
+    if lead and not refs(lead) and kind != "question":
         errs.append("lead needs at least one [n]")
     lo, hi = lim["paras"]
     if not lo <= len(body) <= hi:
@@ -206,7 +259,7 @@ def check(path: Path, today: dt.date) -> tuple[list[str], list[str]]:
         if not refs(p):
             errs.append(f"body {i} needs at least one [n]")
     extra = 0
-    if kind == "standing":
+    if kind in ("standing", "question"):
         extra = check_view(s, today, errs, warns)
         oq = s.get("open_questions", []) or []
     else:
@@ -219,9 +272,11 @@ def check(path: Path, today: dt.date) -> tuple[list[str], list[str]]:
         errs.append(f"story is {total} words; at most {lim['total']}")
 
     for label, text in cited_texts(s):
+        for d in ([] if label.startswith("forecast") else dense(text)):
+            warns.append(f"{label}: three or more figures in one long sentence; split it or use bullets: '{d}...'")
         if URL.search(text or ""):
             errs.append(f"{label}: no URLs in the text")
-        if DASH.search(text or ""):
+        if DASH.search(nodash(text)):
             errs.append(f"{label}: no dashes as punctuation")
         if "!" in (text or ""):
             errs.append(f"{label}: no exclamation marks")
@@ -325,7 +380,7 @@ def fix_numbers(path: Path) -> None:
     for k in ("open_questions", "conflicts", "signposts"):
         if k in s:
             s[k] = [sub(t) for t in s[k]]
-    for k in ("against", "assumes"):
+    for k in ("against", "assumes", "outlook"):
         if k in s:
             s[k] = sub(s[k])
     for f in s.get("forecasts", []):

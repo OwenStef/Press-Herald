@@ -9,14 +9,15 @@ src/standing/*.json --today YYYY-MM-DD` and `python3 scripts/check_story.py src/
 ```
 {"key": "kebab-key", "title": "...", "dek": "one neutral sentence on what the page tracks",
  "as_of": "YYYY-MM-DD",
- "state": "one sentence, the front page's line; the desk's call in short",
+ "state": "one sentence, the front page's line under the question; the answer in short",
  "story": {"revised": "YYYY-MM-DD",
-           "lead": "We expect ... [1, 4]",                               the call, 60 words at most
-           "assumes": "that ...",                                        40 words at most
+           "question": "Will AI pay for itself?",                        the big question, 14 words at most
+           "lead": "Yes for ... We think ...",                           our answer, 75 words at most
            "confidence": "high|moderate|low",                            in the evidence, not the odds
-           "body": ["paragraph with refs", ...],                         3 to 5, 40 to 110 words
-           "against": "the strongest case against, and what limits it",  50 to 120 words
-           "signposts": ["If ..., we would ...", ...],                   1 to 4, 40 words at most
+           "body": ["**Thread name.** text with refs\n- a figure [n]\n- a figure [n]\nwhat it means", ...],
+                                                                         4 to 6 threads, 40 to 140 words
+           "outlook": "We expect ... the next tests are ... [n]",       where this goes, 40 to 140 words
+           "against": "the strongest case against, and what would move us",  40 to 130 words
            "forecasts": [{"id": "<key>-1", "claim": "event, threshold, date",   35 words, no refs
                           "made": "YYYY-MM-DD", "by": "YYYY-MM-DD", "p": 0.85,   whole percent, 0.02 to 0.98
                           "resolves": "the source that settles it",
@@ -44,8 +45,11 @@ SRC = {"publisher": "...", "title": "...", "url": "https://...", "date": "YYYY-M
 A value is given exactly as its source gives it. `current: null` with an availability of
 "no free public source" is the honest state for a measure nobody publishes for free.
 
-The `story` is the desk's call and comes first on the page, labelled as analysis; everything else
-is the record it argues from. It is revised as evidence arrives, its forecasts are settled when due
+The `story` is the desk's answer to the section's big question and comes first on the page,
+labelled as analysis; everything else is the record it argues from. Inside a thread, outlook or
+against, a line that starts "- " is a bullet: use bullets for runs of figures (EDITORIAL.md,
+"Dense numbers"), each with its own [n]. An older page may still carry the earlier form (a call
+with `assumes` and `signposts` and no `question`); the build renders both. It is revised as evidence arrives, its forecasts are settled when due
 and listed on `/standing/scorecard/` (EDITORIAL.md, "The desk's view"; the method is
 `ops/making-the-call.md`; the daily step is `ops/daily-desk.md` 1.4). A thread's narrative has the same fields at the top level of
 `src/digest/context/<key>.json`, with `key_dates`, `conflicts`, `note` and `as_of` beside them,

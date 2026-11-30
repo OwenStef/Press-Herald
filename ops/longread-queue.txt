@@ -1,3 +1,6 @@
 # Topics the editor wants as long reads, one per line, first line next.
-# The daily desk takes the first open line before its own pick, then deletes that line
-# in the same commit that publishes the piece. Lines starting with # are ignored.
+# The long read is weekly: the Sunday run takes the first open line before its own pick, then
+# deletes that line (and its draft, if it names one) in the same commit that publishes the piece.
+# A line is "<slug>: <one line on the story>"; "draft: ops/drafts/<slug>.md" names a frame to
+# deepen, whose facts are leads to check again. Lines starting with # are ignored.
+the-off-switch: who will hold the power to shut down a frontier AI system, after the labs' own incident reports and California's suit against OpenAI (standing: ai-safety); draft: ops/drafts/the-off-switch.md

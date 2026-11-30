@@ -2,25 +2,22 @@
   "key": "politics",
   "title": "Politics",
   "dek": "US politics as it bears on tech and AI: White House actions, federal and state AI law, the midterm result, industry political money and data-center votes.",
-  "state": "We expect states and courts, not Congress, to keep writing US AI rules through 2027; federal preemption is very likely to fail.",
+  "state": "The states and the courts, not Congress, through 2027; we expect no federal law to override them.",
   "story": {
-    "revised": "2026-11-29",
-    "lead": "We expect the standoff to hold through 2027: states and the courts, not Congress, will write the binding AI rules, and no federal law will override the states. We think that very likely. The Senate voted 99-1 in 2025 to strip a pause on state AI laws, [1] and Democrats' roughly 54 seats cannot reach 60 or override a veto. [2]",
-    "assumes": "that the 99-1 Senate vote reflects lasting opposition to overriding states, that Trump keeps his veto, and that the 60-vote rule for ending debate stays. [1]",
+    "revised": "2026-11-30",
+    "question": "Who will write America's AI rules?",
+    "lead": "We think the states and the courts, not Congress, will write America's binding AI rules through 2027. We expect no federal law to override them. Congress has twice dropped bids to block state laws, and the new Senate is short of the 60 votes it needs. The White House can press states one at a time, as in Colorado. New York and California keep adding rules.",
     "confidence": "moderate",
     "body": [
-      "Preemption has been tried and has lost, including among Republicans. The Senate voted 99-1 to strip a pause on state AI laws from a budget bill, and leaders dropped a similar provision from the defense bill in December 2025. [1] The White House asked Congress again in March 2026 for a \"minimally burdensome national standard.\" [3] We think that record, not the midterms, is the best evidence, because the votes were missing while Republicans held both chambers.",
-      "The Nov 3 result lowers the odds further. Democrats won the Senate with about 54 seats, short of the 60 needed to end debate on most bills, and Trump keeps the veto. Sen. Cantwell, in line to chair Commerce, has opposed overriding state laws. [2] Even a popular bill stalled: BakerHostetler reported the House passed the Ratepayer Protection Act 417-3 on Sept 16, and a Senate cloture vote to advance it failed 57-43 on Sept 30. [4]",
-      "A Democratic Congress will not write its own rules into law either. Reuters reported on Nov 6 that Democrats plan testing, liability and data-center cost bills, and called the odds steep with Trump in office. [5] The White House's own tool is voluntary: on Nov 12 its task force urged at least 12 months of limited liability for good-faith reporting. [6] We expect hearings and House messaging bills in 2027, and little else to become law.",
-      "That leaves states and courts as the rule-makers, with federal pressure working on states one at a time. Colorado repealed its AI Act on May 14 after xAI sued and the Justice Department moved to intervene, [7, 8] and Skadden reported the change followed industry and administration opposition. [8] New York opened its portal on Nov 10 with a Jan 1, 2027 deadline, [9] and California's governor released recommendations on Nov 18. [10] We think the Justice Department's next court move matters more than any bill.",
-      "Commentators land in the same place. Foley wrote on Nov 4 that preemption is far less likely, [11] and R Street's Adam Thierer wrote that a Democratic Congress is \"not likely to deliver comprehensive federal AI legislation.\" [12] We reach this from our own evidence, the vote and the Senate arithmetic, not from theirs. Where Congress does find votes, we think it will be on power costs: opponents won nearly all of about 40 local data-center measures on Nov 3. [13]"
+      "**Congress keeps saying no.** In 2025 the Senate voted 99-1 to strip a five-year pause on state AI laws from a budget bill. [1] In December 2025 leaders dropped a similar provision from the defense bill. [1] In March 2026 the White House asked Congress again for a \"minimally burdensome national standard.\" [2] We think the votes were missing while Republicans held both chambers. That record is better evidence than the midterms.",
+      "**The new Senate cannot fix that.** Democrats won the Senate on Nov 3 with about 54 seats. [3] That is six short of the 60 needed to end debate on most bills. [3] Overriding a Trump veto takes two-thirds of both chambers. [3] Sen. Cantwell has opposed efforts to override state AI laws. [3] Even a popular bill stalled. The House passed the Ratepayer Protection Act 417-3 on Sept 16, but a Senate vote to advance it fell short of 60, at 57-43, on Sept 30. [4] We think preemption faces worse odds.",
+      "**Democrats will write bills, not laws.** Reuters reported on Nov 6 that Democrats plan bills on independent testing, liability and data-center electricity costs. [5] It said any such bill would face \"steep odds\" while Trump is president. [5] The White House's own tool is voluntary. On Nov 12 its task force urged agencies to limit liability for good-faith voluntary reporting for at least a year. [6] We expect hearings and House messaging bills in 2027, and little else to become law.",
+      "**The White House presses states one at a time.** On April 24 the Justice Department moved to join xAI's suit against Colorado's AI Act. [7] On May 14 Colorado's governor signed a law that repealed the act and replaced it with narrower transparency duties. [8] Skadden said the change likely responded to the suit, the federal move and industry complaints. [8] We think that shows pressure can work state by state. It does not add up to a national rule.",
+      "**The big states keep adding rules.** New York opened its registration portal on Nov 10. Large developers must register by Jan 1, 2027. [9] On Nov 18 California's governor released panel recommendations for a shutdown power, licensed auditors and 48-hour incident reports. [10] Legislators can propose bills when they return on Dec 7. [10] Foley & Lardner wrote that preemption is far less likely under Democratic control. [11] We think these two states set the baseline for developers.",
+      "**Voters push the fight local.** Route Fifty reported that opponents won virtually all of about 40 local data-center measures on Nov 3, by preliminary results. [12] Some votes were advisory. [12] The White House framework would leave siting to the states. [2] We think this gives lawmakers a reason to act on power costs and siting at home, not wait for Washington."
     ],
-    "against": "The strongest case against us is that the standoff is a deal waiting for a vehicle. The White House and industry groups want one national standard, and Raymond James' Ed Mills said the chance of legislation was \"much higher than people anticipate,\" with must-pass bills as one path. [5] Holders of this view would add that Colorado's retreat shows states fold under pressure, and that the 99-1 vote was on a bare pause, not on preemption paired with federal safety rules. [1] We think Cantwell's opposition and the 60-vote rule still make such a package a long shot, but it is why we hold 93% and not higher. [2]",
-    "signposts": [
-      "If preemption language appears in a must-pass bill's final text with Cantwell's backing, we would cut the no-preemption odds below 80%.",
-      "If the Justice Department challenges New York's RAISE Act or a California AI law, we would expect more states to soften, as Colorado did.",
-      "If the Senate holds a 60-vote cloture vote on an AI testing or liability bill, we would raise the odds of a federal safety law in 2027."
-    ],
+    "outlook": "We expect the standoff to hold through 2027. We put 85% on no new Justice Department challenge to a state AI law by Jan 13, 2027. We put 93% on no federal preemption statute by Nov 29, 2027. We put 20% on a House bill on frontier-AI testing, reporting or liability by Sep 30, 2027. The next tests are California bills after Dec 7, [10] New York's Jan 1 registration deadline, [9] and Colorado's replacement law, which takes effect Jan 1 if rulemaking is done. [8]",
+    "against": "The strongest case against us is that a deal is waiting for a vehicle. The White House and industry want one standard. Raymond James' Ed Mills said the chance of legislation was \"much higher than people anticipate,\" and that Democrats could try to attach AI rules to must-pass bills. [5] Colorado's retreat suggests states fold under pressure. [8] The 99-1 vote was on a bare pause, not on preemption paired with federal safety rules. [1] We would cut our 93% below 80% if preemption language reached a must-pass bill's final text with Cantwell's backing. [3]",
     "forecasts": [
       {
         "id": "politics-1",
@@ -66,7 +63,7 @@
         "p": 0.93,
         "resolves": "Congress.gov public-law listings through Nov 29, 2027; any enacted law with express preemption of state AI safety or frontier-model laws makes this no.",
         "base": "Preemption failed in Congress twice in 2025, in the budget bill (99-1) and the defense bill, and has not passed since: zero for two. [1]",
-        "why": "Both failures came under Republican control. The desk's Nov 29 long read put this near 20% without weighing the new Senate; Democrats' about 54 seats, six short of 60, with Cantwell opposed, bring it to 7%. Foley calls preemption far less likely. [2, 11]",
+        "why": "Both failures came under Republican control. The desk's Nov 29 long read put this near 20% without weighing the new Senate; Democrats' about 54 seats, six short of 60, with Cantwell opposed, bring it to 7%. Foley calls preemption far less likely. [3, 11]",
         "status": "open",
         "history": [
           {
@@ -89,20 +86,20 @@
       },
       {
         "n": 2,
-        "publisher": "Tech Times",
-        "title": "Democrats Win Senate but Lack 60 Votes for AI Regulation: Cantwell Pushes Federal Model Testing",
-        "url": "https://www.techtimes.com/articles/330158/20261106/democrats-win-senate-lack-60-votes-ai-regulation-cantwell-pushes-federal-model-testing.htm",
-        "date": "2026-11-06",
-        "kind": "reporting",
-        "read": "full"
-      },
-      {
-        "n": 3,
         "publisher": "The White House",
         "title": "National Policy Framework for Artificial Intelligence: Legislative Recommendations",
         "url": "https://www.whitehouse.gov/wp-content/uploads/2026/03/03.20.26-National-Policy-Framework-for-Artificial-Intelligence-Legislative-Recommendations.pdf",
         "date": "2026-03-20",
         "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 3,
+        "publisher": "Tech Times",
+        "title": "Democrats Win Senate but Lack 60 Votes for AI Regulation: Cantwell Pushes Federal Model Testing",
+        "url": "https://www.techtimes.com/articles/330158/20261106/democrats-win-senate-lack-60-votes-ai-regulation-cantwell-pushes-federal-model-testing.htm",
+        "date": "2026-11-06",
+        "kind": "reporting",
         "read": "full"
       },
       {
@@ -179,15 +176,6 @@
       },
       {
         "n": 12,
-        "publisher": "R Street Institute",
-        "title": "What the Midterms Mean for Technology and AI",
-        "url": "https://www.rstreet.org/?p=103320",
-        "date": "2026-11-04",
-        "kind": "analysis",
-        "read": "summary only"
-      },
-      {
-        "n": 13,
         "publisher": "Route Fifty",
         "title": "Voters reject data centers in local ballot initiatives",
         "url": "https://www.route-fifty.com/artificial-intelligence/2026/11/voters-reject-data-centers-local-ballot-initiatives/417033/",
@@ -197,6 +185,10 @@
       }
     ],
     "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Rebuilt around one big question, who writes America's AI rules, with our answer and the evidence behind it."
+      },
       {
         "date": "2026-11-29",
         "note": "Rewritten to take a view: the desk's call, the case against it and dated forecasts."
