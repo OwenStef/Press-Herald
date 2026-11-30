@@ -922,11 +922,11 @@ def odds_delta(q: dict) -> tuple[str, int | None]:
     if q.get("status", "open") != "open":
         return ({"yes": "Happened", "no": "Did not happen"}.get(q["status"], "Void"), None)
     if len(hist) < 2:
-        return ("New this week", None)
+        return ("New", None)
     d = round(hist[-1]["p"] * 100) - round(hist[-2]["p"] * 100)
     if d == 0:
-        return ("No change this week", 0)
-    return (f'{"Up" if d > 0 else "Down"} {abs(d)} from {pct(hist[-2]["p"])}', d)
+        return ("No change", 0)
+    return (f'{"Up" if d > 0 else "Down"} {abs(d)} pts', d)
 
 
 def spark(hist: list[dict]) -> str:
@@ -949,12 +949,21 @@ def spark(hist: list[dict]) -> str:
 def odds_figure(q: dict, small: bool = False) -> str:
     p = round(q["p"] * 100)
     words, d = odds_delta(q)
-    mark = "" if d in (None, 0) else ("▲ " if d > 0 else "▼ ")
     cls = "os-odds" if small else "oq-odds"
     sp = "" if small else spark(q.get("history", []))
+    # A row of sub-questions says nothing when nothing moved; the big question always says where it stands.
+    quiet = small and q.get("status", "open") == "open" and not d
+    if quiet:
+        delta = ""
+    elif d:
+        word, n = words.split(" ", 1)
+        mark = "▲" if d > 0 else "▼"
+        delta = (f'<span class="o-delta"><span aria-hidden="true">{mark} </span>'
+                 f'<span class="o-vh">{word} </span>{esc(n)}</span>')
+    else:
+        delta = f'<span class="o-delta">{esc(words)}</span>'
     return (f'<span class="{cls}"><span class="o-p">{p}<span class="o-pc">%</span></span>'
-            f'<span class="o-bar" aria-hidden="true"><i style="width:{p}%"></i></span>'
-            f'<span class="o-delta">{mark}{esc(words)}</span>{sp}</span>')
+            f'<span class="o-bar" aria-hidden="true"><i style="width:{p}%"></i></span>{delta}{sp}</span>')
 
 
 def odds_history(q: dict, key: str) -> str:
