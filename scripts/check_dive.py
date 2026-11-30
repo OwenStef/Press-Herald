@@ -1,7 +1,7 @@
 """Check a deep dive before it is published.
 
 Usage: python3 scripts/check_dive.py src/dives/<slug>.md [--longread] [--report <check.json>]
-Exit 1 on any ERROR. --longread applies the daily long-read shape in ops/longread-brief.md.
+Exit 1 on any ERROR. --longread applies the weekly long-read shape in ops/longread-brief.md.
 --report is the independent fact-check's JSON; any "unresolved" entry is an ERROR.
 """
 import json
@@ -58,11 +58,18 @@ def check(text, longread=False, report=None):
         warns += w
     words = len(re.sub(r"\[[\d,\s]+\]", "", main).split())
     if longread:
-        if not 1500 <= words <= 3200:
-            warns.append(f"body is {words} words; a long read is 1,800 to 2,800")
-        for h in ("## Summary", "## Timeline", "## What to watch", "## Gaps"):
-            if h not in main:
-                errs.append(f"long read needs a {h} section")
+        if not 1500 <= words <= 2500:
+            warns.append(f"body is {words} words; a long read is 1,500 to 2,500")
+        if "## Gaps" not in main:
+            errs.append("long read needs a ## Gaps section")
+        if "## What happens next" not in main and "## What to watch" not in main:
+            errs.append("long read needs a ## What happens next section")
+        if len(re.findall(r"^## ", main, re.M)) < 5:
+            warns.append("a long read has 3 to 6 titled sections before What happens next")
+        for sent in re.split(r"(?<=[.?!])\s+", re.sub(r"^\s*[-|].*$", "", main, flags=re.M)):
+            figs = re.findall(r"\$[\d.,]+|\d[\d.,]*\s?(?:%|percent|billion|million|trillion)", sent)
+            if len(figs) >= 3 and len(sent.split()) > 22:
+                warns.append(f"dense figures; use short sentences or bullets: {sent.strip()[:70]}")
         n_primary = sum(1 for _, line in entries if "(primary)" in line)
         if len(entries) < 12:
             warns.append(f"{len(entries)} sources; a long read aims for 12 or more")

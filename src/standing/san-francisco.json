@@ -2,26 +2,21 @@
   "key": "san-francisco",
   "title": "San Francisco",
   "dek": "Tracks rents, office space and AI leasing, jobs, city finances, politics and downtown recovery in San Francisco.",
-  "state": "We expect AI leasing to keep cutting San Francisco office vacancy through 2027 while rent growth cools, because job growth is flat.",
+  "state": "It brings back offices and rents faster than jobs, a comeback for AI firms and landlords; we expect rent growth to cool in 2027.",
   "story": {
-    "revised": "2026-11-29",
-    "lead": "We expect San Francisco to stay a two-speed city through 2027: AI leasing keeps pushing office vacancy down, while rent growth, 24.3% in a year, cools, which we think follows from flat job growth. [1, 2, 3]",
-    "assumes": "that the AI labs keep signing and occupying San Francisco space through 2027 despite record default insurance costs on US tech borrowers. [4]",
+    "revised": "2026-11-30",
+    "question": "Is AI bringing San Francisco back, and for whom?",
+    "lead": "We think AI is bringing back San Francisco's offices and rents faster than its jobs. It is a comeback for AI companies and landlords, and it squeezes everyone else. We expect rent growth to cool in 2027 because hiring is not following the leasing.",
     "confidence": "moderate",
     "body": [
-      "We think the office recovery has further to run, because the demand is signed and the cheap space is shrinking. Cushman and Wakefield put Q3 vacancy at 29.3%, down 410 basis points on the year, with sublease vacancy at 3.0 million square feet, its lowest since early 2020. [1] Savills counted 3.9 million square feet leased in Q3 against 2.2 million a year earlier. [5] On Nov 17 SFist reported that OpenAI and Jony Ive's venture were leasing 115,000 square feet. [6]",
-      "Rents are the weaker leg. Apartment List put the November median at $3,842, up 24.3% on the year, after a 1.0% fall in October. [2] The Controller, citing Apartment List, called that the biggest monthly drop since 2023 and said job growth was largely flat over the past year. [3] We think AI leasing adds desks faster than it adds high-wage renters, so the office boom has not yet fed rents the way a hiring boom would. That is our inference; no source states it.",
-      "Thin supply is why we expect rents to cool rather than fall. Newmark counted about 300 market-rate units under construction, and its Eve Myers Loecher said in June that Bay Area rents have the potential to increase 20% as housing demand grows. [7] We differ: flat jobs and a first sharp monthly decline weigh more with us than a pipeline argument, though one month is thin evidence, and we expect rents to rise far more slowly than the past year's 24.3%.",
-      "The risk is financing. Nvidia reported $115.8B of revenue on Nov 17, up 103%, yet Reuters reported on Oct 15 that the cost of insuring against US tech defaults, including Oracle and CoreWeave, had hit record highs. [8, 4] We think office space is among the first things an AI lab stops adding when money tightens, so a funding stall would show up as new subleases, which Cushman has at their lowest since early 2020. [1]",
-      "The vacancy data conflict, and we weigh them. CBRE's Peninsula page had vacancy at 24.2%, 90 basis points above a year earlier, but it does not define its boundaries. [9] Cushman's San Francisco series fell 410 basis points. [1] We rely on Cushman for the city itself and treat the CBRE reading as the reason our confidence is moderate."
+      "**The offices are filling.** Cushman and Wakefield put Q3 2026 vacancy at 29.3%, down 410 basis points on the year. [1]\n- AI companies leased just over 4.4 million square feet in the first three quarters. [1]\n- That is more than double the 2.1 million they leased in all of 2025. [1]\n- Savills counted 3.9 million square feet leased in Q3, against 2.2 million a year earlier. [2]\nOn Nov 17 SFist reported, citing the Chronicle, a 115,000 square foot lease by OpenAI and Jony Ive's hardware venture. [3] We think this is a real office comeback, and AI is driving it.",
+      "**The rents are racing.** Apartment List put the November median at $3,842. [4]\n- That is up 24.3% on the year. [4]\n- Rents rose 22.3% in the first ten months of 2026, against 11.8% a year earlier. [4]\nZumper put the October one-bedroom median at $4,430, up 26.2%. [5] San Francisco had the fastest annual rent growth in its metro. [4] We think this is the cost of the comeback, and renters pay it.",
+      "**The jobs are not following.** The Controller's Q3 report said job growth was roughly flat over the past year. [6] Healthcare and tourism led the gains it did find. [6] The county jobless rate was 4.0% in the Controller's report and 3.7% in October. [6, 7] Leasing is up sharply, yet payrolls are flat. We think AI firms are taking desks faster than they are adding the high-wage workers who would fill apartments. That is our inference; no source states it.",
+      "**Almost nothing is being built.** Newmark counted about 300 market-rate apartment units under construction. [8] The Controller found authorized housing units showing no upward momentum. [6] Newmark's Eve Myers Loecher said in June that Bay Area rents have the potential to increase 20% as demand grows. [8] We think thin supply is why rents fall back only slowly, and why the squeeze falls on renters, not on landlords.",
+      "**The first crack is in rents.** The Controller said October's 1.0% drop in asking rents was the largest monthly fall since 2023, and that growth slowed in Q3. [6] Apartment List's November median was also down 1.0% on the month. [4] One month is thin evidence. We think it fits flat jobs: rents ran ahead of the hiring that was meant to justify them, so we expect growth to cool even with little new supply."
     ],
-    "against": "The strongest case against us has two parts. On rents, Zumper put October growth at 26.2%, [10] and Newmark's Eve Myers Loecher argued in June that with about 300 market-rate units under construction, rents have the potential to increase 20% as housing demand grows. [7] On offices, Presidio Bay's John Meany said vacancy \"down to 28%\" is \"misleading\" because of obsolete stock, [11] so a falling rate may flatter usable space, and CBRE shows vacancy above a year ago. [9] We accept both limits. Our office call is about the headline rate Cushman reports, not the quality of the stock, and our rent call rests on one monthly fall, which is why our rent odds sit near even. [1, 2]",
-    "signposts": [
-      "If Apartment List's San Francisco median rises month on month in December or January, we would drop the cooling call and move toward Newmark's rise. [2]",
-      "If Cushman's Q4 2026 report shows sublease vacancy above 3.0 million square feet or negative absorption, we would cut our office call. [1]",
-      "If EDD's Dec 18 release puts San Francisco County unemployment above 4.0% (October was 3.7%, not seasonally adjusted), we would hold the cooling call with more confidence. [12]",
-      "If an AI tenant lists 100,000 square feet or more of San Francisco space for sublease, we would weaken the office call. [1]"
-    ],
+    "outlook": "We expect office vacancy to keep falling through 2027, with Cushman's Q2 2027 report below 29.3%. We expect rent growth to cool, not collapse, and the year-over-year rise to slow sharply by the August 2027 report. The next tests are Apartment List's December report, due by Jan 13, 2027, and the EDD's Dec 18 county jobless rate. [4, 7] We will also watch Cushman's Q4 report for sublease space above 3.0 million square feet. [1] Flat jobs through those readings would confirm our answer.",
+    "against": "The strongest case against us is that rents keep climbing. Zumper put October growth at 26.2%, [5] and Newmark's Eve Myers Loecher argued in June that rents could rise 20% as demand grows, with about 300 units under construction. [8] Presidio Bay's John Meany also called vacancy \"down to 28%\" misleading, because much of the space is obsolete. [9] On that view the office comeback is narrower than the headline rate. We accept both limits. Two more Apartment List months of increases, or a jobs gain in the EDD data, would move us toward Newmark. [4, 7]",
     "forecasts": [
       {
         "id": "san-francisco-1",
@@ -30,8 +25,8 @@
         "by": "2027-01-13",
         "p": 0.6,
         "resolves": "The December 2026 San Francisco Rent Report on Apartment List, read on Jan 13, 2027; if it is not posted by then, the forecast resolves no.",
-        "base": "No clean base rate: no San Francisco record of December monthly changes was found. Nearest comparison: the 1.0% October fall, the biggest monthly drop since 2023. [3, 2]",
-        "why": "One 1.0% fall, the largest since 2023, and flat jobs point to another decline. But a single month is thin, we found no sourced seasonal pattern, and Newmark's June view is that rents keep rising, so we put it at 60%. [3, 2, 7]",
+        "base": "No clean base rate: no San Francisco record of December monthly changes was found. Nearest comparison: the 1.0% October fall, the biggest monthly drop since 2023. [6, 4]",
+        "why": "One 1.0% fall, the largest since 2023, and flat jobs point to another decline. But a single month is thin, we found no sourced seasonal pattern, and Newmark's June view is that rents keep rising, so we put it at 60%. [6, 4, 8]",
         "status": "open",
         "history": [
           {
@@ -49,7 +44,7 @@
         "p": 0.8,
         "resolves": "The Q2 2027 San Francisco Office MarketBeat on cushmanwakefield.com, read on Aug 31, 2027; if not published by then, the forecast resolves no.",
         "base": "Cushman's vacancy fell 50 basis points in Q3 2026 and 410 on the year, with six straight quarters of positive absorption. [1]",
-        "why": "Momentum, 3.9 million square feet leased in Q3 against 2.2 million a year earlier and a sublease low favor a further fall. Three quarters leave room for a reversal if AI funding stalls. No published consensus was found; CBRE's Peninsula page points the other way. [5, 9, 1]",
+        "why": "Momentum, 3.9 million square feet leased in Q3 against 2.2 million a year earlier and a sublease low favor a further fall. Three quarters leave room for a reversal if AI funding stalls. No published consensus was found; CBRE's Peninsula page points the other way. [2, 10, 1]",
         "status": "open",
         "history": [
           {
@@ -66,8 +61,8 @@
         "by": "2027-09-15",
         "p": 0.55,
         "resolves": "The year-over-year change on the August 2027 San Francisco Rent Report on Apartment List, read on Sep 15, 2027.",
-        "base": "No clean base rate: no comparison class found. The November 2026 year-over-year rise was 24.3%, and Apartments.com, a different index, put Q1 2026 growth at 8.4%. [2, 7]",
-        "why": "Getting under 10% needs rents near today's level for most of 2027, which is our call. But our sources do not give the August 2026 level, Zumper put October growth at 26.2% and Newmark sees room for 20% more, so we call it roughly even. [3, 2, 10, 7]",
+        "base": "No clean base rate: no comparison class found. The November 2026 year-over-year rise was 24.3%, and Apartments.com, a different index, put Q1 2026 growth at 8.4%. [4, 8]",
+        "why": "Getting under 10% needs rents near today's level for most of 2027, which is our call. But our sources do not give the August 2026 level, Zumper put October growth at 26.2% and Newmark sees room for 20% more, so we call it roughly even. [6, 4, 5, 8]",
         "status": "open",
         "history": [
           {
@@ -90,33 +85,6 @@
       },
       {
         "n": 2,
-        "publisher": "Apartment List",
-        "title": "San Francisco Rent Report: November 2026",
-        "url": "https://www.apartmentlist.com/rent-report/ca/san-francisco",
-        "date": null,
-        "kind": "data",
-        "read": "full"
-      },
-      {
-        "n": 3,
-        "publisher": "San Francisco Controller",
-        "title": "Status of the San Francisco Economy 2026 Q3",
-        "url": "https://media.api.sf.gov/documents/Status_of_the_San_Francisco_Economy_2026Q3.pdf",
-        "date": "2026-11-05",
-        "kind": "primary",
-        "read": "full"
-      },
-      {
-        "n": 4,
-        "publisher": "Reuters (carried by BusinessDay)",
-        "title": "AI credit fears push tech default insurance to record highs",
-        "url": "https://www.businessday.co.za/world/international-companies/2026-10-15-ai-credit-fears-push-tech-default-insurance-to-record-highs/",
-        "date": "2026-10-15",
-        "kind": "reporting",
-        "read": "full"
-      },
-      {
-        "n": 5,
         "publisher": "Savills",
         "title": "San Francisco office research, Q3 2026",
         "url": "https://www.savills.com/research_articles/255800/394944-0",
@@ -125,7 +93,7 @@
         "read": "full"
       },
       {
-        "n": 6,
+        "n": 3,
         "publisher": "SFist",
         "title": "OpenAI and Jony Ive expand AI hardware venture with huge new FiDi office",
         "url": "https://sfist.com/2026/11/17/openai-and-jony-ive-expand-ai-hardware-venture-with-huge-new-fidi-office",
@@ -134,34 +102,16 @@
         "read": "full"
       },
       {
-        "n": 7,
-        "publisher": "Bisnow",
-        "title": "While U.S. Apartment Rents Stall, San Francisco Market Accelerates",
-        "url": "https://www.bisnow.com/san-francisco/news/multifamily/ai-hiring-constrained-supply-lifting-sf-rents-to-new-highs-134941",
-        "date": "2026-06-09",
-        "kind": "reporting",
+        "n": 4,
+        "publisher": "Apartment List",
+        "title": "San Francisco Rent Report: November 2026",
+        "url": "https://www.apartmentlist.com/rent-report/ca/san-francisco",
+        "date": null,
+        "kind": "data",
         "read": "full"
       },
       {
-        "n": 8,
-        "publisher": "Nvidia",
-        "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
-        "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
-        "date": "2026-11-17",
-        "kind": "primary",
-        "read": "full"
-      },
-      {
-        "n": 9,
-        "publisher": "CBRE",
-        "title": "San Francisco Peninsula Office Figures Q3 2026",
-        "url": "https://www.cbre.com/insights/figures/san-francisco-peninsula-office-figures-q3-2026",
-        "date": "2026-10-12",
-        "kind": "primary",
-        "read": "full"
-      },
-      {
-        "n": 10,
+        "n": 5,
         "publisher": "Zumper",
         "title": "Zumper National Rent Report (October 2026)",
         "url": "https://www.zumper.com/rent-research/national-rent-report",
@@ -170,7 +120,34 @@
         "read": "full"
       },
       {
-        "n": 11,
+        "n": 6,
+        "publisher": "San Francisco Controller",
+        "title": "Status of the San Francisco Economy 2026 Q3",
+        "url": "https://media.api.sf.gov/documents/Status_of_the_San_Francisco_Economy_2026Q3.pdf",
+        "date": "2026-11-05",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 7,
+        "publisher": "California EDD",
+        "title": "California adds 47,100 jobs in October",
+        "url": "https://edd.ca.gov/en/about_edd/news_releases_and_announcements/unemployment-october-2026",
+        "date": "2026-11-20",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 8,
+        "publisher": "Bisnow",
+        "title": "While U.S. Apartment Rents Stall, San Francisco Market Accelerates",
+        "url": "https://www.bisnow.com/san-francisco/news/multifamily/ai-hiring-constrained-supply-lifting-sf-rents-to-new-highs-134941",
+        "date": "2026-06-09",
+        "kind": "reporting",
+        "read": "full"
+      },
+      {
+        "n": 9,
         "publisher": "Bisnow",
         "title": "AI surge driving SF office market leasing to strongest totals in decades",
         "url": "https://bisnow.com/news/san-francisco/office/ai-surge-driving-sf-office-market-leasing-to-strong-totals-in-decades",
@@ -179,16 +156,20 @@
         "read": "full"
       },
       {
-        "n": 12,
-        "publisher": "California EDD",
-        "title": "California adds 47,100 jobs in October",
-        "url": "https://edd.ca.gov/en/about_edd/news_releases_and_announcements/unemployment-october-2026",
-        "date": "2026-11-20",
+        "n": 10,
+        "publisher": "CBRE",
+        "title": "San Francisco Peninsula Office Figures Q3 2026",
+        "url": "https://www.cbre.com/insights/figures/san-francisco-peninsula-office-figures-q3-2026",
+        "date": "2026-10-12",
         "kind": "primary",
         "read": "full"
       }
     ],
     "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Rebuilt around one big question, whether AI is bringing San Francisco back and for whom, with our answer and the evidence behind it."
+      },
       {
         "date": "2026-11-29",
         "note": "Rewritten to take a view: the desk's call, the case against it and dated forecasts."

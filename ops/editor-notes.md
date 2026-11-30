@@ -1,9 +1,20 @@
 # Editor's notes
 
-What the editor wants from the long reads. The daily desk reads this file before it picks
+What the editor wants from the long reads. The desk reads this file before it picks
 (`ops/daily-desk.md`, section 2) and uses it to choose between candidates that pass the three
 questions in EDITORIAL.md. Only the editor changes this file; the morning run never edits it.
 The repository is public, so it holds editorial interests only, nothing personal.
+
+## The editor's directions (Nov 30, 2026)
+
+- **One long read a week, on Sundays.** The editor asked for deep dives into one specific story
+  with detailed research, in the style of prize-winning journalism, "even as a weekly story". The
+  first is "The off switch" (`ops/longread-queue.txt`).
+- **Dense numbers.** In the editor's words: "For reporting with dense stats and monetary data break
+  up the writing into shorter sentences and even bullets if that makes the info as clear and
+  digestible as possible."
+- **The sections take a stance.** Each Standing Story answers one big question, such as "Will AI
+  pay for itself?", and its story is how the evidence came together to reach that answer.
 
 ## Most wanted
 

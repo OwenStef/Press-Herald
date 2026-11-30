@@ -1,7 +1,8 @@
 # The daily desk
 
 What the morning run does after the Daily Digest is published: update the seven Standing Stories,
-then write at most one long read. It needs only this repository, so nothing private is in reach.
+then work on the week's long read (a shortlist on weekdays, the pick on Saturday, the story on
+Sunday). It needs only this repository, so nothing private is in reach.
 The rules are `EDITORIAL.md`; this file is the order of work. Today means the run's date in
 Pacific time.
 
@@ -33,8 +34,8 @@ For each file in `src/standing/` (see `src/standing/README.md` for the shape):
    source (primary first, as in the digest rules) and add one `updates` entry at the top: today's
    date, one or two plain sentences, its sources. At most three new entries per page per day. A day
    with nothing new adds nothing.
-4. **Revise the call.** The `story` at the top of each page is the desk's call (EDITORIAL.md, "The
-   desk's view"; the method is `ops/making-the-call.md`). Do this for every page, every day, even one
+4. **Revise the answer.** The `story` at the top of each page is the desk's answer to the page's big
+   `question` (EDITORIAL.md, "The desk's view"; the method is `ops/making-the-call.md`). Do this for every page, every day, even one
    with no update, because a forecast can fall due on a quiet day.
    - *Settle what is due.* For each open forecast whose event has happened or whose `by` date is
      today or earlier, open the source named in `resolves` and set `status` to `yes` (it happened),
@@ -46,12 +47,15 @@ For each file in `src/standing/` (see `src/standing/README.md` for the shape):
      on it. If it does, change `p` in a small step (rarely more than 15 points in a day unless the
      question is all but settled), append `{"date", "p", "note"}` to its `history` with the reason,
      and update `why`. If nothing bears on it, leave it alone; do not drift the odds.
-   - *Test the call.* Ask whether the evidence still points where the lead says. If a signpost was
-     hit, or the strongest rival thesis now fits the evidence better, change the call: rewrite the
-     lead, `assumes`, the body paragraph the turn belongs to and the case against, and say plainly in
-     the revision note that the view changed and why ("We had expected a December hike; the jobs
-     report changed that"). If the call holds, fold any new fact into the body paragraph it serves,
-     or leave the body alone when the fact changes nothing (the log has it).
+   - *Test the answer.* Ask one question of today's news: does it change the answer, or the
+     strength of one thread? If something in `against` happened, or the strongest rival answer now
+     fits the evidence better, change the answer: rewrite the lead, the thread the turn belongs to,
+     `outlook` and `against`, and say plainly in the revision note that the view changed and why
+     ("We had expected a December hike; the jobs report changed that"). If the answer holds but a
+     thread got stronger or weaker, rewrite that thread so it still tells its strand in order and
+     ends on what it means. If neither, leave the story alone (the log has the fact). Keep the
+     question unless the editor changes it. Dense figures go in short sentences or bullets
+     (EDITORIAL.md, "Dense numbers").
    - *Keep two to four open.* When a forecast settles, add a new one within a week (Sunday at the
      latest) that tests the call, with a base rate, whole-percent odds, what settles it, `made` today
      and a `history` that starts with its opening odds. Keep at least one settling within about six
@@ -63,7 +67,7 @@ For each file in `src/standing/` (see `src/standing/README.md` for the shape):
      12 notes; drop the oldest.
 5. **At a glance and the front-page line.** Rewrite a `summary` line only when one of its facts
    changed; keep three to five lines, each sourced. Then make `state` (one sentence, 25 words at
-   most, the front page's line for this section) say the desk's call in short; it adds no fact.
+   most, the front page's line under the question) say the desk's answer in short; it adds no fact.
    Keep `"headline": true` on the two indicators that best show the story, each with a current value.
 6. **Key dates.** Leave `explainer.how` alone on most days. When a development is a turning point a
    reader would need a year from now, add it (dated, one sentence, sourced, oldest first, 10 at most;
@@ -77,10 +81,11 @@ For each file in `src/standing/` (see `src/standing/README.md` for the shape):
    lead, two paragraphs, one open question, its sources, and the revision note "First written."
    Then rewrite the thread's `so_far` in `src/digest/stories.json` to say what its lead says, in one
    sentence of at most 35 words.
-8. **Sundays: argue it again.** Once a week, for each page, reread the call as a skeptic would.
-   Write the strongest rival thesis fresh, check it against the week's evidence, and reread the
-   base rates. Then either keep the call, tightening the argument so it reads as one piece, or
-   change it and say why. Check the forecasts agree with each other and with the call, add any
+8. **Sundays: argue it again.** Once a week, for each page, reread the answer as a skeptic would.
+   Write the strongest rival answer fresh, check it against the week's evidence, and reread the
+   base rates. Then either keep the answer, retelling the threads so they read as one story that
+   arrives at it, or change it and say why. If the week's long read tested this page's answer, say
+   in the revision note whether it strengthened or changed it. Check the forecasts agree with each other and with the call, add any
    needed to keep two to four open, and read the scorecard: if calls in a band of odds came true
    much more or less often than the odds said, note it and adjust. Add the revision note "Weekly
    review" plus anything that changed in substance. Reread each active thread's story the same day
@@ -93,7 +98,16 @@ Then run `python3 scripts/check_standing.py src/standing/*.json --today <today>`
 `python3 scripts/check_story.py src/standing/*.json src/digest/context/*.json --today <today>`, and fix
 every ERROR by correcting or removing the entry. Never keep a figure or a sentence the checkers reject.
 
-## 2. The long read (at most one)
+## 2. The weekly long read (Sundays)
+
+The long read is weekly. Which steps run depends on the day, in Pacific time:
+- **Monday to Friday:** steps 1 to 3 only. Log the day's strongest candidate as "- Candidate:"
+  with two runners-up, so the week's shortlist builds in the picks log. No draft.
+- **Saturday:** steps 1 to 3, judging the week's shortlist as well as today's field. Log the pick
+  as "- Pick for Sunday:". If `ops/longread-queue.txt` has no open line, write the pick there as
+  its first line: the slug, a colon, and one line on the story. No draft.
+- **Sunday:** steps 1 to 8. The queue's first line is the piece (the editor's lines, or
+  Saturday's pick). This is the only day a long read is drafted or published.
 
 1. **Read before you pick.** Run `python3 scripts/pick_story.py --today <today>` and read all of
    its output: the queue, the ranked `candidates` (each with its Standing Story), and `context`:
@@ -103,7 +117,9 @@ every ERROR by correcting or removing the entry. Never keep a figure or a senten
    - `standing_updates_last_7_days`: what each Standing Story logged this week;
    - `picks_log_recent`: the last 14 entries of `ops/picks-log.md`, with their runners-up.
    Then read `ops/editor-notes.md` in full. Open a source file only when the printout is not enough.
-2. **Pick.** If `queue` is set, that topic is today's piece. Otherwise the field is the ranked
+2. **Pick.** If `queue` is set, that topic is Sunday's piece: on a weekday, log the day's strongest
+   other story as the candidate (it may be next week's); on Saturday, log the queue line as the pick
+   for Sunday. Otherwise the field is the ranked
    candidates, any runner-up from a recent log entry whose reason still holds, and any theme the
    context shows across several threads or tied to a watch event within the next 7 days. Take the
    strongest one that passes all three questions:
@@ -123,8 +139,9 @@ every ERROR by correcting or removing the entry. Never keep a figure or a senten
    - *Continuity.* Build on recent log entries: a runner-up that keeps developing comes before a
      new name, and the log shows which Standing Stories have had long reads lately.
    The `score` only orders the list; do not pick by it alone.
-3. **Log the pick.** Append today's entry to `ops/picks-log.md` in its format: the pick and a
-   one-line reason, then the two strongest runners-up with one line each on why not today. With no
+3. **Log the pick.** Append today's entry to `ops/picks-log.md` in its format: the candidate (on
+   weekdays), the pick for Sunday (on Saturday) or the pick (on Sunday), with a one-line reason,
+   then the two strongest runners-up with one line each on why not. With no
    pick, write "- Pick: none: <reason>", still name two runners-up, and skip to section 3. Write in
    your own words, with no links. If the piece is later held at the gate, add "- Held: <reason>".
 4. **Brief.** Write `ops/work/<slug>-in.json` with the story's key and title, the Standing Story it
@@ -134,7 +151,9 @@ every ERROR by correcting or removing the entry. Never keep a figure or a senten
    the piece should deepen, and the section's call (its lead, `assumes` and open forecasts) as the
    view the piece may test: a long read reports, and where its evidence bears on the call it says so
    plainly, either way. For a follow-up, add the earlier piece's slug and the
-   dated developments since it. The slug is 2 to 5 kebab words.
+   dated developments since it. If the queue line names a draft under `ops/drafts/`, add its path:
+   it is a frame to deepen, and every fact in it is a lead to check again. The slug is 2 to 5
+   kebab words.
 5. **Draft.** Hand `ops/longread-brief.md` to a subagent with the input path and the output path
    `src/dives/<slug>.md`. One subagent, one draft.
 6. **Fact-check.** Hand `ops/check-brief.md` to a second, separate subagent that did not write the
@@ -146,16 +165,17 @@ every ERROR by correcting or removing the entry. Never keep a figure or a senten
    "long read held: <reason>" (and add "- Held" to today's picks-log entry); the standing updates
    still go out.
 8. **Link it.** Set `"dive": "<slug>"` on the running story in `src/digest/stories.json` (only if
-   the piece is about that story). If the queue line was used, delete it from
-   `ops/longread-queue.txt`.
+   the piece is about that story). Delete the queue line that was used from
+   `ops/longread-queue.txt`, and its draft from `ops/drafts/` if it had one.
 
 ## 3. Publish
 
 1. `python3 build.py` must finish without error. It fails on a thread with no Standing Story or a
    long read whose `standing` is unknown; fix the tag, never delete the item.
 2. Commit `src/`, `docs/`, `ops/checks/`, `ops/longread-queue.txt` and `ops/picks-log.md` as
-   "Desk <today>: standing updates" plus ", long read: <title>" when there is one. Do not commit
+   "Desk <today>: standing updates" plus ", long read: <title>" on a Sunday with one. Commit
+   `ops/drafts/` too when a draft was removed. Do not commit
    `ops/work/`. Push to main.
 3. If the build or a push fails, push nothing and log why.
 4. End with one line: how many standing pages changed, how many values and updates were added, and
-   the long read's title or why there was none.
+   the day's long-read step (the candidate, Saturday's pick, or Sunday's title or why there was none).

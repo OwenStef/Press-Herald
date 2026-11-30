@@ -2,26 +2,21 @@
   "key": "ai-industry",
   "title": "AI Industry",
   "dek": "Tracks share prices, spending, listings and debt of the companies building AI infrastructure.",
-  "state": "We expect AI spending to keep rising through 2027, with the financing strain staying on indebted builders such as CoreWeave, not the big buyers.",
+  "state": "Yes for the companies selling AI; we expect the strain, and any losses, to land on indebted builders such as CoreWeave, not the tech giants.",
   "story": {
-    "revised": "2026-11-29",
-    "lead": "We expect AI spending to keep rising through 2027 and the financing strain to stay with indebted builders such as CoreWeave, not with the cash-rich buyers, while Nvidia meets its $130.0B fourth-quarter guide. [1, 2, 3]",
-    "assumes": "that the buyers behind the contracts, such as Anthropic's about $895.4B of committed spend, can keep raising money to pay for compute, which depends on lab fundraising and on borrowing costs. [4, 5]",
+    "revised": "2026-11-30",
+    "question": "Will AI pay for itself?",
+    "lead": "Yes for the companies selling AI, and sooner than the skeptics think. Not for everyone who borrowed to build it. We think revenue is arriving fast enough to keep spending rising through 2027, but too unevenly to repay every lender. So the strain, and any losses, will land on indebted builders in the middle such as CoreWeave, not on the tech giants or the leading labs.",
     "confidence": "moderate",
     "body": [
-      "Our case starts with money already committed. Anthropic's S-1 amendment showed about $895.4B of committed spend, substantially all for compute and infrastructure. [4] Oracle's remaining performance obligations were $664B. [6] CoreWeave reported a backlog of about $132.5B and expected about $9B of customer prepayments and deposits in the next three months. [2] We think contracts and prepayments set a floor under 2027 building that a sell-off in shares does not remove.",
-      "The biggest buyers are still adding. Microsoft's additions to property and equipment rose to $39.367B in its September quarter from $19.394B a year earlier, [7] Meta guided 2026 capex to $135-145B, [8] and Amazon expects about $220B. [9] Nvidia reported $115.8B of revenue and guided $130.0B, plus or minus 3%, for its fiscal fourth quarter, which has an extra week, assuming no China data center compute revenue. [1] We read that as demand still outrunning supply, not retreating, though the extra week flatters the step up.",
-      "The strain is in the financing, and it sits at the weak end. Oracle's free cash flow was negative $5.396B in its August quarter, [6] CoreWeave's net interest expense rose to $846M from $310M, [2] and Reuters reported CoreWeave's default insurance above 1,000 basis points on Oct 15, against 288 for Oracle. [3] Reuters also reported that CME FedWatch priced about a 94% chance of a December rise in rates as of Nov 19. [10] We think that makes leverage dearer without removing the buyers.",
-      "Others split on timing, and our evidence sits between them. Goldman Sachs forecast on Nov 12 that annualised spending on AI hardware and intellectual property climbs to $1.4T by the end of 2027, after topping $900B by the end of 2026. [11] Capital Economics' Vicky Redwood said on Nov 8 that investment keeps rising in 2027 at a slower pace, then falls around 10% in 2028, and that she expects the S&P 500 to be 12% below its level then by the end of 2027. [12] On 2027 spending we land with Goldman because of the contracts; we do not dispute Redwood on 2028, which lies beyond this call.",
-      "The weak link is the customer, not the chip maker. 24/7 Wall St. reported on Nov 13, citing people familiar, that OpenAI raised $15B at $1.25T, half what it sought; OpenAI had not confirmed. [5] Anthropic's shares closed at $91.88 on Nov 27 against an $83 offer. [13] We think the commitments stay honored only while labs can still raise money, so we watch their financing before we watch Nvidia."
+      "**The bet.** Wall Street's own forecasts frame the question. Goldman Sachs projected on Nov 12 that annualized spending on AI hardware and software would reach $1.4 trillion by the end of 2027. [1] Capital Economics said on Nov 8 that AI revenue would need to grow about tenfold by 2030 to justify that spending, and it expects investment to fall about 10% in 2028. [2] That is the bear case in a sentence: the factories are going up faster than the customers are arriving.",
+      "**The customers are arriving.** This is the evidence we weigh most. Anthropic's filings show revenue climbing steeply:\n- 2024: $386 million. [3]\n- 2025: $4.6 billion. [3]\n- First nine months of 2026: $33.2 billion, against $2.5 billion a year earlier. [3]\n- Operating loss over those nine months: $1.3 billion. [3]\nOpenAI's annualized revenue was $50 billion in October. [4] Comparisons need care, because an accounting professor told Axios that Anthropic can record the full amount a customer pays through a cloud provider. [4] Still, revenue up about thirteenfold in a year is the kind of growth the tenfold test asks for. We think demand is closer to proven than the market treats it.",
+      "**The spending is still ahead, and more of it is borrowed.**\n- Microsoft added $39.4 billion of property and equipment in its September quarter, double a year earlier. [5]\n- Meta guided 2026 capital spending to $135 billion to $145 billion. [6] Reuters reported in October that it had its first cash outflow in more than a decade. [7]\n- Oracle's free cash flow was negative $5.4 billion in its August quarter. It still has $664 billion of contracts to deliver. [8]\n- Anthropic has committed about $895 billion to compute, about $447.5 billion of it by the end of 2030. [3]\nBy our arithmetic, that is roughly $105 billion a year. Anthropic took in about $44 billion a year over the first nine months of 2026. The gap closes only if the growth keeps coming.",
+      "**The strain sits in the middle.** The giants pay from cash. The builders between them and the labs borrow.\n- CoreWeave's quarterly net interest expense rose to $846 million, from $310 million a year earlier. [9]\n- Insuring its debt cost more than 1,000 basis points on Oct 15, against 288 for Oracle. That price implied nearly 63% odds of default within five years. [10]\n- OpenAI raised $15 billion, half its original target, by one report the company has not confirmed. [11]\n- Microsoft walked away from a UK data-center project in October over electricity delays. [12]\nWe think the bill comes due here first: companies that borrowed against contracts with customers who depend on their next funding round.",
+      "**The market has started sorting.** On Nov 20 the S&P 500 closed in correction territory and the Nasdaq erased its gains for 2026. [13] Anthropic's shares, sold at $83, closed below that price on Nov 24 and 25, then traded at $91.88 on Nov 27. [14] Investors are no longer paying for AI on faith. We think they are separating the companies with revenue from the companies with debt."
     ],
-    "against": "The strongest case against us is that the money behind the contracts runs short in 2027, not 2028. Swap pricing on Oct 15 implied nearly 63% odds of a CoreWeave default within five years, [3] OpenAI raised half of what it sought by one unconfirmed report, [5] and on Oct 14 a graph posted on X showed a CoreWeave bond yield briefly above 15%. [14] Capital Economics adds that revenue would need to grow about tenfold by 2030 to justify spending. [12] We take the strain as real; our call is that it lands on builders, not buyers. Our answer leans on $9B of prepayments CoreWeave expects but has not reported receiving, [2] which keeps our confidence moderate.",
-    "signposts": [
-      "If Meta, Microsoft or Amazon guide 2027 capex below their 2026 levels at their next earnings, we would drop the call that spending keeps rising.",
-      "If OpenAI's round is withdrawn or closes well below $15B, we would cut our odds on the Nvidia guide and raise those on a CoreWeave debt event.",
-      "If the Fed raises by a half point on Dec 9, we would raise our odds of a debt event at a neocloud.",
-      "If CoreWeave's roughly $9B of customer prepayments does not arrive by its next report, we would raise our odds of a CoreWeave debt event."
-    ],
+    "outlook": "We expect AI spending to keep rising through 2027, led by the companies that pay from cash, and Nvidia to deliver the $130 billion quarter it has guided. [15] We do not expect a collapse in 2027. CoreWeave's $132.5 billion backlog buys it time, [9] and we put a CoreWeave debt event at 9%. We expect the strain to show first as dearer debt, delayed projects and smaller funding rounds. The next tests are Anthropic's first reports as a public company, whether CoreWeave collects the roughly $9 billion of prepayments it expects, [9] and whether Microsoft, Meta and Amazon guide 2027 spending higher.",
+    "against": "The strongest case against us is that the money runs short sooner. If the labs' revenue stalls in 2027 while their commitments come due, the strain reaches the giants a year earlier than Capital Economics expects. [2] We would also drop our call if Meta, Microsoft or Amazon guide 2027 spending below 2026. In the other direction, if CoreWeave's roughly $9 billion of prepayments arrives and the builders refinance easily, we are too gloomy about the middle. [9]",
     "forecasts": [
       {
         "id": "ai-industry-1",
@@ -31,7 +26,7 @@
         "p": 0.64,
         "resolves": "StockAnalysis ANT historical prices, closing price for Jan 13, 2027.",
         "base": "No clean base rate found for newly listed megacaps seven weeks after pricing. ANT closed below $83 on 2 of its first 6 sessions through Nov 27.",
-        "why": "The Nov 27 close of $91.88 sits 10.7% above the offer, and daily moves have been large. We lean above because labs still raise money, but a Dec 9 hike or weak tape could repeat the Nov 24 close of $81.91. No published consensus found. [13]",
+        "why": "The Nov 27 close of $91.88 sits 10.7% above the offer, and daily moves have been large. We lean above because labs still raise money, but a Dec 9 hike or weak tape could repeat the Nov 24 close of $81.91. No published consensus found. [14]",
         "status": "open",
         "history": [
           {
@@ -49,7 +44,7 @@
         "p": 0.72,
         "resolves": "Nvidia's fiscal fourth-quarter 2027 results press release, total revenue.",
         "base": "No clean base rate: Nvidia's record against its own guidance was not read. $130.0B is the guide's midpoint (plus or minus 3%). No report date is on record; Q3 came 23 days after quarter end, so we expect late February.",
-        "why": "A midpoint threshold starts near 50%. We add for Q3 revenue up 103% and contracted demand, and subtract for the CEO episode and the China assumption. With no beat history or analyst consensus read, we stop at 72%. [1]",
+        "why": "A midpoint threshold starts near 50%. We add for Q3 revenue up 103% and contracted demand, and subtract for the CEO episode and the China assumption. With no beat history or analyst consensus read, we stop at 72%. [15]",
         "status": "open",
         "history": [
           {
@@ -67,7 +62,7 @@
         "p": 0.09,
         "resolves": "CoreWeave press releases and SEC filings dated through Nov 29, 2027.",
         "base": "No clean base rate. Reuters said swap pricing on Oct 15 implied nearly 63% odds of default over five years; at a constant yearly rate that is 1 minus 0.37 to the power 0.2, about 18% a year, our arithmetic.",
-        "why": "We think swap prices carry a risk premium above expected losses, and the $132.5B backlog and expected $9B of prepayments cut near-term risk, so we sit 9 points under the implied annual figure. A bond yield shown above 15% on Oct 14 keeps the tail real. [3, 2]",
+        "why": "We think swap prices carry a risk premium above expected losses, and the $132.5B backlog and expected $9B of prepayments cut near-term risk, so we sit 9 points under the implied annual figure. A bond yield shown above 15% on Oct 14 keeps the tail real. [10, 9]",
         "status": "open",
         "history": [
           {
@@ -81,96 +76,6 @@
     "sources": [
       {
         "n": 1,
-        "publisher": "Nvidia",
-        "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
-        "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
-        "date": "2026-11-17",
-        "kind": "primary",
-        "read": "full"
-      },
-      {
-        "n": 2,
-        "publisher": "CoreWeave",
-        "title": "CoreWeave Reports Strong Third Quarter 2026 Results",
-        "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/",
-        "date": "2026-11-10",
-        "kind": "primary",
-        "read": "full"
-      },
-      {
-        "n": 3,
-        "publisher": "Reuters (carried by BusinessDay)",
-        "title": "AI credit fears push tech default insurance to record highs",
-        "url": "https://www.businessday.co.za/world/international-companies/2026-10-15-ai-credit-fears-push-tech-default-insurance-to-record-highs/",
-        "date": "2026-10-15",
-        "kind": "reporting",
-        "read": "full"
-      },
-      {
-        "n": 4,
-        "publisher": "Anthropic PBC (SEC filing)",
-        "title": "Amendment No. 1 to Form S-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/anthropicpbc-sx1ax1.htm",
-        "date": "2026-11-02",
-        "kind": "primary",
-        "read": "full"
-      },
-      {
-        "n": 5,
-        "publisher": "24/7 Wall St.",
-        "title": "OpenAI Raised Only $15 Billion, Half What It Wanted",
-        "url": "https://247wallst.com/investing/2026/11/13/openai-raised-only-15-billion-half-what-it-wanted/",
-        "date": "2026-11-13",
-        "kind": "reporting",
-        "read": "full"
-      },
-      {
-        "n": 6,
-        "publisher": "Oracle",
-        "title": "Oracle Announces Q1 Results Driven by Triple-Digit Growth in Cloud Infrastructure Revenues",
-        "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/default.aspx",
-        "date": "2026-09-10",
-        "kind": "primary",
-        "read": "full"
-      },
-      {
-        "n": 7,
-        "publisher": "Microsoft",
-        "title": "FY27 Q1 earnings press release",
-        "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast",
-        "date": "2026-10-28",
-        "kind": "primary",
-        "read": "full"
-      },
-      {
-        "n": 8,
-        "publisher": "Meta",
-        "title": "Meta Reports Third Quarter 2026 Results",
-        "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/",
-        "date": "2026-10-21",
-        "kind": "primary",
-        "read": "full"
-      },
-      {
-        "n": 9,
-        "publisher": "Amazon",
-        "title": "Amazon.com Announces Third Quarter 2026 Results",
-        "url": "https://aboutamazon.com/news/company-news/amazon-earnings-q3-2026-report",
-        "date": "2026-10-29",
-        "kind": "primary",
-        "read": "full"
-      },
-      {
-        "n": 10,
-        "publisher": "Reuters (carried by The Standard, Hong Kong)",
-        "title": "Wall Street ends sharply lower as Anthropic's debut fails to revive AI fervor",
-        "url": "https://www.thestandard.com.hk/finance/article/349077/Wall-Street-ends-sharply-lower-as-Anthropics-debut-fails-to-revive-AI-fervor",
-        "date": "2026-11-20",
-        "kind": "reporting",
-        "read": "full"
-      },
-      {
-        "n": 11,
         "publisher": "Reuters (carried by TimesLIVE)",
         "title": "AI to stay dominant force behind US business investment in 2027, Goldman says",
         "url": "https://www.timeslive.co.za/news/sci-tech/2026-11-12-ai-to-stay-dominant-force-behind-us-business-investment-in-2027-goldman-says/",
@@ -179,7 +84,7 @@
         "read": "full"
       },
       {
-        "n": 12,
+        "n": 2,
         "publisher": "Fortune",
         "title": "Stock market outlook: S&P 500, AI capex, GDP growth and productivity",
         "url": "https://fortune.com/2026/11/08/stock-market-outlook-sp500-ai-capex-gdp-growth-productivity/",
@@ -188,7 +93,106 @@
         "read": "full"
       },
       {
+        "n": 3,
+        "publisher": "Anthropic PBC (SEC filing)",
+        "title": "Amendment No. 1 to Form S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/anthropicpbc-sx1ax1.htm",
+        "date": "2026-11-02",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 4,
+        "publisher": "Axios",
+        "title": "OpenAI annualized revenue $20 billion less than previously reported",
+        "url": "https://axios.com/2026/10/08/openai-50-billion-arr-anthropic-revenue-accounting",
+        "date": "2026-10-08",
+        "kind": "reporting",
+        "read": "full"
+      },
+      {
+        "n": 5,
+        "publisher": "Microsoft",
+        "title": "FY27 Q1 earnings press release",
+        "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast",
+        "date": "2026-10-28",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 6,
+        "publisher": "Meta",
+        "title": "Meta Reports Third Quarter 2026 Results",
+        "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/",
+        "date": "2026-10-21",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 7,
+        "publisher": "Reuters (carried by Honolulu Star-Advertiser)",
+        "title": "Nasdaq plunges 2.6% as AI spending fears spark tech selloff",
+        "url": "https://www.staradvertiser.com/2026/10/22/breaking-news/nasdaq-plunges-2-6-as-ai-spending-fears-spark-tech-selloff/",
+        "date": "2026-10-22",
+        "kind": "reporting",
+        "read": "full"
+      },
+      {
+        "n": 8,
+        "publisher": "Oracle",
+        "title": "Oracle Announces Q1 Results Driven by Triple-Digit Growth in Cloud Infrastructure Revenues",
+        "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/default.aspx",
+        "date": "2026-09-10",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 9,
+        "publisher": "CoreWeave",
+        "title": "CoreWeave Reports Strong Third Quarter 2026 Results",
+        "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/",
+        "date": "2026-11-10",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 10,
+        "publisher": "Reuters (carried by BusinessDay)",
+        "title": "AI credit fears push tech default insurance to record highs",
+        "url": "https://www.businessday.co.za/world/international-companies/2026-10-15-ai-credit-fears-push-tech-default-insurance-to-record-highs/",
+        "date": "2026-10-15",
+        "kind": "reporting",
+        "read": "full"
+      },
+      {
+        "n": 11,
+        "publisher": "24/7 Wall St.",
+        "title": "OpenAI Raised Only $15 Billion, Half What It Wanted",
+        "url": "https://247wallst.com/investing/2026/11/13/openai-raised-only-15-billion-half-what-it-wanted/",
+        "date": "2026-11-13",
+        "kind": "reporting",
+        "read": "full"
+      },
+      {
+        "n": 12,
+        "publisher": "Network World",
+        "title": "Microsoft exits UK AI data center project over electricity delays",
+        "url": "https://www.networkworld.com/article/4238599/microsoft-exits-uk-ai-data-center-project-over-electricity-delays.html",
+        "date": "2026-10-21",
+        "kind": "reporting",
+        "read": "full"
+      },
+      {
         "n": 13,
+        "publisher": "Fox Business",
+        "title": "Wall Street suffers historic losses as Dow, S&P 500 plunge into correction territory",
+        "url": "https://www.foxbusiness.com/markets/wall-street-suffers-historic-losses-dow-sp-500-plunge-correction-territory",
+        "date": "2026-11-20",
+        "kind": "reporting",
+        "read": "full"
+      },
+      {
+        "n": 14,
         "publisher": "StockAnalysis (market data)",
         "title": "ANT historical prices",
         "url": "https://stockanalysis.com/stocks/ant/history/",
@@ -197,16 +201,20 @@
         "read": "full"
       },
       {
-        "n": 14,
-        "publisher": "SiliconANGLE",
-        "title": "Shares of Oracle, neoclouds drop on CoreWeave debt concerns",
-        "url": "https://siliconangle.com/2026/10/14/shares-of-oracle-neoclouds-drop-on-coreweave-debt-concerns/",
-        "date": "2026-10-14",
-        "kind": "reporting",
+        "n": 15,
+        "publisher": "Nvidia",
+        "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+        "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
+        "date": "2026-11-17",
+        "kind": "primary",
         "read": "full"
       }
     ],
     "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Rebuilt around one big question, whether AI will pay for itself, with our answer and the evidence behind it."
+      },
       {
         "date": "2026-11-29",
         "note": "Rewritten to take a view: the desk's call, the case against it and dated forecasts."

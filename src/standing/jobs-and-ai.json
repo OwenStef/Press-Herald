@@ -2,25 +2,21 @@
   "key": "jobs-and-ai",
   "title": "Jobs and AI",
   "dek": "Tracks the US labor market, new-graduate hiring, tech layoffs and what named studies and companies say about AI and jobs.",
-  "state": "We expect AI to squeeze junior hiring, not trigger layoffs: US unemployment stays below 4.6% through August 2027, at 80%.",
+  "state": "Yes, quietly, by not hiring the young; we expect recent graduates to show it long before the headline jobless rate does.",
   "story": {
-    "revised": "2026-11-29",
-    "lead": "We expect AI to cost young workers jobs through hiring freezes in 2027, not a layoff wave, and US unemployment to stay below 4.6% through August 2027, at 80%. Unemployment was 4.1% in October and claims were 189,000, [1, 2] yet employment of 22 to 25 year olds in exposed jobs sat about 19% below trend. [3]",
-    "assumes": "that the Fed's rate rises and a stock drop do not tip the US into recession before late 2027, so firms keep freezing junior hiring instead of cutting staff. [4]",
+    "revised": "2026-11-30",
+    "question": "Is AI taking jobs, and whose?",
+    "lead": "We think AI is taking jobs quietly, by not hiring the young rather than firing the employed. Unemployment and claims show no layoff wave. We expect recent graduates to show the strain long before the headline rate does. A recession, not the technology, would be what turns hiring freezes into firings.",
     "confidence": "moderate",
     "body": [
-      "The aggregate data show no layoff wave. Unemployment has stayed between 4.1% and 4.3% since March, and payrolls rose 165,000 in October. [1] Initial claims were 189,000 in the week ending Nov 21, [2] and September JOLTS layoffs were 1.6 million, 1.0% of payrolls. [5] Challenger counted 1,265 announced cuts citing AI in October, the lowest month of 2026. [6] We think this is the strongest evidence against displacement at scale: layoffs would show in claims and announcements first, and neither has moved.",
-      "The damage is in hiring. Stanford found employment of workers aged 22 to 25 in highly exposed jobs about 19% below trend as of June, up from 15% a year earlier, with no gap for experienced workers. [3] Anthropic reported junior technical hires fell from 27% to 9% of its hires. [7] Indeed and Glassdoor found senior postings 19.2% above January 2025 while entry-level postings fell about 4%. [8] We think the diagnostic fact is the gradient: a rate-driven slump would hit all new hires, not mainly exposed jobs.",
-      "Others stand in three places. Yale's Budget Lab and the Economic Policy Institute found no clear AI effect on the labor market or on young graduates. [9, 10] The Fed's September projections put unemployment at 4.1% for 2026, 2027 and 2028, and no participant's 2027 projection was above 4.5%. [11] Goldman expects a low-hire, low-fire market for one more year, with larger AI displacement later and more in downturns. [12] Our odds match the last two on the aggregate by a different route, claims and layoffs. We differ from Yale and the EPI on the narrow group.",
-      "We think the risk to the call is the cycle, not the technology. The Fed raised its range to 3-3/4 to 4 percent on Sep 16, [13] and Indeed and Glassdoor name rate rises, energy prices, debt-financed data centers and a stock drop as 2027 risks. [4] Polymarket prices a US recession by the end of 2027 at 36%, on only $41,700 of volume. [14] We think a recession starting after spring would not lift the rate half a point by August, and Goldman does not forecast one. [12] Only an early one breaks the call. We put the odds of a rise to 4.6% at 20%."
+      "**The headline says nothing is wrong.** The jobless rate was 4.1% in October. It has stayed between 4.1% and 4.3% since March. [1] Payrolls rose 165,000, against a prior 12-month average of 48,000. [1] Initial claims were 189,000 in the week ending Nov 21. [2] September layoffs were 1.6 million, 1.0% of payrolls. [3] We think this rules out a layoff wave today. It also means the headline rate is the last place AI would show.",
+      "**The young are where it shows.** Stanford found employment of 22 to 25 year olds in highly exposed jobs about 19% below trend as of June 2026. [4] A year earlier the gap was 15%. [4] Experienced workers showed no comparable gap. [4] The New York Fed puts recent-graduate unemployment at about 5.6% for 2026:Q2, with underemployment at 42%. [5] We think the gradient by age and exposure points at AI. Stanford itself calls it descriptive, not causal. [4]",
+      "**Firms are choosing not to hire.** Anthropic reported that junior technical hires fell from 27% to 9% of its hires. [6] Indeed and Glassdoor measured the wider market from January 2025 to September 2026:\n- Senior postings rose 19.2%. [7]\n- Entry-level and mid-level postings each fell about 4%. [7]\nWe think a freeze costs a firm less than a firing, so it comes first. The jobs vanish without a single layoff notice.",
+      "**AI-cited layoffs are fading, not growing.** Challenger counted 121,401 announced cuts citing AI through October, about 20% of all 2026 cuts. [8] October's 1,265 was the lowest month of the year. [8] By our arithmetic, the nine earlier months averaged about 13,000. [8] Indeed and Glassdoor's Daniel Zhao said many AI-attributed layoffs reflect money shifting between departments, not one-for-one replacement. [9] We think the firing story is weaker than the hiring story.",
+      "**The doubters, and the cycle.** Yale's Budget Lab found no clear AI effect on the labor market so far. [10] The Economic Policy Institute found unemployment rising for young non-college workers too, and called it a broad hiring slowdown. [11] Goldman expects a low-hire, low-fire market for about one more year, and says displacement speeds up in slowdowns. [12] The Fed raised rates to 3-3/4 to 4 percent on Sep 16. [13] Its median unemployment projection is 4.1% through 2028. [14] We think a recession, not the technology, is what would turn freezes into firings."
     ],
-    "against": "The strongest case against: AI displacement has begun and aggregate data lag it. Anthropic called its junior drop an early signal, [7] Stanford's gap widened from 15% to 19% in a year, [3] and a Goldman economist estimates up to 9% of workers could be displaced. [12] Holders would say layoffs follow hiring freezes. The limit is that Stanford called its result descriptive, not causal, [3] Anthropic's figure is one firm's hires, and AI-cited announcements fell to 1,265 in October. [6] That lowers our confidence in the timing, not in the direction. A second case is cyclical: a recession priced at 36% would push unemployment past 4.6% with or without AI. [15] We count that in the 20%.",
-    "signposts": [
-      "If initial claims stay above 250,000 for four weeks, we would drop the no-layoff-wave call and put the 4.6% odds above 40%.",
-      "If the Dec 4 or Jan 8 jobs report shows unemployment at 4.4% or higher, we would treat this as a cyclical downturn.",
-      "If Challenger counts more than 10,000 AI-cited cuts in any month of 2027, we would read AI as moving from hiring to firing.",
-      "If the New York Fed's next update shows recent-graduate unemployment below 5.0%, we would drop the squeeze call."
-    ],
+    "outlook": "We expect the headline rate to stay calm and the strain to stay in entry-level hiring. We put December unemployment at 4.3% or lower at 90%. We put a rate of 4.6% in any month through August 2027 at 20%. We think AI-cited announcements stay under 140,000 for 2026, at 65%. We expect the New York Fed's 2027:Q1 recent-graduate rate to be 5.6% or higher, at 55%. The next tests are the jobs reports on Dec 4 and Jan 8. [15] The New York Fed's page still showed 2026:Q2 as its latest quarter. [5]",
+    "against": "The strongest case against us runs the other way: displacement has begun and the aggregates lag it. Stanford's gap widened from 15% to 19% in a year. [4] Anthropic's junior share of hires fell from 27% to 9%. [6] Goldman says up to 9% of workers could be displaced. [12] Holders of this view expect firings to follow the freezes. Against that, Stanford called its result descriptive. [4] The EPI found the slowdown hit young non-college workers as well. [11] We would drop the squeeze call if the New York Fed's next update showed recent-graduate unemployment below 5.0%. [5]",
     "forecasts": [
       {
         "id": "jobs-and-ai-1",
@@ -28,9 +24,9 @@
         "made": "2026-11-29",
         "by": "2027-01-13",
         "p": 0.9,
-        "resolves": "BLS Employment Situation for December 2026, due Jan 8, 2027, headline seasonally adjusted rate as first published. [23]",
+        "resolves": "BLS Employment Situation for December 2026, due Jan 8, 2027, headline seasonally adjusted rate as first published.",
         "base": "The rate was 4.1% to 4.3% in every month since March 2026. No source opened gives a base rate for a 0.2-point rise in two months. [1]",
-        "why": "We start from a flat band and add that claims at 189,000 and layoffs at 1.0% of payrolls show no shock. [2, 5] The Fed's median projection is 4.1% for 2026. [11]",
+        "why": "We start from a flat band and add that claims at 189,000 and layoffs at 1.0% of payrolls show no shock. [2, 3] The Fed's median projection is 4.1% for 2026. [14]",
         "status": "open",
         "history": [
           {
@@ -47,8 +43,8 @@
         "by": "2027-01-13",
         "p": 0.65,
         "resolves": "Challenger's report for December 2026, full-year 2026 cuts citing AI, as first published.",
-        "base": "Through October the total was 121,401, with 1,265 in October, the lowest month; the nine earlier months averaged about 13,000. [6]",
-        "why": "Staying under 140,000 needs fewer than 18,599 more in two months. October's pace says yes, but one large announcement citing AI would break it. We found no consensus figure. [6]",
+        "base": "Through October the total was 121,401, with 1,265 in October, the lowest month; the nine earlier months averaged about 13,000. [8]",
+        "why": "Staying under 140,000 needs fewer than 18,599 more in two months. October's pace says yes, but one large announcement citing AI would break it. We found no consensus figure. [8]",
         "status": "open",
         "history": [
           {
@@ -64,9 +60,9 @@
         "made": "2026-11-29",
         "by": "2027-06-30",
         "p": 0.55,
-        "resolves": "The New York Fed's Labor Market for Recent College Graduates page, first 2027:Q1 figure; it updates generally in February, May, August and November. Void if not published by June 30. [16]",
-        "base": "The rate was 5.7% in 2025:Q4 and about 5.6% in 2026:Q2, within 0.1 point over two quarters. [16, 14]",
-        "why": "We start near even because the rate sits at the threshold, and shade up only a little since entry-level postings fell about 4% while senior postings rose 19.2% [8] and the Fed is raising rates. [13] The New York Fed's page still showed 2026:Q2 as its latest on Nov 29. [14] No consensus figure found.",
+        "resolves": "The New York Fed's Labor Market for Recent College Graduates page, first 2027:Q1 figure; it updates generally in February, May, August and November. Void if not published by June 30.",
+        "base": "The rate was 5.7% in 2025:Q4 and about 5.6% in 2026:Q2, within 0.1 point over two quarters. [16, 5]",
+        "why": "We start near even because the rate sits at the threshold, and shade up only a little since entry-level postings fell about 4% while senior postings rose 19.2% [7] and the Fed is raising rates. [13] The New York Fed's page still showed 2026:Q2 as its latest on Nov 29. [5] No consensus figure found.",
         "status": "open",
         "history": [
           {
@@ -84,7 +80,7 @@
         "p": 0.2,
         "resolves": "BLS Employment Situation releases published by Sept 30, 2027, headline seasonally adjusted rate, first published values.",
         "base": "No clean base rate: no source opened gives how often the rate rises half a point in nine months. It moved only 0.2 points in 2026. [1]",
-        "why": "The Fed's median is 4.1% through 2028 [11] and Goldman forecasts no recession. [12] We sit above them because the Fed is raising rates [13] and Polymarket's 36% for a 2027 recession [15] leaves a real chance one starts early enough to show by August.",
+        "why": "The Fed's median is 4.1% through 2028 [14] and Goldman forecasts no recession. [12] We sit above them because the Fed is raising rates [13] and Polymarket's 36% for a 2027 recession [17] leaves a real chance one starts early enough to show by August.",
         "status": "open",
         "history": [
           {
@@ -116,24 +112,6 @@
       },
       {
         "n": 3,
-        "publisher": "Stanford Digital Economy Lab",
-        "title": "\"Canaries in the Coal Mine\" update",
-        "url": "https://digitaleconomy.stanford.edu/news/canariesaug26/",
-        "date": "2026-08-12",
-        "kind": "primary",
-        "read": "full"
-      },
-      {
-        "n": 4,
-        "publisher": "Fortune",
-        "title": "Indeed and Glassdoor economists on AI, jobs and 2027",
-        "url": "https://fortune.com/2026/11/18/glassdoor-indeed-hiring-lab-laura-ullrich-daniel-zhao-labor-market-jobs-trends/",
-        "date": "2026-11-18",
-        "kind": "reporting",
-        "read": "summary only"
-      },
-      {
-        "n": 5,
         "publisher": "U.S. Bureau of Labor Statistics",
         "title": "Job Openings and Labor Turnover Summary - September 2026",
         "url": "https://www.bls.gov/news.release/jolts.nr0.htm",
@@ -142,16 +120,25 @@
         "read": "full"
       },
       {
-        "n": 6,
-        "publisher": "Challenger, Gray & Christmas",
-        "title": "Challenger Report October 2026",
-        "url": "https://www.challengergray.com/wp-content/uploads/2026/11/Challenger-Report-October-2026.pdf",
-        "date": "2026-11-05",
+        "n": 4,
+        "publisher": "Stanford Digital Economy Lab",
+        "title": "\"Canaries in the Coal Mine\" update",
+        "url": "https://digitaleconomy.stanford.edu/news/canariesaug26/",
+        "date": "2026-08-12",
         "kind": "primary",
         "read": "full"
       },
       {
-        "n": 7,
+        "n": 5,
+        "publisher": "Federal Reserve Bank of New York",
+        "title": "The Labor Market for Recent College Graduates",
+        "url": "https://www.newyorkfed.org/research/college-labor-market",
+        "date": null,
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 6,
         "publisher": "Anthropic",
         "title": "Employment at Anthropic",
         "url": "https://www.anthropic.com/research/employment-at-anthropic",
@@ -160,7 +147,7 @@
         "read": "full"
       },
       {
-        "n": 8,
+        "n": 7,
         "publisher": "Indeed Hiring Lab and Glassdoor Economic Research",
         "title": "Experience Wanted. But Where Do You Get It?",
         "url": "https://hiringlab.indeed.com/2026/11/18/experience-wanted-but-where-do-you-get-it/",
@@ -169,7 +156,25 @@
         "read": "full"
       },
       {
+        "n": 8,
+        "publisher": "Challenger, Gray & Christmas",
+        "title": "Challenger Report October 2026",
+        "url": "https://www.challengergray.com/wp-content/uploads/2026/11/Challenger-Report-October-2026.pdf",
+        "date": "2026-11-05",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
         "n": 9,
+        "publisher": "Fortune",
+        "title": "Indeed and Glassdoor economists on AI, jobs and 2027",
+        "url": "https://fortune.com/2026/11/18/glassdoor-indeed-hiring-lab-laura-ullrich-daniel-zhao-labor-market-jobs-trends/",
+        "date": "2026-11-18",
+        "kind": "reporting",
+        "read": "summary only"
+      },
+      {
+        "n": 10,
         "publisher": "Yale Budget Lab",
         "title": "What We Do and Don't Know About How AI is Affecting the Labor Market",
         "url": "https://budgetlab.yale.edu/research/what-we-do-and-dont-know-about-how-ai-affecting-labor-market",
@@ -178,22 +183,13 @@
         "read": "full"
       },
       {
-        "n": 10,
+        "n": 11,
         "publisher": "Economic Policy Institute",
         "title": "Class of 2026: What occupation data show about AI and the young college graduate workforce",
         "url": "https://www.epi.org/blog/class-of-2026-what-occupation-data-show-about-ai-and-the-young-college-graduate-workforce/",
         "date": null,
         "kind": "analysis",
         "read": "full"
-      },
-      {
-        "n": 11,
-        "publisher": "Federal Reserve",
-        "title": "Summary of Economic Projections, September 16, 2026",
-        "url": "https://federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
-        "date": "2026-09-16",
-        "kind": "primary",
-        "read": "summary only"
       },
       {
         "n": 12,
@@ -215,21 +211,21 @@
       },
       {
         "n": 14,
-        "publisher": "Federal Reserve Bank of New York",
-        "title": "The Labor Market for Recent College Graduates",
-        "url": "https://www.newyorkfed.org/research/college-labor-market",
-        "date": null,
+        "publisher": "Federal Reserve",
+        "title": "Summary of Economic Projections, September 16, 2026",
+        "url": "https://federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
+        "date": "2026-09-16",
         "kind": "primary",
-        "read": "full"
+        "read": "summary only"
       },
       {
         "n": 15,
-        "publisher": "Polymarket",
-        "title": "US recession by end of 2027? (market)",
-        "url": "https://polymarket.com/predictions/unemployment",
-        "date": "2026-11-29",
-        "kind": "data",
-        "read": "summary only"
+        "publisher": "U.S. Bureau of Labor Statistics",
+        "title": "Employment Situation release schedule",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "date": null,
+        "kind": "primary",
+        "read": "full"
       },
       {
         "n": 16,
@@ -239,9 +235,22 @@
         "date": "2026-04-23",
         "kind": "primary",
         "read": "full"
+      },
+      {
+        "n": 17,
+        "publisher": "Polymarket",
+        "title": "US recession by end of 2027? (market)",
+        "url": "https://polymarket.com/predictions/unemployment",
+        "date": "2026-11-29",
+        "kind": "data",
+        "read": "summary only"
       }
     ],
     "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Rebuilt around one big question, is AI taking jobs and whose, with our answer and the evidence behind it."
+      },
       {
         "date": "2026-11-29",
         "note": "Rewritten to take a view: the desk's call, the case against it and dated forecasts."

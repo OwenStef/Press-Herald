@@ -2,25 +2,21 @@
   "key": "markets-economy",
   "title": "Markets and the economy",
   "dek": "Tracks Fed policy, inflation and jobs data, Treasury yields, stock indexes and whether AI-heavy stocks are holding up against the market.",
-  "state": "We expect the Fed to raise on Dec 9 and not cut before December 2027; the AI-stock sell-off has not yet reached jobs or spending.",
+  "state": "Yes, but only with higher rates; we expect a Dec 9 hike, no cut before December 2027, and stocks rather than jobs taking the strain.",
   "story": {
-    "revised": "2026-11-29",
-    "lead": "We expect the Fed to raise rates on Dec 9 and not cut before December 2027, because core prices still rose 0.3% in October, Brent is near $97, payrolls rose 165,000 and AI capex plans survived the sell-off. [1, 2, 3, 4, 5]",
-    "assumes": "that oil stays near $90 or higher and hiring holds, so core prices keep rising near 0.3% a month into early 2027. [1, 3]",
+    "revised": "2026-11-30",
+    "question": "Can the economy afford the AI boom without breaking something?",
+    "lead": "Yes, but only with higher rates. We think AI building and dear oil keep inflation sticky, so the Fed raises rates on Dec 9 and does not cut before December 2027. We expect the strain to land on stock prices first, not on jobs. What is most likely to give is valuations, held mostly at the top, not payrolls.",
     "confidence": "moderate",
     "body": [
-      "The case starts with prices. Consumer prices rose 0.6% in September and 0.4% in October, with core up 0.3%, the level at which Governor Waller had said he would back a half-point hike. [3, 6] Payrolls rose 165,000 in October and unemployment was 4.1%. [2] Brent traded around $97 on Nov 27 after a sub-$90 low on Monday. [1] We think the Fed cannot cut into an oil-led price rise while jobs hold, and the Iran war oil shock ABC News described is still in the data. [7]",
-      "The sell-off is the best reason to doubt this, and so far it has hit valuations, not spending. The S&P 500 fell 4.4% on Nov 5 and the Nasdaq 2.6% on Oct 22, yet Meta guided to $135-145B of 2026 capex and Amazon expects about $220B. [8, 9, 4, 5] Reuters said Goldman counts AI-related investment among the forces lifting inflation. [10] Our read is that AI is adding to prices until the spending stops, and our evidence says it has not stopped.",
-      "The Fed's own numbers point the same way. In September 16 of 18 participants put year-end 2026 above today's range, the median funds rate was 4.1 for both 2026 and 2027, and PCE inflation was projected to fall to 2.3% in 2027 from 3.7%. [11] The 2-year Treasury yield was 4.69% on Nov 27, above the 3-3/4 to 4 percent range. [12] We read that as a market expecting at least one more hike than the committee shows.",
-      "Others disagree on timing. Goldman said on Nov 11 it expects a third hike in March and a first cut in December 2027. [10] Citi said in October it expects a December hike, a hold, then cuts from June 2027. [13] Goldman's strategists set an S&P 500 target of 8,700, reported Nov 13. [14] We side with Goldman on the cut date because core ran hot after Citi's note, and with neither on March: we put a 2027 first-half hike at 35%."
+      "**Prices are still rising fast.** Consumer prices rose 0.6% in September. [1]\nOctober brought:\n- All items up 0.4%, with core up 0.3%, the same pace as August and September. [1]\n- Energy up 0.7%, after a 5.2% jump in September. [1]\n- Brent crude near $97 on Nov 27, after a sub-$90 low earlier that week. [2]\nABC News tied the oil shock to the Iran war and, citing BLS, put September inflation at 3.7%. [3] We think oil is the larger driver, and it keeps core prices near 0.3% a month while it stays high.",
+      "**The boom adds to demand.** Fed Chair Kevin Warsh said on Oct 16 that chip and data-center spending could push prices up by lifting demand faster than supply. [3] The spending is large:\n- Meta guided 2026 capital spending to $135 billion to $145 billion. [4]\n- Amazon expects about $220 billion. [5]\nReuters listed strong AI-related investment among the forces behind rising inflation, in its Nov 11 report on Goldman. [6] No source we opened sizes the AI share. We think it is a real but smaller push than oil, and it lasts as long as the spending plans do.",
+      "**The Fed is moving to meet it.** The Fed held at 3-3/4 to 4 percent on Oct 28, by 10-2. [7] Cook and Hammack both wanted a quarter-point rise. [7] Governor Waller said on Nov 10 he would back a half-point hike if core CPI hit 0.3%. [8] It did. [1]\n- After that report, futures fully priced a quarter-point hike on Dec 9 and gave a half-point 13.5%. [6]\n- Saxo called the hike all but priced in on Nov 27. [2]\n- Goldman expects a March hike and the first cut in December 2027. [6]\nWe think a December hike is near certain. We put a cut before December 2027 near one in three.",
+      "**Stocks took the strain.** The AI trade sold off in three steps:\n- Oct 22: the Nasdaq fell 2.6%, after Meta reported its first cash outflow in over a decade. [9]\n- Nov 5: the S&P 500 fell 4.4% and the Nasdaq 5.5%, on worries that dear loans would slow data-center building. [10]\n- Nov 20: the S&P 500 fell 3.7% into a correction, and the Nasdaq erased its 2026 gain. [11]\nSaxo said on Nov 27 that AI stocks had rebounded but sentiment stayed fragile. [2] Payrolls rose 165,000 in October and unemployment was 4.1%. [12] We think the sell-off has hit valuations, not yet jobs.",
+      "**The wealth at risk sits at the top.** The top 1% of households held $32.9 trillion of corporate equities and fund shares in the second quarter. [13] That was up from $27.9 trillion in the first. [13] Axios reported on Nov 16 that Warsh described a scenario in which weak AI returns lower equity valuations and raise unemployment. He called such scenarios illustrative, not forecasts. [14] The data predate the sell-off. We think a deeper fall would cut spending first where stock is concentrated, and payrolls would show it late."
     ],
-    "against": "The strongest case against us is that the sell-off is itself tightening the Fed will not ignore. Citi expects cuts from June 2027, [13] and Warsh described on Nov 16 one scenario in which weak AI returns lower stock valuations. [15] The top 1% held $32.9T of corporate equities and fund shares in Q2 2026, [16] so we think a deeper fall would cut spending where stock is concentrated, and payrolls would show it late. The jobs page puts the chance of unemployment reaching 4.6% or more at about 20%. What limits this is that capex plans held through the fall, [4, 5] but it is why we put a cut before December 2027 near one in three.",
-    "signposts": [
-      "If November payrolls on Dec 4 are negative or unemployment reaches 4.4%, we would put our no-cut odds below 50%. [17]",
-      "If core CPI for November, due Dec 10, is 0.2% or lower and Brent holds below $85, we would cut our odds of a 2027 hike and lean toward a cut in the second half.",
-      "If Meta, Microsoft or Amazon cuts a capex guide at its next quarterly report, we would treat the sell-off as a spending bust and expect cuts during 2027.",
-      "If the Dec 9 projections put the median 2027 rate above 4-1/4 percent, we would raise our odds of a further hike."
-    ],
+    "outlook": "We expect the Fed to raise by 25 basis points on Dec 9. We put exactly a quarter point at 85%. We put no cut at any meeting through Nov 29, 2027, at 68%. We put any hike from Jan 1 through Jun 30, 2027, at 35%. We expect stocks, not payrolls, to carry the strain. The next tests:\n- Dec 4: November payrolls. [15]\n- Dec 9: the FOMC decision, with new projections. [16]\n- Dec 10: November CPI. [17]\nWe will also watch whether Meta and Amazon hold their capex guides at their next reports.",
+    "against": "The strongest case against us is that the sell-off tightens conditions enough that the Fed stops early. Citi expects a December hike, a hold, then cuts from June 2027. [18] Warsh's scenario shows how falling valuations could slow growth and lift unemployment. [14] By our arithmetic, top-1% stock holdings rose about $5.0 trillion in one quarter, so a reversal could be large. [13] We would put our no-cut odds below 50% if November payrolls on Dec 4 are negative or unemployment reaches 4.4%. [15] A core CPI of 0.2% or lower on Dec 10, with Brent below $85, would cut our hike odds. [17]",
     "forecasts": [
       {
         "id": "markets-economy-1",
@@ -29,8 +25,8 @@
         "by": "2026-12-09",
         "p": 0.85,
         "resolves": "The FOMC statement of Dec 9, 2026, on federalreserve.gov.",
-        "base": "No clean base rate: no sourced count of Fed moves after futures fully priced a hike was found. On Nov 11 futures fully priced a quarter point and gave a half point 13.5%. [10]",
-        "why": "Saxo called a hike all but priced in on Nov 27. [1] We put a hike near 95% and a half point near 10%, so exactly a quarter point at 85%, close to futures. Four of 18 participants in September put year-end 2026 at 4-1/4 to 4-1/2, and core CPI met Waller's half-point trigger. [3, 6, 11]",
+        "base": "No clean base rate: no sourced count of Fed moves after futures fully priced a hike was found. On Nov 11 futures fully priced a quarter point and gave a half point 13.5%. [6]",
+        "why": "Saxo called a hike all but priced in on Nov 27. [2] We put a hike near 95% and a half point near 10%, so exactly a quarter point at 85%, close to futures. Four of 18 participants in September put year-end 2026 at 4-1/4 to 4-1/2, and core CPI met Waller's half-point trigger. [1, 8, 19]",
         "status": "open",
         "history": [
           {
@@ -47,8 +43,8 @@
         "by": "2027-11-29",
         "p": 0.68,
         "resolves": "The FOMC statements for every meeting in that period, on federalreserve.gov.",
-        "base": "No clean base rate: no sourced history of gaps between a last hike and the first cut was found. The September median is flat at 4.1 for 2026 and 2027. [11]",
-        "why": "Goldman expects the first cut in December 2027, Citi from June 2027. [10, 13] We sit above Citi because its note predates the October CPI, where core ran 0.3%. [3, 13] Four of 18 had end-2027 rates below today's. [11]",
+        "base": "No clean base rate: no sourced history of gaps between a last hike and the first cut was found. The September median is flat at 4.1 for 2026 and 2027. [19]",
+        "why": "Goldman expects the first cut in December 2027, Citi from June 2027. [6, 18] We sit above Citi because its note predates the October CPI, where core ran 0.3%. [1, 18] Four of 18 had end-2027 rates below today's. [19]",
         "status": "open",
         "history": [
           {
@@ -65,8 +61,8 @@
         "by": "2027-06-30",
         "p": 0.35,
         "resolves": "The FOMC statements for each meeting in that period, on federalreserve.gov.",
-        "base": "No clean base rate: no sourced history of second hikes after a pause was found. The September median shows no further 2027 move. [11]",
-        "why": "A Dec 9 hike leaves the range at 4 to 4-1/4; 8 of 18 participants had end-2027 one step higher, though the median shows no 2027 move. [11] The 2-year yield of 4.69% sits above today's range, [12] and Goldman expects a March hike. [10] We think oil keeps core near 0.3%, so we put it at 35%. [3]",
+        "base": "No clean base rate: no sourced history of second hikes after a pause was found. The September median shows no further 2027 move. [19]",
+        "why": "A Dec 9 hike leaves the range at 4 to 4-1/4; 8 of 18 participants had end-2027 one step higher, though the median shows no 2027 move. [19] The 2-year yield of 4.69% sits above today's range, [20] and Goldman expects a March hike. [6] We think oil keeps core near 0.3%, so we put it at 35%. [1]",
         "status": "open",
         "history": [
           {
@@ -80,6 +76,15 @@
     "sources": [
       {
         "n": 1,
+        "publisher": "US Bureau of Labor Statistics",
+        "title": "Consumer Price Index: October 2026",
+        "url": "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
+        "date": "2026-11-10",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 2,
         "publisher": "Saxo Bank",
         "title": "Market Quick Take, 27 November 2026",
         "url": "https://www.home.saxo/en-ch/content/articles/macro/market-quick-take---brent-tops-usd-97-and-asian-stocks-extend-rebound---27-november-2026-27112026",
@@ -88,21 +93,12 @@
         "read": "full"
       },
       {
-        "n": 2,
-        "publisher": "US Bureau of Labor Statistics (via Department of Labor)",
-        "title": "The Employment Situation: October 2026",
-        "url": "https://www.dol.gov/newsroom/economicdata/empsit_11062026.pdf",
-        "date": "2026-11-06",
-        "kind": "primary",
-        "read": "full"
-      },
-      {
         "n": 3,
-        "publisher": "US Bureau of Labor Statistics",
-        "title": "Consumer Price Index: October 2026",
-        "url": "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
-        "date": "2026-11-10",
-        "kind": "primary",
+        "publisher": "ABC News",
+        "title": "Fed Chair Kevin Warsh warns of AI shock to the economy",
+        "url": "https://abcnews.com/Business/fed-chair-kevin-warsh-warns-ai-shock-economy/story?id=137315708",
+        "date": "2026-10-16",
+        "kind": "reporting",
         "read": "full"
       },
       {
@@ -125,28 +121,28 @@
       },
       {
         "n": 6,
-        "publisher": "MarketWatch (via Morningstar)",
-        "title": "Fed's Waller puts half-point rate hike into the mix for December",
-        "url": "https://www.morningstar.com/news/marketwatch/2026111022/feds-waller-puts-half-point-rate-hike-into-the-mix-for-december",
-        "date": "2026-11-10",
+        "publisher": "Reuters (carried by Kitco)",
+        "title": "Goldman adds another rate hike to Fed outlook after hot inflation data",
+        "url": "https://www.kitco.com/news/off-the-wire/2026-11-11/goldman-adds-another-rate-hike-fed-outlook-after-hot-inflation-data",
+        "date": "2026-11-11",
         "kind": "reporting",
-        "read": "full"
+        "read": "summary only"
       },
       {
         "n": 7,
-        "publisher": "ABC News",
-        "title": "Fed Chair Kevin Warsh warns of AI shock to the economy",
-        "url": "https://abcnews.com/Business/fed-chair-kevin-warsh-warns-ai-shock-economy/story?id=137315708",
-        "date": "2026-10-16",
-        "kind": "reporting",
+        "publisher": "Board of Governors of the Federal Reserve System",
+        "title": "Federal Reserve press release, October 28, 2026",
+        "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+        "date": "2026-10-28",
+        "kind": "primary",
         "read": "full"
       },
       {
         "n": 8,
-        "publisher": "Associated Press (carried by KPTV)",
-        "title": "A brutal sell-off for AI stocks sends Wall Street reeling",
-        "url": "https://www.kptv.com/2026/11/05/brutal-sell-off-ai-stocks-sends-wall-street-reeling-sp-500-sees-worst-day-since-2025-liberation-day-tariffs/",
-        "date": "2026-11-05",
+        "publisher": "MarketWatch (via Morningstar)",
+        "title": "Fed's Waller puts half-point rate hike into the mix for December",
+        "url": "https://www.morningstar.com/news/marketwatch/2026111022/feds-waller-puts-half-point-rate-hike-into-the-mix-for-december",
+        "date": "2026-11-10",
         "kind": "reporting",
         "read": "full"
       },
@@ -161,60 +157,33 @@
       },
       {
         "n": 10,
-        "publisher": "Reuters (carried by Kitco)",
-        "title": "Goldman adds another rate hike to Fed outlook after hot inflation data",
-        "url": "https://www.kitco.com/news/off-the-wire/2026-11-11/goldman-adds-another-rate-hike-fed-outlook-after-hot-inflation-data",
-        "date": "2026-11-11",
+        "publisher": "Associated Press (carried by KPTV)",
+        "title": "A brutal sell-off for AI stocks sends Wall Street reeling",
+        "url": "https://www.kptv.com/2026/11/05/brutal-sell-off-ai-stocks-sends-wall-street-reeling-sp-500-sees-worst-day-since-2025-liberation-day-tariffs/",
+        "date": "2026-11-05",
         "kind": "reporting",
-        "read": "summary only"
+        "read": "full"
       },
       {
         "n": 11,
-        "publisher": "Federal Reserve",
-        "title": "FOMC projections materials, September 16, 2026",
-        "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
-        "date": "2026-09-16",
-        "kind": "primary",
+        "publisher": "Fox Business",
+        "title": "Stock market slide wipes out Nasdaq gains for the year on AI rout; correction on",
+        "url": "https://www.foxbusiness.com/markets/wall-street-suffers-historic-losses-dow-sp-500-plunge-correction-territory",
+        "date": "2026-11-20",
+        "kind": "reporting",
         "read": "full"
       },
       {
         "n": 12,
-        "publisher": "US Department of the Treasury",
-        "title": "Daily Treasury Par Yield Curve Rates, November 2026",
-        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611",
-        "date": null,
+        "publisher": "US Bureau of Labor Statistics (via Department of Labor)",
+        "title": "The Employment Situation: October 2026",
+        "url": "https://www.dol.gov/newsroom/economicdata/empsit_11062026.pdf",
+        "date": "2026-11-06",
         "kind": "primary",
         "read": "full"
       },
       {
         "n": 13,
-        "publisher": "Reuters (carried by Kitco)",
-        "title": "Citi turns hawkish on Fed after inflation surprise, expects December rate hike",
-        "url": "https://www.kitco.com/news/off-the-wire/2026-10-14/citi-turns-hawkish-fed-after-inflation-surprise-expects-december-rate",
-        "date": "2026-10-14",
-        "kind": "reporting",
-        "read": "summary only"
-      },
-      {
-        "n": 14,
-        "publisher": "The Standard (Hong Kong)",
-        "title": "Goldman Sachs sees SP 500 rising to 8700 next year despite slower earnings growth",
-        "url": "https://www.thestandard.com.hk/finance/article/348462/Goldman-Sachs-sees-SP-500-rising-to-8700-next-year-despite-slower-earnings-growth",
-        "date": "2026-11-13",
-        "kind": "reporting",
-        "read": "summary only"
-      },
-      {
-        "n": 15,
-        "publisher": "Axios",
-        "title": "Fed's Warsh sees risk of stock bust if AI boom disappoints",
-        "url": "https://axios.com/2026/11/16/fed-warsh-ai-boom-stocks",
-        "date": "2026-11-16",
-        "kind": "reporting",
-        "read": "full"
-      },
-      {
-        "n": 16,
         "publisher": "Federal Reserve Board (Distributional Financial Accounts, via FRED)",
         "title": "Corporate Equities and Mutual Fund Shares Held by the Top 1% (WFRBLT01014)",
         "url": "https://fred.stlouisfed.org/series/WFRBLT01014",
@@ -223,16 +192,74 @@
         "read": "full"
       },
       {
-        "n": 17,
+        "n": 14,
+        "publisher": "Axios",
+        "title": "Fed's Warsh sees risk of stock bust if AI boom disappoints",
+        "url": "https://axios.com/2026/11/16/fed-warsh-ai-boom-stocks",
+        "date": "2026-11-16",
+        "kind": "reporting",
+        "read": "full"
+      },
+      {
+        "n": 15,
         "publisher": "Bureau of Labor Statistics",
         "title": "Employment Situation release schedule",
         "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
         "date": null,
         "kind": "primary",
         "read": "full"
+      },
+      {
+        "n": 16,
+        "publisher": "Federal Reserve",
+        "title": "FOMC meeting calendar, 2026",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "date": null,
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 17,
+        "publisher": "Bureau of Labor Statistics",
+        "title": "Consumer Price Index release schedule",
+        "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+        "date": null,
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 18,
+        "publisher": "Reuters (carried by Kitco)",
+        "title": "Citi turns hawkish on Fed after inflation surprise, expects December rate hike",
+        "url": "https://www.kitco.com/news/off-the-wire/2026-10-14/citi-turns-hawkish-fed-after-inflation-surprise-expects-december-rate",
+        "date": "2026-10-14",
+        "kind": "reporting",
+        "read": "summary only"
+      },
+      {
+        "n": 19,
+        "publisher": "Federal Reserve",
+        "title": "FOMC projections materials, September 16, 2026",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
+        "date": "2026-09-16",
+        "kind": "primary",
+        "read": "full"
+      },
+      {
+        "n": 20,
+        "publisher": "US Department of the Treasury",
+        "title": "Daily Treasury Par Yield Curve Rates, November 2026",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611",
+        "date": null,
+        "kind": "primary",
+        "read": "full"
       }
     ],
     "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Rebuilt around one big question, can the economy afford the AI boom, with our answer and the evidence behind it."
+      },
       {
         "date": "2026-11-29",
         "note": "Rewritten to take a view: the desk's call, the case against it and dated forecasts."

@@ -21,16 +21,18 @@ well-regarded digests work; the sources are listed at the end.
 - **Briefs.** Shorter researched pieces on one question.
 - **Standing Stories.** The site's seven sections, kept current every morning: AI industry,
   AI safety, politics, geopolitics, jobs and AI, San Francisco, and markets and the economy. Each
-  opens with the desk's call, labelled as analysis: a thesis about where the subject is heading,
-  argued from the sourced evidence, the strongest case against it, what would change it, and two
-  to four dated forecasts with odds that are scored when they settle (see "The desk's view").
+  opens with one big question about where its subject is going ("Will AI pay for itself?") and the
+  desk's answer, labelled as analysis: a real stance, then the threads of sourced evidence that led
+  to it, where it goes next, what would change our mind, and two to four dated bets with odds that
+  are scored when they settle (see "The desk's view").
   Below the call is the record: an at-a-glance summary, tracked indicators with dated values, key
   dates and a dated log. A scorecard page lists every forecast and how it turned out.
 - **Threads.** Pages on one developing story: a short sourced narrative, revised as items arrive,
   over the record of every digest item on it, in order. Every thread belongs to one Standing Story, and every digest item and
   long read shows the section and thread it belongs to, so a day's news sits inside its story.
-- **The daily long read.** Most mornings, one 1,800 to 2,800 word deep dive on a story that has
-  developed over weeks. Some mornings there is none, because no story passed the test below.
+- **The weekly long read.** Every Sunday, one 1,500 to 2,500 word story told in depth, in the
+  manner of prize-winning explanatory reporting: one specific story, followed through the record,
+  researched across the week. A week with no story that passes the test below has none.
 
 ## Sources and links {#sources}
 
@@ -95,9 +97,17 @@ expect") and are never passed off as fact or put in a source's mouth. See "The d
 | Digest item | A headline of 12 words or fewer that says what happened; a summary of 20 to 60 words, facts only; a "Why it matters" line of 35 words or fewer; one number unless the point needs more; "Go deeper" only for a primary document or a long read. |
 | Also happening | Three one-line items at most, each linked. |
 | Learn | 120 to 200 words in short paragraphs, on a concept one of the day's stories depends on, with one primer link. |
-| Standing Story call | The call in 60 words or fewer; the assumption it rests on; three to five paragraphs of 40 to 110 words; the case against in 50 to 120 words; one to four signposts; 760 words in all; two to four open forecasts, each with a date, whole-percent odds, a base rate and what settles it. Every paragraph cites a numbered source. |
+| Standing Story | One big question of 14 words or fewer; our answer in 75 words or fewer; four to six threads of 40 to 140 words, each opening with its name in bold; where this goes in 40 to 140 words; what would change our mind in 40 to 130 words; 1,000 words in all; two to four open bets, each with a date, whole-percent odds, a base rate and what settles it. Every thread cites numbered sources. |
 | Thread narrative | A lead of 50 words or fewer; two to four paragraphs of 30 to 100 words; one to four open questions; 380 words in all; three to six key dates. |
 | Deep dive | The answer first, then the evidence; numbered sources; dated charts; a section on what is not known. |
+| Weekly long read | 1,500 to 2,500 words: an opening scene from the record, the story in three to six sections, what happens next, gaps, 12 or more sources with 4 or more primary (see "How a deep dive is made"). |
+
+**Dense numbers.** The editor's rule, in his words: "For reporting with dense stats and monetary
+data break up the writing into shorter sentences and even bullets if that makes the info as clear
+and digestible as possible." So: one or two figures to a sentence; a run of three or more related
+figures goes in a short bulleted list, each bullet with its own source; the sentence after the list
+says what the figures mean. `scripts/check_story.py` warns on a long sentence that carries three or
+more figures.
 
 ## Threads {#stories}
 
@@ -182,20 +192,27 @@ a hypothesis the evidence can kill [28], the intelligence community's analytic s
 estimative language [29, 30, 31], and forecasting research on base rates, precise odds and small
 frequent updates [32].
 
-1. **Lead with the call.** One or two sentences in the desk's own voice ("We expect", "We think")
-   saying what will happen and why, that a fact could prove wrong. A summary of the facts is not a
-   call, and "may", "could" or "might" is not a call either: uncertainty goes in the odds.
-2. **Say what it rests on.** The one assumption the call depends on, in its own sentence, and the
-   desk's confidence in the evidence (high, moderate or low), stated apart from the odds [29].
-3. **Argue it.** The body makes the case: the evidence for the call, strongest first; only the
-   history the argument needs; then where others stand and where the desk differs. Cut any fact
-   that would be equally true if the call were false.
+1. **Start from one big question.** Each section asks the question its subject turns on: what
+   something means or where it is going ("Will AI pay for itself?", "Who will write America's AI
+   rules?"). It is big enough to last months, and narrow enough that evidence can answer it.
+2. **Answer it with a real stance.** The answer comes first, in the desk's own voice ("We think",
+   "We expect"), and says what it means and where it is going, in terms a fact could prove wrong.
+   A summary of the facts is not an answer, and "may", "could" or "might" is not one either:
+   uncertainty goes in the odds. The desk's confidence in the evidence (high, moderate or low) is
+   stated apart from the odds [29].
+3. **Tell how the evidence came together.** The body is four to six threads, each one strand of
+   evidence (revenue, spending, debt, the market), told in time order and ending with what it means
+   for the answer. The narrative is how those threads meet in the answer. Only the history the
+   argument needs; where others stand and where the desk differs. Cut any fact that would be equally
+   true if the answer were false. "Where this goes" then says what the desk expects next, with the
+   next dated tests.
 4. **Beat a rival.** Before settling on a call, write at least one rival thesis and keep the one
    the evidence contradicts least, using the fact that best tells them apart [31].
-5. **Give the case against its due.** The strongest counterargument, put so its holders would
-   accept the summary, then what limits it or how it lowers confidence.
-6. **Name what would change it.** One to four signposts: observable developments, dated where
-   possible, that would move the call, each saying which way.
+5. **Give the case against its due, and name what would change our mind.** The strongest
+   counterargument, put so its holders would accept the summary, then the observable developments,
+   dated where possible, that would move the answer, each saying which way.
+6. **Bets come last.** The scored forecasts sit in a "What we're betting" box under the argument,
+   not at the top: the answer leads, and the odds test it.
 7. **Others are inputs, not verdicts.** Name who agrees and who disagrees, with their numbers and
    dates, including a market price where one is reported. Where the desk's odds differ from theirs
    by more than ten points, say why on the evidence. Never take a position because it differs from
@@ -224,9 +241,10 @@ frequent updates [32].
 13. **Scored in public.** The scorecard lists every forecast and its result, with a running Brier
     score and how often calls in each band of odds came true.
 14. **Checked before it is posted.** `scripts/check_story.py` enforces the parts, the limits and
-    the forecast fields: a call in the desk's voice, an assumption, a confidence, a case against,
-    signposts, two to four open forecasts with whole-percent odds, a base rate, a sourced reason
-    and a history that starts at the odds they were made at, and no open forecast past its date.
+    the forecast fields: a question, an answer in the desk's voice, a confidence, threads that each
+    open with their name and cite sources, where this goes, what would change our mind, two to four
+    open forecasts with whole-percent odds, a base rate, a sourced reason and a history that starts
+    at the odds they were made at, and no open forecast past its date.
 
 ## Dates, updates and corrections {#corrections}
 
@@ -266,8 +284,9 @@ it, and the site builds a running-story page from the tags.
 2. **The test.** A candidate gets a deep dive only if it passes three questions [23]:
    *Significance*: does it matter, and why now? *Feasibility*: can primary sources and data answer
    it? *Originality*: would it tell the reader something the coverage has not?
-3. **One a day at most, and none rather than a thin one.** If no candidate passes, the day has no
-   long read, and the log says why.
+3. **One a week, on Sundays, and none rather than a thin one.** The weekday runs build a shortlist
+   in the picks log; Saturday's run picks the week's story; Sunday's run writes it. If no candidate
+   passes, the week has no long read, and the log says why.
 4. **Follow-ups say what is new** [22]. A running-story page or a follow-up dive answers "what do we
    know now that we did not before?", and says so plainly when the answer is "nothing".
 5. Once a deep dive exists, its thread links to it and the dive links back. Every long read names
@@ -281,12 +300,18 @@ it, and the site builds a running-story page from the tags.
    get an archived copy where possible [13].
 3. A second pass by an agent or session that did not write the draft checks each claim, quote and
    number against its cited source [12, 20], and records what it fixed, cut and could not confirm.
-   The daily long read is then published without the editor reading it first, once
+   The weekly long read is then published without the editor reading it first, once
    `scripts/check_dive.py --longread --report` passes; the editor spot-checks afterwards, and errors
    are corrected under the rule above.
-4. A long read has a fixed shape: Summary, Timeline, three to five sections (one of them "What the
-   numbers say"), What to watch, Gaps, Sources. It cites 12 or more sources, 4 or more of them
-   primary, and names what it could not open in Gaps.
+4. A weekly long read is told the way prize-winning explanatory reporting is told: it follows a
+   protagonist (a company, an agency, a bill, an official) through the record; it opens on a scene
+   taken from documents or credited reporting, never invented; it orders the evidence so each
+   section pulls the reader on, without holding back anything the desk knows; it treats denials and
+   contradictions as part of the story, with the document that settles them; a run of figures goes
+   in a short list or table; and it ends on the next decision, not a summary. Its shape: the
+   opening, three to six titled sections, What happens next, Gaps, Sources. It cites 12 or more
+   sources, 4 or more of them primary, and names what it could not open in Gaps. Where its evidence
+   bears on a section's answer, it says so, either way.
 5. A claim that cannot be pinned to a source is cut or softened, not defended [12].
 6. Explainers are dated and revisited; a stale explainer misleads [24].
 
