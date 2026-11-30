@@ -677,11 +677,12 @@ def check_story_refs(c: dict, where: str) -> None:
 
 
 def cited(text: str, key: str) -> str:
-    """Escape, then turn [1] or [1, 3] into links to the story's numbered sources."""
+    """Escape, then turn [1] or [1, 3] into links to the story's numbered sources.
+    The space before a marker is dropped, so a marker never wraps onto a line of its own."""
     def one(m):
         ns = re.findall(r"\d+", m.group(1))
         return '<sup class="cite">' + ",".join(f'<a href="#{key}-s{n}">{n}</a>' for n in ns) + "</sup>"
-    return re.sub(r"\[([\d,\s]+)\]", one, esc(text))
+    return re.sub(r"\s*\[([\d,\s]+)\]", one, esc(text))
 
 
 def numbered_sources(key: str, sources: list[dict], heading: str) -> str:
